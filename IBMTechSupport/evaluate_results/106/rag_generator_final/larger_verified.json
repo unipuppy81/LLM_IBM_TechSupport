@@ -1,0 +1,836 @@
+[
+  {
+    "id": "TRAIN_Q169",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4687
+    }
+  },
+  {
+    "id": "TRAIN_Q270",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q113",
+    "answer": "To configure logging for Atlas Extensions in Atlas 6.0.3.3, follow these steps:\n\n1. Navigate to the <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit the log4.properties file.\n3. Update the path information for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart the Atlas application server.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2433
+    }
+  },
+  {
+    "id": "TRAIN_Q037",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q025",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q549",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q006",
+    "answer": "ITNM is affected by the Apache CXF vulnerability (CVE-2017-3156). The affected versions of ITNM are Tivoli Network Manager IP Edition 4.1.1 and 4.2.0 (Huawei MTOSI Collector install). Details about the vulnerability and the affected versions can be found in Document 2.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2686
+    }
+  },
+  {
+    "id": "TRAIN_Q535",
+    "answer": "This error message can be safely ignored.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5165
+    }
+  },
+  {
+    "id": "DEV_Q035",
+    "answer": "The information regarding the Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919) can be found in Document 1. This document provides details about the vulnerability, including the CVEID, CVSS scores, and affected versions of IBM API Connect.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2945
+    }
+  },
+  {
+    "id": "TRAIN_Q316",
+    "answer": "When using your browser and accessing the DataPower WebGUI, the browser will present a message noting the DataPower's certificate was not issued by a trusted certificate authority. This is because DataPower provides a generic SSL certificate which cannot reflect the IP address and/or hostname of the company's appliance. Best practice is to ALWAYS create your own SSL certificate for the WebGUI, (or any place else that DataPower provides a pre-defined certificate). Use the \"Generate Certificate\" action button in the WebGUI. Click on System Control's icon and scroll down to \"Generate Device Certificate\".",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.475
+    }
+  },
+  {
+    "id": "DEV_Q203",
+    "answer": "The WebSphere Application Server transactions are rolled back with StaleConnectionExceptions due to a communication error between the Resource Adaptor and the Resource. Specifically, the error message indicates a \"Connection reset\" and \"Connection closed\" which are common symptoms of a StaleConnectionException. This issue arises when the connection is unexpectedly closed or reset, causing the transaction to be rolled back. The error messages and logs suggest that the connection was reset by the peer, leading to the rollback of active transactions on other threads. This behavior is consistent with the IBM documentation, which describes scenarios where StaleConnectionExceptions can lead to transaction rollbacks.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2871
+    }
+  },
+  {
+    "id": "TRAIN_Q282",
+    "answer": "To find details regarding the Security Bulletin: Non-configured connections could cause denial of service in IBM WebSphere MQ Internet Pass-Thru (CVE-2017-1118), you can refer to the following documents:\n\n- Document 1: swg22006580.txt\n- Document 2: swg22006790.txt\n\nBoth documents provide information about this vulnerability, including the summary, vulnerability details, CVSS scores, affected products and versions, and remediation/fixes.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3191
+    }
+  },
+  {
+    "id": "DEV_Q157",
+    "answer": "To configure TLS/SSL for an IIB web service provider and consumer, you need to ensure that both the HTTPInput/HTTPReply and SOAPInput/SOAPReply nodes are configured to use SSL (HTTPS). Refer to the IBM Integration Bus documentation for specific steps. The provided documents do not contain detailed configuration steps for IIB, but they do provide information on configuring SSL for Web servers and other IBM products. For IIB, you should look for specific documentation on configuring HTTPS for the HTTPInput and HTTPReply nodes, or SOAPInput and SOAPReply nodes, which can be found in the IBM Knowledge Center or IBM Support documents. Ensure that the SSL certificate is properly configured and trusted by the IIB server.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4996
+    }
+  },
+  {
+    "id": "DEV_Q167",
+    "answer": "To recreate all the Oracle Text indexes for the Atlas database, follow these steps based on the information provided in Document 1:\n\n1. Shutdown the application server running the Atlas applications.\n2. Locate the script `drop_ctxsys_indexes.sql` in the following folder in the Atlas release:\n   Atlas\\Schema\\Deploy\\smf\\db\\etc\\oracle\n3. Open a command window to that directory and execute the script using SQL Plus:\n   sqlplus <user>/<password>@<database> @drop_ctxsys_indexes.sql\n\nThis process will drop the existing Oracle Text indexes, allowing you to recreate them. Ensure you have the necessary permissions and access to the Atlas database using the Oracle SQL Plus tool.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2554
+    }
+  },
+  {
+    "id": "DEV_Q028",
+    "answer": "To find details regarding the Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911), you should consult the security bulletin titled \"IBM Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4872 CVE-2015-4911 CVE-2015-4893 CVE-2015-4803) - United States\". The vulnerability details and information about fixes can be found at the provided URL: [http://www.ibm.com/support/docview.wss?uid=swg21969620].",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4666
+    }
+  },
+  {
+    "id": "TRAIN_Q172",
+    "answer": "Yes, StoredIQ supports TLS v1.2. The document states that StoredIQ 7.6.0.5 and above support TLS 1.2, both on the Application Stack and Dataserver.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1783
+    }
+  },
+  {
+    "id": "TRAIN_Q236",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q326",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q307",
+    "answer": "The error message \"Wrong Deployment Engine\" indicates that the second instance of the Deployment Engine (DE) was installed, which is not allowed. This causes the upgrade to fail. The DE is installed in the user home directory, using the Fully Qualified Domain Name (FQDN) in the name: /home/nc_admin/.acsi_FQDN when installed as non-root. To resolve this issue, you need to uninstall the second DE and ensure only one instance of the DE is installed on the server. Follow the steps outlined in the Troubleshooting section of the IBM Deployment Engine Installation and Deployment Guide. Specifically, you should stop the installer, terminate the installation, and then resolve the problem before attempting to upgrade again.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4794
+    }
+  },
+  {
+    "id": "DEV_Q198",
+    "answer": "The error CSV002I REQUESTS FOR MODULE CSQADITB EXCEED MAXIMUM USE COUNT is occurring because the maximum use count for the module CSQADITB has been exceeded. This could be due to continuous loading of the conversion parts (CSQAALST, CSQACLST, and CSQAMLST) which causes the contents directory entry (CDE) use count to exceed the maximum use count of 32767. The recommendation is to install the service to resolve this issue. Restarting the application clears the error messages temporarily as it clears the use count.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4106
+    }
+  },
+  {
+    "id": "TRAIN_Q581",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.6356
+    }
+  },
+  {
+    "id": "TRAIN_Q295",
+    "answer": "The ITNM or Omnnibus WebGUI java applets fail to load with \"Missing Permissions manifest attribute in main jar\" due to security enhancements introduced in Oracle's Java 7 Update 25. This issue is not specific to WebGUI but affects other applications as well, including ITNM and TBSM. The warning messages are not errors but are due to the security updates in JRE 7 Update 25 or later. To resolve this, you can add the URLs of the java applet jsp pages to the Exception Site list in the Java Control Panel.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2834
+    }
+  },
+  {
+    "id": "TRAIN_Q094",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q385",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4577
+    }
+  },
+  {
+    "id": "TRAIN_Q061",
+    "answer": "The issue described in the question, where the application is hanging with many hung threads in the SystemOut.log, followed by occasional OutOfMemory errors, aligns with the symptoms described in Document 1. The stack traces provided in Document 1 indicate that the hung threads are likely related to asynchronous I/O operations, specifically in the context of IBM WebSphere Application Server. The problem seems to be related to the IBM IO Async Library, which could be causing threads to hang due to I/O operations not completing as expected. This issue is not specific to the version of WebSphere Application Server or the operating system, as mentioned in Document 1.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4485
+    }
+  },
+  {
+    "id": "TRAIN_Q431",
+    "answer": "There are issues if you install under \"Program Files\" due to the presence of spaces in the path. The error message indicates that the installation path cannot include spaces. The solution provided is to remove the space in the directory path and install the OS agent on a directory without spaces.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4077
+    }
+  },
+  {
+    "id": "TRAIN_Q336",
+    "answer": "The silent install aborts indicating files are locked because product files are locked under the ITM installation directory on Windows platform. This happens due to a limitation where silent installations terminate if product files are locked, to prevent overwriting running product files. The best practice is to shut down all components before performing any product upgrade. This limitation only affects silent installations, and installations through the installation wizard are not affected.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5512
+    }
+  },
+  {
+    "id": "DEV_Q220",
+    "answer": "To understand the details regarding the \"Security Bulletin: TLS padding vulnerability affects IBM PureApplication System (CVE-2014-8730)\", you can refer to the following documents:\n\n- Document 1: swg21960375.txt\n- Document 2: swg21694133.txt\n- Document 3: swg21693255.txt\n- Document 4: swg21693877.txt\n- Document 5: swg21693254.txt\n\nThese documents provide comprehensive information about the vulnerability, including the CVE ID, summary, vulnerability details, CVSS scores, and affected products and versions.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2646
+    }
+  },
+  {
+    "id": "TRAIN_Q231",
+    "answer": "In the EventReader properties file:\n\n$NCHOME/impact/etc/[ImpactServerName]_[EventReaderName].props\n\nAdd the following properties:\n\nimpact.<readername>.uselikeoperator=true\nimpact.<readername>.consolidatefilters=false\n\nRestart the Impact server for the changes to take effect.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4367
+    }
+  },
+  {
+    "id": "TRAIN_Q526",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q343",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4408
+    }
+  },
+  {
+    "id": "DEV_Q122",
+    "answer": "The error message you are encountering, \"psdi.util.MXAccessException: BMXAA4198E - The GL attribute TLOAMNEWGLACCOUNT on object {1} requires an organization. Specify a value in the Organization field,\" is related to the requirement of specifying an organization for the GL attribute TLOAMNEWGLACCOUNT. This issue arises when importing or syncing assets with the GL account, and it is consistent with the problem described in Document 1, which mentions that the GL attribute TLOAMNEWGLACCOUNT on object {1} requires an organization. The solution involves ensuring that the organization is specified when setting the GL account for the asset.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4518
+    }
+  },
+  {
+    "id": "TRAIN_Q222",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "DEV_Q154",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "DEV_Q158",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q456",
+    "answer": "The error message \"command /usr/sbin/zonecfg failed with 1\" indicates that there is an issue with the zone configuration on your Solaris server. This error is typically associated with insufficient privileges or incorrect configuration of the zones. The provided documents suggest that running WebSphere Application Server (WAS) as a non-root user can cause this issue due to limited access to native commands. To resolve this, you should run WAS under a root user, as this error only occurs at startup and does not affect a non-virtualized environment.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5082
+    }
+  },
+  {
+    "id": "TRAIN_Q157",
+    "answer": "To understand the details regarding the Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013), you can refer to the following documents:\n\n- Document 1: swg21962479.txt\n- Document 2: swg21965887.txt\n\nBoth documents provide information about the vulnerability, including the summary, vulnerability details, affected products and versions, and the remediation/fixes.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3032
+    }
+  },
+  {
+    "id": "TRAIN_Q392",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q380",
+    "answer": "To view Custodian Notes in Atlas Preservation Plan, click the \"Show Custodian Notes\" button when you are on the Notes tab. This will display the custodian notes. If you want to switch back to viewing Plan Notes, you can click the \"Show Plan Notes\" button instead.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2255
+    }
+  },
+  {
+    "id": "TRAIN_Q171",
+    "answer": "To find details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730), you can refer to the following document:\n\nDocument 1: swg21700633.txt\n\nThe document provides the following details:\n- Summary: IBM DB2 is shipped as a component of WebSphere Remote Server. Information about security vulnerabilities affecting IBM DB2 has been published in a security bulletin.\n- Vulnerability Details: See the security bulletin TLS padding vulnerability affects IBM DB2 LUW (CVE-2014-8730) [http://www.ibm.com/support/docview.wss?uid=swg21692618].\n- Affected Products",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.297
+    }
+  },
+  {
+    "id": "TRAIN_Q003",
+    "answer": "To configure SSL mutual authentication in IBM HTTP Server (IHS) v7, you need to populate the IHS key.kdb with the signer certificates for the client's personal certificate. This can be accomplished using the iKeyman utility provided with the IHS installation. Follow these steps:\n\n1. Obtain a server certificate. Create a CMS key database and create a new self-signed certificate for the IHS administration server.\n2. Use the iKeyman utility to create a CMS key database file.\n3. Use the iKeyman utility to create a new self-signed certificate for the IHS Administration Server and save the certificate as key.kdb.\n4. Ensure the IHS key.kdb file contains the signer certificates for the client's personal certificate.\n5. Enable the 'SSLClientAuth required",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4248
+    }
+  },
+  {
+    "id": "TRAIN_Q594",
+    "answer": "The errors AMQ9776 and AMQ9777 indicate that a channel was blocked. This can occur due to a CHLAUTH record configured in the WebSphere MQ queue manager that blocks administrative access to the queue manager. Specifically, the error suggests that the user identifier used by MQ to authenticate the application server is a member of the 'mqm' group on the server hosting the queue manager, and a CHLAUTH record exists that blocks administrative access. This results in the AMQ9777 error message: \"Channel was blocked\". To diagnose the issue, you should check the MQ error logs for more detailed information. Additionally, you can enable error log entries on all platforms as mentioned in the documents to gather more insights.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5302
+    }
+  },
+  {
+    "id": "TRAIN_Q070",
+    "answer": "To search for a string which has reserved words or characters when searching in documents in Atlas, you need to escape the reserved characters by preceding them with a backslash (\\). For example, if you want to search for \"String1-String2\", you should search for \"String1\\-String2\". This applies to hyphens (-) and other reserved characters. For other reserved characters like ampersand (&), you should enclose the string in quotes.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2307
+    }
+  },
+  {
+    "id": "DEV_Q107",
+    "answer": "The exception \"BO Service is not supported or disabled in this profile\" when trying to publish from IBM Integration Designer (IID) to a local Process Server is likely due to the BO service being disabled or unsupported in the current profile. This issue can be caused by the SCA service manager not being enabled or the integration server configuration files (server-wbi.xml or server-bpc.xml) not being present, as mentioned in Document 2. Additionally, the absence of the required configuration files could prevent the BO service from being recognized and utilized, leading to the described error.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4623
+    }
+  },
+  {
+    "id": "TRAIN_Q592",
+    "answer": "The retrieved documents indicate that the Bash vulnerabilities (CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, CVE-2014-6278) do affect IBM WebSphere MQ Hypervisor Edition for Red Hat Enterprise Linux Server. To address this situation, IBM strongly recommends that customers contact Red Hat to obtain fixes and install fixes for Red Hat Enterprise Linux (RHEL).",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5119
+    }
+  },
+  {
+    "id": "TRAIN_Q463",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q221",
+    "answer": "The issue described in the error log is similar to the one documented in Document 1, where the query processor ran out of internal resources and could not produce a query plan. The solution provided in Document 1 suggests updating the batch update mode to 'BATCH'. Therefore, the solution for the Case Analyzer not working could be to update the batch update mode to 'BATCH'.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4983
+    }
+  },
+  {
+    "id": "DEV_Q136",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "DEV_Q247",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q360",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4631
+    }
+  },
+  {
+    "id": "TRAIN_Q272",
+    "answer": "Yes, this change in behaviour is expected. In WebSphere MQ V7.1 and later, a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ, even if no user identifier has been specified. This is why you are seeing MQRC_NOT_AUTHORIZED errors after upgrading from WebSphere MQ V7.0 to V8.5.5.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2803
+    }
+  },
+  {
+    "id": "DEV_Q233",
+    "answer": "Configuring \"hung threads detection\" by adding JVM arguments (such as \"-Dcom.ibm.websphere.alarmthreadmonitor.threshold.millis\") impacts the performance of a production WAS server by potentially generating more javacores or thread dumps. This can lead to increased disk usage and slower performance due to the overhead of creating and storing these files. The hung thread detection policy, when set to automatically produce a javacore or thread dump, can cause the server to generate more of these files, which may impact the server's performance, especially in a production environment where such files are collected and analyzed.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4644
+    }
+  },
+  {
+    "id": "DEV_Q185",
+    "answer": "To resolve the issues you're encountering with CWZIP9602E, CWZIP9604W, and CWZIP4514E, follow these steps:\n\n1. **Check Configuration Settings**: Ensure that the configuration settings for Call Home are correctly configured. You can check this by navigating to the PureApplication System Console, going to System > Settings, and then opening the Service and Support Manager section. Verify the proxy information (IP and port) and ensure that the internet connection is set to be connected directly.\n\n2. **Review and Apply Local Fix**: Since the issue is related to the configuration settings, apply the local fix mentioned in the documents. This involves copying and pasting the current proxy information and selecting to connect to the internet directly.\n\n3. **Monitor and Trou",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4773
+    }
+  },
+  {
+    "id": "TRAIN_Q422",
+    "answer": "To understand the details regarding the Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566), you can refer to the document swg21689914.txt. This document provides a summary of the vulnerability, including the CVE-ID, CVSS scores, and a description of how a remote attacker could exploit the vulnerability via a POODLE attack.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2722
+    }
+  },
+  {
+    "id": "TRAIN_Q264",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q165",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q233",
+    "answer": "To understand the details regarding the Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382, you can refer to Document 1. This document provides a summary of the vulnerability, including the CVEID, description, CVSS scores, and affected versions of IBM API Connect.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2862
+    }
+  },
+  {
+    "id": "TRAIN_Q419",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q071",
+    "answer": "The upgrade to BigFix version 9.2.5 takes a very long time due to the database upgrade process. According to the documents, the upgrade process involves upgrading the database, which can take a significant amount of time. The documents suggest that the upgrade process may appear to be hung or not progressing, but it is important to allow it to complete. Additionally, the upgrade may vary depending on the size of the databases and other factors. To resolve the issue, ensure that the database upgrade is allowed to complete and that the necessary updates are applied as per the upgrade procedures and best practices provided in the documentation.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3915
+    }
+  },
+  {
+    "id": "DEV_Q026",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q311",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q553",
+    "answer": "To find details regarding the Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457), you can refer to Document 1. This document specifically mentions the vulnerabilities affecting IBM Image Construction and Composition Tool.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2886
+    }
+  },
+  {
+    "id": "TRAIN_Q498",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.649
+    }
+  },
+  {
+    "id": "DEV_Q147",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q234",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3726
+    }
+  },
+  {
+    "id": "TRAIN_Q558",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q599",
+    "answer": "This implementation is not part of the Windows Platform FIPS validated cryptographic algorithms. This issue is causing the \"This implementation is not part of the Windows Platform FIPS validated cryptographic algorithms\" error when trying to save changes in the ICC configuration manager. The error occurs because the MD5CryptoServiceProvider, which is used for cryptographic operations, is not compliant with the FIPS (Federal Information Processing Standard) validated cryptographic algorithms. This is a known limitation and is reported in the IBM support documents related to cryptographic issues in IBM products.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4758
+    }
+  },
+  {
+    "id": "TRAIN_Q086",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.442
+    }
+  },
+  {
+    "id": "TRAIN_Q075",
+    "answer": "To obtain the Tivoli Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002), you should visit the IBM Fix Central website. The link provided in the documents is [http://www-01.ibm.com/support/docview.wss?uid=swg24044440]. This link directs you to the fix for the specified version of the Tivoli Composite Application Manager for Applications 721 FP2: Monitoring Agent for Sybase Server 620 FP2.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4897
+    }
+  },
+  {
+    "id": "DEV_Q252",
+    "answer": "To resolve the StaleConnectionException in WebSphere Application Server, you should ensure that the minimum pooled connections from the WebSphere Application Server to the xmeta repository are set to 0. This will prevent any connections from being terminated by the firewall, and ensure that a new connection is established when a client's next request is issued. This solution is recommended to permanently resolve the issue, although restarting WAS initially will also resolve the problem.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.538
+    }
+  },
+  {
+    "id": "TRAIN_Q532",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q111",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.296
+    }
+  },
+  {
+    "id": "TRAIN_Q504",
+    "answer": "The MTTrapd [SNMP] probe drops traps due to a variety of reasons including overloading, malformed packets, and incorrectly configured MIBS. To determine the specific reason for the drop, you can use tools like snoop, tcpdump, or Wireshark to capture and review the dropped traps. Additionally, ensure that the trap queue is not full, as this can cause traps to be dropped. The trap queue size can be checked using the TrapQueueMax property. If the trap is malformed, it may be dropped. For SNMPv3 traps, ensure the authentication protocol is correctly specified in the mttrapd.conf file. If the issue persists, refer to the Support's Guide to the MTTrapd probe for further troubleshooting steps.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5213
+    }
+  },
+  {
+    "id": "TRAIN_Q404",
+    "answer": "The error \"error: The admin task reported the following: null\" when uploading a DataPower scrypt3 firmware image file could be due to the appliance using commands other than the \"boot image\" command, which might result in confusing error messages. To manage a set of DataPower appliances that shall run v7 firmware images by using WebSphere Application Server 8.x DataPower Appliance Manager, you should always use the \"boot image\" command for firmware upgrades. This aligns with the information provided in Document 1, which states that DataPower appliances use the \"scrypt\" file format for both firmware upgrades and tools, and using commands other than \"boot image\" might lead to error messages.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4621
+    }
+  },
+  {
+    "id": "TRAIN_Q256",
+    "answer": "The error message \"ORA-00942: table or view does not exist\" suggests that the SQL script is trying to access a table or view that does not exist. According to the retrieved documents, the issue might be related to missing dynamic views or Oracle system tables. The solution provided in the documents is to run the krzgrant.sql script to resolve this error. Therefore, to correct the issue, you should execute the krzgrant.sql script on the Oracle server.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4504
+    }
+  },
+  {
+    "id": "DEV_Q266",
+    "answer": "To install Packaging Utility, you need to follow these steps:\n\n1. Obtain an IBM user name and password to access the Packaging Utility repository located on www.ibm.com.\n2. Choose the appropriate installation method based on your operating system. For Windows, refer to [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.auth.ui.doc/topics/r_pu_wm.html]. For Linux, refer to [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline.doc/topics/t_pu_console_install.html]. For UNIX, refer to [http://www.ibm.com/support/knowledgecenter/SSDV2W_1.8.0/com.ibm.cic.commandline",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3749
+    }
+  },
+  {
+    "id": "DEV_Q042",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4814
+    }
+  },
+  {
+    "id": "DEV_Q210",
+    "answer": "The \"Too many open files\" error could be caused by the number of files being created by the jobs exceeding the nofiles parameter in the environment. This can lead to the primary namenode dropping while jobs are running, as seen in the provided documents. The error is typically diagnosed by monitoring the open files using the 'lsof' command. To resolve, the nofiles parameter should be increased, either at the OS level or the DB2 instance user level, depending on the operating system.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4303
+    }
+  },
+  {
+    "id": "DEV_Q232",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "DEV_Q076",
+    "answer": "The Oracle agent (rz) is reporting listeners and services as 'Inactive' even when those are active due to a change in the design of the Extended Oracle monitoring agent. The new version uses sqlnet.ora from its own ITM installation directory, which can cause sqlnet.log to fill up with error messages when monitoring listeners/NET aliases from tnsnames.ora. This issue affects Oracle database when sqlnet.log size becomes too big.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.464
+    }
+  },
+  {
+    "id": "DEV_Q184",
+    "answer": "The error \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\" occurs when a mediation primitive is wired more than once to the next mediation primitive, even though it might seem like there is only one wire. This can happen due to mistakes in wiring, where more than one wire exists, and this causes the service invoke to be called more than once. Since you mentioned that there is no Fan-in or Fan-out in your request flow, the issue likely stems from the primitives being wired more than once. To resolve this, you should ensure that each primitive is wired only once to the next mediation primitive.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2636
+    }
+  },
+  {
+    "id": "DEV_Q021",
+    "answer": "To refresh a DataPower WebService Proxy which WSDL got changed, you should follow these steps:\n\n1. Ensure all configuration changes have been saved. This will persist your changes in case the device reboots or reloads.\n2. Remove the WSDL to be updated from the WS-Proxy configuration. This can be done from the WebGUI by:\n   - Clicking Control Panel\n   - Clicking on Web Service Proxy\n   - Clicking to edit the appropriate WS-Proxy\n   - Removing the appropriate WSDL from the list of configured WSDLs displayed\n   - Click Apply and Save the configuration changes you just made\n3. From the Configure Web Service Proxy screen, click Add WSDL to add the updated WSDL.\n\nThis process ensures that the WSDL is re",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4645
+    }
+  },
+  {
+    "id": "TRAIN_Q436",
+    "answer": "To clean up the temporary files generated by IBM Business Process Manager (BPM) in the OS temporary directories, you can follow these steps:\n\n1. **Delete files from the /tmp or %TEMP% folder**: According to IBM's support documents, you can manually delete the temporary files from the /tmp or %TEMP% folder. This is a local fix mentioned in the documents.\n\n2. **Use a script to delete existing temporary files**: If the temporary files are not being cleaned up automatically, you can create a script to delete these files periodically. This can be done using Windows Task Scheduler to run the script at regular intervals.\n\n3. **Upgrade to a newer version of BPM**: If the issue persists, consider upgrading to a newer version of IBM Business Process Manager. The documents mention that upgrading",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4265
+    }
+  },
+  {
+    "id": "DEV_Q224",
+    "answer": "To set the HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas, follow these steps:\n\n1. Undeploy any existing PolicyAtlas deployments using Oracle Weblogic console.\n2. Open the PolicyAtlas.ear file using a tool like 7zip or similar and update the weblogic.xml file with the following lines:\n\n<wls:session-descriptor>\n<wls:cookie-secure>true</wls:cookie-secure>\n<wls:cookie-http-only>true</wls:cookie-http-only>\n<wls:url-rewriting-enabled>false</wls:url-rewriting-enabled>\n</wls:session-descriptor>\n\n3. Save the changes by updating the ear file.\n4. Redeploy the updated ear file using Oracle Weblogic console.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2667
+    }
+  },
+  {
+    "id": "DEV_Q186",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q415",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q482",
+    "answer": "No, there is not a limit to the number of items that can be listed within an \"in\" list as part of a where clause. The documents state that there is no limit, only practical limits such as memory constraints for large lists. The maximum number of items listed in an \"in\" list is not explicitly stated, but it is implied that there is no hard limit.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2476
+    }
+  },
+  {
+    "id": "DEV_Q295",
+    "answer": "The high CPU and hung threads in WebSphere Application Server are likely due to the hung thread detector reporting potentially hung threads. The WSVR0605W message indicates that a thread has been active for a long time and may be hung. To resolve this issue, you can disable the hang detection option by setting a custom property to a value less than or equal to 0. This will disable the hang detection on the server, affecting all threads, not just JCA adapter threads. However, this will prevent the detection of hung threads, which could lead to undetected issues. It is recommended to restart the Application Server after making this change.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5013
+    }
+  },
+  {
+    "id": "DEV_Q109",
+    "answer": "To understand the details regarding the Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918), you can refer to Document 1. This document provides a comprehensive summary of the vulnerability, including the CVSS scores, affected versions, and the potential impact.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2904
+    }
+  },
+  {
+    "id": "TRAIN_Q077",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5071
+    }
+  },
+  {
+    "id": "TRAIN_Q493",
+    "answer": "To find details regarding the Security Bulletin: A security vulnerability has been identified in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition (CVE-2017-1741), you can refer to the following security bulletin:\n\n- **Security Bulletin Title**: IBM Security Bulletin: A security vulnerability has been identified in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition (CVE-2017-1741) - United States\n- **Security Bulletin URL**: [http://www-01.ibm.com/support/docview.wss?uid=swg22012342]\n\nFor more detailed information about",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4067
+    }
+  },
+  {
+    "id": "DEV_Q100",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "DEV_Q074",
+    "answer": "To find details regarding the Security Bulletin: Security Vulnerability in IBM WebSphere Application Server affects IBM SOA Policy Gateway Pattern for AIX Server 2.5 (CVE-2015-1920), you can refer to the following documents:\n\n- Document 1: swg21959305.txt\n- Document 2: swg21959305.txt\n- Document 3: swg21903439.txt\n- Document 4: swg21957802.txt\n\nThese documents provide information about the vulnerability, including the CVE ID, CVSS scores, affected versions, and recommended fixes.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2856
+    }
+  },
+  {
+    "id": "TRAIN_Q583",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4787
+    }
+  },
+  {
+    "id": "DEV_Q223",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q081",
+    "answer": "The 'Access is denied' error on WASSERVICE.exe during the installation of ICC 4.0.1 and FP2 can be resolved by copying an existing copy of the WASService.exe file from a previous installation and using it to continue the installation process. This temporary fix allows the installation to proceed without creating a new WASService.exe file, which is blocked due to the 'Access is denied' error.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4566
+    }
+  },
+  {
+    "id": "DEV_Q194",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5091
+    }
+  },
+  {
+    "id": "DEV_Q101",
+    "answer": "The information regarding the Security Bulletin: WebSphere Message Broker Toolkit and IBM Integration Toolkit cannot connect to a remote WebSphere Message Broker broker or IBM Integration Bus node with a TLS-compliant cipher (CVE-2015-0118) can be found in Document 1. This document provides details about the vulnerability, including the CVEID, CVSS scores, affected products and versions, and a summary of the issue.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4719
+    }
+  },
+  {
+    "id": "TRAIN_Q299",
+    "answer": "The change from using updateInstaller to a single package containing both WebSphere App server fixpack and JDK occurred starting with WebSphere Application Server V8. The documents indicate that for WebSphere Application Server V8 and higher, both JDK and WebSphere Application Server updates are part of a single bundle, meaning that the latest fixpack of WebSphere Application Server will also update your JDK to the latest.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4205
+    }
+  },
+  {
+    "id": "TRAIN_Q541",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q487",
+    "answer": "The information regarding the Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities (CVE-2017-6924, CVE-2017-6923, CVE-2015-7875, CVE-2017-6925) can be found in Document 1 and Document 2. Both documents provide details about the vulnerabilities CVE-2017-6924 and CVE-2017-6923, including their CVSS scores and descriptions. However, CVE-2015-7875 and CVE-2017-6925 are not mentioned in the retrieved documents.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2739
+    }
+  },
+  {
+    "id": "TRAIN_Q208",
+    "answer": "Based on the information provided in the retrieved documents, IBM Rational Developer for z Systems (RDz) and IBM Developer for z Systems (IDz) do support running different levels of the host and client, but the compatibility is limited to specific versions. The documents state that IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, and Rational Developer for z Systems v9.5.x client/host. \n\nHowever, the documents do not provide a comprehensive list of all compatible versions and releases for different levels of the host and client. They only specify the compatibility for the versions mentioned. Therefore, based on the information given, you can run different",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.48
+    }
+  },
+  {
+    "id": "TRAIN_Q414",
+    "answer": "Yes, WebSphere MQ V7.0 is going out of support. The latest available maintenance levels for WebSphere MQ V7.0 are 7.0.1.7 and 7.0.1.8. End of support dates for WebSphere MQ V7.0.1 and V7.0.0 are 30 April 2015 for AIX and HP-UX platforms.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5927
+    }
+  },
+  {
+    "id": "TRAIN_Q410",
+    "answer": "To disable clickjacking in IBM Content Navigator 2.0.3 Fixpack (FileNet P8 5.2.1 FP5, OS AIX 7.1) and ensure the server returns an X-Frame-Options header, you need to configure the server to append the X-Frame-Options header with the value \"DENY\" to every HTTP response. This can be done by adding the following line to the httpd.conf file:\n\nHeader always append X-Frame-Options DENY\n\nAdditionally, you need to load the headers module by uncommenting the line:\n\n#LoadModule headers_module modules/mod_headers.so\n\nAfter making these changes, restart the web server for the configuration to take effect. This will prevent the server from allowing any framing of the content,",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.374
+    }
+  },
+  {
+    "id": "TRAIN_Q063",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "verification": null
+  },
+  {
+    "id": "TRAIN_Q537",
+    "answer": "To change the HSQLDB password in Netcool/Impact 6.1.0, follow these steps:\n\n1. Connect to the HSQLDB database using the HSQLDB command line tool.\n2. Use the command `SET PASSWORD <newpassword>;` to set the new password.\n3. Ensure the new password is double-quoted if necessary.\n4. After changing the password, update the HSQLDB DataSource configuration to use the new password.\n5. Log out and log back in with the new password to ensure the change takes effect.",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4107
+    }
+  }
+]

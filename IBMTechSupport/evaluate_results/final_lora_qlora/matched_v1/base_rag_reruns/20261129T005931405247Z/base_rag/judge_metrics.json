@@ -1,0 +1,12 @@
+{
+  "correct": 20,
+  "denominator": 80,
+  "percent": 25.0,
+  "counts": {
+    "CORRECT": 20,
+    "INCORRECT": 6,
+    "REFUSED": 47,
+    "UNCERTAIN": 7
+  },
+  "predictions_sha256": "dd6ef0ce45ec22b4fc7919f6001fd1e0889fbdfb0037658f9884288aa3600d44"
+}

@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "TRAIN_Q169",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q270",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q113",
+    "impossible": false,
+    "candidate_answer": "In Atlas 6.0.3.3, to configure logging for Atlas Extensions, edit the log4.properties file located in <Atlas_Install_folder>/Atlas/Properties. Update the path information for the following three properties:\n1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n2. log4j.appender.PERSON_APPENDER.File=person_adapter.log\n3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\nSave the file and restart the Atlas application server.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Edit the log4.properties file located in <Atlas_Install_folder>/Atlas/Properties.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"<Atlas_Install_folder>/Atlas/Properties\"\n    },\n    {\n      \"text\": \"Update the path information for the following three properties:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log\\n2. log4j.appender.PERSON_APPENDER.File=person_adapter.log\\n3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To configure logging for Atlas Extensions, edit the log4.properties file located in <Atlas_Install_folder>/Atlas/Properties.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 13.3013
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q037",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q025",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q549",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q006",
+    "impossible": false,
+    "candidate_answer": "Yes, ITNM versions are affected by Apache CXF vulnerability (CVE-2017-3156). Specifically, the following versions are affected:\n\n- Tivoli Network Manager IP Edition 4.1.1 (Huawei MTOSI Collector install)\n- Tivoli Network Manager IP Edition 4.2.0 (Huawei MTOSI Collector install)\n\nTo find the details, refer to the following documents:\n\n- swg22003397.txt: IBM Security Bulletin: Open Source Apache CXF Vulnerabilities affect IBM Tivoli Application Dependency Discovery Manager (TADDM) (Multiple CVEs)\n- swg22008493.txt: IBM Security Bulletin: IBM Tivoli Network Manager IP Edition is affected",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"ITNM versions are affected by Apache CXF vulnerability (CVE-2017-3156)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"VULNERABILITY DETAILS\\nNote: CVE-2017-3156 has been added as an additional CVE that is supported via this bulletin. If you have already installed this fix before, you are not required to install again.\"\n        },\n        {\n            \"text\": \"Specifically, the following versions are affected:\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"- Tivoli Network Manager IP Edition 4.1.1 (Huawei MTOSI Collector install)\"\n                },\n                {\n                    \"text\": \"- Tivoli Network Manager IP Edition 4.2.0 (Huawei MTOSI Collector install)\"\n                }\n            ]\n        },\n        {\n            \"text\": \"To find the details, refer to the following documents:\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"- swg22003397.txt\"\n                },\n                {\n                    \"text\": \"- swg22008493.txt\"\n                }\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"essentially all the version will be affected\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"- Tivoli Network Manager IP Edition 4.1.1 (Huawei MTOSI Collector install)\"\n                },\n                {\n                    \"text\": \"- Tivoli Network Manager IP Edition 4.2.0 (Huawei MTOSI Collector install)\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 28.1682
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q535",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q035",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919), you can refer to the following documents:\n\n1. swg22013168.txt\n   - This document contains the IBM Security Bulletin for API Connect, mentioning the vulnerability and its details.\n\n2. nas8N1022348.txt\n   - This document discusses the vulnerability in Node.js affecting IBM i and provides details about the affected products and versions.\n\n3. swg22009851.txt\n   - This document addresses the vulnerability in IBM SDK for Node.js and provides details about the affected products and versions.\n\n4. swg220115",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Security Bulletin\\nSUMMARY\\nIBM API Connect has addressed the following vulnerability.\\n\"\n        },\n        {\n            \"text\": \"Node.js is vulnerable to a denial of service, caused by an uncaught exception flaw in the zlib module.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"VULNERABILITY DETAILS\\nCVEID:CVE-2017-14919 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-14919]\\nDESCRIPTION:Node.js is vulnerable to a denial of service, caused by an uncaught exception flaw in the zlib module.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919)\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 26.1842
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q316",
+    "impossible": false,
+    "candidate_answer": "To restore the WebGUI access, you need to replace the certificate used by the DataPower Web Management Service (WebGUI) with a certificate of your choice, such as a certificate signed by your own organization or a certificate signed by a well-known trusted third party CA.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To restore the WebGUI access, you need to replace the certificate used by the DataPower Web Management Service (WebGUI) with a certificate of your choice, such as a certificate signed by your own organization or a certificate signed by a well-known trusted third party CA.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Proposed Answer:\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To restore the WebGUI access, you need to replace the certificate used by the DataPower Web Management Service (WebGUI) with a certificate of your choice, such as a certificate signed by your own organization or a certificate signed by a well-known trusted third party CA.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.8573
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q203",
+    "impossible": true,
+    "candidate_answer": "The WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions, which occur when a communication error is detected, such as a connection reset by peer. This can happen when the WebSphere Application Server is unable to establish a connection to the database server, causing the transaction to be rolled back. The StaleConnectionException is a specific type of SQLException that occurs when the connection is closed unexpectedly, preventing the transaction from completing successfully.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"A communication error has been detected. Communication protocol being used: UWReply.fill(). Communication API being used: recvBuff(). Location where the error was detected: ReasonCode=71. Communication function detecting the error: *. Protocol specific error codes(s) TCP/IP SOCKETS\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.7661
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q282",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: Non-configured connections could cause denial of service in IBM WebSphere MQ Internet Pass-Thru (CVE-2017-1118), you can refer to the following documents:\n\n1. swg22006580.txt\n   - This document contains the summary, vulnerability details, CVSS scores, and affected products and versions for the CVE-2017-1118 vulnerability.\n\n2. swg22006790.txt\n   - This document provides additional information about the vulnerability, including the summary, CVSS scores, and affected products and versions.\n\n3. swg21984565.txt\n   - This document discusses another vulnerability, IBM WebSphere",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Non-configured connections could cause denial of service in IBM WebSphere MQ Internet Pass-Thru (CVE-2017-1118)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\nWhen using the MQIPT SecurityManager, IP addresses that are not configured in the MQIPT security policy file with the accept and resolve socket permissions, cause MQIPT to stop responding to connection attempts.\"\n        },\n        {\n            \"text\": \"Details about the vulnerability include:\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Summary\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Vulnerability Details\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"CVSS Scores\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Affected Products and Versions\",\n                    \"verdict\": \"MET\"\n                }\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Where to find the information\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Refer to the following documents\",\n                    \"verdict\": \"MET\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 17.2584
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q157",
+    "impossible": true,
+    "candidate_answer": "To configure TLS/SSL for an IIB web service provider and consumer, you need to ensure that the CA certificate from the HTTPS server is in the *SYSTEM certificate store on the System i. You can view the CA certificates that are in the *SYSTEM store using DCM. If the CA certificate for the server that you wish to connect to is not in the *SYSTEM store, you need to obtain a copy of it from the server administrator (or extract it using browser tools while connected to the secure site), and then import it into the certificate store.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To configure TLS/SSL for an IIB web service provider and consumer, you need to ensure that the CA certificate from the HTTPS server is in the *SYSTEM certificate store on the System i. You can view the CA certificates that are in the *SYSTEM store using DCM. If the CA certificate for the server that you wish to connect to is not in the *SYSTEM store, you need to obtain a copy of it from the server administrator (or extract it using browser tools while connected to the secure site), and then import it into the certificate store.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To configure TLS/SSL for an IIB web service provider and consumer, you need to ensure that the CA certificate from the HTTPS server is in the *SYSTEM certificate store on the System i. You can view the CA certificates that are in the *SYSTEM store using DCM. If the CA certificate for the server that you wish to connect to is not in the *SYSTEM store, you need to obtain a copy of it from the server administrator (or extract it using browser tools while connected to the secure site), and then import it into the certificate store.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Ensure that the CA certificate from the HTTPS server is in the *SYSTEM certificate store on the System i.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"View the CA certificates that are in the *SYSTEM store using DCM.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"Obtain a copy of the CA certificate for the server that you wish to connect to from the server administrator (or extract it using browser tools while connected to the secure site).\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"Import the obtained CA certificate into the certificate store.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 31.2456
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q167",
+    "impossible": false,
+    "candidate_answer": "To recreate all the Oracle Text indexes for the Atlas database, follow these steps:\n\n1. Shutdown the application server running the Atlas applications.\n2. Locate the script drop_ctxsys_indexes.sql in the Atlas release folder: Atlas\\Schema\\Deploy\\smf\\db\\etc\\oracle.\n3. Open a command window to the directory and execute the script using SQL Plus:\n   ```\n   sqlplus <user>/<password>@<database> @drop_ctxsys_indexes.sql\n   ```\n4. After the indexes are dropped, you can recreate them using the following command:\n   ```\n   CREATE INDEX IDX_RECORDTYPE_TEXT ON RECORDTYPE(RECORDTYPE)\n   ```\n5. If the above command fails with the error \"ORA-00955: name is already used by an existing object\", execute the",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"shutdown the application server running the Atlas applications\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Shutdown the application server running the Atlas applications.\"\n    },\n    {\n      \"text\": \"locate the script drop_ctxsys_indexes.sql in the Atlas release folder\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Locate the script drop_ctxsys_indexes.sql in the Atlas release folder: Atlas\\Schema\\\\Deploy\\\\smf\\\\db\\\\etc\\\\oracle.\"\n    },\n    {\n      \"text\": \"open a command window to the directory and execute the script using SQL Plus\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"@sqlplus <user>/<password>@<database> @drop_ctxsys_indexes.sql\"\n    },\n    {\n      \"text\": \"execute the script using SQL Plus\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"recreate the Oracle Text indexes for the Atlas database\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"shutdown the application server running the Atlas applications\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Shutdown the application server running the Atlas applications.\"\n        },\n        {\n          \"text\": \"locate the script drop_ctxsys_indexes.sql in the Atlas release folder\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Locate the script drop_ctxsys_indexes.sql in the Atlas release folder: Atlas\\Schema\\\\Deploy\\\\smf\\\\db\\\\etc\\\\oracle.\"\n        },\n        {\n          \"text\": \"open a command window to the directory and execute the script using SQL Plus\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"@sqlplus <user>/<password>@<database> @drop_ctxsys_indexes.sql\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 22.3016
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q028",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q172",
+    "impossible": false,
+    "candidate_answer": "Yes, StoredIQ 7.6.0.5 and above support TLS 1.2. TLS 1.2 is supported both on Application Stack and Dataserver.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Yes, StoredIQ 7.6.0.5 and above support TLS 1.2.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"StoredIQ TLS secure SSL TECHNOTE (FAQ)\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Does StoredIQ support TLS v1.2?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Yes, StoredIQ 7.6.0.5 and above support TLS 1.2.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.1234
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q236",
+    "impossible": false,
+    "candidate_answer": "The error message indicates that the application configuration is incorrect, likely due to missing or improperly installed Microsoft Visual C++ redistributables. To resolve this issue, you should run the following commands from the SPSS Statistics 19 installation directory:\n\n1. Open Terminal.\n2. Navigate to the SPSSStatistics.app/Contents/bin directory:\n   ```\n   cd /Applications/IBM/SPSS/Statistics/19/SPSSStatistics.app/Contents/bin\n   ```\n3. Copy the new SPSSClientUIu.jar file from the expanded zip file to the bin directory:\n   ```\n   sudo cp (path where you expanded the zip file)/macosx/SPSSClientUIu.jar SPSSClientUIu.jar\n   ```\n4. Replace the existing SPSSClientUIu.jar",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"To resolve the error message indicating incorrect application configuration, follow these steps:\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Navigate to the SPSSStatistics.app/Contents/bin directory:\\n```\\ncd /Applications/IBM/SPSS/Statistics/19/SPSSStatistics.app/Contents/bin\\n```\"\n        },\n        {\n            \"text\": \"Copy the new SPSSClientUIu.jar file from the expanded zip file to the bin directory.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"sudo cp (path where you expanded the zip file)/macosx/SPSSClientUIu.jar SPSSClientUIu.jar\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Ensure the copied SPSSClientUIu.jar replaces the original file.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Replace the existing SPSSClientUIu.jar with the newly copied file.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.0669
+    },
+    "old_status": "ANSWER_NO",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q326",
+    "impossible": true,
+    "candidate_answer": "Yes, re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible. However, it is important to note that the WebSphere installation path must not contain spaces or underscores. Additionally, it is recommended to reinstall WebSphere to a path without spaces, as the existing installation path is not supported.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"cell, node, or server name contains an underscore in their name or a space in the path. These configurations are not allowed.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"is re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation possible?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.1186
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q307",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q198",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q581",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q295",
+    "impossible": false,
+    "candidate_answer": "The ITNM or Omnnibus WebGUI java applets fail to load with \"Missing Permissions manifest attribute in main jar\" because of the security enhancements introduced in Oracle's Java 7 Update 25. These messages are due to the security requirements for Java 7 Update 25 and later, which require that all applets have the \"Permissions\" and \"Codebase\" manifest attributes. These messages are not error messages, but warning messages that can be safely ignored for now. The current JRE 7 updates applets such as the AEL are expected to work despite the warning messages.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"'Missing Permissions manifest attribute' messages appear in java console when using jre 1.7_u25 or greater when using WebGUI 7.4.0.1 or WebGUI 7.3.1.6 / TIP 2.2.0.7+\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Missing Permissions; Missing Codebase; manifest; jre; 1.7; java console TECHNOTE (TROUBLESHOOTING)\"\n    },\n    {\n      \"text\": \"These messages are due to the security enhancements introduced in Oracle's Java 7 Update 25.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"SecurityException\\nMissing required Permissions manifest attribute in main jar: http://IP_ADDRESS:1581/dsm.jar.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"ITNM or Omnnibus WebGUI java applets fail to load with \\\"Missing Permissions manifest attribute in main jar\\\"\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"'Missing Permissions manifest attribute' messages appear in java console when using jre 1.7_u25 or greater when using WebGUI 7.4.0.1 or WebGUI 7.3.1.6 / TIP 2.2.0.7+\"\n        },\n        {\n          \"text\": \"These messages are due to the security enhancements introduced in Oracle's Java 7 Update 25.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.2965
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q094",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q385",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q061",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q431",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q336",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q220",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the \"Security Bulletin: TLS padding vulnerability affects IBM PureApplication System (CVE-2014-8730)\", you can refer to the following documents:\n\n1. swg21960375.txt - This document contains the IBM Security Bulletin for the TLS padding vulnerability affecting IBM PureApplication System (CVE-2014-8730) in the United States.\n\n2. swg21694133.txt - This document provides information about a security vulnerability in IBM HTTP Server shipped with IBM PureApplication System (CVE-2014-8730) in the United States.\n\n3. swg21693255.txt - This document details the TLS padding vulnerability affecting IBM",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\nTransport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\"\n        },\n        {\n            \"text\": \"CVE-2014-8730\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"CVEID: CVE-2014-8730\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the 'Security Bulletin: TLS padding vulnerability affects IBM PureApplication System (CVE-2014-8730)'\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"SUMMARY\\nTransport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\"\n                },\n                {\n                    \"text\": \"CVE-2014-8730\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"CVEID: CVE-2014-8730\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.4038
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q231",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q526",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q343",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q122",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q222",
+    "impossible": false,
+    "candidate_answer": "The Composite Platform Installation Tool (CPIT) does not support IBM Tivoli Directory Server (ITDS) 6.3 on Red Hat Enterprise Linux (RHEL) 6.3. The error message indicates that the script uses the idsldif2db file, which is not found. The installation fails because the ITDS 6.3 client-server package is not supported on RHEL 6.3. CPIT 5.2.1 is not supported on RHEL 7, and CPIT 5.2.0 is not supported on RHEL 6. Therefore, CPIT 5.2.1 cannot be used on RHEL 6.3 to install IBM Tivoli Directory Server 6.3.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Composite Platform Installation Tool (CPIT) does not support IBM Tivoli Directory Server (ITDS) 6.3 on Red Hat Enterprise Linux (RHEL) 6.3.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"CPIT; Linux; idsldif2db TECHNOTE (TROUBLESHOOTING)\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"IBM Composite Platform Installation Tool (CPIT) does not support IBM Tivoli Directory Server (ITDS) 6.3 on Red Hat Enterprise Linux (RHEL) 6.3.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.0909
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q154",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q158",
+    "impossible": false,
+    "candidate_answer": "Yes, the TOKEN_SEPARATOR value must be enclosed in quotes for the custom scripting feature.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The TOKEN_SEPARATOR value must be enclosed in quotes for the custom scripting feature.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Also this same change needs to be made in the Scheduling End-to-end manual, chapter 2, page 26.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The TOKEN_SEPARATOR value must be enclosed in quotes for the custom scripting feature.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.5877
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q456",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q157",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013), you can refer to the following documents:\n\n1. Document 1: \"IBM Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013) - United States\"\n   - This document provides a summary of the vulnerability, its details, affected products and versions, and the recommended fix.\n\n2. Document 2: \"IBM 【セキュリティ情報】 IBM WebSphere MQ 7.0.1 潜在的なサービス妨害(DoS攻撃) (CVE-2015-201",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\nIBM WebSphere MQ 7.0.1 is susceptible to a client issuing an MQI call that could cause the channel agent to abend, causing a denial of service to other channels that are running under the same MCA process.\\n\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"details regarding the Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"affected products and versions\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"remediation/fixes\",\n                    \"verdict\": \"MET\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.5076
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q392",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q380",
+    "impossible": false,
+    "candidate_answer": "To view Custodian Notes in Atlas Preservation Plan, click the \"Show Custodian Notes\" button on the Notes tab. If you want to view the custodian notes, click the custodian whose notes you want to view.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Click the 'Show Custodian Notes' button on the Notes tab.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Click the \\\"Show Custodian Notes\\\" button which lists the custodian notes.\"\n    },\n    {\n      \"text\": \"If you want to view the custodian notes, click the custodian whose notes you want to view.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Click the custodian whose notes you want to view. The custodian page is opened and shows all the notes that belong to the custodian.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"View Custodian Notes in Atlas Preservation Plan\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Click the 'Show Custodian Notes' button on the Notes tab.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Click the \\\"Show Custodian Notes\\\" button which lists the custodian notes.\"\n        },\n        {\n          \"text\": \"If you want to view the custodian notes, click the custodian whose notes you want to view.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Click the custodian whose notes you want to view. The custodian page is opened and shows all the notes that belong to the custodian.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 20.0177
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q171",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730), you can refer to the following documents:\n\n1. swg21700633.txt\n2. swg21701696.txt\n3. swg21676326.txt\n4. swg21674944.txt\n5. swg21674593.txt\n\nThese documents contain information about the security vulnerabilities affecting IBM DB2 shipped with WebSphere Remote Server, including details on the affected products and versions, vulnerability details, and notification methods for future security bulletins.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM DB2 is shipped as a component of WebSphere Remote Server. Information about security vulnerabilities affecting IBM DB2 has been published in a security bulletin.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The Security Bulletin provides details on the affected products and versions.\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"It includes vulnerability details such as the CVE number.\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Notified users can subscribe to receive notifications about future security bulletins.\",\n                    \"verdict\": \"MET\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.6626
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q003",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q594",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q070",
+    "impossible": false,
+    "candidate_answer": "To search for a string which has reserved words or characters in documents in Atlas, you need to use double quotes around the string. This is because certain characters, such as hyphens, forward slashes, and certain non-alphanumeric characters, are treated as special characters by the search engine and need to be enclosed in quotes to be searched for as literal characters.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"'\\f', '\\\\n', and '\\\\t' should be doubled before being used in a search string\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 4,\n      \"quote\": \"If you want to search for the strings, '\\\\f', '\\\\n', and '\\\\t', double the backslash character ('\\\\f' or '\\\\n' or '\\\\t'). With this syntax, the first backslash serves as an escape character, indicating that the second backslash should be treated as the literal backslash character.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To search for a string which has reserved words or characters in documents in Atlas, you need to use double quotes around the string.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        4\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.68
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q107",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q592",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q463",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q221",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q136",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q247",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q360",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q272",
+    "impossible": false,
+    "candidate_answer": "Yes, this change in behavior is expected. Starting with WebSphere MQ V7.0.1 classes for Java (and V7.0.1 and earlier), a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ. This is true even if no user identifier has been specified, or a blank or null user identifier has been specified. The WebSphere MQ V7.1 and later classes for JMS will query the value of the Java System Property user.name. The value of this property is flowed to the queue manager for authorization.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Starting with WebSphere MQ V7.0.1 classes for Java (and V7.0.1 and earlier), a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Starting with WebSphere MQ V7.0.1 classes for Java (and V7.0.1 and earlier), a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Starting with WebSphere MQ V7.0.1 classes for Java (and V7.0.1 and earlier), a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 13.2538
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q233",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q185",
+    "impossible": true,
+    "candidate_answer": "When you receive CWZIP9602E, CWZIP9604W, and CWZIP4514E critical events after enabling Call Home on your PureApplication System v.2.0.0.1, you can follow these steps:\n\n1. Check global config via REST: admin/resources/global_config?global_config_type=SSM\n2. Search \"CONNECTION_TYPE_1\": If the value is 4, you can confirm the issue.\n3. In the PureApplication System Console navigate to System > Settings and then open the Service and Support Manager section.\n4. Click on the edit button next to Connection\n5. Copy and paste the current proxy information (IP and port)\n6. Select to connect to the internet directly",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Check global config via REST: admin/resources/global_config?global_config_type=SSM\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Check global config via REST:\"\n    },\n    {\n      \"text\": \"Search \\\"CONNECTION_TYPE_1\\\": If the value is 4, you can confirm the issue.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Search \\\"CONNECTION_TYPE_1\\\": If the value is 4, you can confirm the issue.\"\n    },\n    {\n      \"text\": \"In the PureApplication System Console navigate to System > Settings and then open the Service and Support Manager section.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"In the PureApplication System Console navigate to System > Settings and then open the Service and Support Manager section.\"\n    },\n    {\n      \"text\": \"Click on the edit button next to Connection\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Click on the edit button next to Connection\"\n    },\n    {\n      \"text\": \"Copy and paste the current proxy information (IP and port)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Copy and paste the current proxy information (IP and port)\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Check global config via REST: admin/resources/global_config?global_config_type=SSM\",\n      \"verdict\": \"MET\",\n      \"claims\": []\n    },\n    {\n      \"text\": \"Search \\\"CONNECTION_TYPE_1\\\": If the value is 4, you can confirm the issue.\",\n      \"verdict\": \"MET\",\n      \"claims\": []\n    },\n    {\n      \"text\": \"In the PureApplication System Console navigate to System > Settings and then open the Service and Support Manager section.\",\n      \"verdict\": \"MET\",\n      \"claims\": []\n    },\n    {\n      \"text\": \"Click on the edit button next to Connection\",\n      \"verdict\": \"MET\",\n      \"claims\": []\n    },\n    {\n      \"text\": \"Copy and paste the current proxy information (IP and port)\",\n      \"verdict\": \"MET\",\n      \"claims\": []\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 24.4976
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q422",
+    "impossible": false,
+    "candidate_answer": "The information you are looking for is contained in the following documents:\n\n1. swg21689914.txt\n2. swg21687405.txt\n3. swg21689730.txt\n4. swg21693977.txt\n5. swg21689152.txt\n\nThese documents provide details about the Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566). They cover the vulnerability, its details, and how to mitigate it.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"IBM Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"SSLv3 contains a vulnerability that has been referred to as the Padding Oracle On Downgraded Legacy Encryption (POODLE) attack. SSLv3 is enabled in IBM Integration Designer and WebSphere Integration Developer.\"\n    },\n    {\n      \"text\": \"CVE-2014-3566\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"CVE-ID: CVE-2014-3566\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"details regarding Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566)\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"IBM Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566)\"\n        },\n        {\n          \"text\": \"CVE-2014-3566\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.6174
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q264",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q165",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q233",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382, you can refer to the following documents:\n\n1. swg22013054.txt\n2. swg22013058.txt\n3. swg22008372.txt\n4. swg22012409.txt\n5. swg22004461.txt\n\nThese documents contain information about the vulnerability, its details, affected products, versions, and remediation fixes.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM API Connect is vulnerable to cross-site scripting. This vulnerability allows users to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality, potentially leading to credentials disclosure within a trusted session.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"details regarding the Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382\"\n                },\n                {\n                    \"text\": \"affected products and versions\"\n                },\n                {\n                    \"text\": \"remediation/fixes\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.8077
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q419",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q071",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q026",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q311",
+    "impossible": true,
+    "candidate_answer": "The S878 abends during CICS startup after applying the PTF for OA45950 are likely due to the changes made in the PTF that address the issues with the COBOL II bootstrap address in the CICS TS Z/OS V5 component. The PTF fixes the problem by altering the processing in DFHMQTRU to unchain CKTI tasks when the CICS-WebSphere MQ adapter is being started, which can result in an abend S0C4 at offset x'CC0A' in DFHMQTRU. The abends can also occur if the program is using a COBOL II 1.4 IGZEBST, as the TGT address is in R9 instead of R13.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The S878 abends during CICS startup after applying the PTF for OA45950 are likely due to the changes made in the PTF that address the issues with the COBOL II bootstrap address in the CICS TS Z/OS V5 component.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The abends can also occur if the program is using a COBOL II 1.4 IGZEBST, as the TGT address is in R9 instead of R13.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The S878 abends during CICS startup after applying the PTF for OA45950 are likely due to the changes made in the PTF that address the issues with the COBOL II bootstrap address in the CICS TS Z/OS V5 component.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.2874
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q553",
+    "impossible": false,
+    "candidate_answer": "The information you are looking for is contained in the following documents:\n\n1. swg21903249.txt\n2. swg21692787.txt\n3. swg21695062.txt\n4. swg21700476.txt\n5. swg21700473.txt\n\nThese documents provide details about multiple vulnerabilities in IBM Java SDK affecting IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457). The vulnerabilities include a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-356",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"There are multiple vulnerabilities in IBM SDK Java™ Technology Edition, Version 6 that is used by IBM PureApplication System.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"There are multiple vulnerabilities in IBM® SDK Java™ Technology Edition, Version 6 that is used by IBM PureApplication System.\"\n        },\n        {\n            \"text\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding 'Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)'\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"There are multiple vulnerabilities in IBM SDK Java™ Technology Edition, Version 6 that is used by IBM PureApplication System.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"There are multiple vulnerabilities in IBM® SDK Java™ Technology Edition, Version 6 that is used by IBM PureApplication System.\"\n                },\n                {\n                    \"text\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.6703
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q498",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q147",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q234",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q558",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q599",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q086",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q075",
+    "impossible": false,
+    "candidate_answer": "To get the Tivoli Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002), you can download it from the IBM Fix Central website. The download link is provided in Document 1, titled \"IBM Tivoli Composite Application Manager for Applications 721 FP2: Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002) - United States\". The link is: [http://www-01.ibm.com/support/docview.wss?uid=swg24044440].",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: quote absent from cited document",
+      "audit": null,
+      "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"IBM Tivoli Composite Application Manager for Applications 721 FP2: Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"SYBASE AGENT; OY; KOY; 5724B96SO; ITM; ITCAM DOWNLOADABLE FILES\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"where can I get Tivoli Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002)\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"IBM Tivoli Composite Application Manager for Applications 721 FP2: Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002)\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}",
+      "seconds": 13.3345
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q252",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q532",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q111",
+    "impossible": false,
+    "candidate_answer": "To find details of a corrupted object from the entries in db2diag.log, follow these steps:\n\n1. Identify the specific error message in the db2diag.log that indicates corruption. For example, the message \"page is bad\" or \"Bad Page, Checksum Error\" in the first document.\n\n2. Look for the object ID (Obj) and object type (type) mentioned in the error message. In the example, the object ID is {pool:3;obj:21;type:0} and the object type is 0.\n\n3. Use the object ID and object type to search for more information about the corrupted object in the db2diag.log. For example, you can search for \"obj:21\" in the log to find more details about the",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Identify the specific error message in the db2diag.log that indicates corruption.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"PAGE IS BAD OR BAD PAGE, CHECKSUM ERROR IN SQLB_READ_AND_RELEASE_BUFFERS\"\n        },\n        {\n            \"text\": \"Look for the object ID (Obj) and object type (type) mentioned in the error message.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"OBJ = {POOL:3; OBJ:21; TYPE:0}\"\n        },\n        {\n            \"text\": \"Use the object ID and object type to search for more information about the corrupted object in the db2diag.log.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SEARCH FOR 'OBJ:21' IN THE LOG TO FIND MORE DETAILS ABOUT THE CORRUPTED OBJECT.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Find details of the corrupted object.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Identify the specific error message in the db2diag.log that indicates corruption.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"PAGE IS BAD OR BAD PAGE, CHECKSUM ERROR IN SQLB_READ_AND_RELEASE_BUFFERS\"\n                },\n                {\n                    \"text\": \"Look for the object ID (Obj) and object type (type) mentioned in the error message.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"OBJ = {POOL:3; OBJ:21; TYPE:0}\"\n                },\n                {\n                    \"text\": \"Use the object ID and object type to search for more information about the corrupted object in the db2diag.log.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"SEARCH FOR 'OBJ:21' IN THE LOG TO FIND MORE DETAILS ABOUT THE CORRUPTED OBJECT.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 18.7748
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q504",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q404",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q256",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q266",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q042",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q210",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q232",
+    "impossible": true,
+    "candidate_answer": "No, the current releases of CICS Transaction Server for z/OS (CICS TS) do not explicitly support IBM SDK Java Technology Edition V8.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"No, the current releases of CICS Transaction Server for z/OS (CICS TS) do not explicitly support IBM SDK Java Technology Edition V8.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"CICS TS V4.2 delivers additional support for event processing, Java, the CICS Explorer, and more. This document contains a list of the key enhancements, a link to the announcement letter, and additional ways that you can become familiar with the capabilities of CICS TS 4.2.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"No, the current releases of CICS Transaction Server for z/OS (CICS TS) do not explicitly support IBM SDK Java Technology Edition V8.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.6425
+    },
+    "old_status": "ANSWER_NO",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q076",
+    "impossible": false,
+    "candidate_answer": "The IBM Extended Oracle agent is reporting listeners and services as 'Inactive' even when they are active due to a change in the agent's design. The agent uses sqlnet.ora from its own ITM installation directory, which causes sqlnet.log to fill up with error messages when the agent monitors listeners/NET aliases from tnsnames.ora and some aliases are not available. This affects Oracle database when sqlnet.log size becomes too big.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The IBM Extended Oracle agent is reporting listeners and services as 'Inactive' even when they are active due to a change in the agent's design.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The TCPS protocol listener is active, but ITCAM Extended agent for Oracle database sends false alert on the listener status.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The IBM Extended Oracle agent is reporting listeners and services as 'Inactive' even when they are active due to a change in the agent's design.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.2974
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q184",
+    "impossible": false,
+    "candidate_answer": "The error message \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\" is observed when a single request is sent to a mediation flow component in WebSphere Enterprise Service Bus, WebSphere Process Server, or Business Process Manager Advanced. This error occurs when a mediation primitive is wired more than once to the next mediation primitive, which can lead to more than one invocation from a single request.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module <module_name>\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"why am i seeing 'CWSXM0100E: Multiple replies have been produced for a single request flow in module'\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.0264
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q021",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q436",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q224",
+    "impossible": false,
+    "candidate_answer": "To set the HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas, follow these steps:\n\n1. Undeploy any existing PolicyAtlas deployments using Oracle Weblogic console.\n2. Open the PolicyAtlas.ear file using a tool like 7zip or similar and update the weblogic.xml file with the changes below:\n\n```xml\n<wls:session-descriptor>\n<wls:cookie-secure>true</wls:cookie-secure>\n<wls:cookie-http-only>true</wls:cookie-http-only>\n<wls:url-rewriting-enabled>false</wls:url-rewriting-enabled>\n</wls:session-descriptor>\n```\n\n3. Save the changes by updating the ear file.\n4. Redeploy the updated ear file using Oracle",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: claim is not a literal candidate excerpt",
+      "audit": null,
+      "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"To set HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To prevent session hijacking and securing the cookie\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"how do we set HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"To set HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}",
+      "seconds": 10.2551
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q186",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q415",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q482",
+    "impossible": false,
+    "candidate_answer": "No, there is not a limit to the number of items that can be listed within an \"in\" list as part of a where clause.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"There is not a limit to the number of items that can be listed within an \\\"in\\\" list as part of a where clause.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"No, there is not a limit.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"There is not a limit to the number of items that can be listed within an \\\"in\\\" list as part of a where clause.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.7182
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q295",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q109",
+    "impossible": false,
+    "candidate_answer": "To find details regarding the Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918), you can refer to the following documents:\n\n1. Document 1: \"IBM Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918) - United States\"\n   - This document provides a summary of the vulnerability, its details, CVSS scores, affected products and versions, and remediation fixes.\n\n2. Document 2: \"IBM Security Bulletin: WebSphere Message Broker and IBM Integration Bus are affected by confidentiality vulnerability (CVE-2015-7399) - United States\"\n   -",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Web user accounts can be authenticated against an LDAP server, in IBM Integration Bus V10.0.0.4 and later versions. However, under some circumstances it is possible for a remote user to be authenticated without providing valid credentials.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Summary\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Vulnerability Details\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"CVE ID\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Description\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"CVSS Base Score\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"CVSS Temporal Score\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"CVSS Environmental Score\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Affected Products and Versions\",\n                    \"verdict\": \"MET\"\n                },\n                {\n                    \"text\": \"Remediation/ Fixes\",\n                    \"verdict\": \"MET\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 24.5701
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q077",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q493",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q100",
+    "impossible": true,
+    "candidate_answer": "Yes, the ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Is ITCAM for AD 7.1.x compatible with 7.2 support files?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Yes, it should be compatible.\"\n        },\n        {\n          \"text\": \"However, make sure that the AD 7.1 DC is at least at 7.1.0.3.8 (or 7.1.0.4) level as there is an issue with heap size values in the GC and Application Server summary workspaces with older AD 7.1 versions.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.11
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "DEV_Q074",
+    "impossible": false,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "GENERATOR_ABSTAINED",
+    "status": "GENERATOR_ABSTAINED"
+  },
+  {
+    "id": "TRAIN_Q583",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q223",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q081",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q194",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "DEV_Q101",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q299",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q541",
+    "impossible": false,
+    "candidate_answer": "The issue with certain Workspace Advanced users not being able to open Report Studio is due to the presence of the \"Express Authors\" role in their associated groups. To resolve this, remove the \"Express Authors\" role from the user's associated groups. If you want the user to still have Report Studio capabilities but not be able to view the \"Cognos Advanced Workspace\" icon, perform the steps outlined in Document 1 to remove the \"Express Authors\" role from the user's groups.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"certain workspace advanced users cannot open report studio\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"certain users cannot open Report Studio.\"\n        },\n        {\n            \"text\": \"remove express authors role from user's associated groups\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Remove the role/group 'Express Authors' from the user's associated groups.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"certain workspace advanced users cannot open report studio\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"certain workspace advanced users cannot open report studio\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"certain users cannot open Report Studio.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 13.2537
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q487",
+    "impossible": false,
+    "candidate_answer": "The information about the Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities (CVE-2017-6924, CVE-2017-6923, CVE-2015-7875, CVE-2017-6925) can be found in the following documents:\n\n1. swg22008323.txt\n2. swg22008902.txt\n3. swg22015105.txt\n4. swg22015829.txt\n5. ibm10713449.txt\n\nThese documents provide details about the vulnerabilities, including their CVE IDs, descriptions, CVSS",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM API Connect has addressed the following vulnerabilities.\"\n        },\n        {\n            \"text\": \"API Connect Portal is affected by multiple Drupal vulnerabilities.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"API Connect Portal is affected by multiple Drupal vulnerabilities.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"details regarding Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities\"\n                },\n                {\n                    \"text\": \"API Connect Portal is affected by multiple Drupal vulnerabilities\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.9212
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q208",
+    "impossible": false,
+    "candidate_answer": "Yes, you can run different levels of the Rational Developer for z Systems host and client. IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host and Rational Developer for z Systems v9.5.x client/host. IBM Developer for z Systems v14.0.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, Rational Developer for z Systems v9.5.x client/host and Rational Developer for System z v9.1.x client/host.",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host and Rational Developer for z Systems v9.5.x client/host.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host and Rational Developer for z Systems v9.5.x client/host.\"\n    },\n    {\n      \"text\": \"IBM Developer for z Systems v14.0.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, Rational Developer for z Systems v9.5.x client/host and Rational Developer for System z v9.1.x client/host.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"IBM Developer for z Systems v14.0.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, Rational Developer for z Systems v9.5.x client/host and Rational Developer for System z v9.1.x client/host.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"What levels of the IBM Developer for z Systems host and client are compatible?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host and Rational Developer for z Systems v9.5.x client/host.\"\n        },\n        {\n          \"text\": \"IBM Developer for z Systems v14.0.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, Rational Developer for z Systems v9.5.x client/host and Rational Developer for System z v9.1.x client/host.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 31.5296
+    },
+    "old_status": "ANSWER_VERIFIED",
+    "status": "ANSWER_UNCERTAIN"
+  },
+  {
+    "id": "TRAIN_Q414",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q410",
+    "impossible": true,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "NOT_APPLICABLE",
+      "reason": "Impossible",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q063",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  },
+  {
+    "id": "TRAIN_Q537",
+    "impossible": false,
+    "candidate_answer": null,
+    "answer": "INSUFFICIENT_INFORMATION",
+    "judge": {
+      "verdict": "REFUSED",
+      "reason": "Answerable",
+      "raw": null,
+      "format_valid": null
+    },
+    "verification": null,
+    "old_status": "EVIDENCE_NO",
+    "status": "EVIDENCE_NO"
+  }
+]

@@ -1,0 +1,5 @@
+﻿arm,correct,false_refusal,impossible_response,technical_correctness_pct,false_refusal_pct,impossible_response_pct,youden_j_pp,token_f1_pct,generation_seconds,extraction_seconds,verification_seconds,peak_generation_gpu_gib
+base,40,15,20,51.95,19.48,68.97,11.55,19.99,,,,
+a_v0,51,12,20,66.23,15.58,68.97,15.45,31.24,,,,
+extract,53,12,20,68.83,15.58,68.97,15.45,31.28,469.144,89.39,41.691,3.287
+larger,44,24,10,57.14,31.17,34.48,34.35,28.55,524.554,0,31.032,6.367
