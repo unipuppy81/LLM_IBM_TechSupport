@@ -1,0 +1,50 @@
+{
+  "counts": {
+    "base": {
+      "impossible_responses": 20,
+      "status:BASE_RESPONSE": 82,
+      "correct": 40,
+      "false_refusals": 15,
+      "status:GENERATOR_ABSTAINED": 24
+    },
+    "strict": {
+      "impossible_responses": 6,
+      "status:EVIDENCE_NO": 68,
+      "false_refusals": 48,
+      "correct": 25,
+      "status:ANSWER_VERIFIED": 35,
+      "status:ANSWER_NO": 2,
+      "status:GENERATOR_ABSTAINED": 1
+    },
+    "focused": {
+      "impossible_responses": 6,
+      "status:EVIDENCE_NO": 65,
+      "correct": 28,
+      "status:ANSWER_VERIFIED": 38,
+      "false_refusals": 45,
+      "status:ANSWER_NO": 2,
+      "status:GENERATOR_ABSTAINED": 1
+    },
+    "a": {
+      "impossible_responses": 20,
+      "status:ANSWER_VERIFIED": 85,
+      "correct": 51,
+      "status:ANSWER_NO": 16,
+      "false_refusals": 12,
+      "status:GENERATOR_ABSTAINED": 4,
+      "status:ANSWER_UNCERTAIN": 1
+    },
+    "b": {
+      "impossible_responses": 20,
+      "status:ANSWER_NO": 15,
+      "correct": 49,
+      "status:ANSWER_VERIFIED": 85,
+      "false_refusals": 12,
+      "status:ANSWER_UNCERTAIN": 2,
+      "status:GENERATOR_ABSTAINED": 4
+    }
+  },
+  "answerable": 77,
+  "impossible": 29,
+  "independent_test": false
+}

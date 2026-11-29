@@ -1,0 +1,11 @@
+{
+  "candidate_for_followup": "a",
+  "status": "development_automatic_criterion_met; independent expert validation pending",
+  "reason": "51 vs Base 40 automatic CORRECT; impossible responses 20 vs 20. A exceeds B 49 on the prespecified development metric.",
+  "strict_tradeoff": "Impossible responses rise from 6 to 20. Original safety level not retained.",
+  "automatic_judge_limit": "Concrete false-positive CORRECT and reference/candidate confusion found. See review_notes.json; no human-adjusted score claimed.",
+  "independent_test": "not run: no verified unused evaluation set identified",
+  "frozen_run_manifest_sha256": "1a6e632ac39ffbe1afe500ced56b244e161d6e607f50d2d4a2a69ea1095842bd",
+  "runner_snapshot_sha256": "d68e1f0029ba6d4fef2b52caf7e252f325279892a5c577b3f28d90604776dace",
+  "post_run_code_change": "CLI --arm selection and incomplete-run scoring guard added; inference policies unchanged. Historical run source is runner_snapshot.py."
+}
