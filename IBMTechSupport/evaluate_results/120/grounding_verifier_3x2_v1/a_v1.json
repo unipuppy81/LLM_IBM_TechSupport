@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "TRAIN_Q169",
+    "answer": "To resolve the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue in SystemOut.log, you can enable static tracing for the relevant components. The trace string to use is:\n\n```\ncom.ibm.wps.command.xml.*=all\n```\n\nThis will capture all trace settings for the WPS command XML components. Restart the WebSphere_Portal application server to apply the changes.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5057
+    },
+    "cache_key": "9e5cf7f8c7bfb9ded790fd49dd4157fd9fc636fee685320ba322612512641012",
+    "reused": false,
+    "wall_seconds": 0.5199257000000443,
+    "peak_gpu_gib": 3.207670211791992
+  },
+  {
+    "id": "TRAIN_Q270",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3985
+    },
+    "cache_key": "730d6ccc79d31e0bc9efd15cbc58d33241a1835a934e32b6062444888b6b016d",
+    "reused": false,
+    "wall_seconds": 0.40938419999997677,
+    "peak_gpu_gib": 3.147730827331543
+  },
+  {
+    "id": "TRAIN_Q113",
+    "answer": "In Atlas 6.0.3.3, to configure logging for Atlas Extensions, edit the log4.properties file located in <Atlas_Install_folder>/Atlas/Properties. Update the path information for the following three properties:\n1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n2. log4j.appender.PERSON_APPENDER.File=person_adapter.log\n3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\nSave the file and restart the Atlas application server.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 1.3525
+    },
+    "cache_key": "b1b8d8c706c90f6ded708bd7efbdb132ce05ff8eb91a7207349ddb085a5ff93f",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q037",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4607
+    },
+    "cache_key": "db95c194c404036162d3d052f2d42830ac6ff5285d57e52a7fbd2a9e72a0025d",
+    "reused": false,
+    "wall_seconds": 0.47167579999995723,
+    "peak_gpu_gib": 3.1917691230773926
+  },
+  {
+    "id": "TRAIN_Q025",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4292
+    },
+    "cache_key": "48ff793eefdf83e7de3be11875c1546ea511681c1089d3add6f2d6c22c60ec3b",
+    "reused": false,
+    "wall_seconds": 0.43834819999995034,
+    "peak_gpu_gib": 3.158273696899414
+  },
+  {
+    "id": "TRAIN_Q549",
+    "answer": "The end-file-message means while doing a launchpad.sh in the MS is an error message that occurs when running the launchpad.sh script on a Linux system with Firefox browser version 10.0 or higher. The installer is unable to run in graphical mode. To solve the problem, you can try running the installer with the -console flag or update the launchpad.sh script to work with later versions of Firefox.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4315
+    },
+    "cache_key": "517ce635253cb1dab64e1d52f64f8cd8c5fea2b856ce6ed7637fe44732b39f0a",
+    "reused": false,
+    "wall_seconds": 0.44131479999998646,
+    "peak_gpu_gib": 3.174152374267578
+  },
+  {
+    "id": "TRAIN_Q006",
+    "answer": "Yes, ITNM versions are affected by Apache CXF vulnerability (CVE-2017-3156). Specifically, the following versions are affected:\n\n- Tivoli Network Manager IP Edition 4.1.1 (Huawei MTOSI Collector install)\n- Tivoli Network Manager IP Edition 4.2.0 (Huawei MTOSI Collector install)\n\nTo find the details, refer to the following documents:\n\n- swg22003397.txt: IBM Security Bulletin: Open Source Apache CXF Vulnerabilities affect IBM Tivoli Application Dependency Discovery Manager (TADDM) (Multiple CVEs)\n- swg22008493.txt: IBM Security Bulletin: IBM Tivoli Network Manager IP Edition is affected",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3401
+    },
+    "cache_key": "3f84cdfe080102b4cf8d96561bcfc2e3d71c142571d1138cbda84e414649d8d3",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q535",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.6736
+    },
+    "cache_key": "e1d169a847efe4e3f8c7b5464ffd99467bce69616cdfd154661e60c4a4c16e29",
+    "reused": false,
+    "wall_seconds": 0.6855708000000504,
+    "peak_gpu_gib": 3.238996982574463
+  },
+  {
+    "id": "DEV_Q035",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.4652
+    },
+    "cache_key": "4c6971d2a659a1a9a2078ec2a22c6389fe1e9a8a4d0d65d155b9aedd82d3192e",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q316",
+    "answer": "To restore the WebGUI access, you need to replace the certificate used by the DataPower Web Management Service (WebGUI) with a certificate of your choice, such as a certificate signed by your own organization or a certificate signed by a well-known trusted third party CA.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5589
+    },
+    "cache_key": "33588a6e4f9442c891eedeca63723207fe034d836137de9463bbfae1abb5e0f3",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q203",
+    "answer": "The WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions, which occur when a communication error is detected, such as a connection reset by peer. This can happen when the WebSphere Application Server is unable to establish a connection to the database server, causing the transaction to be rolled back. The StaleConnectionException is a specific type of SQLException that occurs when the connection is closed unexpectedly, preventing the transaction from completing successfully.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3288
+    },
+    "cache_key": "c6145cfeb9ba490fe2f694929cc60e4fc6c3dddd41c18f3f9e8af3b4853aae2c",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q282",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.5004
+    },
+    "cache_key": "dfef9c121775e4e80df730f8a898b32dedd0c33799d009af57030f48f0fa0f09",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q157",
+    "answer": "To configure TLS/SSL for an IIB web service provider and consumer, you need to ensure that the CA certificate from the HTTPS server is in the *SYSTEM certificate store on the System i. You can view the CA certificates that are in the *SYSTEM store using DCM. If the CA certificate for the server that you wish to connect to is not in the *SYSTEM store, you need to obtain a copy of it from the server administrator (or extract it using browser tools while connected to the secure site), and then import it into the certificate store.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5889
+    },
+    "cache_key": "88c9a03af57cddd7a53cf6017d47af399c97f330b1ed9be270ff08917fb31859",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q167",
+    "answer": "To recreate all the Oracle Text indexes for the Atlas database, follow these steps:\n\n1. Shutdown the application server running the Atlas applications.\n2. Locate the script drop_ctxsys_indexes.sql in the Atlas release folder: Atlas\\Schema\\Deploy\\smf\\db\\etc\\oracle.\n3. Open a command window to the directory and execute the script using SQL Plus:\n   ```\n   sqlplus <user>/<password>@<database> @drop_ctxsys_indexes.sql\n   ```\n4. After the indexes are dropped, you can recreate them using the following command:\n   ```\n   CREATE INDEX IDX_RECORDTYPE_TEXT ON RECORDTYPE(RECORDTYPE)\n   ```\n5. If the above command fails with the error \"ORA-00955: name is already used by an existing object\", execute the",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2928
+    },
+    "cache_key": "4151e4ebd7a8f707a99e16cd72c4b62f5f6c860e84469ef6f361078b781c728f",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q028",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5005
+    },
+    "cache_key": "168a54257f2c86da61f084203028995ff36d421aeba85a705e5d061b30dc8104",
+    "reused": false,
+    "wall_seconds": 0.5138471000000209,
+    "peak_gpu_gib": 3.1967930793762207
+  },
+  {
+    "id": "TRAIN_Q172",
+    "answer": "Yes, StoredIQ 7.6.0.5 and above support TLS 1.2. TLS 1.2 is supported both on Application Stack and Dataserver.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2413
+    },
+    "cache_key": "82b9a9c2faea6bb65c07aca057f1e65ea29efae67b7b32a36e2d2bcf40b8a78a",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q236",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3165
+    },
+    "cache_key": "ccde6e6a22becefd0c7113dc49c8c4ea3b183b588b0108c568d9ac041a2d54b7",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q326",
+    "answer": "Yes, re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible. However, it is important to note that the WebSphere installation path must not contain spaces or underscores. Additionally, it is recommended to reinstall WebSphere to a path without spaces, as the existing installation path is not supported.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2605
+    },
+    "cache_key": "3777e8448d03c748f0ab8a66484f332c8505c6b939cd4c11fed777a35d0ed380",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q307",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4672
+    },
+    "cache_key": "c92b1ea84cf0896e3369345f1028c1bfcb72ac34bf034f5e905b386a60a1598a",
+    "reused": false,
+    "wall_seconds": 0.47916720000000623,
+    "peak_gpu_gib": 3.195305347442627
+  },
+  {
+    "id": "DEV_Q198",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.429
+    },
+    "cache_key": "616d2ff0450d80b0b294fafd0aadcde14649c90e9aef17f1857457652e209302",
+    "reused": false,
+    "wall_seconds": 0.4387186000000156,
+    "peak_gpu_gib": 3.1700587272644043
+  },
+  {
+    "id": "TRAIN_Q581",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.6112
+    },
+    "cache_key": "e67354799fd02ea4b56680f6c6d5aab328782838db0f84c47eed3b55fd568ef8",
+    "reused": false,
+    "wall_seconds": 0.6265599000000748,
+    "peak_gpu_gib": 3.2902822494506836
+  },
+  {
+    "id": "TRAIN_Q295",
+    "answer": "The ITNM or Omnnibus WebGUI java applets fail to load with \"Missing Permissions manifest attribute in main jar\" because of the security enhancements introduced in Oracle's Java 7 Update 25. These messages are due to the security requirements for Java 7 Update 25 and later, which require that all applets have the \"Permissions\" and \"Codebase\" manifest attributes. These messages are not error messages, but warning messages that can be safely ignored for now. The current JRE 7 updates applets such as the AEL are expected to work despite the warning messages.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2983
+    },
+    "cache_key": "393e5d73445455d553bc8d79a11b905ca4b52f9f68a64e1a13063f9b2ece702e",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q094",
+    "answer": "To inject a multiline message into your Local WAS server using an MDB, you can follow these steps:\n\n1. Ensure that your WAS server is running and that the MQ V7 JMS provider is installed and configured correctly.\n\n2. Create a Message Driven Bean (MDB) in RAD 7.5 that interacts with WebSphere MQ V7 as the JMS provider.\n\n3. In the MDB's deployment descriptor, specify a JMS message selector for the desired user-defined property and value.\n\n4. Configure the MDB to always roll back a message, indicating it as a \"poison message.\"\n\n5. Test the MDB by sending a message to the MQ queue using the MQ client.\n\n6. Verify that the MDB receives the message and processes it correctly.\n\n7. If necessary, modify the MDB",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4992
+    },
+    "cache_key": "6e68bf466d8b1cfdff5caea4c17d3fd9e1beb1e60dd1ab22173ef51102691bb2",
+    "reused": false,
+    "wall_seconds": 0.5125569000000496,
+    "peak_gpu_gib": 3.215939998626709
+  },
+  {
+    "id": "TRAIN_Q385",
+    "answer": "To set the nursery size (-Xmns256M -Xmnx256M) in the WAS admin console, you need to navigate to the Java and Process Management section under the Process Definition. In the Additional Properties section, select Java Virtual Machine and increase the value for \"Maximum heap size\" and \"Initial heap size\". The exact values depend on your system's memory capacity. For example, if you have 4GB of RAM, you can set the maximum heap size to 3072M and the initial heap size to 2048M. Restart the application server after making these changes.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4758
+    },
+    "cache_key": "81b8fc9735e415275b5a82e7202da7f709b28360a16ad807b8edcb16ed0ae20d",
+    "reused": false,
+    "wall_seconds": 0.48900349999996706,
+    "peak_gpu_gib": 3.19195556640625
+  },
+  {
+    "id": "TRAIN_Q061",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.5828
+    },
+    "cache_key": "0ba280646f564aa8d09a0845a564513992eb20b564dc3d749be4879c53118e9d",
+    "reused": false,
+    "wall_seconds": 0.5923864999999751,
+    "peak_gpu_gib": 3.1871180534362793
+  },
+  {
+    "id": "TRAIN_Q431",
+    "answer": "Yes, there can be issues if you install the IBM OS Agent under \"Program Files\" due to the presence of spaces in the directory path. The error message states that the installation path cannot include spaces, and specifying a path without spaces (e.g., D:\\ProgramFiles\\IBM\\ITM) resolves the issue.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4238
+    },
+    "cache_key": "664453ca01d30b4fb4cf3f11ed70ab6729a9377da5c94e2a1b8a939d4012399b",
+    "reused": false,
+    "wall_seconds": 0.43626640000002226,
+    "peak_gpu_gib": 3.1642918586730957
+  },
+  {
+    "id": "TRAIN_Q336",
+    "answer": "The silent install aborting with \"locked files\" errors on Windows is due to a limitation in silent installations that prevents them from overwriting product files that are currently running. This behavior ensures that the installer does not overwrite product files that are currently running. The best practice is to shut down all components, including monitoring servers, portal server, and portal clients before performing any product upgrade. This limitation only affects silent installations.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5768
+    },
+    "cache_key": "f4eacf4189a2ebcf5a0cdd855514af9396c6300e044859982ec00964a98cc3a3",
+    "reused": false,
+    "wall_seconds": 0.593613600000026,
+    "peak_gpu_gib": 3.252261161804199
+  },
+  {
+    "id": "DEV_Q220",
+    "answer": "To find details regarding the \"Security Bulletin: TLS padding vulnerability affects IBM PureApplication System (CVE-2014-8730)\", you can refer to the following documents:\n\n1. swg21960375.txt - This document contains the IBM Security Bulletin for the TLS padding vulnerability affecting IBM PureApplication System (CVE-2014-8730) in the United States.\n\n2. swg21694133.txt - This document provides information about a security vulnerability in IBM HTTP Server shipped with IBM PureApplication System (CVE-2014-8730) in the United States.\n\n3. swg21693255.txt - This document details the TLS padding vulnerability affecting IBM",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2862
+    },
+    "cache_key": "ec31f3430ab65d57d37c2bb76baf8ee7ee747d9acf50009c8bcc023aca1e28fc",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q231",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4488
+    },
+    "cache_key": "ce801ae38a6beec3359800eae3efda7ebb1d1859e8d83114df98faccebce525c",
+    "reused": false,
+    "wall_seconds": 0.4587065000000621,
+    "peak_gpu_gib": 3.179488182067871
+  },
+  {
+    "id": "TRAIN_Q526",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q343",
+    "answer": "Yes, WAS Liberty is affected by the security vulnerability identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681). The vulnerability affects versions 7.0, 7.1, 8.5, 9.0 of IBM WebSphere Remote Server.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4689
+    },
+    "cache_key": "5c4c934cc72a6eeec7f3c49be9bd1cec9b7870fe8272caca8d7bdd583c55aa8e",
+    "reused": false,
+    "wall_seconds": 0.4770349000000351,
+    "peak_gpu_gib": 3.183396339416504
+  },
+  {
+    "id": "DEV_Q122",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4518
+    },
+    "cache_key": "913a805021ef6548001d3740da91b6a466917bdf0ccbd8a55ff0da4f99e02e5a",
+    "reused": false,
+    "wall_seconds": 0.46190339999998287,
+    "peak_gpu_gib": 3.184077739715576
+  },
+  {
+    "id": "TRAIN_Q222",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5099
+    },
+    "cache_key": "cce69e2a0110e26cea59c2e7ea1bea12c61d14dc2058d7b493bf28fef0d914c0",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q154",
+    "answer": "Some DataTypes become corrupt after an Impact cluster failover/failback because the property *.SQL.USERPARAMETERS no longer exists for the corrupted datatypes. The corruption is caused by a corruption of the existing DataType, which prevents the ImpactServer GUI from loading the corrupted .type file and prevents saving of new DataTypes. The .type files reside in the directory $NCHOME/impact/etc/<SERVERNAME>_server.props. To resolve the corruption, the DataTypes are manually rebuilt while the ImpactServer or the Cluster is shutdown.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4562
+    },
+    "cache_key": "93c1ea29979985ee436ea2f93adb56820a9a0690eeaa20e771062665c42570b3",
+    "reused": false,
+    "wall_seconds": 0.4655832000000828,
+    "peak_gpu_gib": 3.180356025695801
+  },
+  {
+    "id": "DEV_Q158",
+    "answer": "Yes, the TOKEN_SEPARATOR value must be enclosed in quotes for the custom scripting feature.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2505
+    },
+    "cache_key": "73d6f584f61ad0cc796ea4df5355ca9afa16fa04fb5a8b5054bd68e384fbc335",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q456",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5511
+    },
+    "cache_key": "7933b916c70a029628abda69ebf664e8a4e7bfcd42f5d4ff7080e228b1a36aae",
+    "reused": false,
+    "wall_seconds": 0.5710909000000584,
+    "peak_gpu_gib": 3.243917465209961
+  },
+  {
+    "id": "TRAIN_Q157",
+    "answer": "To find details regarding the Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013), you can refer to the following documents:\n\n1. Document 1: \"IBM Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013) - United States\"\n   - This document provides a summary of the vulnerability, its details, affected products and versions, and the recommended fix.\n\n2. Document 2: \"IBM 【セキュリティ情報】 IBM WebSphere MQ 7.0.1 潜在的なサービス妨害(DoS攻撃) (CVE-2015-201",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3362
+    },
+    "cache_key": "96209c54a4b35954a9f3a5b0276235ea9b6c3568b3b8e0061ef19a81cd907e20",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q392",
+    "answer": "Yes, it is possible to remove the KD4SoapHeaderV2 header appearing in the WebServices messages after configuring ITCAM for SOA DC. The issue is related to the SOAP envelope not containing a header element, which prevents the insertion of the KD4 header. The solution involves ensuring that the SOAP envelope contains a header element, which can be achieved by either removing the header element or adding it back.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4567
+    },
+    "cache_key": "7bd3420842b0b301a8f96e60cdf73f6a43c74e5739c9dcf6838b41989d92c9a3",
+    "reused": false,
+    "wall_seconds": 0.46699760000001334,
+    "peak_gpu_gib": 3.1851320266723633
+  },
+  {
+    "id": "TRAIN_Q380",
+    "answer": "To view Custodian Notes in Atlas Preservation Plan, click the \"Show Custodian Notes\" button on the Notes tab. If you want to view the custodian notes, click the custodian whose notes you want to view.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2352
+    },
+    "cache_key": "95d0c7964ba4a8e95378a8269a2fb1dbe44245b0069cb9b4c42f7075c89ca3de",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q171",
+    "answer": "To find details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730), you can refer to the following documents:\n\n1. swg21700633.txt\n2. swg21701696.txt\n3. swg21676326.txt\n4. swg21674944.txt\n5. swg21674593.txt\n\nThese documents contain information about the security vulnerabilities affecting IBM DB2 shipped with WebSphere Remote Server, including details on the affected products and versions, vulnerability details, and notification methods for future security bulletins.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2976
+    },
+    "cache_key": "6679537d54a37e7317f4f238e9807c771d1edc1a168e84c3ac57b54dfc2458de",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q003",
+    "answer": "To configure SSL mutual authentication in IBM HTTP Server (IHS) v7, follow these steps:\n\n1. Confirm that the Global Security Kit (GSKit) is installed and meets the minimum requirements.\n2. Create a key database file and certificates needed to authenticate the Web server during an SSL handshake.\n3. Enable SSL directives within the IBM HTTP Server configuration file (httpd.conf).\n\nFor more detailed instructions, refer to the IBM HTTP Server documentation and the IBM HTTP Server Administration Guide.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4318
+    },
+    "cache_key": "54645e3acc79a746250ca9518f99306749b4674482a28b857031565e08e83df6",
+    "reused": false,
+    "wall_seconds": 0.4442718000000241,
+    "peak_gpu_gib": 3.172788619995117
+  },
+  {
+    "id": "TRAIN_Q594",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.528
+    },
+    "cache_key": "ff87724ed87e81acb9a013f733a60be11f6805afbac53e418d85d64928fff95b",
+    "reused": false,
+    "wall_seconds": 0.5393298999999843,
+    "peak_gpu_gib": 3.239798069000244
+  },
+  {
+    "id": "TRAIN_Q070",
+    "answer": "To search for a string which has reserved words or characters in documents in Atlas, you need to use double quotes around the string. This is because certain characters, such as hyphens, forward slashes, and certain non-alphanumeric characters, are treated as special characters by the search engine and need to be enclosed in quotes to be searched for as literal characters.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2401
+    },
+    "cache_key": "8fd3a8cce5d37da39bcd8e95e12367d0e85b5db7042b756672edc783b2b80cb6",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q107",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4683
+    },
+    "cache_key": "1172f811c63884edcc4a8ea0e1073f1f8e28d61b69e77536a0930c2e5bb924f6",
+    "reused": false,
+    "wall_seconds": 0.4783400999999685,
+    "peak_gpu_gib": 3.1877379417419434
+  },
+  {
+    "id": "TRAIN_Q592",
+    "answer": "Yes, the Bash Bug vulnerabilities known as Bash Bugs or Shellshock affect WebSphere MQ Hypervisor. IBM recommends contacting Red Hat to obtain fixes and install fixes for Red Hat Enterprise Linux (RHEL) to address this situation.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5208
+    },
+    "cache_key": "ea7532046d243b289383d2b2fc7ede3a4b7577ab8511adf52e6401b2c289522d",
+    "reused": false,
+    "wall_seconds": 0.5317733000000544,
+    "peak_gpu_gib": 3.2326745986938477
+  },
+  {
+    "id": "TRAIN_Q463",
+    "answer": "WebSphere Portal does not have a built-in mechanism to limit the number of times a user ID may log in. However, you can write custom tracking code to prevent multiple logins. To prevent simultaneous logins with the same userID, you can set the redirect.logout.url parameter in ConfigService for WebSphere Portal to redirect to a page that also destroys the session cookie established by the third-party authentication manager.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4036
+    },
+    "cache_key": "d4883e38e746de7742b5f63008e37271faa40b7ef1a0a6ffe2829b7d61e20fcf",
+    "reused": false,
+    "wall_seconds": 0.41416100000003553,
+    "peak_gpu_gib": 3.1609420776367188
+  },
+  {
+    "id": "TRAIN_Q221",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4994
+    },
+    "cache_key": "3f579b44089f768f2582bbc90ff6706415137dd58c5d3d74772f04d1b9f40fee",
+    "reused": false,
+    "wall_seconds": 0.509902000000011,
+    "peak_gpu_gib": 3.217095375061035
+  },
+  {
+    "id": "DEV_Q136",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4103
+    },
+    "cache_key": "89d09efcedaad5338c35bb1b85a145c8652b4aedeaedc01f41576341425a1ec6",
+    "reused": false,
+    "wall_seconds": 0.4223886999999422,
+    "peak_gpu_gib": 3.1597023010253906
+  },
+  {
+    "id": "DEV_Q247",
+    "answer": "The issue with IID 8.5.7 failing to start due to \"Java was started but returned exit code=-805306369\" and the IID log showing BundleStatusException can be resolved by removing the corrupted IBM Installation Manager cache directories. The steps to follow are:\n\n1. Click Start > Control Panel > System > Advanced system settings > Environment Variables.\n2. Find the Windows temporary directory location in System Properties window.\n3. Remove the following directories from the Windows temporary directory: * ciclogs_<username> * cicvolcache_<username> * IBMIM<#\n4. Start IBM Installation Manager.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.547
+    },
+    "cache_key": "5bc9553c91d7a02e00964fd67817b54e29eff5fda436739584428f07cd76aad2",
+    "reused": false,
+    "wall_seconds": 0.5575964999999314,
+    "peak_gpu_gib": 3.1924514770507812
+  },
+  {
+    "id": "TRAIN_Q360",
+    "answer": "Yes, it is possible to monitor Memory/LPAR metrics using ITM HMC agent. The ITM HMC agent can be installed on any AIX LPAR to monitor the HMC and the servers, including CPU metrics on the servers and LPARs.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4904
+    },
+    "cache_key": "0793fe088bb163769eff4196e98361c3c3c0842f2e617503a51e03a371586506",
+    "reused": false,
+    "wall_seconds": 0.5025533000000451,
+    "peak_gpu_gib": 3.1936287879943848
+  },
+  {
+    "id": "TRAIN_Q272",
+    "answer": "Yes, this change in behavior is expected. Starting with WebSphere MQ V7.0.1 classes for Java (and V7.0.1 and earlier), a non-blank user identifier is always flowed to the queue manager when creating a connection to WebSphere MQ. This is true even if no user identifier has been specified, or a blank or null user identifier has been specified. The WebSphere MQ V7.1 and later classes for JMS will query the value of the Java System Property user.name. The value of this property is flowed to the queue manager for authorization.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3114
+    },
+    "cache_key": "3ea912607db81d73f867a8431b25a7f36a8aba6850ccbbc108514a596be8cee3",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q233",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.6162
+    },
+    "cache_key": "fe4e49ecb8c1726c3c9721b178bb9cf0c11cb13f133cd94c152290b2241f04bf",
+    "reused": false,
+    "wall_seconds": 0.6286135999999942,
+    "peak_gpu_gib": 3.1944990158081055
+  },
+  {
+    "id": "DEV_Q185",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5238
+    },
+    "cache_key": "65a03fcfc268022737feadece9a3283ae824de3b14e8858ca8074a4a9d18e341",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q422",
+    "answer": "The information you are looking for is contained in the following documents:\n\n1. swg21689914.txt\n2. swg21687405.txt\n3. swg21689730.txt\n4. swg21693977.txt\n5. swg21689152.txt\n\nThese documents provide details about the Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566). They cover the vulnerability, its details, and how to mitigate it.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3317
+    },
+    "cache_key": "01c8eb14057d5642dedaf3065fa55971b455ac9c3002d75e4f4c5a27a68a7d80",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q264",
+    "answer": "The data source connections to Microsoft SQL Server are failing after upgrading WebSphere Application Server v7 and Java SDK to Fix Pack v7.0.0.37. The issue is due to the Microsoft SQL Server JDBC driver not being fully compatible with WebSphere Application Server versions prior to v6.1. The JDBC driver implementation for Microsoft SQL Server is not applicable to WebSphere Application Server Version 7.0. Therefore, the data source connections to Microsoft SQL Server are failing after the upgrade.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4219
+    },
+    "cache_key": "d336771620264510f6e0bc3cc772e2621d455910e509131f4ff9e54b9b75ef08",
+    "reused": false,
+    "wall_seconds": 0.43262540000000627,
+    "peak_gpu_gib": 3.1650357246398926
+  },
+  {
+    "id": "TRAIN_Q165",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q233",
+    "answer": "To find details regarding the Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382, you can refer to the following documents:\n\n1. swg22013054.txt\n2. swg22013058.txt\n3. swg22008372.txt\n4. swg22012409.txt\n5. swg22004461.txt\n\nThese documents contain information about the vulnerability, its details, affected products, versions, and remediation fixes.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3164
+    },
+    "cache_key": "b2dbd9b793869032ed56ab29e870f74b76e805b3f2f42f84c8f538dde7c89fac",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q419",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4573
+    },
+    "cache_key": "b584a535b1ba50d557f76b9f5bf0a57ad254825046f11c47baa9f40edafd7b00",
+    "reused": false,
+    "wall_seconds": 0.47058030000005147,
+    "peak_gpu_gib": 3.18209171295166
+  },
+  {
+    "id": "TRAIN_Q071",
+    "answer": "The upgrade to BigFix version 9.2.5 is taking a very long time because it is required to upload a newer version of the software catalog and run data import. This is due to problems with catalog import that occurred in versions 9.2.6 to 9.2.8, and lack of support for the software catalog in the canonical 3.0 format in versions earlier than 9.2.5. To resolve this issue, you should upgrade BigFix Inventory to version 9.2.5.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4069
+    },
+    "cache_key": "bc6975a56cb6eb28b8ca1c98904847ea5d676a4c48644357c35fc55fdd49a16c",
+    "reused": false,
+    "wall_seconds": 0.4176895999999033,
+    "peak_gpu_gib": 3.1619954109191895
+  },
+  {
+    "id": "DEV_Q026",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.5649
+    },
+    "cache_key": "1285906aeafb83d8c401475b9aae9f18bd236a835e543ce47a86b51b2bd6b635",
+    "reused": false,
+    "wall_seconds": 0.5752304000000095,
+    "peak_gpu_gib": 3.1711153984069824
+  },
+  {
+    "id": "TRAIN_Q311",
+    "answer": "The S878 abends during CICS startup after applying the PTF for OA45950 are likely due to the changes made in the PTF that address the issues with the COBOL II bootstrap address in the CICS TS Z/OS V5 component. The PTF fixes the problem by altering the processing in DFHMQTRU to unchain CKTI tasks when the CICS-WebSphere MQ adapter is being started, which can result in an abend S0C4 at offset x'CC0A' in DFHMQTRU. The abends can also occur if the program is using a COBOL II 1.4 IGZEBST, as the TGT address is in R9 instead of R13.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.7376
+    },
+    "cache_key": "8e2809bab7d387838f757571bf7a61e4c67374d7ee81c4f50f17b71c166d536c",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q553",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3422
+    },
+    "cache_key": "90dc996a1f27b6490e113bb4f88e34369a5172b55f7bf6401861eebe0417f6ff",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q498",
+    "answer": "The JIT compilation threads are consuming high CPU due to certain patterns of Java bytecodes causing the JIT optimization Dead Tree Elimination to get stuck iterating over the same trees in an exponential walk, leading to sustained high CPU usage and potential JVM shutdown. To reduce the amount of CPU that JIT is using, you can append the following JVM argument to the generic JVM arguments:\n\n-Xjit:disableDeadTreeElimination\n\nThis option can be limited by only applying it to the method(s) experiencing the problem.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.6435
+    },
+    "cache_key": "d53664f2d282f342622e179d1fc16d2535edbfeaa0b86e3b67ae9c11b23b28be",
+    "reused": false,
+    "wall_seconds": 0.6602662999999893,
+    "peak_gpu_gib": 3.3019070625305176
+  },
+  {
+    "id": "DEV_Q147",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4791
+    },
+    "cache_key": "32438a64ceff2c5fdffe5e4679a36119f5192e16926256b17cef63226c8318e0",
+    "reused": false,
+    "wall_seconds": 0.48877619999996114,
+    "peak_gpu_gib": 3.1951189041137695
+  },
+  {
+    "id": "TRAIN_Q234",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4067
+    },
+    "cache_key": "b490bf2692a77b0075981b3fd1885a686b4d60443ba84748769d7bbf27276b9c",
+    "reused": false,
+    "wall_seconds": 0.418921599999976,
+    "peak_gpu_gib": 3.1589584350585938
+  },
+  {
+    "id": "TRAIN_Q558",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q599",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4936
+    },
+    "cache_key": "e4d2529ecf7bd5ff9d8d992ebeb95b53ef4ea6ed35d5b23bad4d384126360753",
+    "reused": false,
+    "wall_seconds": 0.50764300000003,
+    "peak_gpu_gib": 3.201754570007324
+  },
+  {
+    "id": "TRAIN_Q086",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4639
+    },
+    "cache_key": "d5760cb2b7498979073d0ec8d415f9f6d855698f87ce718f5dcd068442767471",
+    "reused": false,
+    "wall_seconds": 0.4748856999999589,
+    "peak_gpu_gib": 3.1815342903137207
+  },
+  {
+    "id": "TRAIN_Q075",
+    "answer": "To get the Tivoli Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002), you can download it from the IBM Fix Central website. The download link is provided in Document 1, titled \"IBM Tivoli Composite Application Manager for Applications 721 FP2: Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002) - United States\". The link is: [http://www-01.ibm.com/support/docview.wss?uid=swg24044440].",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5462
+    },
+    "cache_key": "3bdc7cbb2b0b1ffa6c1816a5c90464370000296fc20db3ad2a070e5afdb0917e",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q252",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.6847
+    },
+    "cache_key": "7b0e6819933fc67e8598dd4e3341826c2f620c40883784cec5ddbc9be30ac877",
+    "reused": false,
+    "wall_seconds": 0.6974966000000222,
+    "peak_gpu_gib": 3.246420383453369
+  },
+  {
+    "id": "TRAIN_Q532",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4076
+    },
+    "cache_key": "0d314d7605c05d2fed9687772247646807c4d3bc328a771324a8868b7958e989",
+    "reused": false,
+    "wall_seconds": 0.41805520000002616,
+    "peak_gpu_gib": 3.160818099975586
+  },
+  {
+    "id": "TRAIN_Q111",
+    "answer": "To find details of a corrupted object from the entries in db2diag.log, follow these steps:\n\n1. Identify the specific error message in the db2diag.log that indicates corruption. For example, the message \"page is bad\" or \"Bad Page, Checksum Error\" in the first document.\n\n2. Look for the object ID (Obj) and object type (type) mentioned in the error message. In the example, the object ID is {pool:3;obj:21;type:0} and the object type is 0.\n\n3. Use the object ID and object type to search for more information about the corrupted object in the db2diag.log. For example, you can search for \"obj:21\" in the log to find more details about the",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3375
+    },
+    "cache_key": "6d03e8131a09f5730a85e6c26cd5ecaca33131805b0752037d10f1493a50260e",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q504",
+    "answer": "The MTTrapd probe drops traps due to overloading, malformed packets, malformed traps/informs, incorrectly configured/non-compliant MIBs, or the trap queue being full. To troubleshoot, capture the traps using snoop, tcpdump, or Wireshark, review the trap queue size and processing details, and ensure the probe is at least probe-nco-p-mttrapd-14 and Netcool/OMNIbus 7.3.1 Fix Pack 5.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.547
+    },
+    "cache_key": "ca04762482d10cebe63f2eacb040c4d5b1cee061ecc78209d7a15a8f46145036",
+    "reused": false,
+    "wall_seconds": 0.5596720999999434,
+    "peak_gpu_gib": 3.2394165992736816
+  },
+  {
+    "id": "TRAIN_Q404",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4628
+    },
+    "cache_key": "64519f39f83ece55c7566e70b35d77df111657ca1fadff9e97bf47aae64452bc",
+    "reused": false,
+    "wall_seconds": 0.4759781000000203,
+    "peak_gpu_gib": 3.182652473449707
+  },
+  {
+    "id": "TRAIN_Q256",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4697
+    },
+    "cache_key": "57a076d5cc40fb81a26056a0c8f15ed4323ede1618478fc6128af3e67cf4e256",
+    "reused": false,
+    "wall_seconds": 0.4835369999999557,
+    "peak_gpu_gib": 3.1926369667053223
+  },
+  {
+    "id": "DEV_Q266",
+    "answer": "To install the Packaging Utility, follow these steps:\n\n1. Obtain an IBM user name and password to access the repository.\n2. Visit the IBM Installation Manager Knowledge Center for installation topics.\n3. Choose the appropriate operating system action for installing or updating Packaging Utility.\n4. Open a command-line utility if the -platform option is available.\n5. Open the Packaging Utility directory.\n6. Identify the repository you are copying from.\n7. Run the listAvailablePackages command to get the package ID and version.\n8. Copy the files for a specific platform to a new repository using the -platform option.\n9. Use the -prompt option if the repository requires authentication.\n10. Save the credentials using the -keyring and -password options if needed.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.409
+    },
+    "cache_key": "ac7b3e2b0564489aa936836cbac089445a610ac13f437e608d89844d7fa09560",
+    "reused": false,
+    "wall_seconds": 0.41927989999999227,
+    "peak_gpu_gib": 3.1559181213378906
+  },
+  {
+    "id": "DEV_Q042",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4801
+    },
+    "cache_key": "062c081bef0b9b7b329098b255bd61ba6926e23f3c8b883aca2a43773972285b",
+    "reused": false,
+    "wall_seconds": 0.49035270000001674,
+    "peak_gpu_gib": 3.186931610107422
+  },
+  {
+    "id": "DEV_Q210",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.607
+    },
+    "cache_key": "94d5751764559b7557715f41b26bffe8c55889937970e2ad276922a411a27e73",
+    "reused": false,
+    "wall_seconds": 0.6207159000000502,
+    "peak_gpu_gib": 3.185256004333496
+  },
+  {
+    "id": "DEV_Q232",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.6445
+    },
+    "cache_key": "b6045de61fbe10aa72a816790379d62ed0dd101af0ae304be208dc6eeec316a0",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q076",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5101
+    },
+    "cache_key": "b898bb1aac815c65c09f65e08bf5b8fd744ee266dfa9c674a9e9c4ca207ada8c",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q184",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3011
+    },
+    "cache_key": "6a5f33734b8b3ec05890d3dad27d95c85b6f1663520161a310cfd60d44ad7d71",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q021",
+    "answer": "To refresh a DataPower WebService Proxy (WSP) that has a WSDL file modified on the local filesystem, you can follow these steps:\n\n1. Ensure all configuration changes have been saved. This will persist the changes should the device reboot or reload.\n2. Remove the WSDL from the WSP configuration by clicking Control Panel, then Web Service Proxy, and editing the appropriate WSP. Remove the WSDL from the list of configured WSDLs displayed.\n3. Add the updated WSDL to the WSP configuration by clicking Add WSDL in the Configure Web Service Proxy screen.\n4. Ensure the WSDL Cache Policy is set to the local WSDL file (e.g., local:///test.wsdl) if you want to refresh the WSP when there are changes in the file",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4719
+    },
+    "cache_key": "7130f588c605eab563b784656c50b5309e84510681751c31817d4b60416834e1",
+    "reused": false,
+    "wall_seconds": 0.4830594000000019,
+    "peak_gpu_gib": 3.186931610107422
+  },
+  {
+    "id": "TRAIN_Q436",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4558
+    },
+    "cache_key": "87f0b6e35c46a7dcd985b70327d79d5857a3c2d48f82a81e2d7b96d539fb0f95",
+    "reused": false,
+    "wall_seconds": 0.4690080999999964,
+    "peak_gpu_gib": 3.1810998916625977
+  },
+  {
+    "id": "DEV_Q224",
+    "answer": "To set the HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas, follow these steps:\n\n1. Undeploy any existing PolicyAtlas deployments using Oracle Weblogic console.\n2. Open the PolicyAtlas.ear file using a tool like 7zip or similar and update the weblogic.xml file with the changes below:\n\n```xml\n<wls:session-descriptor>\n<wls:cookie-secure>true</wls:cookie-secure>\n<wls:cookie-http-only>true</wls:cookie-http-only>\n<wls:url-rewriting-enabled>false</wls:url-rewriting-enabled>\n</wls:session-descriptor>\n```\n\n3. Save the changes by updating the ear file.\n4. Redeploy the updated ear file using Oracle",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2918
+    },
+    "cache_key": "2893230fd6638b9764d68ea5a9ac638291d5b63047e826cc1d1d65fc56a548d3",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q186",
+    "answer": "The silent uninstall of the ITCAM for MQ agent fails because the License Agreement=I agree to use the software only in accordance with the installed license line is missing in the MQ_Silent_Uninstall.txt file. To resolve this issue, the License Agreement=I agree to use the software only in accordance with the installed license line must be added to the MQ_Silent_Uninstall.txt file.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4217
+    },
+    "cache_key": "878b89fcc7adfe899154754992d4e51adaf6ebb06d2628bdb9ad6880295ddae3",
+    "reused": false,
+    "wall_seconds": 0.4334354999999732,
+    "peak_gpu_gib": 3.165593147277832
+  },
+  {
+    "id": "TRAIN_Q415",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.4779
+    },
+    "cache_key": "250396e82f20e41c15bf16cde0b5dc40ed73d911a07e2cae766266daef845c82",
+    "reused": false,
+    "wall_seconds": 0.4903939000000719,
+    "peak_gpu_gib": 3.180727958679199
+  },
+  {
+    "id": "TRAIN_Q482",
+    "answer": "No, there is not a limit to the number of items that can be listed within an \"in\" list as part of a where clause.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2554
+    },
+    "cache_key": "0054a41d6aecd1f864db357b778ae1b07635b99a6b3162348c31a4430d937074",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q295",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5287
+    },
+    "cache_key": "f102028b1ca9c7276f507d3b03b557e65020446a0aea27d1a34de9f0cead4d3d",
+    "reused": false,
+    "wall_seconds": 0.5435690000000477,
+    "peak_gpu_gib": 3.2322912216186523
+  },
+  {
+    "id": "DEV_Q109",
+    "answer": "To find details regarding the Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918), you can refer to the following documents:\n\n1. Document 1: \"IBM Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918) - United States\"\n   - This document provides a summary of the vulnerability, its details, CVSS scores, affected products and versions, and remediation fixes.\n\n2. Document 2: \"IBM Security Bulletin: WebSphere Message Broker and IBM Integration Bus are affected by confidentiality vulnerability (CVE-2015-7399) - United States\"\n   -",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3249
+    },
+    "cache_key": "5f1025e2d83687e3e69ae25e3b6923dc02dd873f09228ffca19463447661649e",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q077",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5106
+    },
+    "cache_key": "992331706302e274a3e77d95ff100d33dd2f855cea83d9f90bea5329605686da",
+    "reused": false,
+    "wall_seconds": 0.5242058999999699,
+    "peak_gpu_gib": 3.2160935401916504
+  },
+  {
+    "id": "TRAIN_Q493",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.447
+    },
+    "cache_key": "1f8081e335af75e50631ec3089130038727002a8ef6ca412df111fa53c8a658f",
+    "reused": false,
+    "wall_seconds": 0.4576496000000816,
+    "peak_gpu_gib": 3.1714248657226562
+  },
+  {
+    "id": "DEV_Q100",
+    "answer": "Yes, the ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2942
+    },
+    "cache_key": "fde39c4f60df0dbe1439853e7a17712bf6b50ec2f210562fb0a2aad391510c16",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q074",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q583",
+    "answer": "The ITCAM for AD Managing GUI install fails with an end-of-file message because the X11 libraries required by the 32-bit JRE are not present on a 64-bit Linux OS. To resolve this issue, the installer should be run with the -console or -silent flag. If 64-bit JDK/JRE is not present, the installer can be downloaded and used to start the GUI installer.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.5006
+    },
+    "cache_key": "cd5e70fa2b5494487c5f3d7b1a998c968d6481f1912ceb00011d3dcc800b143a",
+    "reused": false,
+    "wall_seconds": 0.5139409000000796,
+    "peak_gpu_gib": 3.19195556640625
+  },
+  {
+    "id": "DEV_Q223",
+    "answer": "Yes, you can use Chrome browser for viewing Monitor 801 Cognos report viewer widget.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4447
+    },
+    "cache_key": "5ee65b13caeb74b4e7dbc225ed43f47572f4e90f074b61941dc0eb5c810a0cb6",
+    "reused": false,
+    "wall_seconds": 0.4549426000000949,
+    "peak_gpu_gib": 3.1698107719421387
+  },
+  {
+    "id": "TRAIN_Q081",
+    "answer": "The 'Access is denied' error occurs during the installation of ICC 4.0.1 and FP2, specifically with the WASService.exe file. The error message indicates that the installation process cannot create a new WASService.exe file, likely due to insufficient permissions. The solution provided in the retrieved documents is to copy an existing WASService.exe file from a previous installation, as this allows the upgrade to continue.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4839
+    },
+    "cache_key": "68e2096e2ed111d430287c30700698ac9bc2828058e498058102bca93c2d1135",
+    "reused": false,
+    "wall_seconds": 0.49877360000004956,
+    "peak_gpu_gib": 3.1930088996887207
+  },
+  {
+    "id": "DEV_Q194",
+    "answer": "To generate Javacores automatically in on hung threads reported in SystemOut.log for WebSphere Application Server, set a custom property in the WebSphere custom properties. This custom property will automatically generate a javacore or thread dump when a WSVR0605W message is written out to the SystemOut.log file.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.518
+    },
+    "cache_key": "608691f45de288175151f154159e465f77749f39bd1548bba8f797ad6a802263",
+    "reused": false,
+    "wall_seconds": 0.5283623000000262,
+    "peak_gpu_gib": 3.2256112098693848
+  },
+  {
+    "id": "DEV_Q101",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5072
+    },
+    "cache_key": "99ceb90d6906491e358d71f27d221c7fe040bb7fe7f8e9b3cfff2fa7550ef0e5",
+    "reused": false,
+    "wall_seconds": 0.5206170999999813,
+    "peak_gpu_gib": 3.2078208923339844
+  },
+  {
+    "id": "TRAIN_Q299",
+    "answer": "The change from using updateInstaller to a single package containing both the WebSphere App server fixpack and the JDK occurred with the release of Installation Manager. This single package was introduced starting with WebSphere Application Server version 7.0.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4615
+    },
+    "cache_key": "d1a729b81b84929688f14be6d03ce6bfad672d30a044481a7249be76598278ed",
+    "reused": false,
+    "wall_seconds": 0.47388999999998305,
+    "peak_gpu_gib": 3.178682804107666
+  },
+  {
+    "id": "TRAIN_Q541",
+    "answer": "The issue with certain Workspace Advanced users not being able to open Report Studio is due to the presence of the \"Express Authors\" role in their associated groups. To resolve this, remove the \"Express Authors\" role from the user's associated groups. If you want the user to still have Report Studio capabilities but not be able to view the \"Cognos Advanced Workspace\" icon, perform the steps outlined in Document 1 to remove the \"Express Authors\" role from the user's groups.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4612
+    },
+    "cache_key": "fc6d5fc582e9b58478000859c11de054fe9ad6f1fac345ff0509d61f516d3ef1",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q487",
+    "answer": "The information about the Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities (CVE-2017-6924, CVE-2017-6923, CVE-2015-7875, CVE-2017-6925) can be found in the following documents:\n\n1. swg22008323.txt\n2. swg22008902.txt\n3. swg22015105.txt\n4. swg22015829.txt\n5. ibm10713449.txt\n\nThese documents provide details about the vulnerabilities, including their CVE IDs, descriptions, CVSS",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3401
+    },
+    "cache_key": "2aa8d6d011c619d36e8e5fe02abc248562df6a0fff0d6480934957fb95d4d25a",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q208",
+    "answer": "Yes, you can run different levels of the Rational Developer for z Systems host and client. IBM Developer for z Systems v14.1.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host and Rational Developer for z Systems v9.5.x client/host. IBM Developer for z Systems v14.0.x host/client is compatible with IBM Developer for z Systems v14.1.x client/host, IBM Developer for z Systems v14.0.x client/host, Rational Developer for z Systems v9.5.x client/host and Rational Developer for System z v9.1.x client/host.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.519
+    },
+    "cache_key": "a721fa0dd7f356dc170c435c1a1fbee524fcebeb0b4d9a78a78f74dd68ea576a",
+    "reused": true,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q414",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.6039
+    },
+    "cache_key": "b6cfb4c41c9ce9b883bb1c746a03d4e754a2d89172a1bcd5c9ac5bd8ccbf4714",
+    "reused": false,
+    "wall_seconds": 0.6154917000000069,
+    "peak_gpu_gib": 3.269259452819824
+  },
+  {
+    "id": "TRAIN_Q410",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.3811
+    },
+    "cache_key": "a892708fe11a7d30d224d9b907108e291f1d5e1d2c1c6ae9e3e7807173e6a680",
+    "reused": false,
+    "wall_seconds": 0.3916080000000193,
+    "peak_gpu_gib": 3.1474828720092773
+  },
+  {
+    "id": "TRAIN_Q063",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.5725
+    },
+    "cache_key": "f7a5c6763f9db916d6fcf76d7c59060b8040bc90d8819c42b21856c4b568a263",
+    "reused": false,
+    "wall_seconds": 0.5818272999999863,
+    "peak_gpu_gib": 3.255214214324951
+  },
+  {
+    "id": "TRAIN_Q537",
+    "answer": "To change the HSQLDB password in Netcool/Impact 6.1.0, follow these steps:\n\n1. Connect to the database using the HSQLDB command line.\n2. Use the SET PASSWORD command to change the password. The command should be in the format: SET PASSWORD <password>;.\n3. Double-quote the password.\n4. Execute the command to change the password.\n5. Log out of the database and log back in with the new password.\n6. Edit the HSQLDB DataSource to enable it to connect to the database with the new password.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.4304
+    },
+    "cache_key": "f3882d3d0ca947c66af663c58ea4e10816fd9cebffdfcf17aa59538e356eb445",
+    "reused": false,
+    "wall_seconds": 0.4391663999999764,
+    "peak_gpu_gib": 3.169997215270996
+  }
+]

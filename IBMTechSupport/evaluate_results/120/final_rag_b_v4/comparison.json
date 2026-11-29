@@ -1,0 +1,43 @@
+{
+  "dataset": "test_clean.json",
+  "answerable": 80,
+  "impossible": 40,
+  "base": {
+    "correct": 41,
+    "false_refusal": 5,
+    "impossible_response": 34,
+    "technical_correctness_pct": 51.25,
+    "false_refusal_pct": 6.25,
+    "impossible_response_pct": 85.0,
+    "youden_j_pp": 8.75,
+    "token_f1_pct": 18.05
+  },
+  "base_rag_b_v4": {
+    "correct": 35,
+    "false_refusal": 16,
+    "impossible_response": 28,
+    "technical_correctness_pct": 43.75,
+    "false_refusal_pct": 20.0,
+    "impossible_response_pct": 70.0,
+    "youden_j_pp": 10.0,
+    "token_f1_pct": 22.6
+  },
+  "delta_pp": {
+    "technical_correctness_pct": -7.5,
+    "false_refusal_pct": 13.75,
+    "impossible_response_pct": -15.0,
+    "youden_j_pp": 1.25,
+    "token_f1_pct": 4.55
+  },
+  "all_three_improved_or_equal": false,
+  "timings_seconds": {
+    "retrieval": 22.753775099998165,
+    "selection": 12.962,
+    "generation": 571.026,
+    "applicability": 54.813,
+    "nli": 14.78
+  },
+  "peak_generation_gpu_gib": 3.1256442070007324,
+  "test_previously_used": true,
+  "technical_correctness_is_automated": true
+}

@@ -1,0 +1,1674 @@
+[
+  {
+    "id": "TRAIN_Q169",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"To investigate the 'CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed' issue, the user needs to enable tracing in the WebSphere Portal diagnostic trace configuration.\",\n            \"verdict\": \"NOT_FOUND\",\n            \"doc\": 1,\n            \"quote\": \"\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Insufficient information about the required trace string to use for investigating the issue.\",\n            \"verdict\": \"MISSING\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"UNCERTAIN\"\n}\n```",
+      "seconds": 8.898
+    },
+    "cache_key": "00954438bee44f50f208558222ca00530b06e3962639f47965b5e3515ae11fdd",
+    "reused": false,
+    "wall_seconds": 8.903930100000025,
+    "peak_gpu_gib": 3.003080368041992
+  },
+  {
+    "id": "TRAIN_Q270",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"If you try to add people to a matter request when there are more than 1000 people in the clipboard, the following error will occur: An unexpected error occurred. Contact your system administrator. ICWPA1001E\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"If you try to add people to a matter request when there are more than 1000 people in the clipboard, the following error will occur:\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"When a user tries to add people to a matter request when there are more than 1000 people in the clipboard, the following error occurs:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"The error message 'An unexpected error occurred. Contact your system administrator. ICWPA1001E' indicates a limitation on adding more than 1000 people to a matter request.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.8454
+    },
+    "cache_key": "c7d758c377e5ad7700c7257ed42fec05e6513e800cd2f7f62548e53880175fbf",
+    "reused": false,
+    "wall_seconds": 15.84934219999991,
+    "peak_gpu_gib": 2.9802603721618652
+  },
+  {
+    "id": "TRAIN_Q113",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Navigate to <Atlas_Install_folder>/Atlas/Properties folder\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"<Atlas_Install_folder>/Atlas/Properties folder\"\n    },\n    {\n      \"text\": \"Edit log4.properties file\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"log4.properties file\"\n    },\n    {\n      \"text\": \"Update the path for the following three properties:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log\\n2. log4j.appender.PERSON_APPENDER.File=person_adapter.log\\n3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\"\n    },\n    {\n      \"text\": \"Save the file\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Save the file\"\n    },\n    {\n      \"text\": \"Restart Atlas application server\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Restart Atlas application server\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Configure logging for Atlas Extensions in Atlas 6.0.3.3\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Navigate to <Atlas_Install_folder>/Atlas/Properties folder\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"<Atlas_Install_folder>/Atlas/Properties folder\"\n        },\n        {\n          \"text\": \"Edit log4.properties file\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"log4.properties file\"\n        },\n        {\n          \"text\": \"Update the path for the following three properties:\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log\\n2. log4j.appender.PERSON_APPENDER.File=person_adapter.log\\n3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\"\n        },\n        {\n          \"text\": \"Save the file\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Save the file\"\n        },\n        {\n          \"text\": \"Restart Atlas application server\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Restart Atlas application server\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 34.4492
+    },
+    "cache_key": "3f355c2dd8d1a2af5104ecb7ff10116a3c07b72d03a2b8f27d2cf80c74908adf",
+    "reused": false,
+    "wall_seconds": 34.452881400000024,
+    "peak_gpu_gib": 3.0078721046447754
+  },
+  {
+    "id": "TRAIN_Q037",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Multiple users can logon to TDWC with the same TWS user ID.\",\n      \"verdict\": \"NOT_FOUND\",\n      \"doc\": 1,\n      \"quote\": \"\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Allow multiple users to logon to TDWC with the same TWS user ID without one user needing to logout.\",\n      \"verdict\": \"MISSING\",\n      \"claims\": []\n    }\n  ],\n  \"applicability\": \"UNCERTAIN\"\n}\n```",
+      "seconds": 7.3522
+    },
+    "cache_key": "ee5ce7447cfab9b0e716531c790a026ecff27d63c8f64305cdcb6e5794ba206c",
+    "reused": false,
+    "wall_seconds": 7.355631900000162,
+    "peak_gpu_gib": 2.982330799102783
+  },
+  {
+    "id": "TRAIN_Q025",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"You cannot delete the cache while any of the JVM's are running and using the cache.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"You can't delete the cache while any of the JVMs are running and using the cache.\"\n        },\n        {\n            \"text\": \"You need to run the following script from WAS_HOME/bin/clearClassCache.bat/sh to clear the cache.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"You can't delete the cache while any of the JVMs are running and using the cache.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"You cannot delete the cache while any of the JVM's are running and using the cache.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.6348
+    },
+    "cache_key": "c2a91bd65d1befa23d154c0f7d98b980fbb36523d26a30694ad6212a46ab43f3",
+    "reused": false,
+    "wall_seconds": 12.6380044,
+    "peak_gpu_gib": 2.982083320617676
+  },
+  {
+    "id": "TRAIN_Q549",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Using the MS 'launchpad.sh' script results in an end-of-file message.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Using the DC or MS 'launchpad.sh' script results in the following error message:\"\n    },\n    {\n      \"text\": \"The end-file-message indicates that the script is unable to find a supported browser to launch the installation process.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Using the DC or MS 'launchpad.sh' script results in the following error message:\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To resolve the problem, you should check your product's documentation for a list of supported browsers.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"The end-file-message means that the script is unable to find a supported browser to launch the installation process.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 13.6314
+    },
+    "cache_key": "41e5c6c8b9280bb6fff634701f01b02e03140adb2baf713001cd329e059f2c25",
+    "reused": false,
+    "wall_seconds": 13.635798900000054,
+    "peak_gpu_gib": 2.9870715141296387
+  },
+  {
+    "id": "TRAIN_Q006",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"ITNM versions are affected by the Apache CXF vulnerability (CVE-2017-3156)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"IBM Tivoli Network Manager IP Edition 4.2 Fix Pack 4 and earlier.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"ITNM versions are affected by the Apache CXF vulnerability (CVE-2017-3156)\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.3728
+    },
+    "cache_key": "bd7aff579c1abe88b77c5f9a55dd2a7f68532f4db2c4c013968fec16c10a0288",
+    "reused": false,
+    "wall_seconds": 9.3776663000001,
+    "peak_gpu_gib": 3.027683734893799
+  },
+  {
+    "id": "TRAIN_Q535",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"com.ibm.websphere.ce.cm.StaleConnectionException: SYSIBMADM.DBCFG IS AN UNDEFINED NAME. SQLCODE=-204, SQLSTATE=42704, DRIVER=3.65.102\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"com.ibm.websphere.ce.cm.StaleConnectionException: SYSIBMADM.DBCFG IS AN UNDEFINED NAME. SQLCODE=-204, SQLSTATE=42704, DRIVER=3.65.102\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"com.ibm.websphere.ce.cm.StaleConnectionException: SYSIBMADM.DBCFG IS AN UNDEFINED NAME. SQLCODE=-204, SQLSTATE=42704, DRIVER=3.65.102\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.4662
+    },
+    "cache_key": "3d741e3492e7b8c695b3c4029ea2d083a41081956a8e28d8fe6a4f9db3d1af41",
+    "reused": false,
+    "wall_seconds": 15.46970639999995,
+    "peak_gpu_gib": 3.004324436187744
+  },
+  {
+    "id": "DEV_Q035",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM API Connect has addressed the following vulnerability.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.8343
+    },
+    "cache_key": "1a9af1eb0f393d071307ad9951e568d4a2c0980db39a0b74070144a4e590ae88",
+    "reused": false,
+    "wall_seconds": 9.838275400000157,
+    "peak_gpu_gib": 2.9814858436584473
+  },
+  {
+    "id": "TRAIN_Q316",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"How can the WebGUI access be restored?\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"To restore the WebGUI access, generate a self-signed or signed SSL certificate for the DataPower WebGUI. Use the \\\"Generate Certificate\\\" action button in the WebGUI. Click on System Control's icon and scroll down to \\\"Generate Device Certificate\\\".\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"How can the WebGUI access be restored?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"To restore the WebGUI access, generate a self-signed or signed SSL certificate for the DataPower WebGUI.\",\n                    \"verdict\": \"SUPPORTED\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.6032
+    },
+    "cache_key": "a74897fe66e7731120a563e9ff6ec1053e40a813ecf6be22d540fcb00665772f",
+    "reused": false,
+    "wall_seconds": 9.607948599999872,
+    "peak_gpu_gib": 2.981834888458252
+  },
+  {
+    "id": "DEV_Q203",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"WebSphere Application Server transactions are rolled back with StaleConnectionExceptions because a connection is reset by the database server.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions, which occur when a connection is reset by the database server.\"\n    },\n    {\n      \"text\": \"A connection reset by peer: socket write error is indicated by the error message 'com.ibm.websphere.ce.cm.StaleConnectionException: Connection reset'\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The error message indicates a connection reset by peer: socket write error, which is a Java.net.SocketException.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"WebSphere Application Server transactions are rolled back with StaleConnectionExceptions due to a connection reset by the database server.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"WebSphere Application Server transactions are rolled back with StaleConnectionExceptions because a connection is reset by the database server.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.6993
+    },
+    "cache_key": "78c0584fb151e89730caa0320057298160f064d99c7d18807efe9fa68e0416a2",
+    "reused": false,
+    "wall_seconds": 12.704341199999817,
+    "peak_gpu_gib": 3.0439133644104004
+  },
+  {
+    "id": "TRAIN_Q282",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"When using the MQIPT SecurityManager, IP addresses that are not configured in the MQIPT security policy file with the accept and resolve socket permissions, cause MQIPT to stop responding to connection attempts.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"When using the MQIPT SecurityManager, IP addresses that are not configured in the MQIPT security policy file with the accept and resolve socket permissions, cause MQIPT to stop responding to connection attempts.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: Non-configured connections could cause denial of service in IBM WebSphere MQ Internet Pass-Thru (CVE-2017-1118)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3\n            ]\n        },\n        {\n            \"text\": \"Where to find this information\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.4936
+    },
+    "cache_key": "9a040cba83a27a11cee1db10b233f75a55d8eefd86dcc6bba828183745294ebf",
+    "reused": false,
+    "wall_seconds": 11.498032800000146,
+    "peak_gpu_gib": 3.002725601196289
+  },
+  {
+    "id": "DEV_Q157",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Configure the HTTPInput and HTTPReply nodes to use SSL (HTTPS) in the IIB web service provider and consumer nodes.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Configuring HTTPInput and HTTPReply nodes to use SSL (HTTPS)\"\n    },\n    {\n      \"text\": \"Ensure that both the Controller Web servers and the NLB appliance are configured to use the same SSL certificate.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Specifically, both Controller Web servers were configured to use the same SSL certificate as the NLB appliance\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To configure TLS/SSL for an IIB web service provider and consumer, you can use the following steps:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Configure the HTTPInput and HTTPReply nodes to use SSL (HTTPS) in the IIB web service provider and consumer nodes.\"\n        },\n        {\n          \"text\": \"Ensure that both the Controller Web servers and the NLB appliance are configured to use the same SSL certificate.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.9813
+    },
+    "cache_key": "b386da2359f174effaedde24fe1f29d16b6d4913a7cb7267770c98d1038b112d",
+    "reused": false,
+    "wall_seconds": 11.985155599999871,
+    "peak_gpu_gib": 3.0193538665771484
+  },
+  {
+    "id": "DEV_Q167",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"CREATE INDEX IDX_RECORDTYPE_TEXT ON RECORDTYPE(RECORDTYPE)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"CREATE INDEX IDX_RECORDTYPE_TEXT ON RECORDTYPE(RECORDTYPE)\"\n        },\n        {\n            \"text\": \"CREATE INDEX indexname ON objectname (attributename) INDEXTYPE IS CTXSYS.CONTEXT PARAMETERS ('lexer global_lexer language column LANGCODE');\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"CREATE INDEX indexname ON objectname (attributename) INDEXTYPE IS CTXSYS.CONTEXT PARAMETERS ('lexer global_lexer language column LANGCODE')\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"how to recreate all the Oracle Text indexes for the Atlas database\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"access the Atlas database using Oracle SQL Plus tool\"\n                },\n                {\n                    \"text\": \"review the technote [https://www-304.ibm.com/support/entdocview.wss?uid=swg21580830]\"\n                },\n                {\n                    \"text\": \"execute the script @create_ctxsys_indexes.sql\"\n                },\n                {\n                    \"text\": \"use the following command to recreate the missing index:\"\n                },\n                {\n                    \"text\": \"execute the script @create_ctxsys_indexes.sql\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.7995
+    },
+    "cache_key": "c2a726919f6639864e66466afe0b5afd519901f81750bad422abf32c5a1790d9",
+    "reused": false,
+    "wall_seconds": 12.803122799999983,
+    "peak_gpu_gib": 2.9859213829040527
+  },
+  {
+    "id": "DEV_Q028",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"WebSphere Application Server is shipped as a component of WebSphere Service Registry and Repository. Information about security vulnerabilities affecting WebSphere Application Server have been published in a security bulletin.\"\n        },\n        {\n            \"text\": \"Where can I find this information?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3,\n                4,\n                5\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3,\n                4,\n                5\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.9713
+    },
+    "cache_key": "355ccadbcce50196009ac984ab85061a4165206cc1ddf446cc4f22f135490173",
+    "reused": false,
+    "wall_seconds": 9.974459100000331,
+    "peak_gpu_gib": 2.9928789138793945
+  },
+  {
+    "id": "TRAIN_Q172",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Yes, StoredIQ 7.6.0.5 and above support TLS 1.2.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"StoredIQ TLS secure SSL TECHNOTE (FAQ)\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Does StoredIQ support TLS v1.2?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Yes, StoredIQ 7.6.0.5 and above support TLS 1.2.\"\n        },\n        {\n          \"text\": \"TLS 1.2 is supported both on Application Stack and Dataserver\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.3966
+    },
+    "cache_key": "9b5ccaf4c8ac8f63e97352fcfd152124426f83577a247129312647b58afc60cc",
+    "reused": false,
+    "wall_seconds": 7.399267799999961,
+    "peak_gpu_gib": 2.958984375
+  },
+  {
+    "id": "TRAIN_Q236",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"To resolve the issue with SPSS 19 not being able to authorize on a new computer running OS X Sierra, follow these steps:\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"If you are unsure about the file ownership and permissions, you should check with the person who installed SPSS 19 on your system.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Ensure the SPSSClientUIu.jar file is copied correctly.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        },\n        {\n            \"text\": \"Check with the person who installed SPSS 19 on your system regarding file ownership and permissions.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.9412
+    },
+    "cache_key": "707096f30ade9a7da8aacc47589dc908a93946c19da18fed2a6e5acc1ae10101",
+    "reused": false,
+    "wall_seconds": 7.944980400000077,
+    "peak_gpu_gib": 3.004856586456299
+  },
+  {
+    "id": "TRAIN_Q326",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"It is a good practice to omit \\\"Program Files\\\" in the Directory Structure during installation and place [all]every IBM Products under C:\\\\IBM.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"is re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation possible?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.0566
+    },
+    "cache_key": "82d1006c7d448177c149799106abf090f9160f7403836467aa8b3769641fd078",
+    "reused": false,
+    "wall_seconds": 7.0611463999998705,
+    "peak_gpu_gib": 3.003169536590576
+  },
+  {
+    "id": "TRAIN_Q307",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Attempting to update an instance of IBM Tivoli Netcool/OMNIbus WebGUI version 7.3.1 FixPack 3 (FP3) that was installed using IBM Tivoli Deployment Engine (DE) failed after changing the hostname.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 4,\n      \"quote\": \"Change hostname of IBM Tivoli Deployment Engine (DE) and attempt IBM Tivoli Netcool/OMNIbus FixPack 3 (FP3) installation\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Attempted to upgrade an instance of IBM Tivoli Netcool/OMNIbus WebGUI version 7.3.1 FixPack 3 (FP3) that was installed using IBM Tivoli Deployment Engine (DE) failed after changing the hostname.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        4\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.7698
+    },
+    "cache_key": "eb0796276783ebeab71b1a8b76cae54956b6bdd469a88b200bf9f42cf4c1ab1f",
+    "reused": false,
+    "wall_seconds": 8.774173699999665,
+    "peak_gpu_gib": 3.026308059692383
+  },
+  {
+    "id": "DEV_Q198",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"CSV002I REQUESTS FOR MODULE CSQADITB EXCEED MAXIMUM USE COUNT\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"ERROR DESCRIPTION\\n *  CSV002I REQUESTS FOR MODULE CSQQCON2 EXCEED MAXIMUM USE COUNT\\n   in the IMS MPRS which then cause any new scheduled transactions\\nclearly resolves if IMS/MQ programs have been relinked using the new version of CSQQSTUB.\"\n    },\n    {\n      \"text\": \"The use of the base V701 CSQQSTUB together with UK63858 (PM26058 [http://www-01.ibm.com/support/docview.wss?uid=swg1PM26058]) will cause CSQQCON2 to be loaded repeatedly with no deletes.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The use of the base V701 CSQQSTUB together with UK63858 (PM26058 [http://www-01.ibm.com/support/docview.wss?uid=swg1PM26058]) will cause CSQQCON2 to be loaded repeatedly with no deletes, even if explicit MQDISCs are issued by the application.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"why is csv002i occurring for csqaditb?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CSV002I REQUESTS FOR MODULE CSQADITB EXCEED MAXIMUM USE COUNT\"\n        },\n        {\n          \"text\": \"the use count for module csqaditb has reached its maximum limit of 32767\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.9703
+    },
+    "cache_key": "2019b8e047c23ba379f685184463cf8be3f5b83ca561a8b54ae937939e036ab0",
+    "reused": false,
+    "wall_seconds": 15.974455099999886,
+    "peak_gpu_gib": 3.0196971893310547
+  },
+  {
+    "id": "TRAIN_Q581",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The OOM exception is occurring due to insufficient heap memory.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The OOM exception is occurring due to insufficient heap memory.\"\n    },\n    {\n      \"text\": \"To resolve this issue, increase the heap size by editing the server.xml file for the WAS 7.2 Data Collector.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To resolve this issue, increase the heap size by editing the server.xml file for the WAS 7.2 Data Collector.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Increase the heap size by editing the server.xml file for the WAS 7.2 Data Collector.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.2016
+    },
+    "cache_key": "a844381c7a984cdded8338dff1410d540abb576b86fb2714cae21419462699ef",
+    "reused": false,
+    "wall_seconds": 8.205341299999873,
+    "peak_gpu_gib": 3.0220165252685547
+  },
+  {
+    "id": "TRAIN_Q295",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"ITNM or Omnnibus WebGUI java applets fail to load with 'Missing Permissions manifest attribute in main jar' because of the security enhancements introduced in Oracle's Java 7 Update 25.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Missing Permissions manifest attribute for: https:// : /ibm/console/webtop/classes/applets.jar\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"ITNM or Omnnibus WebGUI java applets fail to load with 'Missing Permissions manifest attribute in main jar'.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"ITNM or Omnnibus WebGUI java applets fail to load with 'Missing Permissions manifest attribute in main jar'.\"\n        },\n        {\n          \"text\": \"Security enhancements introduced in Oracle's Java 7 Update 25.\"\n        },\n        {\n          \"text\": \"Manifest file with 'Application-Name' and 'Permissions' attributes required.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.823
+    },
+    "cache_key": "2e4b76c757daa94f063f404df01f88b0f7d105aab2f9ab7344794ef5f63ad9b1",
+    "reused": false,
+    "wall_seconds": 9.82807610000009,
+    "peak_gpu_gib": 3.008493423461914
+  },
+  {
+    "id": "TRAIN_Q094",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Developing and testing an MDB using RAD 7.5, WebSphere Application Server V7 and MQ V7 as JMS Provider\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Demonstrate the steps to develop and test a Message Driven Bean (MDB) using Rational Application Developer (RAD) 7.5 and WebSphere Application Server V7, while using WebSphere MQ V7 as Java ™ Messaging Service (JMS) Provider.\"\n        },\n        {\n            \"text\": \"Ensure that the MDB is configured to receive messages from the appropriate queue manager and queue.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Ensure that the MDB is configured to receive messages from the appropriate queue manager and queue.\"\n        },\n        {\n            \"text\": \"Use the Integrated Universal Client or SIBExplorer to inject a multiline message into the queue.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Use the Integrated Universal Client or SIBExplorer to inject a multiline message into the queue.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Inject a multiline message into the queue\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Developing and testing an MDB using RAD 7.5, WebSphere Application Server V7 and MQ V7 as JMS Provider\"\n                },\n                {\n                    \"text\": \"Ensure that the MDB is configured to receive messages from the appropriate queue manager and queue\"\n                },\n                {\n                    \"text\": \"Use the Integrated Universal Client or SIBExplorer to inject a multiline message into the queue\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 17.8233
+    },
+    "cache_key": "2c9db6b06cff1ad6bd0c61d10323bb2e1c91bc8faf0147112251aa8a1ecdf899",
+    "reused": false,
+    "wall_seconds": 17.827829900000324,
+    "peak_gpu_gib": 3.0110673904418945
+  },
+  {
+    "id": "TRAIN_Q385",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"-Xms256M\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"-Xms256M\"\n    },\n    {\n      \"text\": \"-Xmn256M\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"-Xmn256M\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"How/where can this get set in the WAS admin console?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"-Xms256M\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"-Xms256M\"\n        },\n        {\n          \"text\": \"-Xmn256M\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"-Xmn256M\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.3672
+    },
+    "cache_key": "08549bd012e3630b379bc935692e041f9a4339a064bbe222af5fb1aaad35f5cc",
+    "reused": false,
+    "wall_seconds": 9.373239099999864,
+    "peak_gpu_gib": 3.1091198921203613
+  },
+  {
+    "id": "TRAIN_Q061",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"We rebooted the 2 production servers to see if that would clear up the issues, and it only did temporarily, then the number of threads hung grew again and the application is now unresponsive.\",\n            \"verdict\": \"MISMATCH\",\n            \"doc\": 4,\n            \"quote\": \"may be hung.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"We rebooted the 2 production servers to see if that would clear up the issues, and it only did temporarily, then the number of threads hung grew again and the application is now unresponsive.\",\n            \"verdict\": \"MISSING\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.778
+    },
+    "cache_key": "8a0267e4081195db967d0748e39cd5bda88225e3ca989453a84c378db825a182",
+    "reused": false,
+    "wall_seconds": 6.7821114000003035,
+    "peak_gpu_gib": 3.0022826194763184
+  },
+  {
+    "id": "TRAIN_Q431",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Installing under 'Program Files' can cause issues due to spaces in the path.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"D:\\\\Program Files\\\\IBM\\\\ITM\" includes blanks. Due to your system settings the installation path cannot include blanks, please specify location with no spaces.\"\n    },\n    {\n      \"text\": \"Specifying the location without spaces resolves the issue.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"D:\\\\ProgramFiles\\\\IBM\\\\ITM\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Ensure the installation path does not contain spaces.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Specify the location without spaces.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.9757
+    },
+    "cache_key": "de7dabb8503c323680c464ce4df5fc6a46142950f5f1c3f9e46c0fc24f2f9271",
+    "reused": false,
+    "wall_seconds": 7.979156300000341,
+    "peak_gpu_gib": 3.0010409355163574
+  },
+  {
+    "id": "TRAIN_Q336",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"silent install aborting with 'locked files' errors on Windows platforms is due to a limitation in silent installations that prevents the installer from overwriting product files that are currently running.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"silent install aborting with 'locked files' errors on Windows platforms is due to a limitation in silent installations that prevents the installer from overwriting product files that are currently running.\"\n    },\n    {\n      \"text\": \"This behavior ensures that the installer does not overwrite product files that are currently running.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"silent install aborting with 'locked files' errors on Windows platforms is due to a limitation in silent installations that prevents the installer from overwriting product files that are currently running.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"silent install aborting with 'locked files' errors on Windows platforms is due to a limitation in silent installations that prevents the installer from overwriting product files that are currently running.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.6469
+    },
+    "cache_key": "570a297dfedaeeca268161d62c88ff12ae3249981bbf94719a6153603a689841",
+    "reused": false,
+    "wall_seconds": 10.651545299999725,
+    "peak_gpu_gib": 3.0438270568847656
+  },
+  {
+    "id": "DEV_Q220",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Summary: Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\"\n        },\n        {\n            \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureData System for Operational Analytics.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 2,\n            \"quote\": \"Summary: Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureData System for Operational Analytics.\"\n        },\n        {\n            \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureData System for Transactions.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 3,\n            \"quote\": \"Summary: Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureData System for Transactions.\"\n        },\n        {\n            \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 4,\n            \"quote\": \"Affected Products and Versions\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding 'Security Bulletin: TLS padding vulnerability affects IBM PureApplication System (CVE-2014-8730)'\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"Summary: Transport Layer Security (TLS) padding vulnerability via a POODLE (Padding Oracle On Downgraded Legacy Encryption) like attack affects IBM PureApplication System.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.6518
+    },
+    "cache_key": "4e49990ad22faf37576ff489011b7eabb168946eccdbfd76c53c24541f0a21c1",
+    "reused": false,
+    "wall_seconds": 19.65530549999994,
+    "peak_gpu_gib": 2.976858139038086
+  },
+  {
+    "id": "TRAIN_Q231",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"OMNIbusEventReader Filter Analyzer error \\\"rule includes an unsupported expression\\\"\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"ERROR DESCRIPTION\\n* Impact 5.x produces error when using certain EventReader\\n  Restriction filter conditions. If one runs into this it throws the error \\\"rule includes an unsupported expression\\\" when clicking on Analyze Filter button. Here's and example of when the Filter Analyzer errors out with the following type of filter condition:\\n  Summary != '' AND Summary NOT LIKE 'string'\\n\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The Filter Analyzer reports the error: \\\"rule includes an unsupported expression\\\"\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"OMNIbusEventReader Filter Analyzer error \\\"rule includes an unsupported expression\\\"\"\n        },\n        {\n          \"text\": \"When comparing two ObjectServer fields against each other in a Filter.\"\n        },\n        {\n          \"text\": \"In Netcool/Impact (all versions)\"\n        },\n        {\n          \"text\": \"Using the OMNIbusEventReader Filter Analyzer.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.5674
+    },
+    "cache_key": "fcd48cab64cfde2354a532d4d242e3ae24ca59797237da261ccc5ae746f4516e",
+    "reused": false,
+    "wall_seconds": 10.571652299999641,
+    "peak_gpu_gib": 2.9947409629821777
+  },
+  {
+    "id": "TRAIN_Q526",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Reports Plus cannot be found in Rhapsody v8.1.2 x64\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The reports plus cannot be found in Rhapsody v8.1.2 x64 because the registry entry for ReporterPLUS is not assigned.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Reports Plus cannot be found in Rhapsody v8.1.2 x64\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.0689
+    },
+    "cache_key": "56edc28a890240b6ec920528133488ff30f3aaaea916a191475eac414a5e6789",
+    "reused": false,
+    "wall_seconds": 6.073323800000253,
+    "peak_gpu_gib": 2.9747819900512695
+  },
+  {
+    "id": "TRAIN_Q343",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Security Bulletin\"\n        },\n        {\n            \"text\": \"WAS Liberty is affected by the security vulnerability identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Is WAS Liberty affected?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.5223
+    },
+    "cache_key": "7745c322c3be5fad09e7307db5b228ee8a219769023805316c1ed9f36322371f",
+    "reused": false,
+    "wall_seconds": 8.525687900000321,
+    "peak_gpu_gib": 2.9743666648864746
+  },
+  {
+    "id": "DEV_Q122",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"When importing or syncing with assets, I receive the following error for the glaccount.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"BMXAA4198E - The GL attribute TLOAMNEWGLACCOUNT on object {1} requires an organization. Specify a value in the Organization field.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"When attempting to set a new GL account without specifying an organization during asset import or sync.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"An internal server error occurs with the message 'BMXAA4198E - The GL attribute TLOAMNEWGLACCOUNT on object {1} requires an organization. Specify a value in the Organization field.'\"\n        },\n        {\n          \"text\": \"A fix made for APAR IV67500 is required, and it includes a Maximo 7.5.0.6 or later ifix.\"\n        },\n        {\n          \"text\": \"The fix requires that the new organization ID be included in the message.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.0394
+    },
+    "cache_key": "4de9df06d87bc244acdcffe7ee521b485885a98fee86bceee5992668ecac9037",
+    "reused": false,
+    "wall_seconds": 12.04479289999972,
+    "peak_gpu_gib": 3.0004196166992188
+  },
+  {
+    "id": "TRAIN_Q222",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"CPIT; Linux; idsldif2db TECHNOTE (TROUBLESHOOTING)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"CPIT; Linux; idsldif2db TECHNOTE (TROUBLESHOOTING)\"\n    },\n    {\n      \"text\": \"CPIT installation GUI does not open - United States\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 3,\n      \"quote\": \"CPIT installation GUI does not open - United States\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"I am receiving errors when trying to install a FileNet Content Manager 5.2.1 environment on RedHat Enterprise Linux 7 or above using the Composite Platform Installation Tool (CPIT) 5.2.1.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CPIT installation GUI does not open - United States\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The installation of FileNet P8 platform fails due to the ITDS installation error.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CPIT installation GUI does not open - United States\"\n        }\n      ]\n    },\n    {\n      \"text\": \"CPIT 5.2.1 requires ITDS 6.3, which is not supported on RHEL 7.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CPIT installation GUI does not open - United States\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Running CPIT 5.2.1 on RHEL 7 is not a supported configuration.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CPIT installation GUI does not open - United States\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.5297
+    },
+    "cache_key": "d6233a17b743149d54d537854dec7dee8cdf887867b5ae7ddf599168f9e4a21e",
+    "reused": false,
+    "wall_seconds": 16.533493700000236,
+    "peak_gpu_gib": 3.0120434761047363
+  },
+  {
+    "id": "DEV_Q154",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"*\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"CORRUPTION OF THE EXISTING DATA TYPE HAS OCCURRED (POSSIBLY AS A RESULT OF AN UNGRACIOUS SHUTDOWN DURING EDITING) AND THIS MEANS THE IMPACTSERVER GUI CANNOT LOAD THE CORRUPTED .TYPE FILE AND THIS ALSO PREVENTS SAVING OF NEW DATA TYPES.\"\n        },\n        {\n            \"text\": \"*\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"THE DATA TYPES ARE CORRUPT AND REQUIRE A MANUAL REBUILD TO RESOLVE. THIS MUST BE PERFORMED WHILE THE IMPACTSERVER OR THE CLUSTER (IF THERE IS MORE THAN ONE IMPACTSERVER) IS SHUT DOWN.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"WHEN DOES FAILOVER OCCUR?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"FAILOVER OCCURS WHEN A USER CANNOT ACCESS A DATABASE IN A CLUSTER.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 2,\n                    \"quote\": \"ANSWER WHAT IS FAILOVER? A CLUSTER'S ABILITY TO REDIRECT REQUESTS FROM ONE SERVER TO ANOTHER IS CALLED FAILOVER. WHEN A USER TRIES TO ACCESS A DATABASE ON A SERVER THAT IS UNAVAILABLE OR IN HEAVY USE, THE USER CONNECTS TO A REPLICA OF THE DATABASE ON ANOTHER SERVER IN THE CLUSTER. WHEN USERS OPEN A DATABASE, THE SWITCH IS TRANSPARENT EVEN THOUGH THEY HAVE BEEN SWAPPED TO A DIFFERENT SERVER.\"\n                }\n            ]\n        },\n        {\n            \"text\": \"EXAMINE THE .TYPE FILE OF THE DATA TYPE IN QUESTION FOR ANY MISSING PROPERTIES OR VALUES OR INCOMPLETE LINES.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"THE .TYPE FILE OF THE SECONDARY IMPACTSERVER CONFIGURATION IS TRUNCATED WITH THE ERROR MESSAGE:\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 3,\n                    \"quote\": \"SYMMETRY THE .TYPE FILE OF THE SECONDARY IMPACTSERVER CONFIGURATION IS TRUNCATED WITH THE ERROR MESSAGE:\"\n                }\n            ]\n        },\n        {\n            \"text\": \"WHAT IS FAILBACK?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"CLUSTER'S ABILITY TO REDIRECT REQUESTS FROM ONE SERVER TO ANOTHER IS CALLED FAILBACK.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 3,\n                    \"quote\": \"ANSWER WHAT IS FAILBACK? A CLUSTER'S ABILITY TO REDIRECT REQUESTS FROM ONE SERVER TO ANOTHER IS CALLED FAILBACK.\"\n                }\n            ]\n        },\n        {\n            \"text\": \"WHICH PROPERTY NO LONGER EXISTS FOR THE CORRUPTED DATA TYPES?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"THE .SQL.USERPARAMETERS PROPERTY NO LONGER EXISTS FOR THE CORRUPTED DATA TYPES.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"THIS PROPERTY NO LONGER EXISTS FOR THE CORRUPTED DATA TYPES\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 27.2235
+    },
+    "cache_key": "3ac51f01f3611e573e492ab1b553a974ede651c8ca1360a2b77a6583db050da7",
+    "reused": false,
+    "wall_seconds": 27.226960500000132,
+    "peak_gpu_gib": 2.9854369163513184
+  },
+  {
+    "id": "DEV_Q158",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"TOKEN_SEPARATOR value must be enclosed in quotes\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The characters that can be used for the ATTRIBUTE NAME name can be alphabetical, numeric and only the underscore can be used as a special character. If other special characters (even a blank is considered this way) are used they get converted into underscore (_)..\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"TokenSeparator value must be enclosed in quotes\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"TOKEN_SEPARATOR value must be enclosed in quotes\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.7112
+    },
+    "cache_key": "9feea59f4f8e4dd4ac19bace7ac4969ee25b1fdcce57e3c4d5638cc5c9af0d29",
+    "reused": false,
+    "wall_seconds": 6.715533099999902,
+    "peak_gpu_gib": 2.995095729827881
+  },
+  {
+    "id": "TRAIN_Q456",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"java.lang.Exception: command /usr/sbin/zonecfg failed with 1\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"java.lang.Exception: command /usr/sbin/zonecfg failed with 1\"\n    },\n    {\n      \"text\": \"This issue is related to the WebSphere Application Server running as a non-root user.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"This issue is related to the WebSphere Application Server running as a non-root user.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Is that normal behavior and what's the exactly meaning of the error?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"java.lang.Exception: command /usr/sbin/zonecfg failed with 1\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"java.lang.Exception: command /usr/sbin/zonecfg failed with 1\"\n        },\n        {\n          \"text\": \"This issue is related to the WebSphere Application Server running as a non-root user.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"This issue is related to the WebSphere Application Server running as a non-root user.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.2523
+    },
+    "cache_key": "9e8b19c4e78199bcfdb2479639ada2a4e140f906d33ff7e20fd7a789c4017604",
+    "reused": false,
+    "wall_seconds": 12.257244099999753,
+    "peak_gpu_gib": 3.0430526733398438
+  },
+  {
+    "id": "TRAIN_Q157",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013)\"\n        },\n        {\n            \"text\": \"where to find this information\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3,\n                4,\n                5\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"details regarding the Security Bulletin: IBM WebSphere MQ 7.0.1 potential denial of service (CVE-2015-2013)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1,\n                2,\n                3,\n                4,\n                5\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.5853
+    },
+    "cache_key": "5baed6b54216dc63f245d55b18c751be82921e18f5d4942e973abbdb7db1bd5e",
+    "reused": false,
+    "wall_seconds": 9.58881939999992,
+    "peak_gpu_gib": 3.003614902496338
+  },
+  {
+    "id": "TRAIN_Q392",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"<soapenv:Header><KD4NS:KD4SoapHeaderV2 xmlns:KD4NS=\\\"www.ibm.com/KD4Soap\\\" />AFIAAgAkYzViZmRmOTUtYmY3Mi0zNGY1LWExNDItNTNlMGI3MzUxNmRmACRjYTdmZTQwYi1mNDFlLTMxNzUtYjExYi04MzY1MmMyMTliNjUABA==</KD4NS:KD4SoapHeaderV2></soapenv:Header>\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"AFIAAgAkYzViZmRmOTUtYmY3Mi0zNGY1LWExNDItNTNlMGI3MzUxNmRmACRjYTdmZTQwYi1mNDFlLTMxNzUtYjExYi04MzY1MmMyMTliNjUABA==\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Is it possible to remove the KD4SoapHeaderV2 header appearing in the WebServices messages after that ITCAM for SOA monitoring has been enabled?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"<soapenv:Header><KD4NS:KD4SoapHeaderV2 xmlns:KD4NS=\\\"www.ibm.com/KD4Soap\\\" /></soapenv:Header>\"\n        },\n        {\n          \"text\": \"Yes, it is possible to remove the KD4SoapHeaderV2 header appearing in the WebServices messages after configuring ITCAM for SOA DC.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 21.3811
+    },
+    "cache_key": "30c72b62fed6e09f664a8ade6767be0c9472bc9782e6eda324d07a87b232390b",
+    "reused": false,
+    "wall_seconds": 21.38522669999975,
+    "peak_gpu_gib": 3.0191822052001953
+  },
+  {
+    "id": "TRAIN_Q380",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: quote absent from cited document",
+      "audit": null,
+      "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"To view Custodian Notes in Atlas Preservation Plan, click the \\\"Show Custodian Notes\\\" button on the Notes tab.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To view Custodian Notes in Atlas Preservation Plan, click the \\\"Show Custodian Notes\\\" button on the Notes tab.\"\n    },\n    {\n      \"text\": \"If you want to view the custodian notes for another custodian, click the link for that custodian in the Custodians tab.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"If you want to view the custodian notes for another custodian, click the link for that custodian in the Custodians tab.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"How do I view Custodian Notes in Atlas Preservation Plan?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1,\n        2\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}",
+      "seconds": 12.6385
+    },
+    "cache_key": "e077c920cbe0e2e35e90211afa402da72070e25548e2138a698740d660a2bc49",
+    "reused": false,
+    "wall_seconds": 12.64304859999993,
+    "peak_gpu_gib": 2.976775646209717
+  },
+  {
+    "id": "TRAIN_Q171",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM DB2 is shipped as a component of WebSphere Remote Server. Information about security vulnerabilities affecting IBM DB2 has been published in a security bulletin.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.147
+    },
+    "cache_key": "0144745115603689e64f6d1da1157990da4a3c05e1045324e4574f93c34b5721",
+    "reused": false,
+    "wall_seconds": 9.15067880000015,
+    "peak_gpu_gib": 2.976775646209717
+  },
+  {
+    "id": "TRAIN_Q003",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To configure SSL mutual authentication in IBM HTTP Server (IHS), follow these steps:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To configure SSL mutual authentication in IBM HTTP Server (IHS), follow these steps:\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To configure SSL mutual authentication in IBM HTTP Server (IHS), follow these steps:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 5.564
+    },
+    "cache_key": "90d97d0aeab70614705e35ae73cbf786fcb46646db529aac9627cf94ba14f08e",
+    "reused": false,
+    "wall_seconds": 5.56809179999982,
+    "peak_gpu_gib": 3.0179805755615234
+  },
+  {
+    "id": "TRAIN_Q594",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The inbound channel 'SYSTEM.DEF.SVRCONN' was blocked from address '127.0.0.1' because the active values of the channel matched a record configured with USERSRC(NOACCESS).\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"ERROR DESCRIPTION\\n* MQ CLIENT fails with error 2035 (MQRC_NOT_AUTHORIZED) and AMQ9777 error with blank CLNTUSER will be generated by MQ 7.1/7.5 queue manager.\\n\\nAMQ9777: Channel was blocked\\n\\nEXPLANATION:\\nThe inbound channel 'SYSTEM.DEF.SVRCONN' was blocked from address '127.0.0.1' because the active values of the channel matched a record configured with USERSRC(NOACCESS). The active values of the channel were 'CLNTUSER()'.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The inbound channel 'SYSTEM.DEF.SVRCONN' was blocked from address '127.0.0.1' because the active values of the channel matched a record configured with USERSRC(NOACCESS).\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.4085
+    },
+    "cache_key": "ef928143671de9fd192c2b4753e3cc87cd48bbb6ae46c07ec16dd3978448e90b",
+    "reused": false,
+    "wall_seconds": 11.412924499999917,
+    "peak_gpu_gib": 3.0210704803466797
+  },
+  {
+    "id": "TRAIN_Q070",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To search for a string that contains reserved words or characters in documents in Atlas, you need to enclose the string in double quotes.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"'To search for a string that contains reserved words or characters in documents in Atlas, you need to enclose the string in double quotes.'\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To search for a string that contains reserved words or characters in documents in Atlas, you need to enclose the string in double quotes.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.5714
+    },
+    "cache_key": "0ec83f2e878254a0ae662ec10b0cb1c364d8772fab7631a1072004c41dfadb27",
+    "reused": false,
+    "wall_seconds": 6.57512080000015,
+    "peak_gpu_gib": 2.976858139038086
+  },
+  {
+    "id": "DEV_Q107",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The WebSphere integration server functionality is disabled because the following integration server configuration file cannot be found: server-wbi.xml.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"[5/10/11 18:01:08:669 CEST] 00000000 WBICheckServe W PMWC0001W: The WebSphere integration server functionality is disabled because the following integration server configuration file cannot be found: server-wbi.xml.\"\n    },\n    {\n      \"text\": \"The WebSphere Business Process Choreographer functionality is disabled due to missing integration server config file: server-bpc.xml.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"[5/10/11 18:01:09:986 CEST] 00000000 BPCCheckServe W PMWC0001W: WebSphere Business Process Choreographer functionality is disabled due to missing integration server config file: server-bpc.xml.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The WebSphere integration server functionality is disabled because the following integration server configuration file cannot be found: server-wbi.xml.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"The WebSphere integration server functionality is disabled because the following integration server configuration file cannot be found: server-wbi.xml.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"The WebSphere Business Process Choreographer functionality is disabled due to missing integration server config file: server-bpc.xml.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"The WebSphere Business Process Choreographer functionality is disabled due to missing integration server config file: server-bpc.xml.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.3087
+    },
+    "cache_key": "60160e3f546f61f02b8fbd14429733850285de46ab1af0403b326a39b8c8bbee",
+    "reused": false,
+    "wall_seconds": 16.31380279999985,
+    "peak_gpu_gib": 3.043398380279541
+  },
+  {
+    "id": "TRAIN_Q592",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Six Bash vulnerabilities were disclosed in September 2014.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Six Bash vulnerabilities were disclosed in September 2014.\"\n        },\n        {\n            \"text\": \"This bulletin addresses the vulnerabilities that have been referred to as ‘Bash Bug’ or ‘Shellshock’ and two memory corruption vulnerabilities.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"This bulletin addresses the vulnerabilities that have been referred to as ‘Bash Bug’ or ‘Shellshock’ and two memory corruption vulnerabilities.\"\n        },\n        {\n            \"text\": \"Bash is used by 'WebSphere Message Broker v8 HVE' and 'IBM Integration Bus V9 HVE' products.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Bash is used by 'WebSphere Message Broker v8 HVE' and 'IBM Integration Bus V9 HVE' products.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Essential requested information\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The Bash Bug vulnerabilities affect WebSphere MQ Hypervisor.\"\n                },\n                {\n                    \"text\": \"Specifically, the vulnerabilities CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278 have been identified as affecting WebSphere MQ Hypervisor Edition for Red Hat Enterprise Linux Server.\"\n                },\n                {\n                    \"text\": \"Customers are required to take action to address these vulnerabilities.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.0956
+    },
+    "cache_key": "bdcfb1b7fa9813fe4ed22edb5892748e245e608d5efb7020f02f3047630790b3",
+    "reused": false,
+    "wall_seconds": 16.099893000000066,
+    "peak_gpu_gib": 3.0000648498535156
+  },
+  {
+    "id": "TRAIN_Q463",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"WebSphere Portal does not have a built-in mechanism or configuration setting to limit the number of times a user ID may log in.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"WebSphere Portal has no built-in mechanism or configuration setting to limit the number of times a user id may log in.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"WebSphere Portal does not have a built-in mechanism or configuration setting to limit the number of times a user ID may log in.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.3859
+    },
+    "cache_key": "9abae561b5fedb433f5f9eb8b77d94b2d4a640eefa6591d96b5b2f09784eb707",
+    "reused": false,
+    "wall_seconds": 6.389585200000056,
+    "peak_gpu_gib": 3.000863552093506
+  },
+  {
+    "id": "TRAIN_Q221",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"No latest data are generated in IBM Case Analyzer despite the service being running.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"PROBLEM(ABSTRACT)\\nNo latest data are generated in IBM Case Analyzer though service is running.\"\n        },\n        {\n            \"text\": \"An unexpected exception occurred while processing a task, specifically CAPublisher for store CASTORE.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Error in log:\\n'CAPublisher c2dce3b9 [Error] Unexpected exception occurred while processing task CAPublisher for store CASTORE.'\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"No latest data are generated in IBM Case Analyzer despite the service being running.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.3808
+    },
+    "cache_key": "9cf02db2fb0d1a565e3bdd7cadfe763773869421ab79b579cf2be94719b577c0",
+    "reused": false,
+    "wall_seconds": 8.384764500000074,
+    "peak_gpu_gib": 2.9877405166625977
+  },
+  {
+    "id": "DEV_Q136",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"the compose tab is disabled\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"In Decision Center (ODM), the merge tool now indicates that\"\n    },\n    {\n      \"text\": \"there are no new nor edit button in the explore tab\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"At this step, both branches should be exactly the same.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"the compose tab is disabled and there are no new nor edit button in the explore tab\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1,\n        2\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.1753
+    },
+    "cache_key": "b7fe26ded809baeb3b56f5ed7bc0b59d0bb496477942b8d3ddabb074fbfa3551",
+    "reused": false,
+    "wall_seconds": 7.179782199999863,
+    "peak_gpu_gib": 3.005920886993408
+  },
+  {
+    "id": "DEV_Q247",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Java was started but returned exit code=-805306369\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Java was started but returned exit code=-805306369\"\n        },\n        {\n            \"text\": \"This error code is not directly listed in the provided documents, but it is related to a Java-specific issue.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The error message 'Java was started but returned exit code=-805306369' indicates that the Java application was started but encountered an issue and terminated with an exit code of -805306369. This error code is not directly listed in the provided documents, but it is related to a Java-specific issue.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"How do we resolve this?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Check the Windows Event Viewer for any Java-related errors.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"JVMSHRC287E Persistent cache cannot be located on a networked file system. Either select \\\"nonpersistent\\\" or a different cacheDir.\"\n                },\n                {\n                    \"text\": \"Ensure that the JVM is properly configured.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"The user would also receive a eclipse pop-up error: Java was started but returned exit code=1\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.4475
+    },
+    "cache_key": "49aab8ea86f47c7775e75fa6992e5eaee1a23c2af170d2b3262d5d9bf26fe529",
+    "reused": false,
+    "wall_seconds": 14.451240899999902,
+    "peak_gpu_gib": 2.987982749938965
+  },
+  {
+    "id": "TRAIN_Q360",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"It is possible to monitor Memory/LPAR metrics using ITM HMC agent.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"HMC Base agent v6.2.2.3 on any AIX LPAR to monitoring the HMC and the Servers, including CPU metrics on the servers and LPARs.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Is it possible to monitor Memory/LPAR metrics using ITM HMC agent?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"It is possible to monitor Memory/LPAR metrics using ITM HMC agent.\",\n                    \"verdict\": \"SUPPORTED\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.2969
+    },
+    "cache_key": "0de37e0bb1d3250a82922f1606802830a6ab8b4019d57666e77f94068f18d154",
+    "reused": false,
+    "wall_seconds": 8.300659900000028,
+    "peak_gpu_gib": 3.0051231384277344
+  },
+  {
+    "id": "TRAIN_Q272",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"WebSphere MQ V7.0 to V8.5.5\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"For similar problems at WebSphere MQ V6 or V7.0 refer to technote:\"\n        },\n        {\n            \"text\": \"client application fails with a reason code of 2035 (MQRC_NOT_AUTHORIZED)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"you upgrade from WebSphere MQ V5.3 to V6 or V7 on the box where your client application is running. Now the client application fails with a reason code of 2035 (MQRC_NOT_AUTHORIZED).\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"why are we seeing MQRC_NOT_AUTHORIZED errors after upgrading Websphere from V7.0 to V8.5.5?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"WebSphere MQ V7.0 to V8.5.5\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"For similar problems at WebSphere MQ V6 or V7.0 refer to technote:\"\n                },\n                {\n                    \"text\": \"client application fails with a reason code of 2035 (MQRC_NOT_AUTHORIZED)\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"you upgrade from WebSphere MQ V5.3 to V6 or V7 on the box where your client application is running. Now the client application fails with a reason code of 2035 (MQRC_NOT_AUTHORIZED).\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 17.5354
+    },
+    "cache_key": "1deab275ee14e384011a6246c819cdf9e02f760eb8c8877c51c9d0cd0d454269",
+    "reused": false,
+    "wall_seconds": 17.54081580000002,
+    "peak_gpu_gib": 3.008759021759033
+  },
+  {
+    "id": "DEV_Q233",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Configuring \\\"hung threads detection\\\" in a production WebSphere Application Server (WAS) server can impact performance.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The SystemOut.log contains a WSVR0605W message, also called a hung thread message. A javacore, or thread dump on Solaris and HP-UX, is needed in order to determine how to resolve the potentially hung threads.\"\n        },\n        {\n            \"text\": \"If the customer's production server is experiencing performance issues, they may want to consider adjusting the hung thread detection policy to reduce the number of threads reported as hung, thereby potentially improving performance.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Configuring \\\"hung threads detection\\\" in a production WebSphere Application Server (WAS) server can impact performance. The feature attempts to report potentially hung threads using the hung thread detector, which can lead to increased CPU usage and potential performance degradation. The default policy for the hung thread detector is to report threads that have been active for 10 minutes as hung. If the customer's production server is experiencing performance issues, they may want to consider adjusting the hung thread detection policy to reduce the number of threads reported as hung, thereby potentially improving performance.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"If the customer's production server is experiencing performance issues, they may want to consider adjusting the hung thread detection policy to reduce the number of threads reported as hung, thereby potentially improving performance.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.2373
+    },
+    "cache_key": "17a94a0c8cb2c837ffa1c0e9727aa66d86a915dd1c1af1ff5293920bd3bd12f8",
+    "reused": false,
+    "wall_seconds": 14.241094099999827,
+    "peak_gpu_gib": 3.0004196166992188
+  },
+  {
+    "id": "DEV_Q185",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Ensure that the configuration settings for Call Home are properly configured.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Configuration Settings for Call Home are not configured properly.\"\n    },\n    {\n      \"text\": \"Check if the Service53 is failed offline at the node and if it cannot be restarted.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Service53 is failed offline at node and cannot be restarted.\"\n    },\n    {\n      \"text\": \"If Service53 is failed, the high availability component will attempt to recover the service.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The high availability component will attempt to recover the service.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Ensure that the configuration settings for Call Home are properly configured.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Ensure that the configuration settings for Call Home are properly configured.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Configuration Settings for Call Home are not configured properly.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"Check if the Service53 is failed offline at the node and if it cannot be restarted.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Check if the Service53 is failed offline at the node and if it cannot be restarted.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"Service53 is failed offline at node and cannot be restarted.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"If Service53 is failed, the high availability component will attempt to recover the service.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"If Service53 is failed, the high availability component will attempt to recover the service.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"The high availability component will attempt to recover the service.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.404
+    },
+    "cache_key": "397f4b5d33224c4274b38a051fb632c40cb6c8d242b73a80004e4ac79a4b3c53",
+    "reused": false,
+    "wall_seconds": 19.408010300000115,
+    "peak_gpu_gib": 2.9953622817993164
+  },
+  {
+    "id": "TRAIN_Q422",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\n SSLv3 contains a vulnerability that has been referred to as the Padding Oracle On Downgraded Legacy Encryption (POODLE) attack. SSLv3 is enabled in IBM Integration Designer and WebSphere Integration Developer.\"\n        },\n        {\n            \"text\": \"Details of CVE-2014-3566\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\n SSLv3 contains a vulnerability that has been referred to as the Padding Oracle On Downgraded Legacy Encryption (POODLE) attack. SSLv3 is enabled in IBM Integration Designer and WebSphere Integration Developer.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details of CVE-2014-3566\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566)\"\n                },\n                {\n                    \"text\": \"Details of CVE-2014-3566\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.2887
+    },
+    "cache_key": "26cd0d0fe2cef09b63c16f36d71a9e4067cdd5e79567824e3257dda4b28c8e87",
+    "reused": false,
+    "wall_seconds": 14.292806000000382,
+    "peak_gpu_gib": 3.005566120147705
+  },
+  {
+    "id": "TRAIN_Q264",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.\"\n        },\n        {\n            \"text\": \"An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective. An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"The data source connections to Microsoft SQL Server are failing after upgrading WebSphere Application Server v7 and Java SDK to Fix Pack v7.0.0.37.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The underlying network connection for a data source is no longer valid although the data source itself remains considered active from the WebSphere Application Server data source connection pool management perspective.\",\n                    \"verdict\": \"SUPPORTED\"\n                },\n                {\n                    \"text\": \"An attempt by a JRules module to try and access its data base through one such data source connection provided by the Application Server may then fail.\",\n                    \"verdict\": \"SUPPORTED\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.1612
+    },
+    "cache_key": "8b7e4bb18848ea3d35b213050c5819b25f1745c6126f3d3c7c5530dc672b6287",
+    "reused": false,
+    "wall_seconds": 15.165057199999865,
+    "peak_gpu_gib": 3.0045018196105957
+  },
+  {
+    "id": "TRAIN_Q165",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q233",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding the security bulletin and the specific vulnerability\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"IBM Security Bulletin: API Connect is affected by a cross-site scripting vulnerability\"\n                },\n                {\n                    \"text\": \"Description of the vulnerability: Users can embed arbitrary JavaScript code in the Web UI, altering the intended functionality and potentially leading to credentials disclosure within a trusted session.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"This vulnerability allows users to embed arbitrary JavaScript code in the Web UI thus altering the intended functionality, potentially leading to credentials disclosure within a trusted session.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.1847
+    },
+    "cache_key": "d312a9d07037c61333aaeb8686337e061a483bc2b81f3a2abf4b22f720beecea",
+    "reused": false,
+    "wall_seconds": 11.188611900000069,
+    "peak_gpu_gib": 2.990570545196533
+  },
+  {
+    "id": "TRAIN_Q419",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"double the number of instances of an IBM Integration Bus (IIB) or WebSphere Message Broker (WMB) flow should result in double through put\",\n            \"verdict\": \"NOT_FOUND\",\n            \"doc\": 1,\n            \"quote\": \"\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"doubling the number of instances of an IBM Integration Bus (IIB) or WebSphere Message Broker (WMB) flow results in double through put\",\n            \"verdict\": \"MISSING\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"UNCERTAIN\"\n}\n```",
+      "seconds": 6.0574
+    },
+    "cache_key": "bbf14464c90d1401c3a4dc68256c472c2a11a94dc5cf9f37989ce07254e2f0ab",
+    "reused": false,
+    "wall_seconds": 6.061641799999961,
+    "peak_gpu_gib": 3.0131959915161133
+  },
+  {
+    "id": "TRAIN_Q071",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The upgrade to BigFix version 9.2.5 takes a very long time because most of the time is spent upgrading the database.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Most of the time is usually spent upgrading the database.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The upgrade to BigFix version 9.2.5 takes a very long time.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    },\n    {\n      \"text\": \"What do I need to do?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.9812
+    },
+    "cache_key": "5dae38be9da25a702c15816f2a5a5bd3d695707ec4c26b3ed158a6001a9982d4",
+    "reused": false,
+    "wall_seconds": 6.986688200000117,
+    "peak_gpu_gib": 2.999976634979248
+  },
+  {
+    "id": "DEV_Q026",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"To change the DNS cache so it shows the new IP address, you need to edit the <gis install directory>/jdk/jre/lib/security/java.security file and update the following parameter after uncommenting it. GIS will need to be restarted for this setting to take effect.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"To change the DNS cache so it shows the new IP address, you need to edit the <gis install directory>/jdk/jre/lib/security/java.security file and update the following parameter after uncommenting it. GIS will need to be restarted for this setting to take effect.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"To change the DNS cache so it shows the new IP address\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"To change the DNS cache so it shows the new IP address\"\n                },\n                {\n                    \"text\": \"you need to edit the <gis install directory>/jdk/jre/lib/security/java.security file and update the following parameter after uncommenting it. GIS will need to be restarted for this setting to take effect\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.5642
+    },
+    "cache_key": "bf6e9cd18a045889786ec7903af4d8cb225846730908f2adafad5265623c90ca",
+    "reused": false,
+    "wall_seconds": 10.568523800000094,
+    "peak_gpu_gib": 2.9953622817993164
+  },
+  {
+    "id": "TRAIN_Q311",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The S878 abends occurring after applying the PTF for OA45950 in CICS regions are likely due to changes in the processing in DFHMQTRU to unchain CKTI tasks when the CICS-WebSphere MQ adapter is being started.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 5,\n      \"quote\": \"proposed answer\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The S878 abends occurring after applying the PTF for OA45950 in CICS regions are likely due to changes in the processing in DFHMQTRU to unchain CKTI tasks when the CICS-WebSphere MQ adapter is being started.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.0087
+    },
+    "cache_key": "1c656b0da8f1af2066a7f695767524664b3cc0903aa8a86d3dc500e2b0a3d72d",
+    "reused": false,
+    "wall_seconds": 8.012960600000042,
+    "peak_gpu_gib": 3.012220859527588
+  },
+  {
+    "id": "TRAIN_Q553",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"There are multiple vulnerabilities in IBM® SDK Java™ Technology Edition, Version 6 that is used by IBM PureApplication System.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\"\n        },\n        {\n            \"text\": \"These were disclosed as part of the IBM Java SDK updates in October 2014.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"These were disclosed as part of the IBM Java SDK updates in October 2014.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding 'Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)'\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"There are multiple vulnerabilities in IBM SDK Java Technology Edition, Version 6 that is used by IBM PureApplication System.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"This also includes a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566).\"\n                },\n                {\n                    \"text\": \"These were disclosed as part of the IBM Java SDK updates in October 2014.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"These were disclosed as part of the IBM Java SDK updates in October 2014.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.2238
+    },
+    "cache_key": "269ebc6bbea4b654316ac7f2a1a01d8cb3e24a4dd34906aee05fcb2ee14840e6",
+    "reused": false,
+    "wall_seconds": 16.227947500000028,
+    "peak_gpu_gib": 3.0120434761047363
+  },
+  {
+    "id": "TRAIN_Q498",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To reduce the amount of CPU consumed by JIT compilation, you can use the Java command line option `-Xjit:disableDeadTreeElimination`.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"-Xjit:disableDeadTreeElimination\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Reduce the amount of CPU consumed by JIT compilation.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Use the Java command line option `-Xjit:disableDeadTreeElimination`.\"\n        },\n        {\n          \"text\": \"This option may affect performance, so it can be limited by only applying it to the method(s) experiencing the problem.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.5853
+    },
+    "cache_key": "4afb86f5652a1e74aaac855178a493976a76f3322653586c7a329b9fad5ae05b",
+    "reused": false,
+    "wall_seconds": 9.589663900000232,
+    "peak_gpu_gib": 3.000242233276367
+  },
+  {
+    "id": "DEV_Q147",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The retrieved documents do not provide an updated list of known issues related to TEP to TEPS communication problems with different Java versions.\",\n      \"verdict\": \"NOT_FOUND\",\n      \"doc\": 1,\n      \"quote\": \"\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The retrieved documents do not provide an updated list of known issues related to TEP to TEPS communication problems with different Java versions.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"UNCERTAIN\"\n}\n```",
+      "seconds": 5.7189
+    },
+    "cache_key": "89ca62459cd0e5d5deef38ab048cbfba8e4cb0506a9f3250531b907a57b3cf73",
+    "reused": false,
+    "wall_seconds": 5.723453600000084,
+    "peak_gpu_gib": 3.036527156829834
+  },
+  {
+    "id": "TRAIN_Q234",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Click the Create Profile button to launch the WebSphere profile creation tool\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"* Version 6 and 7: Click the Create Profile button to launch the WebSphere profile creation tool\"\n        },\n        {\n            \"text\": \"Click the Run Profile Management Tool button to launch the profile management tool\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"* Version 7.5: Click the Run Profile Management Tool button to launch the profile management tool\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"How do I create a windows service for WebSphere Application Server version 7.0.X?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Click the Create Profile button to launch the WebSphere profile creation tool\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"* Version 6 and 7: Click the Create Profile button to launch the WebSphere profile creation tool\"\n                },\n                {\n                    \"text\": \"Click the Run Profile Management Tool button to launch the profile management tool\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"* Version 7.5: Click the Run Profile Management Tool button to launch the profile management tool\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.5155
+    },
+    "cache_key": "2d851b7a350d81cc1d7704c55e89e6f835139b445a171fe7ec26b3c31be96811",
+    "reused": false,
+    "wall_seconds": 12.519539599999916,
+    "peak_gpu_gib": 2.988163948059082
+  },
+  {
+    "id": "TRAIN_Q558",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q599",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"This implementation is not part of the Windows Platform FIPS validated cryptographic algorithms.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"System.InvalidOperationException: This implementation is not part of the Windows Platform FIPS validated cryptographic algorithms.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"The specific implementation in question is SHA1Managed, which is not part of the FIPS validated cryptographic algorithms.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        },\n        {\n            \"text\": \"This issue is related to the IBM Content Collector (ICC) configuration manager and affects the ability to save changes to task routes or other settings.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.7425
+    },
+    "cache_key": "c225fbc88460fc0fd7f56c9fd11b666dcb0ac22e4abcd1dc13088e71180b0ad2",
+    "reused": false,
+    "wall_seconds": 7.747824199999741,
+    "peak_gpu_gib": 2.9972243309020996
+  },
+  {
+    "id": "TRAIN_Q086",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"The JDBC driver download link for DB2 10.1.0 is greyed out.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The JDBC driver download link for DB2 10.1.0 is greyed out.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"The JDBC driver download link for DB2 10.1.0 is greyed out.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 5.9432
+    },
+    "cache_key": "2a6c269d727a545b3cabf29a5d3fb1a3e6fd549481c211db77efc9ba56dae392",
+    "reused": false,
+    "wall_seconds": 5.94748890000028,
+    "peak_gpu_gib": 3.0412497520446777
+  },
+  {
+    "id": "TRAIN_Q075",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"http://www-01.ibm.com/support/docview.wss?uid=swg24044440\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 2,\n            \"quote\": \"Sybase Agent; OY; KOY; 5724B96SO; ITM; ITCAM DOWNLOADABLE FILES\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"where can i get tivoli monitoring agent for sybase server 620 fp2 (6.2.0-tiv-itm_syb-fp0002)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"http://www-01.ibm.com/support/docview.wss?uid=swg24044440\"\n                }\n            ]\n        },\n        {\n            \"text\": \"where can i get tivoli composite application manager for applications 721 fp2: monitoring agent for sybase server 620 fp2 (6.2.0-tiv-itm_syb-fp0002)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"http://www-01.ibm.com/support/docview.wss?uid=swg24044440\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 14.5535
+    },
+    "cache_key": "b0f7d131a9a70aef59df2f39d0502566793b3ec58ab49603b102b7bf19966c80",
+    "reused": false,
+    "wall_seconds": 14.557426300000316,
+    "peak_gpu_gib": 2.9966039657592773
+  },
+  {
+    "id": "DEV_Q252",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Set the minimum pooled connections from the WebSphere Application server to the xmeta repository to 0.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Ensure that no connections can be terminated by the firewall, when the next request is issued by the client a new connection is established.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Set the minimum pooled connections from the WebSphere Application server to the xmeta repository to 0.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.5966
+    },
+    "cache_key": "c506949c5156bf3dc29e2064cfab6f4e644386abeca1bd154bb4210945ce422f",
+    "reused": false,
+    "wall_seconds": 6.603465299999698,
+    "peak_gpu_gib": 3.111189365386963
+  },
+  {
+    "id": "TRAIN_Q532",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Tivoli Monitoring NetApp monitoring agent supports OCUM environments\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Note: IBM Tivoli Monitoring 6.2.2 Fix Pack 3 does not support the following features:\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"does Tivoli Monitoring NetApp monitoring agent support OCUM environments?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Tivoli Monitoring NetApp monitoring agent supports OCUM environments\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.2021
+    },
+    "cache_key": "061c357ba2b911c854f94d361d818a58e7c668c6e5899681c747c4cf1735eee9",
+    "reused": false,
+    "wall_seconds": 6.206236900000022,
+    "peak_gpu_gib": 3.0098257064819336
+  },
+  {
+    "id": "TRAIN_Q111",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To find details of a corrupted object from the entries in db2diag.log, follow these steps:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"To find details of a corrupted object from the entries in db2diag.log, follow these steps:\"\n    },\n    {\n      \"text\": \"Identify the entries in db2diag.log that mention the corrupted object.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Identify the entries in db2diag.log that mention the corrupted object.\"\n    },\n    {\n      \"text\": \"Look for the object's name, type, and location in the entries.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Look for the object's name, type, and location in the entries.\"\n    },\n    {\n      \"text\": \"Use the object's name, type, and location to search for more detailed information about the corrupted object.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Use the object's name, type, and location to search for more detailed information about the corrupted object.\"\n    },\n    {\n      \"text\": \"If the corrupted object is an index, refer to the IBM documentation on resolving index corruption in db2 for more specific guidance.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"If the corrupted object is an index, refer to the IBM documentation on resolving index corruption in db2 for more specific guidance.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To find details of a corrupted object from the entries in db2diag.log, follow these steps:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Identify the entries in db2diag.log that mention the corrupted object.\",\n          \"verdict\": \"MET\",\n          \"doc\": 1,\n          \"quote\": \"Identify the entries in db2diag.log that mention the corrupted object.\"\n        },\n        {\n          \"text\": \"Look for the object's name, type, and location in the entries.\",\n          \"verdict\": \"MET\",\n          \"doc\": 1,\n          \"quote\": \"Look for the object's name, type, and location in the entries.\"\n        },\n        {\n          \"text\": \"Use the object's name, type, and location to search for more detailed information about the corrupted object.\",\n          \"verdict\": \"MET\",\n          \"doc\": 1,\n          \"quote\": \"Use the object's name, type, and location to search for more detailed information about the corrupted object.\"\n        },\n        {\n          \"text\": \"If the corrupted object is an index, refer to the IBM documentation on resolving index corruption in db2 for more specific guidance.\",\n          \"verdict\": \"MET\",\n          \"doc\": 1,\n          \"quote\": \"If the corrupted object is an index, refer to the IBM documentation on resolving index corruption in db2 for more specific guidance.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 25.7064
+    },
+    "cache_key": "5434fc745cf7abac3210ba5d5183b8bc3507edb5fbc4ee4e5d31dcaa3c1d43f2",
+    "reused": false,
+    "wall_seconds": 25.71038329999965,
+    "peak_gpu_gib": 3.0181522369384766
+  },
+  {
+    "id": "TRAIN_Q504",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"MTTrapd probe : Why are SNMP traps dropped from specific devices?\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"nco_p_mttrapd; snmp; snmp traps; traps; dropped; drop; dropping; malformed; TCP TECHNOTE (FAQ)\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Why are SNMP traps dropped from specific devices?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"MTTrapd probe : Why are SNMP traps dropped from specific devices?\"\n                },\n                {\n                    \"text\": \"SNMP packets can be dropped for a number of reasons, including overloading, malformed packets, malformed traps/informs and incorrectly configured/non-compliant MIBs.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.7892
+    },
+    "cache_key": "40e73b46d397f693ad7f1a17c56edc3b1e937bfbe0e4b211a67f8495b9a6307c",
+    "reused": false,
+    "wall_seconds": 7.793146699999852,
+    "peak_gpu_gib": 2.971463203430176
+  },
+  {
+    "id": "TRAIN_Q404",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"When you attempt to run a scrypt tool file for license or component firmware upgrades, the DataPower appliance might return the following message:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"% Reflashing firmware failed: (null)\"\n    },\n    {\n      \"text\": \"DataPower appliances use the \\\"scrypt\\\" file format for both firmware upgrades and tools, for example, license upgrades and activators.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"DataPower appliances use the \\\"scrypt\\\" file format for both firmware upgrades and tools, for example, license upgrades and activators.\"\n    },\n    {\n      \"text\": \"The use of commands other than the \\\"boot image\\\" command, such as \\\"reinitialize\\\" or \\\"boot reflash\\\", with a scrypt tool might result in confusing error messages, and the system might not automatically reboot as required.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The use of commands other than the \\\"boot image\\\" command, such as \\\"reinitialize\\\" or \\\"boot reflash\\\", with a scrypt tool might result in confusing error messages, and the system might not automatically reboot as required.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"How can I manage a set of DataPower appliances that shall run v7 firmware images by using WebSphere Application Server 8.x DataPower Appliance Manager?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"When you attempt to run a scrypt tool file for license or component firmware upgrades, the DataPower appliance might return the following message:\"\n        },\n        {\n          \"text\": \"DataPower appliances use the \\\"scrypt\\\" file format for both firmware upgrades and tools, for example, license upgrades and activators.\"\n        },\n        {\n          \"text\": \"The use of commands other than the \\\"boot image\\\" command, such as \\\"reinitialize\\\" or \\\"boot reflash\\\", with a scrypt tool might result in confusing error messages, and the system might not automatically reboot as required.\"\n        }\n      ]\n    },\n    {\n      \"text\": \"I get \\\"error: The admin task reported the following: null\\\" if uploading a DataPower scrypt3, while scrypt2 works fine.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"When you attempt to run a scrypt tool file for license or component firmware upgrades, the DataPower appliance might return the following message:\"\n        },\n        {\n          \"text\": \"DataPower appliances use the \\\"scrypt\\\" file format for both firmware upgrades and tools, for example, license upgrades and activators.\"\n        },\n        {\n          \"text\": \"The use of commands other than the \\\"boot image\\\" command, such as \\\"reinitialize\\\" or \\\"boot reflash\\\", with a scrypt tool might result in confusing error messages, and the system might not automatically reboot as required.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 25.0427
+    },
+    "cache_key": "7bf23e3f516a5b1f23366cb5b5d4b0bc477b85cc9b1557ac38c9d4764cc729de",
+    "reused": false,
+    "wall_seconds": 25.046089800000118,
+    "peak_gpu_gib": 2.978849411010742
+  },
+  {
+    "id": "TRAIN_Q256",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Run the dbverify script to generate an SQL script for the database.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"iii. After the script has been successfully run, continue configuring where you left off.\"\n        },\n        {\n            \"text\": \"Execute the auto-generated SQL script on the database.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"ii) Execute the auto generated SQL script on database\"\n        },\n        {\n            \"text\": \"Finally, run the factory setup again.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"iii. After the script has been successfully run, continue configuring where you left off.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"To resolve the error 'ORA-00942: table or view does not exist', follow these steps:\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Run the dbverify script to generate an SQL script for the database.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"iii. After the script has been successfully run, continue configuring where you left off.\"\n                },\n                {\n                    \"text\": \"Execute the auto-generated SQL script on the database.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"ii) Execute the auto generated SQL script on database\"\n                },\n                {\n                    \"text\": \"Finally, run the factory setup again.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"iii. After the script has been successfully run, continue configuring where you left off.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 17.46
+    },
+    "cache_key": "c8957e2472462a5aabbfba1eb769004422b077b8689211f435bc7a05661321b6",
+    "reused": false,
+    "wall_seconds": 17.464504600000055,
+    "peak_gpu_gib": 3.0086708068847656
+  },
+  {
+    "id": "DEV_Q266",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Install IBM Packaging Utility versions 1.5 or 1.5.1 or use the stand-alone version of Packaging Utility versions 1.5 or 1.5.1.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"1. Install IBM Packaging Utility versions 1.5 or 1.5.1 or use the stand-alone version of Packaging Utility versions 1.5 or 1.5.1.\"\n    },\n    {\n      \"text\": \"Open a command-line utility.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"1. Open a command-line utility.\"\n    },\n    {\n      \"text\": \"Open the Packaging Utility directory:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"* Windows: \\n  * C:\\\\Program Files\\\\IBM\\\\Installation Manager\\\\Packaging Utility\\n  * Linux:\\n  * /opt/IBM/Installation Manager/Packaging Utility\\n  * UNIX:\\n  * /usr/local/IBM/Installation Manager/Packaging Utility\\n  * Mac OS X:\\n  * /Applications/IBM Installation Manager/Packaging Utility\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To install IBM Packaging Utility, follow these steps:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Install IBM Packaging Utility versions 1.5 or 1.5.1 or use the stand-alone version of Packaging Utility versions 1.5 or 1.5.1.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"1. Install IBM Packaging Utility versions 1.5 or 1.5.1 or use the stand-alone version of Packaging Utility versions 1.5 or 1.5.1.\"\n        },\n        {\n          \"text\": \"Open a command-line utility.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"1. Open a command-line utility.\"\n        },\n        {\n          \"text\": \"Open the Packaging Utility directory:\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"* Windows: \\n  * C:\\\\Program Files\\\\IBM\\\\Installation Manager\\\\Packaging Utility\\n  * Linux:\\n  * /opt/IBM/Installation Manager/Packaging Utility\\n  * UNIX:\\n  * /usr/local/IBM/Installation Manager/Packaging Utility\\n  * Mac OS X:\\n  * /Applications/IBM Installation Manager/Packaging Utility\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 23.2872
+    },
+    "cache_key": "a05adf5310e43e7c4c25210521c2ec9d8c9d201e507aefe761a063b8fe96fa89",
+    "reused": false,
+    "wall_seconds": 23.29132060000029,
+    "peak_gpu_gib": 2.9911909103393555
+  },
+  {
+    "id": "DEV_Q042",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The required version 8.5.5 or later of WebSphere Application Server has not been detected on this system.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The required version 8.5.5 or later of WebSphere Application Server has not been detected on this system.\"\n    },\n    {\n      \"text\": \"Select the WebSphere Application Server Package to install WebSphere Application Server and WebSphere Portal.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Select the WebSphere Application Server Package to install WebSphere Application Server and WebSphere Portal.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"why is my Portal 8.5 install saying it cannot detect WAS?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"The required version 8.5.5 or later of WebSphere Application Server has not been detected on this system.\"\n        },\n        {\n          \"text\": \"Select the WebSphere Application Server Package to install WebSphere Application Server and WebSphere Portal.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.5089
+    },
+    "cache_key": "a5731cc633854cd6cdf73fd42a5b037fb63e7bf3e40a4d80c9ed86644a9fe727",
+    "reused": false,
+    "wall_seconds": 10.513303799999903,
+    "peak_gpu_gib": 3.0092053413391113
+  },
+  {
+    "id": "DEV_Q210",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Adding too many device drivers to the WinPE deployment engine results in deployment failures.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"While it is a normal practice possible to add device drivers to the deployment engine, if you add too many, it can result in deployment failures.\"\n    },\n    {\n      \"text\": \"Deployment failures were the result of adding too many device drivers to the WinPE deployment engine.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 2,\n      \"quote\": \"[ERROR] DeployManager - Start; SUCCEEDED components: []; FAILED components: [hadoop]; Consumes : 44276ms\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Causes of 'Too many open files' errors include adding too many device drivers to the WinPE deployment engine.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1,\n        2\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.1473
+    },
+    "cache_key": "a0519c937a29ba6a2e764b660cadbb681b33c3c172d3fbd82b3c0a4162b97445",
+    "reused": false,
+    "wall_seconds": 9.151562600000034,
+    "peak_gpu_gib": 2.9870715141296387
+  },
+  {
+    "id": "DEV_Q232",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q076",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"The Oracle agent (rz) is reporting listeners and services as 'Inactive' even when those are active because the agent only verifies the first valid address in the definition of the listener.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The agent just executes the tnsping command and waits for its output to determine the listener status. In case tnsping returns an error message like \\\"ORA-12170: TNS:Connect timeout occurred\\\", the agent will take the target listener as Inactive by current design.\"\n        },\n        {\n            \"text\": \"The agent should verify status of each address one by one in a listener to avoid false alerts.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The agent should verify status of each address one by one in a listener to avoid false alerts.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"The Oracle agent (rz) is reporting listeners and services as 'Inactive' even when those are active because the agent only verifies the first valid address in the definition of the listener.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.0415
+    },
+    "cache_key": "747fab496646c20e4f5ee9ea420d73ec9542f5109f8e197f71496a3948044540",
+    "reused": false,
+    "wall_seconds": 11.045761800000037,
+    "peak_gpu_gib": 3.0025482177734375
+  },
+  {
+    "id": "DEV_Q184",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module <module_name>\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"why am i seeing 'CWSXM0100E: Multiple replies have been produced for a single request flow in module'\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\"\n        }\n      ]\n    },\n    {\n      \"text\": \"how to fix the issue\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"modify the code to stop outstanding processing when the Fan In primitive has stopped\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.2798
+    },
+    "cache_key": "8760e9fcbcb917cd510dea75682267f58fd1533a610227ac7ebbe3d0d3cd5f21",
+    "reused": false,
+    "wall_seconds": 9.283381599999757,
+    "peak_gpu_gib": 2.9817357063293457
+  },
+  {
+    "id": "DEV_Q021",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Ensure all configuration changes have been saved.\",\n            \"verdict\": \"MET\",\n            \"doc\": 1,\n            \"quote\": \"By doing this, your configuration changes will be persisted should the device reboot or reload.\"\n        },\n        {\n            \"text\": \"Remove the WSDL from the WS-Proxy configuration.\",\n            \"verdict\": \"MET\",\n            \"doc\": 1,\n            \"quote\": \"Click Control Panel\\nClick on Web Service Proxy\\nClick to edit the appropriate WS-Proxy\\nRemove the appropriate WSDL from the list of configured WSDLs displayed\\nClick Apply and Save the configuration changes you just made\"\n        },\n        {\n            \"text\": \"Add a WSDL Cache Policy to the WS-Proxy configuration.\",\n            \"verdict\": \"MET\",\n            \"doc\": 1,\n            \"quote\": \"Add a WSDL Cache Policy.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Ensure all configuration changes have been saved.\",\n            \"verdict\": \"MET\",\n            \"claims\": [1]\n        },\n        {\n            \"text\": \"Remove the WSDL from the WS-Proxy configuration.\",\n            \"verdict\": \"MET\",\n            \"claims\": [1]\n        },\n        {\n            \"text\": \"Add a WSDL Cache Policy to the WS-Proxy configuration.\",\n            \"verdict\": \"MET\",\n            \"claims\": [1]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.3006
+    },
+    "cache_key": "902c298fdd8672289ac6cc4288bf63ce82fc579f4e37b54cb8a73978ee845e0d",
+    "reused": false,
+    "wall_seconds": 12.30454379999992,
+    "peak_gpu_gib": 3.0041470527648926
+  },
+  {
+    "id": "TRAIN_Q436",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"/tmp or %TEMP% (Windows)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"After several attempts to deploy process apps, the /tmp or %TEMP% folder is filled with temp files.\"\n    },\n    {\n      \"text\": \"/tmp or %TEMP% (Windows)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"After several attempts to deploy process apps, the /tmp or %TEMP% folder is filled with temp files.\"\n    },\n    {\n      \"text\": \"/opt/ibm/BPM/v7.5/profiles/ProcCtr01/temp/com.ibm.bpm.fds (Linux)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"For the OS temporary and BPM temp directory. These are not cleaned up from BPM.\"\n    },\n    {\n      \"text\": \"/opt/ibm/BPM/v7.5/profiles/ProcCtr01/wstemp (Linux)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"For the OS temporary and BPM temp directory. These are not cleaned up from BPM.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"DELETE FILES FROM THE /TMP OR %TEMP% FOLDER.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"/tmp or %TEMP% (Windows)\"\n        },\n        {\n          \"text\": \"/opt/ibm/BPM/v7.5/profiles/ProcCtr01/temp/com.ibm.bpm.fds (Linux)\"\n        },\n        {\n          \"text\": \"/opt/ibm/BPM/v7.5/profiles/ProcCtr01/wstemp (Linux)\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.671
+    },
+    "cache_key": "f66306824d58d65eaa5e7fb31713d91b5d205d9f4cec3482b95fe1fa92d31ccd",
+    "reused": false,
+    "wall_seconds": 15.675281000000268,
+    "peak_gpu_gib": 3.0060982704162598
+  },
+  {
+    "id": "DEV_Q224",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To set the HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"weblogic; weblogic.xml; secure cookies Atlas TECHNOTE (FAQ)\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"how to set HttpOnly and secure flag in Oracle Weblogic 12c to secure IBM Atlas\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"open the Weblogic.xml file located in the $DOMAIN_HOME/servers/<APPSERVER NAME>/tmp/_WL_user/<APPLICATION NAME>/<random_string>/war/WEB-INF directory\"\n        },\n        {\n          \"text\": \"add the following lines to the Weblogic.xml file:\"\n        },\n        {\n          \"text\": \"<security-constraint>\"\n        },\n        {\n          \"text\": \"<web-resource-collection>\"\n        },\n        {\n          \"text\": \"<web-resource-name>Secure Cookies</web-resource-name>\"\n        },\n        {\n          \"text\": \"<url-pattern>/*</url-pattern>\"\n        },\n        {\n          \"text\": \"<http-method>GET</http-method>\"\n        },\n        {\n          \"text\": \"<http-method>POST</http-method>\"\n        },\n        {\n          \"text\": \"</web-resource-collection>\"\n        },\n        {\n          \"text\": \"<auth-constraint>\"\n        },\n        {\n          \"text\": \"<role-name>ATLAS_USER</role-name>\"\n        },\n        {\n          \"text\": \"</auth-constraint>\"\n        },\n        {\n          \"text\": \"</security-constraint>\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 18.2276
+    },
+    "cache_key": "b15ab57cdfcc3e84e11209d2f7a03d151fbb0e10754da88e137e38dfdffe069a",
+    "reused": false,
+    "wall_seconds": 18.231838499999867,
+    "peak_gpu_gib": 3.012220859527588
+  },
+  {
+    "id": "DEV_Q186",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The silent uninstall of the ITCAM for MQ agent fails because the License Agreement must be agreed to.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"License Agreement=I agree to use the software only in accordance with the installed license.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The silent uninstall of the ITCAM for MQ agent fails because the License Agreement must be agreed to.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 6.8671
+    },
+    "cache_key": "f531b6b4d677560357bc745b0cc52caef36c98e4c7ff4edc3ae02c78b58b4ac7",
+    "reused": false,
+    "wall_seconds": 6.872345100000075,
+    "peak_gpu_gib": 2.9865870475769043
+  },
+  {
+    "id": "TRAIN_Q415",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"com.filenet.wcm.api.EncryptionException: Problem initializing encryption/decryption with keyId 7d3f93e3, size 256 bits.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"java.security.InvalidKeyException: Illegal key size or default parameters\"\n    },\n    {\n      \"text\": \"AE SecurityCheckFilter; JSSE; unlimited strength\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 2,\n      \"quote\": \"AE SecurityCheckFilter; JSSE; unlimited strength TECHNOTE (TROUBLESHOOTING)\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Why do users receive an 'Invalid Credentials' Error when logging into Workplace XT after changing the 'User must change password at next logon', parameter in Microsoft Active Directory?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"com.filenet.wcm.api.EncryptionException: Problem initializing encryption/decryption with keyId 7d3f93e3, size 256 bits.\"\n        },\n        {\n          \"text\": \"AE SecurityCheckFilter; JSSE; unlimited strength\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.2929
+    },
+    "cache_key": "1ab7e131ca1ddd6fe7a3031d91d97a42d17973c5335808e6727575131c584168",
+    "reused": false,
+    "wall_seconds": 11.296206799999709,
+    "peak_gpu_gib": 2.9781031608581543
+  },
+  {
+    "id": "TRAIN_Q482",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: claim is not a literal candidate excerpt",
+      "audit": null,
+      "raw": "{\n  \"claims\": [\n    {\n      \"text\": \"There is not a limit to the number of items that can be listed within an \\\"in\\\" list as part of a where clause.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"The short answer is no limit.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"There is not a limit to the number of items that can be listed within an \\\"in\\\" list as part of a where clause.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}",
+      "seconds": 5.6996
+    },
+    "cache_key": "1ab3a4f5b46eb10419c97e29d7fe349d139ae2a22e8cdf0668aa6eea8d1ff271",
+    "reused": false,
+    "wall_seconds": 5.702342599999611,
+    "peak_gpu_gib": 2.9574737548828125
+  },
+  {
+    "id": "DEV_Q295",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The high CPU and hung threads in WebSphere Application Server are likely due to a hung thread detected by the WebSphere Application Server's hung thread detector.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"WSVR0605W: Thread \\\"WebContainer : 2\\\" (00000035) has been active for 624048 milliseconds and may be hung.\"\n    },\n    {\n      \"text\": \"The detected thread is active for a long time (683953 milliseconds in the given example) and may be causing the server to hang.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"WSVR0605W: Thread \\\"WebContainer : 2\\\" (00000035) has been active for 624048 milliseconds and may be hung.\"\n    },\n    {\n      \"text\": \"The threads may be related to the WebSphere WLM Dispatch Thread, as indicated by the stack trace.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"BBOO0221W: WSVR0605W: Thread \\\"WebSphere WLM Dispatch Thread t=008a6b70\\\" (0000006a) has been active for 683953 milliseconds and may be hung.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The high CPU and hung threads in WebSphere Application Server are likely due to a hung thread detected by the WebSphere Application Server's hung thread detector.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"The high CPU and hung threads in WebSphere Application Server are likely due to a hung thread detected by the WebSphere Application Server's hung thread detector.\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"WSVR0605W: Thread \\\"WebContainer : 2\\\" (00000035) has been active for 624048 milliseconds and may be hung.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.0886
+    },
+    "cache_key": "0b38b2bd0252a40d9dbec31e362e4871a67a414c9007a0832f7255fffefbcaee",
+    "reused": false,
+    "wall_seconds": 19.093748799999958,
+    "peak_gpu_gib": 3.0550522804260254
+  },
+  {
+    "id": "DEV_Q109",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Web user accounts can be authenticated against an LDAP server in IBM Integration Bus V10.0.0.4 and later versions.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"However, under some circumstances it is possible for a remote user to be authenticated without providing valid credentials.\"\n        },\n        {\n            \"text\": \"A remote user can be authenticated without providing valid credentials.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"However, under some circumstances it is possible for a remote user to be authenticated without providing valid credentials.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details about the authentication vulnerability affecting IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"Web user accounts can be authenticated against an LDAP server in IBM Integration Bus V10.0.0.4 and later versions.\",\n                    \"verdict\": \"SUPPORTED\"\n                },\n                {\n                    \"text\": \"Under certain circumstances, a remote user can be authenticated without providing valid credentials.\",\n                    \"verdict\": \"SUPPORTED\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.556
+    },
+    "cache_key": "17b9c149681774a42e302b5cab61310c5d4c8e357c170b4702497685365f25c5",
+    "reused": false,
+    "wall_seconds": 11.560336099999859,
+    "peak_gpu_gib": 3.0042362213134766
+  },
+  {
+    "id": "TRAIN_Q077",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The connection to Rule Team Server or Decision Center might fail with the message \\\"Connection with [Rule Team Server or Decision Center] has failed\\\" in the Eclipse UI.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 3,\n      \"quote\": \"The connection to Rule Team Server or Decision Center might fail with the message \\\"Connection with [Rule Team Server or Decision Center] has failed\\\" in the Eclipse UI.\"\n    },\n    {\n      \"text\": \"Attempts to open a Test Suite using IBM Rational Quality Manager client results in the error \\\"Unable to retrieve the specified test suite.\\\"\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 4,\n      \"quote\": \"The full error message is as follows: \\n* Alert\\nUnable to retrieve the specified test suite. The tab for this failed to load.\\nartifact will be closed.\\nDetail:\\nCRJAZ0215I Item not found:\\ncom.ibm.rqm.executionframework.common.model.impl.AdapterRequestHandleImp\\nl@24342434 (stateID: [UUD_LxyjV5hdEd61X5WsHaOK3Q],itemID: [UUID_lxfoUJhdEd61X5WsHaOK3Q],origin:,immutable:)\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The connection to Rule Team Server or Decision Center might fail with the message \\\"Connection with [Rule Team Server or Decision Center] has failed\\\" in the Eclipse UI.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        3\n      ]\n    },\n    {\n      \"text\": \"Attempts to open a Test Suite using IBM Rational Quality Manager client results in the error \\\"Unable to retrieve the specified test suite.\\\"\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        4\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 17.3756
+    },
+    "cache_key": "5c7005b0e54e7450343d1984ce22f969ea63e591d717b00b502d8a32c5ca6475",
+    "reused": false,
+    "wall_seconds": 17.379715500000202,
+    "peak_gpu_gib": 3.0076065063476562
+  },
+  {
+    "id": "TRAIN_Q493",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"A security vulnerability has been identified in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition (CVE-2017-1741)\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Security BULLETIN SUMMARY IBM WebSphere Application Server is shipped with IBM Tivoli Network Manager IP Edition versions 3.9 and 4.1.1; IBM WebSphere Application Server is a required product for IBM Tivoli Network Manager IP Edition version 4.2. Information about a security vulnerability affecting IBM WebSphere Application Server has been published in a security bulletin.\"\n        },\n        {\n            \"text\": \"Where can I find this information?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The information about the security vulnerability in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition, can be found in the following documents:\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"1. swg22013312.txt\\n2. swg22015623.txt\\n3. ibm10717345.txt\\n4. swg22015618.txt\\n5. swg22016123.txt\"\n                }\n            ]\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details regarding Security Bulletin: A security vulnerability has been identified in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition (CVE-2017-1741)\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The information about the security vulnerability in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition, can be found in the following documents:\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"1. swg22013312.txt\\n2. swg22015623.txt\\n3. ibm10717345.txt\\n4. swg22015618.txt\\n5. swg22016123.txt\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 27.0771
+    },
+    "cache_key": "732b7981c2a9c819d7b0ab127e931b1fb313282cce189752f5d363bb865a3799",
+    "reused": false,
+    "wall_seconds": 27.080994000000373,
+    "peak_gpu_gib": 3.008138656616211
+  },
+  {
+    "id": "DEV_Q100",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"The ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Note: This version of ITCAM Agent for WebSphere Application Report can be used with ITCAM Agent for WebSphere Applications version 7.1 or 7.2.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"The ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 7.0897
+    },
+    "cache_key": "ee555ee2faf6e23d14199ed2808e9d08793e1af16e29e918458710ca4c2a8219",
+    "reused": false,
+    "wall_seconds": 7.093335699999898,
+    "peak_gpu_gib": 3.0069851875305176
+  },
+  {
+    "id": "DEV_Q074",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"A vulnerability in WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"SUMMARY\\nA vulnerability in WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\"\n        },\n        {\n            \"text\": \"Information about a security vulnerability affecting IBM WebSphere Application Server has been published in a security bulletin.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 2,\n            \"quote\": \"SUMMARY\\nIBM WebSphere Application Server is shipped as a component of IBM SOA Policy Gateway Pattern for AIX Server 2.5 and IBM SOA Policy Gateway Pattern for Red Hat Enterprise Linux Server. Information about a security vulnerability affecting IBM WebSphere Application Server has been published in a security bulletin.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"Details about the vulnerability, such as summary, affected products and versions, and proposed actions.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"A vulnerability in WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"SUMMARY\\nA vulnerability in WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\"\n                },\n                {\n                    \"text\": \"Affected products and versions include IBM SOA Policy Gateway Pattern for AIX Server 2.5 and IBM SOA Policy Gateway Pattern for Red Hat Enterprise Linux Server 2.5.\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 2,\n                    \"quote\": \"SUMMARY\\nIBM WebSphere Application Server is shipped as a component of IBM SOA Policy Gateway Pattern for AIX Server 2.5 and IBM SOA Policy Gateway Pattern for Red Hat Enterprise Linux Server. Information about a security vulnerability affecting IBM WebSphere Application Server has been published in a security bulletin.\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 19.8138
+    },
+    "cache_key": "fe9ff6088c56d664d360f129aa3305fecf1548d5cb01576a0e154a92b8bdf3b3",
+    "reused": false,
+    "wall_seconds": 19.817733299999873,
+    "peak_gpu_gib": 2.9988231658935547
+  },
+  {
+    "id": "TRAIN_Q583",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"The installer is unable to run in graphical mode.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The installer is unable to run in graphical mode. Try running the installer with the -console or -silent flag.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"To resolve the issue, you can try running the installer with the -console or -silent flag.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        },\n        {\n            \"text\": \"The installer is unable to run in graphical mode.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The installer is unable to run in graphical mode. Try running the installer with the -console or -silent flag.\"\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.1427
+    },
+    "cache_key": "fb07165a947e572c3ca8e3438abd0a3c67ea8c61e991666572c21b5bd8cbd3e1",
+    "reused": false,
+    "wall_seconds": 8.146135000000413,
+    "peak_gpu_gib": 2.9743666648864746
+  },
+  {
+    "id": "DEV_Q223",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Yes, you can use Chrome browser for viewing Monitor 801 Cognos report viewer widget.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"You can use Chrome browser for viewing Monitor 801 Cognos report viewer widget.\"\n    },\n    {\n      \"text\": \"However, some users have reported issues when trying to view Cognos reports from Report Viewer widget within Business Space using Google Chrome.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"However, some users have reported issues when trying to view Cognos reports from Report Viewer widget within Business Space using Google Chrome.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Can I use Chrome browser for viewing Monitor 801 Cognos report viewer widget?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Yes, you can use Chrome browser for viewing Monitor 801 Cognos report viewer widget.\",\n          \"verdict\": \"SUPPORTED\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.2859
+    },
+    "cache_key": "5d97f8c5635a74d21e41abd4c00b9e32c57519b8815afa29c9bdc96f4116b3db",
+    "reused": false,
+    "wall_seconds": 10.290879199999836,
+    "peak_gpu_gib": 3.0102696418762207
+  },
+  {
+    "id": "TRAIN_Q081",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"'Access is denied' error during ICC installation\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"When trying to install a new ICC version or fixpack on an already existing system the installation can fail with an error such as:\"\n    },\n    {\n      \"text\": \"System registry check required\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"This issue can be resolved by running the installation as an administrator or by checking the system's registry to ensure that the necessary permissions are set correctly.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"How to resolve 'Access is denied' error during ICC installation\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"'Access is denied' error during ICC installation\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"When trying to install a new ICC version or fixpack on an already existing system the installation can fail with an error such as:\"\n        },\n        {\n          \"text\": \"Run installation as administrator\",\n          \"verdict\": \"SUPPORTED\",\n          \"doc\": 1,\n          \"quote\": \"This issue can be resolved by running the installation as an administrator or by checking the system's registry to ensure that the necessary permissions are set correctly.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 12.3648
+    },
+    "cache_key": "1d8515b456b14533f22302fb15876a7d1746fe8f3440fb5a79e40c89fe3b9578",
+    "reused": false,
+    "wall_seconds": 12.36921570000004,
+    "peak_gpu_gib": 2.999887466430664
+  },
+  {
+    "id": "DEV_Q194",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Set a WebSphere custom property to automatically generate a javacore or print a thread dump in the native_stdout.log for Solaris and HP-UX when a WSVR0605W message is written out to the SystemOut.log file.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Setting a WebSphere custom property, the hung thread detector will automatically generate a javacore, or print a thread dump in the native_stdout.log for Solaris and HP-UX, when a WSVR0605W message is written out to the SystemOut.log file.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To generate Javacores automatically in on hung threads reported in SystemOut.log for WebSphere Application Server.\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Set a WebSphere custom property to automatically generate a javacore or print a thread dump in the native_stdout.log for Solaris and HP-UX when a WSVR0605W message is written out to the SystemOut.log file.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 10.5565
+    },
+    "cache_key": "306462798ed6aef94533bf93c7e54aef27b1c87fd20aed529fdeebebe239ffb2",
+    "reused": false,
+    "wall_seconds": 10.561480200000005,
+    "peak_gpu_gib": 3.0256214141845703
+  },
+  {
+    "id": "DEV_Q101",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Security Bulletin: WebSphere Message Broker Toolkit and IBM Integration Toolkit cannot connect to a remote WebSphere Message Broker broker or IBM Integration Bus node with a TLS-compliant cipher (CVE-2015-0118)\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"WebSphere Message Broker Toolkit and IBM Integration Toolkit cannot connect to remote WebSphere Message Broker or IBM Integration Bus node with a TLS-compliant cipher.\"\n    },\n    {\n      \"text\": \"Where can I find this information?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"Details regarding Security Bulletin: WMB and IIB Toolkit cannot connect to a remote WMB broker or IIB node with a TLS-compliant cipher (CVE-2015-0118)\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 9.2702
+    },
+    "cache_key": "a2dad6da4e28c7a793b5e860a7b33647e8eba25422985aaddf348f2d2cbe8b5f",
+    "reused": false,
+    "wall_seconds": 9.274438999999802,
+    "peak_gpu_gib": 3.0073399543762207
+  },
+  {
+    "id": "TRAIN_Q299",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"With Installation Manager, there is now a single package containing both the WebSphere App server fixpack and the JDK.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"For WebSphere Application Server V8 and higher both JDK and WebSphere Application Server updates are part of a single bundle.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"When did this occur, starting with which version of WebSphere?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"With Installation Manager, there is now a single package containing both the WebSphere App server fixpack and the JDK.\"\n        },\n        {\n          \"text\": \"For WebSphere Application Server version V7 and below, you should download the latest JDK fix pack and install it using IBM WebSphere's UpdateInstaller.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 8.3654
+    },
+    "cache_key": "a4b7884eb4137bbb4e1f2ef8b804705d0e7d323b768fb7df008e3a8aafc198d8",
+    "reused": false,
+    "wall_seconds": 8.370114400000148,
+    "peak_gpu_gib": 3.0273404121398926
+  },
+  {
+    "id": "TRAIN_Q541",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"Remove the role/group 'Express Authors' from the user's associated groups.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"Remove 'Express Authors' from the groups and roles.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"How to remove the 'Cognos Advanced Workspace' icon from Cognos Connection and prevent users from opening reports within Cognos Advanced Workspace.\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                1\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 5.7946
+    },
+    "cache_key": "fc0dab80e9d611595403056f6aee6667880d452fd2601ab690d21572b91a92fb",
+    "reused": false,
+    "wall_seconds": 5.798535599999923,
+    "peak_gpu_gib": 2.998380184173584
+  },
+  {
+    "id": "TRAIN_Q487",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"IBM API Connect Portal is affected by multiple Drupal vulnerabilities\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"API Connect Portal is affected by multiple Drupal vulnerabilities.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"details regarding Security Bulletin: API Connect Portal is affected by multiple Drupal vulnerabilities\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"IBM API Connect Portal is affected by multiple Drupal vulnerabilities\"\n                },\n                {\n                    \"text\": \"CVE-2017-6924\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"CVE-2017-6924 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-6924]\"\n                },\n                {\n                    \"text\": \"CVE-2017-6923\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"CVE-2017-6923 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-6923]\"\n                },\n                {\n                    \"text\": \"CVE-2015-7875\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"CVE-2015-7875 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-7875]\"\n                },\n                {\n                    \"text\": \"CVE-2017-6925\",\n                    \"verdict\": \"SUPPORTED\",\n                    \"doc\": 1,\n                    \"quote\": \"CVE-2017-6925 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-6925]\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 22.3049
+    },
+    "cache_key": "19aaa27cb60ae690326b4a5b5139cf99831cf739eaa7f0d134d56b5db8781200",
+    "reused": false,
+    "wall_seconds": 22.308555299999625,
+    "peak_gpu_gib": 2.972956657409668
+  },
+  {
+    "id": "TRAIN_Q208",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n    \"claims\": [\n        {\n            \"text\": \"The IBM Developer for z Systems and Rational Developer for z Systems host and client are compatible at different levels.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"The host is backward and forward compatible with the client, meaning that a client running a lower version of the host can connect to a host running a higher version of the host.\"\n        },\n        {\n            \"text\": \"The client is not backward and forward compatible with the host.\",\n            \"verdict\": \"SUPPORTED\",\n            \"doc\": 1,\n            \"quote\": \"However, the client is not backward and forward compatible with the host, meaning that a host running a lower version of the client cannot connect to a client running a higher version of the client.\"\n        }\n    ],\n    \"requirements\": [\n        {\n            \"text\": \"What levels of the IBM Developer for z Systems and Rational Developer for z Systems host and client are compatible?\",\n            \"verdict\": \"MET\",\n            \"claims\": [\n                {\n                    \"text\": \"The IBM Developer for z Systems and Rational Developer for z Systems host and client are compatible at different levels.\",\n                    \"verdict\": \"SUPPORTED\"\n                }\n            ]\n        }\n    ],\n    \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 15.8216
+    },
+    "cache_key": "bcf5b23f914291dcc3fec6f2a41a3ef25da95d14324b35a5f79678885ac9b91e",
+    "reused": false,
+    "wall_seconds": 15.825927999999749,
+    "peak_gpu_gib": 2.9870715141296387
+  },
+  {
+    "id": "TRAIN_Q414",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q410",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To disable clickjacking in IBM Content Navigator 2.0.3 Fixpack (FileNet P8 5.2.1 FP5, OS AIX 7.1), you can follow these steps:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"Add the following line to the http.conf file:\\n\\\"Header always append X-Frame-Options DENY\\\"\\n\\nLoad the headers module:\\n#LoadModule headers_module modules/mod_headers.so\\n\\nRestart the web server.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To disable clickjacking in IBM Content Navigator 2.0.3 Fixpack (FileNet P8 5.2.1 FP5, OS AIX 7.1), you can follow these steps:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Add the following line to the http.conf file:\"\n        },\n        {\n          \"text\": \"Load the headers module:\"\n        },\n        {\n          \"text\": \"Restart the web server.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 16.0172
+    },
+    "cache_key": "335eb1b114c88bb1721b7992b84b6f1991e3b456b633a66c1d04f65030b063e5",
+    "reused": false,
+    "wall_seconds": 16.02152049999995,
+    "peak_gpu_gib": 3.00689697265625
+  },
+  {
+    "id": "TRAIN_Q063",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"To get the ODM 8.5.1.2 fixpack, you need to download the corresponding file for your platform from the following table:\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"1. Download the file in the table.\\n2. Extract the contents of the download file to a new folder.\\n3. If you use WebSphere Application Server, download the profile templates for your component.\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"To get the ODM 8.5.1.2 fixpack, you need to download the corresponding file for your platform from the following table:\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        1\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 11.5042
+    },
+    "cache_key": "861e642ff2f462415ba8dcad94f5e71c87633612c0edb06130abae28995bebe6",
+    "reused": false,
+    "wall_seconds": 11.509625299999698,
+    "peak_gpu_gib": 3.0484213829040527
+  },
+  {
+    "id": "TRAIN_Q537",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "reason": "INVALID_STRUCTURE: Expecting value: line 1 column 1 (char 0)",
+      "audit": null,
+      "raw": "```json\n{\n  \"claims\": [\n    {\n      \"text\": \"Stop both Impact and GUI server.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"$IMPACT_HOME/install/tools/nci_changehost\"\n    },\n    {\n      \"text\": \"Update hostname on Impact host.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"\"\n    },\n    {\n      \"text\": \"In a Netcool/Impact split installation, use the nci_changehost script to update the host name of the Impact Server server.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"On the Impact Server server, run the nci_changehost script by entering the command :$IMPACT_HOME/install/tools/nci_changehost\"\n    },\n    {\n      \"text\": \"In a Netcool/Impact combined installation, use the nci_changehost script to update the host name of the Impact Server server.\",\n      \"verdict\": \"SUPPORTED\",\n      \"doc\": 1,\n      \"quote\": \"On the server run the nci_changehost script, by running the command : $IMPACT_HOME/install/tools/nci_changehost newhostname.server.com impactadminps\"\n    }\n  ],\n  \"requirements\": [\n    {\n      \"text\": \"How to change the HSQLDB password?\",\n      \"verdict\": \"MET\",\n      \"claims\": [\n        {\n          \"text\": \"Stop both Impact and GUI server.\"\n        },\n        {\n          \"text\": \"Update hostname on Impact host.\"\n        },\n        {\n          \"text\": \"In a Netcool/Impact split installation, use the nci_changehost script to update the host name of the Impact Server server.\"\n        },\n        {\n          \"text\": \"In a Netcool/Impact combined installation, use the nci_changehost script to update the host name of the Impact Server server.\"\n        }\n      ]\n    }\n  ],\n  \"applicability\": \"MATCH\"\n}\n```",
+      "seconds": 22.8055
+    },
+    "cache_key": "a42a80c6a190fe0e6386af4d77e05283f2b95e09d41ead6af96ea5ff2d4234dc",
+    "reused": false,
+    "wall_seconds": 22.8097901000001,
+    "peak_gpu_gib": 2.978766918182373
+  }
+]

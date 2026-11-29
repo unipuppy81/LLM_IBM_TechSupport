@@ -1,0 +1,94 @@
+{
+  "dataset": "test_clean.json",
+  "test_previously_used": true,
+  "independent_test": false,
+  "nli_threshold": 0.0003734179772436619,
+  "app_threshold": 0.29709747433662415,
+  "base": {
+    "correct": 41,
+    "false_refusal": 5,
+    "impossible_response": 34,
+    "technical_correctness_pct": 51.25,
+    "false_refusal_pct": 6.25,
+    "impossible_response_pct": 85.0,
+    "youden_j_pp": 8.75,
+    "token_f1_pct": 18.05,
+    "all_three_improved_or_equal": false,
+    "mixed_refusal_markers": 0,
+    "verdict_counts": {
+      "CORRECT": 41,
+      "INCORRECT": 12,
+      "NOT_APPLICABLE": 40,
+      "UNCERTAIN": 21,
+      "REFUSED": 5,
+      "PARTIAL": 1
+    }
+  },
+  "base_rag_c1": {
+    "correct": 46,
+    "false_refusal": 5,
+    "impossible_response": 29,
+    "technical_correctness_pct": 57.5,
+    "false_refusal_pct": 6.25,
+    "impossible_response_pct": 72.5,
+    "youden_j_pp": 21.25,
+    "token_f1_pct": 29.31,
+    "all_three_improved_or_equal": true,
+    "mixed_refusal_markers": 0,
+    "verdict_counts": {
+      "CORRECT": 46,
+      "NOT_APPLICABLE": 40,
+      "INCORRECT": 10,
+      "UNCERTAIN": 19,
+      "REFUSED": 5
+    }
+  },
+  "arms": {
+    "lora": {
+      "correct": 36,
+      "false_refusal": 7,
+      "impossible_response": 34,
+      "technical_correctness_pct": 45.0,
+      "false_refusal_pct": 8.75,
+      "impossible_response_pct": 85.0,
+      "youden_j_pp": 6.25,
+      "token_f1_pct": 35.4,
+      "all_three_improved_or_equal": false,
+      "mixed_refusal_markers": 0,
+      "verdict_counts": {
+        "CORRECT": 36,
+        "INCORRECT": 26,
+        "NOT_APPLICABLE": 40,
+        "REFUSED": 7,
+        "UNCERTAIN": 11
+      },
+      "generation_seconds": 485.3786113000024,
+      "applicability_seconds": 65.635347599964,
+      "nli_seconds": 11.03815190000023,
+      "peak_generation_gpu_gib": 3.0635509490966797
+    },
+    "qlora": {
+      "correct": 26,
+      "false_refusal": 24,
+      "impossible_response": 27,
+      "technical_correctness_pct": 32.5,
+      "false_refusal_pct": 30.0,
+      "impossible_response_pct": 67.5,
+      "youden_j_pp": 2.5,
+      "token_f1_pct": 26.24,
+      "all_three_improved_or_equal": false,
+      "mixed_refusal_markers": 0,
+      "verdict_counts": {
+        "CORRECT": 26,
+        "REFUSED": 24,
+        "NOT_APPLICABLE": 40,
+        "INCORRECT": 23,
+        "UNCERTAIN": 7
+      },
+      "generation_seconds": 439.85146480002004,
+      "applicability_seconds": 46.2428384000159,
+      "nli_seconds": 7.3272657999477815,
+      "peak_generation_gpu_gib": 1.2605476379394531
+    }
+  }
+}

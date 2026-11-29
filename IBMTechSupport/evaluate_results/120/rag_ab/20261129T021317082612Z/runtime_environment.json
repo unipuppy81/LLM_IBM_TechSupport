@@ -1,0 +1,10 @@
+{
+  "python": "3.12.10",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "torch": "2.14.1+cu126",
+    "transformers": "4.57.3",
+    "sentence-transformers": "5.7.0",
+    "huggingface-hub": "0.36.2"
+  }
+}

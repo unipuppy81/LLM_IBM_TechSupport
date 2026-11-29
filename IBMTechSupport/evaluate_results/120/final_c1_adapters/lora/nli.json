@@ -1,0 +1,3218 @@
+[
+  {
+    "id": "TRAIN_Q400",
+    "nli": {
+      "grounding": 0.9659446477890015,
+      "claims": [
+        {
+          "claim": "IBM MQ could allow an authenticated user to potentially cause a denial of service by saving an incorrect channel status inquiry.",
+          "entailment": 0.9659446477890015,
+          "contradiction_at_best_window": 0.007742324378341436,
+          "window_index": 4
+        }
+      ],
+      "window_count": 6
+    },
+    "seconds": 0.13813660000596428
+  },
+  {
+    "id": "DEV_Q025",
+    "nli": {
+      "grounding": 0.7852898836135864,
+      "claims": [
+        {
+          "claim": "Import the certification file into the agent by doing the following command:",
+          "entailment": 0.9844877123832703,
+          "contradiction_at_best_window": 0.000548357842490077,
+          "window_index": 2
+        },
+        {
+          "claim": "Note : You can use either .cer or .pem.",
+          "entailment": 0.964532196521759,
+          "contradiction_at_best_window": 0.004249441437423229,
+          "window_index": 2
+        },
+        {
+          "claim": "Make sure the file is in ASCII not binary.",
+          "entailment": 0.7852898836135864,
+          "contradiction_at_best_window": 0.018919507041573524,
+          "window_index": 0
+        },
+        {
+          "claim": "Where the /usr/ITM/JRE is your Java location and <fileName> is your file name.",
+          "entailment": 0.9953786134719849,
+          "contradiction_at_best_window": 0.0018207902321591973,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.6345428999993601
+  },
+  {
+    "id": "TRAIN_Q490",
+    "nli": {
+      "grounding": 0.4129196107387543,
+      "claims": [
+        {
+          "claim": "DWC 9.3 is packaged with WAS 8.5.5.4 and due to known vulnerabilities has SSLV3 disabled.",
+          "entailment": 0.4129196107387543,
+          "contradiction_at_best_window": 0.013812686316668987,
+          "window_index": 3
+        },
+        {
+          "claim": "However TWS 9.2 and earlier versions use SSLv3 by default and so the DWC 9.3 cannot connect",
+          "entailment": 0.8781136870384216,
+          "contradiction_at_best_window": 0.010138043202459812,
+          "window_index": 3
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.09312879999924917
+  },
+  {
+    "id": "DEV_Q159",
+    "nli": {
+      "grounding": 0.003022739663720131,
+      "claims": [
+        {
+          "claim": "IBM Integration Bus is affected by an Apache Tomcat related vulnerability (CVE-2017-7674).",
+          "entailment": 0.003022739663720131,
+          "contradiction_at_best_window": 0.9805116057395935,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.03910919999907492
+  },
+  {
+    "id": "TRAIN_Q337",
+    "nli": {
+      "grounding": 0.015939293429255486,
+      "claims": [
+        {
+          "claim": "The required check was added.",
+          "entailment": 0.015939293429255486,
+          "contradiction_at_best_window": 0.022739199921488762,
+          "window_index": 2
+        },
+        {
+          "claim": "The queue manager will now start",
+          "entailment": 0.03374462202191353,
+          "contradiction_at_best_window": 0.041765544563531876,
+          "window_index": 2
+        },
+        {
+          "claim": "as expected when AutoPermitStandby has been specified in the",
+          "entailment": 0.01680597849190235,
+          "contradiction_at_best_window": 0.7214553356170654,
+          "window_index": 2
+        },
+        {
+          "claim": "qm.ini file.",
+          "entailment": 0.03536246716976166,
+          "contradiction_at_best_window": 0.13081958889961243,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.13107160000072327
+  },
+  {
+    "id": "TRAIN_Q041",
+    "nli": {
+      "grounding": 0.9844145774841309,
+      "claims": [
+        {
+          "claim": "IBM MQ Appliance has addressed a vulnerability in Network Security Services (NSS).",
+          "entailment": 0.9844145774841309,
+          "contradiction_at_best_window": 0.0027598387096077204,
+          "window_index": 3
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.04601919999549864
+  },
+  {
+    "id": "TRAIN_Q593",
+    "nli": {
+      "grounding": 0.009072178974747658,
+      "claims": [
+        {
+          "claim": "To delete an existing database:",
+          "entailment": 0.03995629400014877,
+          "contradiction_at_best_window": 0.22582252323627472,
+          "window_index": 1
+        },
+        {
+          "claim": "There is no \"delete\" command .",
+          "entailment": 0.026500659063458443,
+          "contradiction_at_best_window": 0.06319133937358856,
+          "window_index": 1
+        },
+        {
+          "claim": "You must actually delete the database from the file system ( C:\\<your WASCE folder>\\var\\derby\\<your database name>).",
+          "entailment": 0.009072178974747658,
+          "contradiction_at_best_window": 0.004759344272315502,
+          "window_index": 1
+        },
+        {
+          "claim": "The database must not be booted when you remove a database.",
+          "entailment": 0.9914587140083313,
+          "contradiction_at_best_window": 0.0015867574838921428,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.06588149999879533
+  },
+  {
+    "id": "TRAIN_Q101",
+    "nli": {
+      "grounding": 0.8852282762527466,
+      "claims": [
+        {
+          "claim": "Uncheck the Approval box and the S-TAPs should start connecting .",
+          "entailment": 0.8852282762527466,
+          "contradiction_at_best_window": 0.006591613870114088,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.030063600002904423
+  },
+  {
+    "id": "DEV_Q218",
+    "nli": {
+      "grounding": 0.027464108541607857,
+      "claims": [
+        {
+          "claim": "Because of an interface change in IBM Pure Application System 2.1.2.0, and in 2.2.0.0 and greater, installation and upgrade of IBM MQ at the latest maintenance level contained in the pattern-type failed.",
+          "entailment": 0.027464108541607857,
+          "contradiction_at_best_window": 0.07668455690145493,
+          "window_index": 2
+        },
+        {
+          "claim": "The installation appeared to succeed, but IBM MQ 8.0.0.2 was installed and the subsequent fixpack update was not applied.",
+          "entailment": 0.9869343042373657,
+          "contradiction_at_best_window": 0.0007300068391487002,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.07884029999695485
+  },
+  {
+    "id": "DEV_Q277",
+    "nli": {
+      "grounding": 0.9052205085754395,
+      "claims": [
+        {
+          "claim": "Transient user support [http://www-01.ibm.com/support/knowledgecenter/SSHRKX_8.5.0/mp/overview/new_cf08.dita?lang=en] has been introduced for SAML TAI [http://www-01.ibm.com/support/knowledgecenter/SSHRKX_8.5.0/mp/wcm/wcm_secure_int_tai_auth.dita?lang=en] starting with Cumulative Fix (CF) #8 for 8.5.",
+          "entailment": 0.9052205085754395,
+          "contradiction_at_best_window": 0.014088484458625317,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.06164439999702154
+  },
+  {
+    "id": "DEV_Q031",
+    "nli": {
+      "grounding": 0.014086542651057243,
+      "claims": [
+        {
+          "claim": "There are multiple http requests made from Decision Center to SSP in order to start the test suite run and check its status.",
+          "entailment": 0.026521814987063408,
+          "contradiction_at_best_window": 0.0031532433349639177,
+          "window_index": 2
+        },
+        {
+          "claim": "When a load balancer is used, it is not guaranteed that each http request from the Decision Center is routed to the same SSP.",
+          "entailment": 0.014086542651057243,
+          "contradiction_at_best_window": 0.07251597195863724,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.049225700000533834
+  },
+  {
+    "id": "TRAIN_Q158",
+    "nli": {
+      "grounding": 0.9474589228630066,
+      "claims": [
+        {
+          "claim": "The create_web_client_war.sh script that creates the web_client.war file contains a change directory (CD) operating system command so the WorkplaceXT directory will be included in the archive.",
+          "entailment": 0.9474589228630066,
+          "contradiction_at_best_window": 0.010805068537592888,
+          "window_index": 1
+        },
+        {
+          "claim": "This CD command fails with a \"No such file or directory\" error.",
+          "entailment": 0.9611110687255859,
+          "contradiction_at_best_window": 0.001384883769787848,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.07474530000035884
+  },
+  {
+    "id": "DEV_Q302",
+    "nli": {
+      "grounding": 0.02762676775455475,
+      "claims": [
+        {
+          "claim": "Each HSM has a special key inside of it, the key-wrapping key, that is used to encrypt exported private keys (and to decrypt imported private keys).",
+          "entailment": 0.02762676775455475,
+          "contradiction_at_best_window": 0.03836126625537872,
+          "window_index": 1
+        },
+        {
+          "claim": "If the goal is to restore exported keys to the same appliance, then you don't need to worry about hsm-clone-kwk, red keys, or the hsm-domain parameter.",
+          "entailment": 0.7086464762687683,
+          "contradiction_at_best_window": 0.0037525291554629803,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.04645080000045709
+  },
+  {
+    "id": "DEV_Q199",
+    "nli": {
+      "grounding": 0.6787331104278564,
+      "claims": [
+        {
+          "claim": "The Job Log might also report the threads as hung, as per",
+          "entailment": 0.6787331104278564,
+          "contradiction_at_best_window": 0.11918693780899048,
+          "window_index": 0
+        },
+        {
+          "claim": "WebSphere Application Server hung thread detection processing.",
+          "entailment": 0.8656706213951111,
+          "contradiction_at_best_window": 0.022209256887435913,
+          "window_index": 4
+        }
+      ],
+      "window_count": 6
+    },
+    "seconds": 0.1033123999950476
+  },
+  {
+    "id": "DEV_Q261",
+    "nli": {
+      "grounding": 0.011564288288354874,
+      "claims": [
+        {
+          "claim": "The Portal caches attribute data independent of the user repository type, whether this is an LDAP, database or custom repository.",
+          "entailment": 0.011564288288354874,
+          "contradiction_at_best_window": 0.23336786031723022,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.029417400000966154
+  },
+  {
+    "id": "DEV_Q275",
+    "nli": {
+      "grounding": 0.23712541162967682,
+      "claims": [
+        {
+          "claim": "Steps to get the long description out of the job tasks:",
+          "entailment": 0.8092375993728638,
+          "contradiction_at_best_window": 0.07612791657447815,
+          "window_index": 0
+        },
+        {
+          "claim": "SELECT PLUSCDSINSTRID FROM PLUSCDSINSTR WHERE DSPLANNUM ='NEWDS' AND REVISIONNUM='0' AND HASLD=1 AND ASSETFUNCTION=10",
+          "entailment": 0.8177076578140259,
+          "contradiction_at_best_window": 0.05836597830057144,
+          "window_index": 0
+        },
+        {
+          "claim": "output:",
+          "entailment": 0.7446767091751099,
+          "contradiction_at_best_window": 0.09856833517551422,
+          "window_index": 0
+        },
+        {
+          "claim": "PLUSCDSINSTRID = 21",
+          "entailment": 0.23712541162967682,
+          "contradiction_at_best_window": 0.5934565663337708,
+          "window_index": 0
+        },
+        {
+          "claim": "Then take output from the query above and put it in the query below:",
+          "entailment": 0.8786998391151428,
+          "contradiction_at_best_window": 0.024361765012145042,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.2233466999969096
+  },
+  {
+    "id": "TRAIN_Q397",
+    "nli": {
+      "grounding": 0.3063991963863373,
+      "claims": [
+        {
+          "claim": "There is no impact of this time addition to Web GUI.",
+          "entailment": 0.3063991963863373,
+          "contradiction_at_best_window": 0.37151631712913513,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.01954939999995986
+  },
+  {
+    "id": "DEV_Q143",
+    "nli": {
+      "grounding": 0.7817584872245789,
+      "claims": [
+        {
+          "claim": "Tomcat on Windows platforms must be installed from a base distribution, that is extracting a .zip file named like apache-tomcat-7.0.62.zip, even though one plans to start Tomcat only as a Window Service, and not with a startup script.",
+          "entailment": 0.7817584872245789,
+          "contradiction_at_best_window": 0.010304809547960758,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0350652999986778
+  },
+  {
+    "id": "TRAIN_Q150",
+    "nli": {
+      "grounding": 0.05280545726418495,
+      "claims": [
+        {
+          "claim": "1) Open the WAS admin console.",
+          "entailment": 0.9770101308822632,
+          "contradiction_at_best_window": 0.013813883997499943,
+          "window_index": 0
+        },
+        {
+          "claim": "2) Navigate to Resources > Resource environment providers > WP",
+          "entailment": 0.2590583562850952,
+          "contradiction_at_best_window": 0.0905102789402008,
+          "window_index": 0
+        },
+        {
+          "claim": "ScriptingService > Custom properties.",
+          "entailment": 0.7186594009399414,
+          "contradiction_at_best_window": 0.07370219379663467,
+          "window_index": 0
+        },
+        {
+          "claim": "3) You should see an entry with the name",
+          "entailment": 0.8798409700393677,
+          "contradiction_at_best_window": 0.051296643912792206,
+          "window_index": 0
+        },
+        {
+          "claim": "\"ServerExt.applications\" and value",
+          "entailment": 0.17773084342479706,
+          "contradiction_at_best_window": 0.04137987643480301,
+          "window_index": 0
+        },
+        {
+          "claim": "\"com.ibm.wps.scripting.server.ApplicationServerExtensions\"",
+          "entailment": 0.05280545726418495,
+          "contradiction_at_best_window": 0.025546342134475708,
+          "window_index": 0
+        },
+        {
+          "claim": "4) Delete this entry, save, and restart the server.",
+          "entailment": 0.9891681671142578,
+          "contradiction_at_best_window": 0.0012119056191295385,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.17481129999941913
+  },
+  {
+    "id": "TRAIN_Q318",
+    "nli": {
+      "grounding": 0.02429782971739769,
+      "claims": [
+        {
+          "claim": "Upgrade to version v9.2.4.0.",
+          "entailment": 0.02429782971739769,
+          "contradiction_at_best_window": 0.38416460156440735,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03230259999691043
+  },
+  {
+    "id": "TRAIN_Q053",
+    "nli": {
+      "grounding": 0.10632014274597168,
+      "claims": [
+        {
+          "claim": "Changes made to the setCenteraLibPath.sh or setCenteraLibPath were not picked up by the WAS startup script.",
+          "entailment": 0.11296763271093369,
+          "contradiction_at_best_window": 0.016579248011112213,
+          "window_index": 2
+        },
+        {
+          "claim": "The WAS Content Engine instance was restarted from within the WAS console and not from the command line.",
+          "entailment": 0.9464936852455139,
+          "contradiction_at_best_window": 0.005278274416923523,
+          "window_index": 3
+        },
+        {
+          "claim": "In this Instance the setCenteraLibPath.sh file was added to the setupcmdLine.sh file but was not recognized .",
+          "entailment": 0.10632014274597168,
+          "contradiction_at_best_window": 0.0028449338860809803,
+          "window_index": 0
+        },
+        {
+          "claim": "This caused the CenteraSDK path to not be loaded.",
+          "entailment": 0.18187940120697021,
+          "contradiction_at_best_window": 0.02236422896385193,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.13679359999514418
+  },
+  {
+    "id": "TRAIN_Q371",
+    "nli": {
+      "grounding": 0.2194446623325348,
+      "claims": [
+        {
+          "claim": "IBM has provided customers with a Software Product Compatibility Reports (SPCR) tool where you can locate and find complete lists of supported operating systems, system requirements, prerequisites, and optional supported software for WebSphere MQ 8.0.",
+          "entailment": 0.2194446623325348,
+          "contradiction_at_best_window": 0.32881397008895874,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.02958329999819398
+  },
+  {
+    "id": "TRAIN_Q347",
+    "nli": {
+      "grounding": 0.8153905272483826,
+      "claims": [
+        {
+          "claim": "IBM Sterling B2B Integrator; SFTP; SSH TECHNOTE (FAQ)",
+          "entailment": 0.8153905272483826,
+          "contradiction_at_best_window": 0.006587769370526075,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.02696719999948982
+  },
+  {
+    "id": "TRAIN_Q329",
+    "nli": {
+      "grounding": 0.0023576579988002777,
+      "claims": [
+        {
+          "claim": "FRLOG has NULL, NONE, REDO, UNDO, and ALL options.",
+          "entailment": 0.007618391420692205,
+          "contradiction_at_best_window": 0.8796983957290649,
+          "window_index": 2
+        },
+        {
+          "claim": "By default I would think FRLOG(ALL) option will give everything in the log.",
+          "entailment": 0.0023576579988002777,
+          "contradiction_at_best_window": 0.015712840482592583,
+          "window_index": 0
+        },
+        {
+          "claim": "However when using this option, customer cannot run their batch update job after the alter.",
+          "entailment": 0.019177796319127083,
+          "contradiction_at_best_window": 0.0457879975438118,
+          "window_index": 2
+        },
+        {
+          "claim": "The file cannot be opened by the batch job.",
+          "entailment": 0.004828513599932194,
+          "contradiction_at_best_window": 0.9042337536811829,
+          "window_index": 0
+        },
+        {
+          "claim": "We were told by Classic team to use the FRLOG=NONE option and this option actually worked.",
+          "entailment": 0.018888510763645172,
+          "contradiction_at_best_window": 0.1252555251121521,
+          "window_index": 0
+        },
+        {
+          "claim": "I am really confused because according to the manual NONE option will not log any changes.",
+          "entailment": 0.00254647945985198,
+          "contradiction_at_best_window": 0.9643562436103821,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.20231020000210265
+  },
+  {
+    "id": "DEV_Q297",
+    "nli": {
+      "grounding": 0.9825536608695984,
+      "claims": [
+        {
+          "claim": "Deploying a large number of XOM files to Rule Execution Server can get cumbersome.",
+          "entailment": 0.9850125312805176,
+          "contradiction_at_best_window": 0.0007846005610190332,
+          "window_index": 1
+        },
+        {
+          "claim": "To speed up the task, use the ANT task \"res-deploy-xom\" if possible.",
+          "entailment": 0.9825536608695984,
+          "contradiction_at_best_window": 0.001435060752555728,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.0705824999968172
+  },
+  {
+    "id": "TRAIN_Q561",
+    "nli": {
+      "grounding": 0.1603461503982544,
+      "claims": [
+        {
+          "claim": "The problem was solved by providing default targets to be used",
+          "entailment": 0.1603461503982544,
+          "contradiction_at_best_window": 0.015837857499718666,
+          "window_index": 0
+        },
+        {
+          "claim": "if the application is installed on the profile but not on the",
+          "entailment": 0.7743250727653503,
+          "contradiction_at_best_window": 0.026309780776500702,
+          "window_index": 1
+        },
+        {
+          "claim": "current server.",
+          "entailment": 0.9548700451850891,
+          "contradiction_at_best_window": 0.010608448646962643,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.10227710000617662
+  },
+  {
+    "id": "TRAIN_Q029",
+    "nli": {
+      "grounding": 0.4129196107387543,
+      "claims": [
+        {
+          "claim": "DWC 9.3 is packaged with WAS 8.5.5.4 and due to known vulnerabilities has SSLV3 disabled.",
+          "entailment": 0.4129196107387543,
+          "contradiction_at_best_window": 0.013812686316668987,
+          "window_index": 3
+        },
+        {
+          "claim": "However TWS 9.2 and earlier versions use SSLv3 by default and so the DWC 9.3 cannot connect",
+          "entailment": 0.8781136870384216,
+          "contradiction_at_best_window": 0.010138043202459812,
+          "window_index": 3
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.09076619999541435
+  },
+  {
+    "id": "TRAIN_Q469",
+    "nli": {
+      "grounding": 0.9952808022499084,
+      "claims": [
+        {
+          "claim": "Multiple vulnerabilities affect Java Server Faces (JSF) used by WebSphere Application Server [http://www.ibm.com/support/docview.wss?uid=swg22008707]",
+          "entailment": 0.995625376701355,
+          "contradiction_at_best_window": 0.00042129194480367005,
+          "window_index": 1
+        },
+        {
+          "claim": "for vulnerability details and information about fixes.",
+          "entailment": 0.9952808022499084,
+          "contradiction_at_best_window": 0.0006073052645660937,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.048540499999944586
+  },
+  {
+    "id": "TRAIN_Q544",
+    "nli": {
+      "grounding": 0.03404151275753975,
+      "claims": [
+        {
+          "claim": "The TEPS variable 'KFW_AUTHORIZATION_USE_EWAS'",
+          "entailment": 0.03404151275753975,
+          "contradiction_at_best_window": 0.9204107522964478,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.04105429999617627
+  },
+  {
+    "id": "TRAIN_Q585",
+    "nli": {
+      "grounding": 0.003196294419467449,
+      "claims": [
+        {
+          "claim": "The product has been updated so that the correct minimum length is passed when validating the CHLAUTH record.",
+          "entailment": 0.003196294419467449,
+          "contradiction_at_best_window": 0.01207617949694395,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03132190000178525
+  },
+  {
+    "id": "DEV_Q050",
+    "nli": {
+      "grounding": 0.012926081195473671,
+      "claims": [
+        {
+          "claim": "Yes, it is expected.",
+          "entailment": 0.8662101626396179,
+          "contradiction_at_best_window": 0.014395949430763721,
+          "window_index": 3
+        },
+        {
+          "claim": "Due to IT09990, we changed the fomula for calculating the number of prefetchers to start at database activation time.",
+          "entailment": 0.012926081195473671,
+          "contradiction_at_best_window": 0.8806957006454468,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.07091400000354042
+  },
+  {
+    "id": "DEV_Q020",
+    "nli": {
+      "grounding": 0.303621768951416,
+      "claims": [
+        {
+          "claim": "Restart the ODR.",
+          "entailment": 0.303621768951416,
+          "contradiction_at_best_window": 0.06275913864374161,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.0377784000011161
+  },
+  {
+    "id": "TRAIN_Q494",
+    "nli": {
+      "grounding": 0.8754067420959473,
+      "claims": [
+        {
+          "claim": "Due to the technote \"Advanced database support for IBM BPM Standard, IBM BPM Advanced, and IBM Business Monitor on distributed platforms\" this is a supported configuration.",
+          "entailment": 0.8754067420959473,
+          "contradiction_at_best_window": 0.019584622234106064,
+          "window_index": 4
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.048690200004784856
+  },
+  {
+    "id": "TRAIN_Q124",
+    "nli": {
+      "grounding": 0.9292970299720764,
+      "claims": [
+        {
+          "claim": "Portal 8 silent install fail Windows / \\ CRIMA1076E manageprofiles",
+          "entailment": 0.9292970299720764,
+          "contradiction_at_best_window": 0.001321707502938807,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.04662269999971613
+  },
+  {
+    "id": "TRAIN_Q529",
+    "nli": {
+      "grounding": 0.11530886590480804,
+      "claims": [
+        {
+          "claim": "CVEID: CVE-2014-3569 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3569]",
+          "entailment": 0.1906333565711975,
+          "contradiction_at_best_window": 0.09889627993106842,
+          "window_index": 1
+        },
+        {
+          "claim": "DESCRIPTION: OpenSSL is vulnerable to a denial of service, caused by the failure to properly handle attempts to use unsupported protocols by the ssl23_get_client_hello function in s23_srvr.c.",
+          "entailment": 0.11685044318437576,
+          "contradiction_at_best_window": 0.03533634543418884,
+          "window_index": 1
+        },
+        {
+          "claim": "A remote attacker could exploit this vulnerability using an unexpected handshake to trigger a NULL pointer dereference and cause the daemon to crash.",
+          "entailment": 0.11530886590480804,
+          "contradiction_at_best_window": 0.00509504834190011,
+          "window_index": 0
+        },
+        {
+          "claim": "CVSS Base Score: 5",
+          "entailment": 0.9844294786453247,
+          "contradiction_at_best_window": 0.0012296035420149565,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.10807840000052238
+  },
+  {
+    "id": "TRAIN_Q223",
+    "nli": {
+      "grounding": 0.5068761706352234,
+      "claims": [
+        {
+          "claim": "V10.1 で DB2 のコードが変更されたため、データベースの接続要求があった場合に、オフラインバックアップがSQL1035N で受け付けられない時間が短時間だけ発生するようになりました。",
+          "entailment": 0.5068761706352234,
+          "contradiction_at_best_window": 0.021959742531180382,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.0541767999966396
+  },
+  {
+    "id": "TRAIN_Q203",
+    "nli": {
+      "grounding": 0.26119640469551086,
+      "claims": [
+        {
+          "claim": "There are multiple ways to resolve and work around this issue if encountered.",
+          "entailment": 0.42276862263679504,
+          "contradiction_at_best_window": 0.03084520250558853,
+          "window_index": 3
+        },
+        {
+          "claim": "* One of the problem resolutions is to use Firmware 5.0.0 or later.",
+          "entailment": 0.26119640469551086,
+          "contradiction_at_best_window": 0.16187378764152527,
+          "window_index": 3
+        },
+        {
+          "claim": "* Consider using the syslog (UDP) log target instead of syslog-ng (TCP).",
+          "entailment": 0.49456852674484253,
+          "contradiction_at_best_window": 0.13098710775375366,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.10206270000344375
+  },
+  {
+    "id": "DEV_Q165",
+    "nli": {
+      "grounding": 0.01843712106347084,
+      "claims": [
+        {
+          "claim": "DSNT408I SQLCODE = -401, ERROR: THE OPERANDS OF AN ARITHMETIC OR COMPARISON OPERATION ARE",
+          "entailment": 0.37613511085510254,
+          "contradiction_at_best_window": 0.11211736500263214,
+          "window_index": 2
+        },
+        {
+          "claim": "NOT COMPARABLE",
+          "entailment": 0.01843712106347084,
+          "contradiction_at_best_window": 0.02445955201983452,
+          "window_index": 1
+        },
+        {
+          "claim": "DSNT418I SQLSTATE = 42818 SQLSTATE RETURN CODE",
+          "entailment": 0.03013717383146286,
+          "contradiction_at_best_window": 0.5178428292274475,
+          "window_index": 0
+        },
+        {
+          "claim": "DSNT415I SQLERRP = DSNXOBFC SQL PROCEDURE DETECTING ERROR",
+          "entailment": 0.8224964141845703,
+          "contradiction_at_best_window": 0.05461672693490982,
+          "window_index": 1
+        },
+        {
+          "claim": "DSNT416I SQLERRD = 930 0 1 -1 0 0 SQL DIAGNOSTIC INFORMATION",
+          "entailment": 0.02907542698085308,
+          "contradiction_at_best_window": 0.2714812755584717,
+          "window_index": 0
+        },
+        {
+          "claim": "DSNT416I SQLERRD = X'000003A2' X'00000000' X'00000",
+          "entailment": 0.47353529930114746,
+          "contradiction_at_best_window": 0.23576264083385468,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.20373670000117272
+  },
+  {
+    "id": "TRAIN_Q341",
+    "nli": {
+      "grounding": 0.9720302224159241,
+      "claims": [
+        {
+          "claim": "To check the IBM® JavaTM ORB build version in WebSphere® Application Server, run * <installed_path>/was/java/bin/java -version (use back slash \"\\\" in windows systems)",
+          "entailment": 0.9720302224159241,
+          "contradiction_at_best_window": 0.0022975346073508263,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.0513518000007025
+  },
+  {
+    "id": "DEV_Q226",
+    "nli": {
+      "grounding": 0.9720302224159241,
+      "claims": [
+        {
+          "claim": "To check the IBM® JavaTM ORB build version in WebSphere® Application Server, run * <installed_path>/was/java/bin/java -version (use back slash \"\\\" in windows systems)",
+          "entailment": 0.9720302224159241,
+          "contradiction_at_best_window": 0.0022975346073508263,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.05040060000465019
+  },
+  {
+    "id": "TRAIN_Q102",
+    "nli": {
+      "grounding": 0.0024220882914960384,
+      "claims": [
+        {
+          "claim": "This fix replaces the stored procedure with explicit JDBC calls",
+          "entailment": 0.007928562350571156,
+          "contradiction_at_best_window": 0.00400686077773571,
+          "window_index": 0
+        },
+        {
+          "claim": "better suited for bulk operation.",
+          "entailment": 0.00656498409807682,
+          "contradiction_at_best_window": 0.017940854653716087,
+          "window_index": 2
+        },
+        {
+          "claim": "It postpones the orphan task",
+          "entailment": 0.0036402675323188305,
+          "contradiction_at_best_window": 0.843932569026947,
+          "window_index": 2
+        },
+        {
+          "claim": "temp group deletion to be run once only",
+          "entailment": 0.016533227637410164,
+          "contradiction_at_best_window": 0.13808773458003998,
+          "window_index": 2
+        },
+        {
+          "claim": "after all bpd instances have been deleted.",
+          "entailment": 0.9609496593475342,
+          "contradiction_at_best_window": 0.004657203797250986,
+          "window_index": 1
+        },
+        {
+          "claim": "Further the",
+          "entailment": 0.5879916548728943,
+          "contradiction_at_best_window": 0.035734325647354126,
+          "window_index": 1
+        },
+        {
+          "claim": "associated tasks will be deleted using batch update taking into",
+          "entailment": 0.0024220882914960384,
+          "contradiction_at_best_window": 0.00415946776047349,
+          "window_index": 0
+        },
+        {
+          "claim": "account that there are likely many task entries per bpd",
+          "entailment": 0.01967671513557434,
+          "contradiction_at_best_window": 0.016593683511018753,
+          "window_index": 2
+        },
+        {
+          "claim": "instance.",
+          "entailment": 0.05005549266934395,
+          "contradiction_at_best_window": 0.011825516819953918,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.18451409999397583
+  },
+  {
+    "id": "DEV_Q300",
+    "nli": {
+      "grounding": 0.03328968584537506,
+      "claims": [
+        {
+          "claim": "If the tablespaces were created prior to the 6.2 version of the Tivoli Storage Manager server code, specify RECLAIMSTORAGE=NO when issuing the EXTEND DBSPACE command to prevent the errors seen above.",
+          "entailment": 0.03328968584537506,
+          "contradiction_at_best_window": 0.051619209349155426,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.030007399996975437
+  },
+  {
+    "id": "TRAIN_Q293",
+    "nli": {
+      "grounding": 0.0037046163342893124,
+      "claims": [
+        {
+          "claim": "A leap second is a one-second adjustment that is occasionally applied to Coordinated Universal Time (UTC) in order to keep its time of day close to the mean solar time.",
+          "entailment": 0.034028198570013046,
+          "contradiction_at_best_window": 0.0003479878942016512,
+          "window_index": 1
+        },
+        {
+          "claim": "Without such a correction, time reckoned by Earth's rotation drifts away from atomic time because of irregularities in the Earth's rate of rotation.",
+          "entailment": 0.0037046163342893124,
+          "contradiction_at_best_window": 0.9214773178100586,
+          "window_index": 2
+        },
+        {
+          "claim": "Since this system of correction was implemented in 1972, 26 such leap seconds have been inserted.",
+          "entailment": 0.010790110565721989,
+          "contradiction_at_best_window": 0.7716740965843201,
+          "window_index": 2
+        },
+        {
+          "claim": "The most recent one happened on June 30, 2015 at 23:59:60 UTC.",
+          "entailment": 0.005487561691552401,
+          "contradiction_at_best_window": 0.9273142218589783,
+          "window_index": 2
+        },
+        {
+          "claim": "A leap second will again be inserted on December 31, 2016, at 23:59:60 UTC.",
+          "entailment": 0.004352964460849762,
+          "contradiction_at_best_window": 0.9092391133308411,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.10230980000051204
+  },
+  {
+    "id": "TRAIN_Q481",
+    "nli": {
+      "grounding": 0.10466612875461578,
+      "claims": [
+        {
+          "claim": "Aged timeout -",
+          "entailment": 0.10466612875461578,
+          "contradiction_at_best_window": 0.15153472125530243,
+          "window_index": 1
+        },
+        {
+          "claim": "Specifies the interval in seconds before a physical connection is discarded.",
+          "entailment": 0.12740366160869598,
+          "contradiction_at_best_window": 0.14599251747131348,
+          "window_index": 1
+        },
+        {
+          "claim": "Setting Aged timeout to 0 supports active physical connections remaining in the pool indefinitely.",
+          "entailment": 0.6915217041969299,
+          "contradiction_at_best_window": 0.08109859377145767,
+          "window_index": 0
+        },
+        {
+          "claim": "Set the Aged timeout value higher than the Reap timeout value for optimal performance.",
+          "entailment": 0.22436405718326569,
+          "contradiction_at_best_window": 0.11635897308588028,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.07638940000470029
+  },
+  {
+    "id": "DEV_Q251",
+    "nli": {
+      "grounding": 0.03608810901641846,
+      "claims": [
+        {
+          "claim": "Websphere MQ 8.0 jobs:",
+          "entailment": 0.04664907231926918,
+          "contradiction_at_best_window": 0.09813721477985382,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQALMPX The checkpoint processor that periodically takes journal checkpoints.",
+          "entailment": 0.05579081177711487,
+          "contradiction_at_best_window": 0.05041170492768288,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQZMUC0 Utility manager.",
+          "entailment": 0.05993250384926796,
+          "contradiction_at_best_window": 0.8817967176437378,
+          "window_index": 1
+        },
+        {
+          "claim": "This job executes critical queue manager utilities, for example the journal chain manager.",
+          "entailment": 0.03608810901641846,
+          "contradiction_at_best_window": 0.032426610589027405,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQZXMA0 The execution controller that is the first job started by the queue manager.",
+          "entailment": 0.15736916661262512,
+          "contradiction_at_best_window": 0.19057495892047882,
+          "window_index": 2
+        },
+        {
+          "claim": "It handles MQCONN requests, and starts agent processes to process WebSphere MQ API calls.",
+          "entailment": 0.1004381999373436,
+          "contradiction_at_best_window": 0.06226813420653343,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQZFUMA Object authority manager (OAM).",
+          "entailment": 0.03867708519101143,
+          "contradiction_at_best_window": 0.06704719364643097,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQZLAA0 Queue manager agents that perform most of the work for applications that connect to the queue manager using MQCNO_STANDARD_BINDING.",
+          "entailment": 0.05440901219844818,
+          "contradiction_at_best_window": 0.03127910941839218,
+          "window_index": 1
+        },
+        {
+          "claim": "AMQZLSA0 Queue manager agent.",
+          "entailment": 0.04325958713889122,
+          "contradiction_at_best_window": 0.05620735138654709,
+          "window_index": 2
+        },
+        {
+          "claim": "AMQZMUF0 Utility Manager",
+          "entailment": 0.07698429375886917,
+          "contradiction_at_best_window": 0.8544978499412537,
+          "window_index": 1
+        },
+        {
+          "claim": "AMQZMGR0 Process controller.",
+          "entailment": 0.14283250272274017,
+          "contradiction_at_best_window": 0.6928993463516235,
+          "window_index": 1
+        },
+        {
+          "claim": "This job is used",
+          "entailment": 0.09921900182962418,
+          "contradiction_at_best_window": 0.10133346170186996,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.39390329999878304
+  },
+  {
+    "id": "TRAIN_Q240",
+    "nli": {
+      "grounding": 0.9807434678077698,
+      "claims": [
+        {
+          "claim": "CICS TS 3.2 3.1 ; EOS; end of support; out of support; product lifecyle; end of lifecycle; withdrawal from support; withdrawn from support ; out of support; withdrawal announcement letter 5655M1500 R640 640 R400 400 HCI6400 R650 650 R500 500 HCI6500 5655-M15; KIXINFO retention32 PRODUCT LIFECYCLE",
+          "entailment": 0.9807434678077698,
+          "contradiction_at_best_window": 0.0031333290971815586,
+          "window_index": 0
+        },
+        {
+          "claim": "ABSTRACT",
+          "entailment": 0.9849873185157776,
+          "contradiction_at_best_window": 0.0030869015026837587,
+          "window_index": 1
+        },
+        {
+          "claim": "CICS Transaction Server for z/OS (CICS TS) V3.1 and V3.2 was withdrawn from support 31 December 2015.",
+          "entailment": 0.983593761920929,
+          "contradiction_at_best_window": 0.0030489990022033453,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.1272339999995893
+  },
+  {
+    "id": "TRAIN_Q059",
+    "nli": {
+      "grounding": 0.5777526497840881,
+      "claims": [
+        {
+          "claim": "To delete the ITM i5/OS agent do the following :-",
+          "entailment": 0.9226930737495422,
+          "contradiction_at_best_window": 0.020149480551481247,
+          "window_index": 1
+        },
+        {
+          "claim": "First try DLTLICPGM 5724C04 for the Tivoli agent.",
+          "entailment": 0.775812029838562,
+          "contradiction_at_best_window": 0.08173848688602448,
+          "window_index": 2
+        },
+        {
+          "claim": "If that does not work then do",
+          "entailment": 0.9670583009719849,
+          "contradiction_at_best_window": 0.014493139460682869,
+          "window_index": 1
+        },
+        {
+          "claim": "the following i5/OS commands :",
+          "entailment": 0.9255676865577698,
+          "contradiction_at_best_window": 0.033634670078754425,
+          "window_index": 1
+        },
+        {
+          "claim": "DLTLIB QAUTOMON",
+          "entailment": 0.6465445160865784,
+          "contradiction_at_best_window": 0.1845404952764511,
+          "window_index": 1
+        },
+        {
+          "claim": "DLTLIB QAUTOTMP",
+          "entailment": 0.5777526497840881,
+          "contradiction_at_best_window": 0.22755953669548035,
+          "window_index": 1
+        },
+        {
+          "claim": "DLTUSRPRF QAUTOMON and choose to remove all objects owned by this user.",
+          "entailment": 0.5927565693855286,
+          "contradiction_at_best_window": 0.14099618792533875,
+          "window_index": 2
+        },
+        {
+          "claim": "start qsh",
+          "entailment": 0.9584635496139526,
+          "contradiction_at_best_window": 0.022116729989647865,
+          "window_index": 1
+        },
+        {
+          "claim": "delete /QIBM/USERDATA/IBM/ITM and all sub directories in it.",
+          "entailment": 0.9194530844688416,
+          "contradiction_at_best_window": 0.01947045512497425,
+          "window_index": 1
+        },
+        {
+          "claim": "delete /QIBM/PRODDATA/IBM/ITM and all sub directories in it.",
+          "entailment": 0.9321513175964355,
+          "contradiction_at_best_window": 0.016523059457540512,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.3299355000053765
+  },
+  {
+    "id": "TRAIN_Q555",
+    "nli": {
+      "grounding": 0.8486403822898865,
+      "claims": [
+        {
+          "claim": "The most likely culprit is the local security software stopping SPSS Statistics from launching.",
+          "entailment": 0.8486403822898865,
+          "contradiction_at_best_window": 0.0005882360856048763,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03208270000322955
+  },
+  {
+    "id": "TRAIN_Q491",
+    "nli": {
+      "grounding": 0.9347028732299805,
+      "claims": [
+        {
+          "claim": "IBM MQ v9.0.1",
+          "entailment": 0.9347028732299805,
+          "contradiction_at_best_window": 0.016979167237877846,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.04604740000650054
+  },
+  {
+    "id": "DEV_Q124",
+    "nli": {
+      "grounding": 0.0009794714860618114,
+      "claims": [
+        {
+          "claim": "The Scripting Feature is not supported on Windows 2003 64-bit systems.",
+          "entailment": 0.0009794714860618114,
+          "contradiction_at_best_window": 0.009874084033071995,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03222749999986263
+  },
+  {
+    "id": "TRAIN_Q184",
+    "nli": {
+      "grounding": 0.9379493594169617,
+      "claims": [
+        {
+          "claim": "A package has an issue that cannot be resolved by Installation Manager.",
+          "entailment": 0.9379493594169617,
+          "contradiction_at_best_window": 0.0024762689135968685,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.03807010000309674
+  },
+  {
+    "id": "TRAIN_Q383",
+    "nli": {
+      "grounding": 0.6144933104515076,
+      "claims": [
+        {
+          "claim": "Running arssyscr -I instance_name -r during upgrade without RDF installed or enabled can lead to errors during load.",
+          "entailment": 0.6144933104515076,
+          "contradiction_at_best_window": 0.01266059372574091,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.030629200002294965
+  },
+  {
+    "id": "TRAIN_Q298",
+    "nli": {
+      "grounding": 0.008223352953791618,
+      "claims": [
+        {
+          "claim": "It is normal and expected that there is no PVU information on",
+          "entailment": 0.008223352953791618,
+          "contradiction_at_best_window": 0.001161212450824678,
+          "window_index": 1
+        },
+        {
+          "claim": "Processors panel for cluster because hypothetically clusters can",
+          "entailment": 0.013435806147754192,
+          "contradiction_at_best_window": 0.0016105185495689511,
+          "window_index": 1
+        },
+        {
+          "claim": "consists from a not homogeneous ESX server (with different processors).",
+          "entailment": 0.28301143646240234,
+          "contradiction_at_best_window": 0.011488473042845726,
+          "window_index": 1
+        },
+        {
+          "claim": "So it is possible that e.g. there are two server within one cluster but",
+          "entailment": 0.02251517027616501,
+          "contradiction_at_best_window": 0.055994097143411636,
+          "window_index": 2
+        },
+        {
+          "claim": "one with processors charged 70PVU per core and the second charged 50PVU",
+          "entailment": 0.1072273850440979,
+          "contradiction_at_best_window": 0.004354827105998993,
+          "window_index": 1
+        },
+        {
+          "claim": "per core.",
+          "entailment": 0.011010917834937572,
+          "contradiction_at_best_window": 0.037689294666051865,
+          "window_index": 2
+        },
+        {
+          "claim": "So this is expected behavior to not show the PVU for clusters on",
+          "entailment": 0.037776146084070206,
+          "contradiction_at_best_window": 0.39804011583328247,
+          "window_index": 2
+        },
+        {
+          "claim": "Processors panel and that the processor type is 'Cluster x86 All'.",
+          "entailment": 0.2075553685426712,
+          "contradiction_at_best_window": 0.015393251553177834,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.16914299999916693
+  },
+  {
+    "id": "TRAIN_Q153",
+    "nli": {
+      "grounding": 0.8512978553771973,
+      "claims": [
+        {
+          "claim": "IBM i MQ Agents Patch Comments ITCAM Agent for Websphere MQ on IBM i V730 IV76825_KMQ_V730_iSeries_Fix.zip",
+          "entailment": 0.8512978553771973,
+          "contradiction_at_best_window": 0.05470897629857063,
+          "window_index": 4
+        }
+      ],
+      "window_count": 6
+    },
+    "seconds": 0.05740409999998519
+  },
+  {
+    "id": "TRAIN_Q132",
+    "nli": {
+      "grounding": 0.9483690857887268,
+      "claims": [
+        {
+          "claim": "Open command prompt - navigate to the CMOD\\9.0\\bin directory and issue ARSTFMT as follows:",
+          "entailment": 0.9483690857887268,
+          "contradiction_at_best_window": 0.010382309556007385,
+          "window_index": 0
+        },
+        {
+          "claim": "arstfmt -i C:\\Users\\IBM_ADMIN\\path\\to\\file -o C:\\Users\\IBM_ADMIN\\path\\to\\file\\name.txt",
+          "entailment": 0.9633305072784424,
+          "contradiction_at_best_window": 0.007358191534876823,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.09664809999958379
+  },
+  {
+    "id": "DEV_Q067",
+    "nli": {
+      "grounding": 0.3892843723297119,
+      "claims": [
+        {
+          "claim": "This problem occurs when a hostname lookup causes a JVM slow response during the Manage Search portlet initialization.",
+          "entailment": 0.3892843723297119,
+          "contradiction_at_best_window": 0.027160046622157097,
+          "window_index": 4
+        }
+      ],
+      "window_count": 6
+    },
+    "seconds": 0.05501850000291597
+  },
+  {
+    "id": "DEV_Q204",
+    "nli": {
+      "grounding": 0.0017962324200198054,
+      "claims": [
+        {
+          "claim": "WTX does not work properly on Windows Vista unless this compatibility upgrade is installed.",
+          "entailment": 0.0017962324200198054,
+          "contradiction_at_best_window": 0.0013739160494878888,
+          "window_index": 1
+        },
+        {
+          "claim": "The compatibility upgrade can only be installed on top of 8.1.0.1.",
+          "entailment": 0.003685341216623783,
+          "contradiction_at_best_window": 0.0006934021366760135,
+          "window_index": 1
+        },
+        {
+          "claim": "WTX is a 32-bit application.",
+          "entailment": 0.09476074576377869,
+          "contradiction_at_best_window": 0.0026421132497489452,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0728882000039448
+  },
+  {
+    "id": "TRAIN_Q283",
+    "nli": {
+      "grounding": 0.011969680897891521,
+      "claims": [
+        {
+          "claim": "This probe is written to support Alcatel-Lucent 5620 SAM v13 and v14.",
+          "entailment": 0.011969680897891521,
+          "contradiction_at_best_window": 0.008308312855660915,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.038540800000191666
+  },
+  {
+    "id": "TRAIN_Q496",
+    "nli": {
+      "grounding": 0.49839499592781067,
+      "claims": [
+        {
+          "claim": "Unable to create syndicator-subscriber pair, and get following error:-",
+          "entailment": 0.49839499592781067,
+          "contradiction_at_best_window": 0.28047117590904236,
+          "window_index": 0
+        },
+        {
+          "claim": "\"IWKWC0016E: The remote service can not be retrieved.",
+          "entailment": 0.7254607081413269,
+          "contradiction_at_best_window": 0.12537634372711182,
+          "window_index": 0
+        },
+        {
+          "claim": "Either the URL is incorrect, the server you indicated does not contain IBM Web Content Management or the web service has been incorrectly configured and could not be located.",
+          "entailment": 0.6910595297813416,
+          "contradiction_at_best_window": 0.14998728036880493,
+          "window_index": 0
+        },
+        {
+          "claim": "Check the log for more details.\"",
+          "entailment": 0.8363507986068726,
+          "contradiction_at_best_window": 0.061955634504556656,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.13789189999806695
+  },
+  {
+    "id": "TRAIN_Q014",
+    "nli": {
+      "grounding": 0.7806824445724487,
+      "claims": [
+        {
+          "claim": "The installation of NMA agent from package ITM for Virtual Environment V7.2.0.3 is failing with both remote or local installation on Linux x86-64.",
+          "entailment": 0.7806824445724487,
+          "contradiction_at_best_window": 0.007791546639055014,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0314963999990141
+  },
+  {
+    "id": "DEV_Q269",
+    "nli": {
+      "grounding": 0.8831266164779663,
+      "claims": [
+        {
+          "claim": "When the execution of a scenario suite is requested from a client such as Decision Center, an HTTP/HTTPS request is made to the SSP, which in turn makes HTTP/HTTPS requests to the Rule Execution Server (RES) management console (to deploy and then undeploy a ruleapp for the duration of the scenario suite run).",
+          "entailment": 0.8831266164779663,
+          "contradiction_at_best_window": 0.029833002015948296,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.032895900003495626
+  },
+  {
+    "id": "TRAIN_Q008",
+    "nli": {
+      "grounding": 0.670621395111084,
+      "claims": [
+        {
+          "claim": "The RequisitePro application will run in 32-bit emulation mode on 64-bit OS because it is a 32-bit application.",
+          "entailment": 0.670621395111084,
+          "contradiction_at_best_window": 0.02014351822435856,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.02830829999584239
+  },
+  {
+    "id": "TRAIN_Q484",
+    "nli": {
+      "grounding": 0.019832570105791092,
+      "claims": [
+        {
+          "claim": "A fix is available in IBM UrbanCode Release 6.2.1.2",
+          "entailment": 0.019832570105791092,
+          "contradiction_at_best_window": 0.0006880395812913775,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.030839499995636288
+  },
+  {
+    "id": "TRAIN_Q408",
+    "nli": {
+      "grounding": 0.8109585046768188,
+      "claims": [
+        {
+          "claim": "Fix Pack 8.0.0.6 (V8.0 Fix Pack 6) for WebSphere Message Broker V8.0 is now available.",
+          "entailment": 0.8109585046768188,
+          "contradiction_at_best_window": 0.02089179866015911,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.039864799997303635
+  },
+  {
+    "id": "TRAIN_Q296",
+    "nli": {
+      "grounding": 0.00304723484441638,
+      "claims": [
+        {
+          "claim": "To remove RC4 ciphers:",
+          "entailment": 0.00304723484441638,
+          "contradiction_at_best_window": 0.06317610293626785,
+          "window_index": 2
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.6559334993362427,
+          "contradiction_at_best_window": 0.05373869836330414,
+          "window_index": 2
+        },
+        {
+          "claim": "Log into the Websphere Application server and navigate to:",
+          "entailment": 0.07447422295808792,
+          "contradiction_at_best_window": 0.001141972839832306,
+          "window_index": 1
+        },
+        {
+          "claim": "SSL certificate and key management > SSL configurations > NodeDefaultSSLSettings > Quality of protection (QoP)",
+          "entailment": 0.939306378364563,
+          "contradiction_at_best_window": 0.0003570660774130374,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.6227170825004578,
+          "contradiction_at_best_window": 0.03642607107758522,
+          "window_index": 2
+        },
+        {
+          "claim": "Select the *RC4* ciphers from the \"Selected ciphers\" list, and then click the \"<<Remove\" button.",
+          "entailment": 0.042180709540843964,
+          "contradiction_at_best_window": 0.36794576048851013,
+          "window_index": 0
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.35604387521743774,
+          "contradiction_at_best_window": 0.048372235149145126,
+          "window_index": 2
+        },
+        {
+          "claim": "Click the \"Apply\" button, and then the \"Save (to the master configuration)\" link.",
+          "entailment": 0.08486722409725189,
+          "contradiction_at_best_window": 0.11507149040699005,
+          "window_index": 0
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.3804883062839508,
+          "contradiction_at_best_window": 0.04712732508778572,
+          "window_index": 2
+        },
+        {
+          "claim": "Restart TIP.",
+          "entailment": 0.03799716383218765,
+          "contradiction_at_best_window": 0.9341403841972351,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.1573638000045321
+  },
+  {
+    "id": "TRAIN_Q278",
+    "nli": {
+      "grounding": 0.0007428217213600874,
+      "claims": [
+        {
+          "claim": "Regarding the older release ITCAM for SOA 7.1.1, there is no a mechanism to automatically regularly prune the KD4SDMS database.",
+          "entailment": 0.038695819675922394,
+          "contradiction_at_best_window": 0.021180126816034317,
+          "window_index": 0
+        },
+        {
+          "claim": "The following Wiki page has been published on the topic:",
+          "entailment": 0.0007428217213600874,
+          "contradiction_at_best_window": 0.0028012138791382313,
+          "window_index": 0
+        },
+        {
+          "claim": "https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/Tivoli+Composite+Application+Manager/page/Pruning+SDMS+Relationship+Metrics+Tables [https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/Tivoli+Composite+Application+Manager/page/Pruning+SDMS+Relationship+Metrics+Tables]",
+          "entailment": 0.006318619474768639,
+          "contradiction_at_best_window": 0.004157696384936571,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.12287099999957718
+  },
+  {
+    "id": "TRAIN_Q210",
+    "nli": {
+      "grounding": 0.055170558393001556,
+      "claims": [
+        {
+          "claim": "You can wrap table column text according to number of characters by using property wraplength in the tablecol tag e.g.",
+          "entailment": 0.055170558393001556,
+          "contradiction_at_best_window": 0.044840194284915924,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.026424399999086745
+  },
+  {
+    "id": "DEV_Q180",
+    "nli": {
+      "grounding": 0.7443848252296448,
+      "claims": [
+        {
+          "claim": "CVEID: CVE-2015-1920 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-1920]",
+          "entailment": 0.9939032196998596,
+          "contradiction_at_best_window": 0.0005240562022663653,
+          "window_index": 1
+        },
+        {
+          "claim": "DESCRIPTION: WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.",
+          "entailment": 0.990962564945221,
+          "contradiction_at_best_window": 0.0005041673430241644,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Base Score: 9.3",
+          "entailment": 0.9733551144599915,
+          "contradiction_at_best_window": 0.0034463834017515182,
+          "window_index": 0
+        },
+        {
+          "claim": "CVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/102404 [https://exchange.xforce.ibmcloud.com/vulnerabilities/102404] for the current score",
+          "entailment": 0.9941117167472839,
+          "contradiction_at_best_window": 0.0005600628792308271,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Environmental Score*: Undefined",
+          "entailment": 0.7443848252296448,
+          "contradiction_at_best_window": 0.01387089118361473,
+          "window_index": 0
+        },
+        {
+          "claim": "CVSS Vector: (AV:N/AC:M/Au:N/C:C/I:C/A:C)",
+          "entailment": 0.9941366910934448,
+          "contradiction_at_best_window": 0.0004699111741501838,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.1490087999991374
+  },
+  {
+    "id": "DEV_Q022",
+    "nli": {
+      "grounding": 0.8621193170547485,
+      "claims": [
+        {
+          "claim": "For the IBM Java SDK updates:",
+          "entailment": 0.9896324872970581,
+          "contradiction_at_best_window": 0.002079228637740016,
+          "window_index": 2
+        },
+        {
+          "claim": "For WebSphere Application Server Liberty:",
+          "entailment": 0.9721119999885559,
+          "contradiction_at_best_window": 0.011149214580655098,
+          "window_index": 2
+        },
+        {
+          "claim": "For the IBM SDK, Java Technology Version that you use, upgrade to WebSphere Application Server Liberty Fix Packs as noted below or later fix pack level and apply one of the interim fixes below:",
+          "entailment": 0.9949460625648499,
+          "contradiction_at_best_window": 0.0002718991891015321,
+          "window_index": 2
+        },
+        {
+          "claim": "Upgrade to WebSphere Application Server Liberty Fix Pack 8.5.5.1 or later then apply Interim Fix PI84267 [http://www-01.ibm.com/support/docview.wss?uid=swg24043903] [http://www-01.ibm.com/support/docview.wss?uid=swg24043639]: Will upgrade you to IBM SDK, Java Technology Edition, Version 6R1 Service Refresh",
+          "entailment": 0.8621193170547485,
+          "contradiction_at_best_window": 0.012286323122680187,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.2002617000034661
+  },
+  {
+    "id": "DEV_Q197",
+    "nli": {
+      "grounding": 0.8223949074745178,
+      "claims": [
+        {
+          "claim": "IBM Integration Bus and WebSphere Message Broker have addressed the vulnerability that would allow an unauthorized user to obtain sensitive information about software versions, and which could lead to further attacks.",
+          "entailment": 0.8223949074745178,
+          "contradiction_at_best_window": 0.047231096774339676,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.04160969999793451
+  },
+  {
+    "id": "TRAIN_Q458",
+    "nli": {
+      "grounding": 0.9479860067367554,
+      "claims": [
+        {
+          "claim": "While attempting to upgrade Portal to CF14 the upgrade fails during the import-nodes sub-task.",
+          "entailment": 0.9479860067367554,
+          "contradiction_at_best_window": 0.012281118892133236,
+          "window_index": 2
+        }
+      ],
+      "window_count": 6
+    },
+    "seconds": 0.054523099999642
+  },
+  {
+    "id": "DEV_Q231",
+    "nli": {
+      "grounding": 0.8604366779327393,
+      "claims": [
+        {
+          "claim": "AFFECTED PRODUCTS AND VERSIONS",
+          "entailment": 0.8604366779327393,
+          "contradiction_at_best_window": 0.03835192695260048,
+          "window_index": 1
+        },
+        {
+          "claim": "- IBM Business Process Manager V7.5.0.0 through V7.5.1.2",
+          "entailment": 0.9302604794502258,
+          "contradiction_at_best_window": 0.01769966259598732,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.06868319999921368
+  },
+  {
+    "id": "TRAIN_Q457",
+    "nli": {
+      "grounding": 0.009164083749055862,
+      "claims": [
+        {
+          "claim": "When tuning WebSphere Portal at version 6.0 and beyond, one of the concerns that arises is how should one tune the maximum number of Portal datasources.",
+          "entailment": 0.009164083749055862,
+          "contradiction_at_best_window": 0.0010492249857634306,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.028743199996824842
+  },
+  {
+    "id": "TRAIN_Q018",
+    "nli": {
+      "grounding": 0.4347165822982788,
+      "claims": [
+        {
+          "claim": "With the introduction of Managed Pages in WebSphere Portal 8.0, virtual portal deletions require more transaction time when removing from the system.",
+          "entailment": 0.9266082048416138,
+          "contradiction_at_best_window": 0.000506367243360728,
+          "window_index": 0
+        },
+        {
+          "claim": "This increased transaction time can lead to an error situation if either of the following timeouts is exceeded:",
+          "entailment": 0.4347165822982788,
+          "contradiction_at_best_window": 0.003937556408345699,
+          "window_index": 0
+        },
+        {
+          "claim": "* the total and/or maximum transaction lifetime timeout value(s) for the server",
+          "entailment": 0.7984726428985596,
+          "contradiction_at_best_window": 0.02440381422638893,
+          "window_index": 1
+        },
+        {
+          "claim": "* the WCM component's transaction timeout",
+          "entailment": 0.9220633506774902,
+          "contradiction_at_best_window": 0.01517933513969183,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.10503079999762122
+  },
+  {
+    "id": "TRAIN_Q399",
+    "nli": {
+      "grounding": 0.00584423216059804,
+      "claims": [
+        {
+          "claim": "To enable the message broker to perform the appropriate SSL handshake with ICFM, you must create a keystore and truststore.",
+          "entailment": 0.00584423216059804,
+          "contradiction_at_best_window": 0.033981893211603165,
+          "window_index": 0
+        },
+        {
+          "claim": "You must also create a certificate for the message broker, and the WebSphere® Application Server certificate must be imported into the truststore.",
+          "entailment": 0.007748870179057121,
+          "contradiction_at_best_window": 0.019958248361945152,
+          "window_index": 0
+        },
+        {
+          "claim": "The message broker must be configured to know about the truststore or keystore files.",
+          "entailment": 0.005970855243504047,
+          "contradiction_at_best_window": 0.02943579852581024,
+          "window_index": 0
+        },
+        {
+          "claim": "Finally, the broker must be configured with the password that is used to access the truststore or keystore.",
+          "entailment": 0.05858731269836426,
+          "contradiction_at_best_window": 0.1079651266336441,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.06603200000245124
+  },
+  {
+    "id": "TRAIN_Q292",
+    "nli": {
+      "grounding": 0.001242112834006548,
+      "claims": [
+        {
+          "claim": "1.",
+          "entailment": 0.15593592822551727,
+          "contradiction_at_best_window": 0.036152806133031845,
+          "window_index": 1
+        },
+        {
+          "claim": "From the application server console, check if the application EAR files for the Decision Center and the RES Management are deployed and have been started.",
+          "entailment": 0.009966396726667881,
+          "contradiction_at_best_window": 0.005782640539109707,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.15587855875492096,
+          "contradiction_at_best_window": 0.04265548661351204,
+          "window_index": 1
+        },
+        {
+          "claim": "From the application server administration console, check the HTTP port number.",
+          "entailment": 0.0024879155680537224,
+          "contradiction_at_best_window": 0.014162073843181133,
+          "window_index": 1
+        },
+        {
+          "claim": "Make sure you use this port number to access the console.",
+          "entailment": 0.001242112834006548,
+          "contradiction_at_best_window": 0.002163585741072893,
+          "window_index": 0
+        },
+        {
+          "claim": "For example, by default, the HTTP port number for WebSphere Application Server is 9080, but it might be configured to 9081 for the profile on which the ODM application is installed.",
+          "entailment": 0.019722193479537964,
+          "contradiction_at_best_window": 0.012846739962697029,
+          "window_index": 1
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.16966411471366882,
+          "contradiction_at_best_window": 0.03670620918273926,
+          "window_index": 1
+        },
+        {
+          "claim": "Check that the HTTP port is not being used [http://www.ibm.com/support/docview.wss?uid=swg21264632] by another process.",
+          "entailment": 0.21845056116580963,
+          "contradiction_at_best_window": 0.03557277098298073,
+          "window_index": 1
+        },
+        {
+          "claim": "If it is, stop the other process and try to access the console again.",
+          "entailment": 0.0058807251043617725,
+          "contradiction_at_best_window": 0.009079416282474995,
+          "window_index": 1
+        },
+        {
+          "claim": "4",
+          "entailment": 0.18812084197998047,
+          "contradiction_at_best_window": 0.0376528836786747,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.20824200000060955
+  },
+  {
+    "id": "TRAIN_Q036",
+    "nli": {
+      "grounding": 0.11819172650575638,
+      "claims": [
+        {
+          "claim": "The OS agent online help will be updated to document this limitation.",
+          "entailment": 0.11819172650575638,
+          "contradiction_at_best_window": 0.050596680492162704,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.026744199996755924
+  },
+  {
+    "id": "TRAIN_Q188",
+    "nli": {
+      "grounding": 0.9642427563667297,
+      "claims": [
+        {
+          "claim": "There are two options, display information about the Page and defined widgets and wires on the page, or show information about just the widgets.",
+          "entailment": 0.9659738540649414,
+          "contradiction_at_best_window": 0.004669618792831898,
+          "window_index": 0
+        },
+        {
+          "claim": "Both methods are explained below.",
+          "entailment": 0.9796679615974426,
+          "contradiction_at_best_window": 0.0037068345118314028,
+          "window_index": 0
+        },
+        {
+          "claim": "In the upper right portion of the displayed Page, right click on the icon followed by either the \"About\" or \"Edit Page\" on the pull down menu item as shown below.",
+          "entailment": 0.9766545295715332,
+          "contradiction_at_best_window": 0.00266375788487494,
+          "window_index": 0
+        },
+        {
+          "claim": "[/support/docview.wss?uid=swg21976068&amp;aid=1]",
+          "entailment": 0.9642427563667297,
+          "contradiction_at_best_window": 0.00507245073094964,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.10708500000328058
+  },
+  {
+    "id": "TRAIN_Q582",
+    "nli": {
+      "grounding": 0.008111176081001759,
+      "claims": [
+        {
+          "claim": "If you are having trouble with the installation of SPSS or problems getting the program to run, we would be glad to assist you.",
+          "entailment": 0.008111176081001759,
+          "contradiction_at_best_window": 0.042805932462215424,
+          "window_index": 1
+        },
+        {
+          "claim": "Registration [http://www.ibm.com/support/docview.wss?uid=swg21592093] for this support is required.",
+          "entailment": 0.010050048120319843,
+          "contradiction_at_best_window": 0.06098535284399986,
+          "window_index": 1
+        },
+        {
+          "claim": "The pricing of the SPSS Grad Pack/Student Version, however, doesn't include technical support for operational or statistical questions.",
+          "entailment": 0.01612144522368908,
+          "contradiction_at_best_window": 0.0007053918670862913,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.08517089999804739
+  },
+  {
+    "id": "DEV_Q285",
+    "nli": {
+      "grounding": 0.026471247896552086,
+      "claims": [
+        {
+          "claim": "Installing cumulative fixes can modify the existing system toolkits for the associated version.",
+          "entailment": 0.026471247896552086,
+          "contradiction_at_best_window": 0.002444265643134713,
+          "window_index": 3
+        },
+        {
+          "claim": "If your applications are associated with the latest system toolkits, they will automatically include the changes.",
+          "entailment": 0.9616528153419495,
+          "contradiction_at_best_window": 0.0016681363340467215,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.06828479999967385
+  },
+  {
+    "id": "TRAIN_Q249",
+    "nli": {
+      "grounding": 0.992493748664856,
+      "claims": [
+        {
+          "claim": "CVEID: CVE-2015-4000 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4000]",
+          "entailment": 0.9939111471176147,
+          "contradiction_at_best_window": 0.0005678143934346735,
+          "window_index": 2
+        },
+        {
+          "claim": "DESCRIPTION: The TLS protocol could allow a remote attacker to obtain sensitive information, caused by the failure to properly convey a DHE_EXPORT ciphersuite choice.",
+          "entailment": 0.992493748664856,
+          "contradiction_at_best_window": 0.0005923628341406584,
+          "window_index": 2
+        },
+        {
+          "claim": "An attacker could exploit this vulnerability using man-in-the-middle techniques to force a downgrade to 512-bit export-grade cipher.",
+          "entailment": 0.9929952025413513,
+          "contradiction_at_best_window": 0.0006535733118653297,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.08701370000198949
+  },
+  {
+    "id": "DEV_Q227",
+    "nli": {
+      "grounding": 0.9485470056533813,
+      "claims": [
+        {
+          "claim": "IBM BPM V8.6 Java 8* IBM BPM V8.5.7.0 Java 6 or Java 7* IBM BPM V8.5.6.0 Java 6 or Java 7* IBM BPM V8.5.5.0 Java 6 IBM BPM V8.5.0.x Java 6",
+          "entailment": 0.9485470056533813,
+          "contradiction_at_best_window": 0.008565566502511501,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.05408539999916684
+  },
+  {
+    "id": "DEV_Q182",
+    "nli": {
+      "grounding": 0.08584239333868027,
+      "claims": [
+        {
+          "claim": "There are multiple vulnerabilities in IBM® SDK JavaTM Technology Edition, Version 7.1.4.10 and IBM® Runtime Environment JavaTM Versions 7.0.10.10 and 7.1.4.10 used by IBM Integration Bus and WebSphere Message Broker.",
+          "entailment": 0.13468775153160095,
+          "contradiction_at_best_window": 0.00247279554605484,
+          "window_index": 1
+        },
+        {
+          "claim": "These issues were disclosed as part of the IBM Java SDK updates in Jul 2017.",
+          "entailment": 0.08584239333868027,
+          "contradiction_at_best_window": 0.4612531065940857,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0536809000041103
+  },
+  {
+    "id": "TRAIN_Q000",
+    "nli": {
+      "grounding": 0.8663610219955444,
+      "claims": [
+        {
+          "claim": "To work around the issue, set environment variables that are needed by the application directly in the instance with: *",
+          "entailment": 0.9748774766921997,
+          "contradiction_at_best_window": 0.0006565662915818393,
+          "window_index": 2
+        },
+        {
+          "claim": "* streamtool setproperty",
+          "entailment": 0.9514754414558411,
+          "contradiction_at_best_window": 0.008960530161857605,
+          "window_index": 2
+        },
+        {
+          "claim": "* -d <domain> -i <instance>",
+          "entailment": 0.8904679417610168,
+          "contradiction_at_best_window": 0.0018641382921487093,
+          "window_index": 0
+        },
+        {
+          "claim": "--application-ev <VARIABLE NAME>=<VARIABLE VALUE>",
+          "entailment": 0.8893259763717651,
+          "contradiction_at_best_window": 0.0019055996090173721,
+          "window_index": 0
+        },
+        {
+          "claim": "*",
+          "entailment": 0.8663610219955444,
+          "contradiction_at_best_window": 0.002362834056839347,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.16774949999671662
+  },
+  {
+    "id": "TRAIN_Q370",
+    "nli": {
+      "grounding": 0.20033171772956848,
+      "claims": [
+        {
+          "claim": "This problem is generally seen when a user does not have at least read permission to the following persistence path.",
+          "entailment": 0.20033171772956848,
+          "contradiction_at_best_window": 0.05820445343852043,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.02688510000007227
+  },
+  {
+    "id": "TRAIN_Q122",
+    "nli": {
+      "grounding": 0.22467169165611267,
+      "claims": [
+        {
+          "claim": "Changing the digest setting generates different URLs, so the updated theme resources can be loaded from the server.",
+          "entailment": 0.22467169165611267,
+          "contradiction_at_best_window": 0.22829464077949524,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.022522100000060163
+  },
+  {
+    "id": "DEV_Q181",
+    "nli": {
+      "grounding": 0.052289269864559174,
+      "claims": [
+        {
+          "claim": "This is achieved within the filter expression.",
+          "entailment": 0.22215627133846283,
+          "contradiction_at_best_window": 0.21754330396652222,
+          "window_index": 1
+        },
+        {
+          "claim": "First, determine the datatype of the date field that will be compared.",
+          "entailment": 0.052289269864559174,
+          "contradiction_at_best_window": 0.7760530710220337,
+          "window_index": 1
+        },
+        {
+          "claim": "This will matter, as the filter expression will differ.",
+          "entailment": 0.09970975667238235,
+          "contradiction_at_best_window": 0.04063383862376213,
+          "window_index": 0
+        },
+        {
+          "claim": "Steps to determine the date type:",
+          "entailment": 0.21589699387550354,
+          "contradiction_at_best_window": 0.45546507835388184,
+          "window_index": 1
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.19697436690330505,
+          "contradiction_at_best_window": 0.35900500416755676,
+          "window_index": 1
+        },
+        {
+          "claim": "Open the report.",
+          "entailment": 0.17068727314472198,
+          "contradiction_at_best_window": 0.489410400390625,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.20244580507278442,
+          "contradiction_at_best_window": 0.34310808777809143,
+          "window_index": 1
+        },
+        {
+          "claim": "From the Report menu, click Query.",
+          "entailment": 0.08449901640415192,
+          "contradiction_at_best_window": 0.6271415948867798,
+          "window_index": 1
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.2037983536720276,
+          "contradiction_at_best_window": 0.34728747606277466,
+          "window_index": 1
+        },
+        {
+          "claim": "Click the Profile tab, and then select Query Columns.",
+          "entailment": 0.10756629705429077,
+          "contradiction_at_best_window": 0.5491987466812134,
+          "window_index": 1
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.21125347912311554,
+          "contradiction_at_best_window": 0.33341625332832336,
+          "window_index": 1
+        },
+        {
+          "claim": "Cross reference the type of the column.",
+          "entailment": 0.562073290348053,
+          "contradiction_at_best_window": 0.07852274924516678,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.3869909999993979
+  },
+  {
+    "id": "TRAIN_Q497",
+    "nli": {
+      "grounding": 0.9659996628761292,
+      "claims": [
+        {
+          "claim": "The failed rollback left the install in a mixed state where some 3.1.2. code calls other 3.1.2 code that was no longer in place after the rollback attempt.",
+          "entailment": 0.9659996628761292,
+          "contradiction_at_best_window": 0.003457822371274233,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.04279610000230605
+  },
+  {
+    "id": "DEV_Q121",
+    "nli": {
+      "grounding": 0.042631082236766815,
+      "claims": [
+        {
+          "claim": "The JobExecutionNode, a Java-based plugin, allows you to execute operating system commands, and invoke jobs in the form of batch/shell scripts from within the message flow.",
+          "entailment": 0.042631082236766815,
+          "contradiction_at_best_window": 0.03630712628364563,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.030269499999121763
+  },
+  {
+    "id": "DEV_Q250",
+    "nli": {
+      "grounding": 0.056018974632024765,
+      "claims": [
+        {
+          "claim": "CVEID:CVE-2017-1000381 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000381]",
+          "entailment": 0.05770905688405037,
+          "contradiction_at_best_window": 0.009744417853653431,
+          "window_index": 2
+        },
+        {
+          "claim": "DESCRIPTION:c-ares could allow a remote attacker to obtain sensitive information, caused by an out-of-bounds read in the ares_parse_naptr_reply() function when parsing NAPTR responses.",
+          "entailment": 0.056018974632024765,
+          "contradiction_at_best_window": 0.023624850437045097,
+          "window_index": 2
+        },
+        {
+          "claim": "By sending specially crafted DNS response packet, an attacker could exploit this vulnerability to read memory outside of the given input buffer and cause a denial of service.",
+          "entailment": 0.9243957996368408,
+          "contradiction_at_best_window": 0.014144609682261944,
+          "window_index": 2
+        },
+        {
+          "claim": "CVSS Base Score: 6.5",
+          "entailment": 0.7331333160400391,
+          "contradiction_at_best_window": 0.008663286454975605,
+          "window_index": 2
+        },
+        {
+          "claim": "CVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128625 [https://exchange.xforce",
+          "entailment": 0.09958913177251816,
+          "contradiction_at_best_window": 0.010832177475094795,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.12574499999755062
+  },
+  {
+    "id": "DEV_Q190",
+    "nli": {
+      "grounding": 0.4881192743778229,
+      "claims": [
+        {
+          "claim": "To take advantage of 1M pageable large pages, the following minimum prerequisites apply: IBM zEnterprise EC12 with the Flash Express feature (#0402), z/OS V1.13 with PTFs, and the z/OS V1.13 Remote Storage Manager Enablement Offering web deliverable.",
+          "entailment": 0.4881192743778229,
+          "contradiction_at_best_window": 0.04558376595377922,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0346406999960891
+  },
+  {
+    "id": "TRAIN_Q418",
+    "nli": {
+      "grounding": 0.034802746027708054,
+      "claims": [
+        {
+          "claim": "Using the -OF1X override when executing RUN maps.",
+          "entailment": 0.034802746027708054,
+          "contradiction_at_best_window": 0.21867039799690247,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.026217299993732013
+  },
+  {
+    "id": "DEV_Q216",
+    "nli": {
+      "grounding": 0.002665702486410737,
+      "claims": [
+        {
+          "claim": "This error message is due to the security policy of Windows which may not let your computer autoplay the SPSS CD-ROM or allow you to double click on the CD in order to run the installer.",
+          "entailment": 0.002665702486410737,
+          "contradiction_at_best_window": 0.002406808314844966,
+          "window_index": 1
+        },
+        {
+          "claim": "This can be worked around by either editing a registry key or running the setup file off of your desktop.",
+          "entailment": 0.005427718162536621,
+          "contradiction_at_best_window": 0.004013860132545233,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.05018559999734862
+  },
+  {
+    "id": "TRAIN_Q444",
+    "nli": {
+      "grounding": 0.02504258044064045,
+      "claims": [
+        {
+          "claim": "The Statistics program was unable to correctly evaluate the license because the computer had the incorrect system Date & Time.",
+          "entailment": 0.02504258044064045,
+          "contradiction_at_best_window": 0.005319983698427677,
+          "window_index": 0
+        },
+        {
+          "claim": "Therefore the error 7001 with a specific symptom of 18 was returned.",
+          "entailment": 0.9660578966140747,
+          "contradiction_at_best_window": 0.0017309135291725397,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.043096900000819005
+  },
+  {
+    "id": "TRAIN_Q510",
+    "nli": {
+      "grounding": 0.002890703035518527,
+      "claims": [
+        {
+          "claim": "Java SE 8 is the recommended Java SDK because it provides the latest features and security updates.",
+          "entailment": 0.002890703035518527,
+          "contradiction_at_best_window": 0.0004765692865476012,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03081410000595497
+  },
+  {
+    "id": "TRAIN_Q339",
+    "nli": {
+      "grounding": 0.24946358799934387,
+      "claims": [
+        {
+          "claim": "The most likely cause of this problem is privileges were changed at some point and Administrator privileges were lost (or possibly other privileges).",
+          "entailment": 0.24946358799934387,
+          "contradiction_at_best_window": 0.002661681268364191,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.028009400004521012
+  },
+  {
+    "id": "TRAIN_Q509",
+    "nli": {
+      "grounding": 0.6460976004600525,
+      "claims": [
+        {
+          "claim": "There are two options to resolve this issue.",
+          "entailment": 0.6637732982635498,
+          "contradiction_at_best_window": 0.0014060261892154813,
+          "window_index": 1
+        },
+        {
+          "claim": "Option 1.",
+          "entailment": 0.6460976004600525,
+          "contradiction_at_best_window": 0.010124975815415382,
+          "window_index": 0
+        },
+        {
+          "claim": "Redeploy the agent as per instructions to incorporate the RFC libraries.",
+          "entailment": 0.9838931560516357,
+          "contradiction_at_best_window": 0.0008588541531935334,
+          "window_index": 0
+        },
+        {
+          "claim": "See detailed instructions in Related urls for SAP 7.1 Agent deployment with SAP RFC library.",
+          "entailment": 0.9792615175247192,
+          "contradiction_at_best_window": 0.0008362383232451975,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.09899769999901764
+  },
+  {
+    "id": "DEV_Q187",
+    "nli": {
+      "grounding": 0.0010845893993973732,
+      "claims": [
+        {
+          "claim": "Please consult the security bulletin:",
+          "entailment": 0.5805642604827881,
+          "contradiction_at_best_window": 0.0016538954805582762,
+          "window_index": 1
+        },
+        {
+          "claim": "http://www.ibm.com/support/docview.wss?uid=swg22007002 [http://www.ibm.com/support/docview.wss?uid=swg22007002]",
+          "entailment": 0.0010845893993973732,
+          "contradiction_at_best_window": 0.00027582363691180944,
+          "window_index": 1
+        },
+        {
+          "claim": "for vulnerability details and information about fixes.",
+          "entailment": 0.007526101544499397,
+          "contradiction_at_best_window": 0.0003222001832909882,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.08176150000508642
+  },
+  {
+    "id": "TRAIN_Q522",
+    "nli": {
+      "grounding": 0.9886491298675537,
+      "claims": [
+        {
+          "claim": "This is not a supported configuration.",
+          "entailment": 0.9886491298675537,
+          "contradiction_at_best_window": 0.0019151339074596763,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.02539039999828674
+  },
+  {
+    "id": "DEV_Q279",
+    "nli": {
+      "grounding": 0.9835647344589233,
+      "claims": [
+        {
+          "claim": "Unfortunately, there is no way to do ADMIN_CMD + LOAD on XA environment.",
+          "entailment": 0.9835647344589233,
+          "contradiction_at_best_window": 0.00212333002127707,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.039808300003642216
+  },
+  {
+    "id": "TRAIN_Q534",
+    "nli": {
+      "grounding": 0.9064515233039856,
+      "claims": [
+        {
+          "claim": "Refer to the following documents for details about firmware version 7.5.",
+          "entailment": 0.9064515233039856,
+          "contradiction_at_best_window": 0.0225818008184433,
+          "window_index": 3
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.04547900000034133
+  },
+  {
+    "id": "DEV_Q272",
+    "nli": {
+      "grounding": 0.06385510414838791,
+      "claims": [
+        {
+          "claim": "CICS PA V3.1 supports z/OS 1.6 or later, and the following releases of CICS:",
+          "entailment": 0.06385510414838791,
+          "contradiction_at_best_window": 0.08681056648492813,
+          "window_index": 0
+        },
+        {
+          "claim": "* CICS TS for z/OS V4.1 (5655-S97)",
+          "entailment": 0.4182826280593872,
+          "contradiction_at_best_window": 0.2499568909406662,
+          "window_index": 0
+        },
+        {
+          "claim": "* CICS TS for z/OS V3.2 and V3.1 (5655-M15)",
+          "entailment": 0.3987742066383362,
+          "contradiction_at_best_window": 0.21520504355430603,
+          "window_index": 0
+        },
+        {
+          "claim": "* CICS TS for z/OS V2.2 and V2.3 (5697-E93)",
+          "entailment": 0.3923722505569458,
+          "contradiction_at_best_window": 0.23146875202655792,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.1726249999992433
+  },
+  {
+    "id": "TRAIN_Q277",
+    "nli": {
+      "grounding": 0.10825889557600021,
+      "claims": [
+        {
+          "claim": "The above error is seen for MySQL versions 5.7.9 and higher.",
+          "entailment": 0.10825889557600021,
+          "contradiction_at_best_window": 0.00937585812062025,
+          "window_index": 0
+        },
+        {
+          "claim": "For MySQL versions prior to 5.7.9, selecting from the INFORMATION_SCHEMA tables produces an empty result set with a deprecation warning.",
+          "entailment": 0.8232766389846802,
+          "contradiction_at_best_window": 0.029560895636677742,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.07182730000204174
+  },
+  {
+    "id": "TRAIN_Q376",
+    "nli": {
+      "grounding": 0.6488090753555298,
+      "claims": [
+        {
+          "claim": "CVEID: CVE-2016-1000031 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000031]",
+          "entailment": 0.7455247640609741,
+          "contradiction_at_best_window": 0.039868876338005066,
+          "window_index": 2
+        },
+        {
+          "claim": "DESCRIPTION: Apache Commons FileUpload, as used in certain products, could allow a remote attacker to execute arbitrary code on the system, caused by deserialization of untrusted data in DiskFileItem class of the FileUpload library.",
+          "entailment": 0.8219982981681824,
+          "contradiction_at_best_window": 0.007186902221292257,
+          "window_index": 2
+        },
+        {
+          "claim": "A remote attacker could exploit this vulnerability to execute arbitrary code under the context of the current process.",
+          "entailment": 0.806797206401825,
+          "contradiction_at_best_window": 0.04667821153998375,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Base Score: 9.8",
+          "entailment": 0.9326253533363342,
+          "contradiction_at_best_window": 0.015937354415655136,
+          "window_index": 2
+        },
+        {
+          "claim": "CVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/117957 [https://exchange.xforce.ibmcloud.com/vulnerabilities",
+          "entailment": 0.6488090753555298,
+          "contradiction_at_best_window": 0.025940872728824615,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.13399200000276323
+  },
+  {
+    "id": "DEV_Q015",
+    "nli": {
+      "grounding": 0.002023359527811408,
+      "claims": [
+        {
+          "claim": "A CICS 5.4 user task fails with message:",
+          "entailment": 0.002811112906783819,
+          "contradiction_at_best_window": 0.0044989753514528275,
+          "window_index": 2
+        },
+        {
+          "claim": ".",
+          "entailment": 0.3255707025527954,
+          "contradiction_at_best_window": 0.2061908096075058,
+          "window_index": 3
+        },
+        {
+          "claim": "DFHTS0001 An abend (code 0C4/AKEA) has occurred at offset",
+          "entailment": 0.017292765900492668,
+          "contradiction_at_best_window": 0.9437907934188843,
+          "window_index": 3
+        },
+        {
+          "claim": "X'04C8' in module DFHTSAM.",
+          "entailment": 0.00241645029745996,
+          "contradiction_at_best_window": 0.0057328687980771065,
+          "window_index": 2
+        },
+        {
+          "claim": ".",
+          "entailment": 0.3255707025527954,
+          "contradiction_at_best_window": 0.2061908096075058,
+          "window_index": 3
+        },
+        {
+          "claim": "Sometime shortly afterward, CICS itself abends with message:",
+          "entailment": 0.003214209573343396,
+          "contradiction_at_best_window": 0.0062485565431416035,
+          "window_index": 2
+        },
+        {
+          "claim": ".",
+          "entailment": 0.3255707025527954,
+          "contradiction_at_best_window": 0.2061908096075058,
+          "window_index": 3
+        },
+        {
+          "claim": "DFHTS1310 Temporary storage data set does not match bit map",
+          "entailment": 0.005184674169868231,
+          "contradiction_at_best_window": 0.002199387177824974,
+          "window_index": 2
+        },
+        {
+          "claim": ".",
+          "entailment": 0.3255707025527954,
+          "contradiction_at_best_window": 0.2061908096075058,
+          "window_index": 3
+        },
+        {
+          "claim": "The 0C4 in DFHTSAM occurs on the MVCL instruction at offset",
+          "entailment": 0.0033858714159578085,
+          "contradiction_at_best_window": 0.0057466840371489525,
+          "window_index": 2
+        },
+        {
+          "claim": "x'4C8' (base level), because R14 is zeroes.",
+          "entailment": 0.0024117701686918736,
+          "contradiction_at_best_window": 0.004566962365061045,
+          "window_index": 2
+        },
+        {
+          "claim": "The problem is",
+          "entailment": 0.003646070836111903,
+          "contradiction_at_best_window": 0.004671887028962374,
+          "window_index": 3
+        },
+        {
+          "claim": "that the user application passed zeroes as its FROM address on",
+          "entailment": 0.01779940538108349,
+          "contradiction_at_best_window": 0.0017284571658819914,
+          "window_index": 3
+        },
+        {
+          "claim": "a WRITEQ TS request, but CICS temporary storage module DFHEITS",
+          "entailment": 0.002023359527811408,
+          "contradiction_at_best_window": 0.006060386076569557,
+          "window_index": 2
+        },
+        {
+          "claim": "did not detect the invalid FROM address.",
+          "entailment": 0.00421468261629343,
+          "contradiction_at_best_window": 0.002457737922668457,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.49851489999855403
+  },
+  {
+    "id": "DEV_Q004",
+    "nli": {
+      "grounding": 0.023431753739714622,
+      "claims": [
+        {
+          "claim": "The license server is down.",
+          "entailment": 0.023431753739714622,
+          "contradiction_at_best_window": 0.0020623423624783754,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.029015100000833627
+  },
+  {
+    "id": "DEV_Q253",
+    "nli": {
+      "grounding": 0.9916776418685913,
+      "claims": [
+        {
+          "claim": "Microsoft Edge is not supported as of the time of writing this document.",
+          "entailment": 0.9916776418685913,
+          "contradiction_at_best_window": 0.0006483154138550162,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.027924000001803506
+  },
+  {
+    "id": "TRAIN_Q214",
+    "nli": {
+      "grounding": 0.9506251215934753,
+      "claims": [
+        {
+          "claim": "CVE-2014-8917 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-8917]",
+          "entailment": 0.9506251215934753,
+          "contradiction_at_best_window": 0.0028711934573948383,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.031522199999017175
+  },
+  {
+    "id": "DEV_Q304",
+    "nli": {
+      "grounding": 0.9697529077529907,
+      "claims": [
+        {
+          "claim": "FIXES ARE AVAILABLE",
+          "entailment": 0.9818876385688782,
+          "contradiction_at_best_window": 0.0012785751605406404,
+          "window_index": 0
+        },
+        {
+          "claim": "Fix packs for DataPower XML Security Gateway version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034955]",
+          "entailment": 0.9747002720832825,
+          "contradiction_at_best_window": 0.0014190132496878505,
+          "window_index": 2
+        },
+        {
+          "claim": "Fix packs for DataPower B2B Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034956]",
+          "entailment": 0.9714932441711426,
+          "contradiction_at_best_window": 0.0016188310692086816,
+          "window_index": 2
+        },
+        {
+          "claim": "Fix packs for DataPower Integration Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034957]",
+          "entailment": 0.9715959429740906,
+          "contradiction_at_best_window": 0.0016680181724950671,
+          "window_index": 2
+        },
+        {
+          "claim": "Fix packs for DataPower Low Latency Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?",
+          "entailment": 0.9697529077529907,
+          "contradiction_at_best_window": 0.00167086161673069,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.18335329999536043
+  },
+  {
+    "id": "TRAIN_Q281",
+    "nli": {
+      "grounding": 0.18411818146705627,
+      "claims": [
+        {
+          "claim": "MSSQL monitoring agent supports SQL Server 2017.",
+          "entailment": 0.18411818146705627,
+          "contradiction_at_best_window": 0.06987631320953369,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.03869150000537047
+  },
+  {
+    "id": "DEV_Q248",
+    "nli": {
+      "grounding": 0.013863054104149342,
+      "claims": [
+        {
+          "claim": "All virtual machines have the No VM Manager Data status.",
+          "entailment": 0.013863054104149342,
+          "contradiction_at_best_window": 0.006055736448615789,
+          "window_index": 2
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.046010199999727774
+  },
+  {
+    "id": "TRAIN_Q217",
+    "nli": {
+      "grounding": 0.03992367908358574,
+      "claims": [
+        {
+          "claim": "IBM TIV-XEforMsg-FP0003, OMXE for Messaging 7.0 Fix Pack #3 - United States",
+          "entailment": 0.03992367908358574,
+          "contradiction_at_best_window": 0.0019614684861153364,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.03173940000124276
+  },
+  {
+    "id": "TRAIN_Q016",
+    "nli": {
+      "grounding": 0.006646523717790842,
+      "claims": [
+        {
+          "claim": "Websphere Support generally recommends a minimum value of 8000 for the open files ulimit setting.",
+          "entailment": 0.03891126438975334,
+          "contradiction_at_best_window": 0.004747006110846996,
+          "window_index": 0
+        },
+        {
+          "claim": "To increase the value to 8000 execute:",
+          "entailment": 0.0890820100903511,
+          "contradiction_at_best_window": 0.0007298784330487251,
+          "window_index": 0
+        },
+        {
+          "claim": "ulimit -n 8000",
+          "entailment": 0.006646523717790842,
+          "contradiction_at_best_window": 0.002783356001600623,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.07273899999563582
+  },
+  {
+    "id": "TRAIN_Q020",
+    "nli": {
+      "grounding": 0.9225678443908691,
+      "claims": [
+        {
+          "claim": "You will need to install latest HATS fixpack at the same time as the initial HATS install of v9.0.0.",
+          "entailment": 0.9650450944900513,
+          "contradiction_at_best_window": 0.0036143935285508633,
+          "window_index": 0
+        },
+        {
+          "claim": "To install both the fixpack and the product you will need to add both repositories to Installation Manager by following the steps below.",
+          "entailment": 0.9225678443908691,
+          "contradiction_at_best_window": 0.012025194242596626,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.0476042999944184
+  },
+  {
+    "id": "DEV_Q192",
+    "nli": {
+      "grounding": 0.08483145385980606,
+      "claims": [
+        {
+          "claim": "A FIX IS AVAILABLE",
+          "entailment": 0.38241031765937805,
+          "contradiction_at_best_window": 0.025472372770309448,
+          "window_index": 1
+        },
+        {
+          "claim": "Rational DOORS fix Pack 1 ( 9.4.0.1 ) for 9.4 [http://www-01.ibm.com/support/docview.wss?uid=swg24033421]",
+          "entailment": 0.08483145385980606,
+          "contradiction_at_best_window": 0.04029297083616257,
+          "window_index": 2
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.10069720000319649
+  },
+  {
+    "id": "TRAIN_Q462",
+    "nli": {
+      "grounding": 0.8804609179496765,
+      "claims": [
+        {
+          "claim": "IBM MQ V8",
+          "entailment": 0.8804609179496765,
+          "contradiction_at_best_window": 0.02470896579325199,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "seconds": 0.04601600000023609
+  },
+  {
+    "id": "TRAIN_Q127",
+    "nli": {
+      "grounding": 0.002005459973588586,
+      "claims": [
+        {
+          "claim": "When you read this error, keep in mind that it is thrown from a rule within a policy of a service.",
+          "entailment": 0.017145024612545967,
+          "contradiction_at_best_window": 0.4893327057361603,
+          "window_index": 2
+        },
+        {
+          "claim": "This error almost always means that the policy did not receive any data.",
+          "entailment": 0.13715492188930511,
+          "contradiction_at_best_window": 0.03313608095049858,
+          "window_index": 0
+        },
+        {
+          "claim": "If you increase the logging from error to debug, you should see network failures surrounding the response header error.",
+          "entailment": 0.002005459973588586,
+          "contradiction_at_best_window": 0.029053691774606705,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.07820349999383325
+  },
+  {
+    "id": "DEV_Q091",
+    "nli": {
+      "grounding": 0.0019854793790727854,
+      "claims": [
+        {
+          "claim": "To resolve the issue, check the following:",
+          "entailment": 0.9038891196250916,
+          "contradiction_at_best_window": 0.0030140154995024204,
+          "window_index": 0
+        },
+        {
+          "claim": "* In Application Manager, verify that the server information on the Taskmaster tab is correct.",
+          "entailment": 0.5209074020385742,
+          "contradiction_at_best_window": 0.004208978731185198,
+          "window_index": 0
+        },
+        {
+          "claim": "* In Application Manager, verify that the Service tab points to the correct datacap.xml file and that the file correctly points from there to the application folder.",
+          "entailment": 0.19734452664852142,
+          "contradiction_at_best_window": 0.0034463228657841682,
+          "window_index": 0
+        },
+        {
+          "claim": "* When starting Rulerunner, verify that Application Manager and Datacap Studio are either not running or specifically in a state that does not lock any files.",
+          "entailment": 0.018430490046739578,
+          "contradiction_at_best_window": 0.002713401336222887,
+          "window_index": 0
+        },
+        {
+          "claim": "* If not specified, Rulerunner will attempt to connect through both IPv4 and IPv6.",
+          "entailment": 0.0019854793790727854,
+          "contradiction_at_best_window": 0.002449395600706339,
+          "window_index": 0
+        },
+        {
+          "claim": "The error will be generated in the log when the unused protocol is tried.",
+          "entailment": 0.0025343112647533417,
+          "contradiction_at_best_window": 0.005005982704460621,
+          "window_index": 2
+        },
+        {
+          "claim": "For this situation, the error can be ignored.",
+          "entailment": 0.012088201008737087,
+          "contradiction_at_best_window": 0.3807676434516907,
+          "window_index": 0
+        },
+        {
+          "claim": "However, the protocol can be set through the Taskmaster tab in Application Manager to eliminate this cause of the error",
+          "entailment": 0.00273716333322227,
+          "contradiction_at_best_window": 0.007108435500413179,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "seconds": 0.15607369999634102
+  },
+  {
+    "id": "TRAIN_Q114",
+    "nli": {
+      "grounding": 0.029442761093378067,
+      "claims": [
+        {
+          "claim": "CVEID: CVE-2016-0394 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-0394]",
+          "entailment": 0.08190850913524628,
+          "contradiction_at_best_window": 0.006052243057638407,
+          "window_index": 1
+        },
+        {
+          "claim": "DESCRIPTION: IBM Integration Bus and WebSphere Message broker set incorrect permissions for an object, which could allow a local attacker to manipulate certain files.",
+          "entailment": 0.5336322784423828,
+          "contradiction_at_best_window": 0.0480320118367672,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Base Score: 4",
+          "entailment": 0.9496039152145386,
+          "contradiction_at_best_window": 0.002697707386687398,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/112643 [https://exchange.xforce.ibmcloud.com/vulnerabilities/112643] for the current score",
+          "entailment": 0.20130328834056854,
+          "contradiction_at_best_window": 0.0036588083021342754,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Environmental Score*: Undefined",
+          "entailment": 0.1518644392490387,
+          "contradiction_at_best_window": 0.009031219407916069,
+          "window_index": 1
+        },
+        {
+          "claim": "CVSS Vector: (CVSS:3.0/AV:L/AC:L/PR:N/UI:N/S",
+          "entailment": 0.029442761093378067,
+          "contradiction_at_best_window": 0.004007638897746801,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.21677630000340287
+  },
+  {
+    "id": "DEV_Q093",
+    "nli": {
+      "grounding": 0.2804078161716461,
+      "claims": [
+        {
+          "claim": "1.",
+          "entailment": 0.2804078161716461,
+          "contradiction_at_best_window": 0.5444695949554443,
+          "window_index": 1
+        },
+        {
+          "claim": "Download the IBM Prerequisite Scanner",
+          "entailment": 0.9641935229301453,
+          "contradiction_at_best_window": 0.0030754567123949528,
+          "window_index": 3
+        },
+        {
+          "claim": "* http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm~Tivoli&product=ibm/Tivoli/Prerequisite+Scanner&release=All&platform=All&function=all [http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm~Tivoli&product=ibm/Tivoli/Prerequisite+Scanner&release=All&platform=All&function=all]",
+          "entailment": 0.9562174677848816,
+          "contradiction_at_best_window": 0.0028473122511059046,
+          "window_index": 3
+        },
+        {
+          "claim": "[/support/docview.wss?uid=swg21578654&aid=1] [/support/docview.wss?uid=swg215786",
+          "entailment": 0.9582809209823608,
+          "contradiction_at_best_window": 0.0028231877367943525,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "seconds": 0.16164520000165794
+  }
+]

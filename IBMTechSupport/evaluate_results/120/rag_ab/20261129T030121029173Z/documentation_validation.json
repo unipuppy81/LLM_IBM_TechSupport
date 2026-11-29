@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "latest_run": "20261129T030121029173Z",
+  "aligned_rows_per_variant": 106,
+  "variants": 5,
+  "answerable": 77,
+  "impossible": 29,
+  "exact_source_spans_validated": 530,
+  "unit_tests": {
+    "run": 76,
+    "passed": 75,
+    "skipped": 1,
+    "failures": 0,
+    "errors": 0,
+    "skip_reason": "uploaded rubric_judge.jsonl not available"
+  },
+  "preflight": "passed",
+  "independent_evaluation": "not performed"
+}

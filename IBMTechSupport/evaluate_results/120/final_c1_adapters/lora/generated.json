@@ -1,0 +1,842 @@
+[
+  {
+    "id": "TRAIN_Q400",
+    "candidate_answer": "IBM MQ could allow an authenticated user to potentially cause a denial of service by saving an incorrect channel status inquiry.",
+    "generation_seconds": 2.2699301000029664,
+    "input_tokens": 1328,
+    "peak_gpu_gib": 3.006074905395508
+  },
+  {
+    "id": "DEV_Q025",
+    "candidate_answer": "Import the certification file into the agent by doing the following command:\n\nNote : You can use either .cer or .pem. \nMake sure the file is in ASCII not binary. \nWhere the /usr/ITM/JRE is your Java location and <fileName> is your file name.",
+    "generation_seconds": 3.981717299997399,
+    "input_tokens": 1204,
+    "peak_gpu_gib": 2.995427131652832
+  },
+  {
+    "id": "TRAIN_Q490",
+    "candidate_answer": "DWC 9.3 is packaged with WAS 8.5.5.4 and due to known vulnerabilities has SSLV3 disabled. However TWS 9.2 and earlier versions use SSLv3 by default and so the DWC 9.3 cannot connect",
+    "generation_seconds": 3.988796400000865,
+    "input_tokens": 1348,
+    "peak_gpu_gib": 3.010756015777588
+  },
+  {
+    "id": "DEV_Q159",
+    "candidate_answer": "IBM Integration Bus is affected by an Apache Tomcat related vulnerability (CVE-2017-7674).",
+    "generation_seconds": 2.1721486000024015,
+    "input_tokens": 1226,
+    "peak_gpu_gib": 2.9973177909851074
+  },
+  {
+    "id": "TRAIN_Q337",
+    "candidate_answer": "The required check was added. The queue manager will now start\n   as expected when AutoPermitStandby has been specified in the\n   qm.ini file.",
+    "generation_seconds": 2.3690492999958224,
+    "input_tokens": 978,
+    "peak_gpu_gib": 2.9750208854675293
+  },
+  {
+    "id": "TRAIN_Q041",
+    "candidate_answer": "IBM MQ Appliance has addressed a vulnerability in Network Security Services (NSS).",
+    "generation_seconds": 1.162305899997591,
+    "input_tokens": 1276,
+    "peak_gpu_gib": 3.0016093254089355
+  },
+  {
+    "id": "TRAIN_Q593",
+    "candidate_answer": "To delete an existing database: \n\nThere is no \"delete\" command . You must actually delete the database from the file system ( C:\\<your WASCE folder>\\var\\derby\\<your database name>). The database must not be booted when you remove a database.",
+    "generation_seconds": 3.688521700001729,
+    "input_tokens": 704,
+    "peak_gpu_gib": 2.95070743560791
+  },
+  {
+    "id": "TRAIN_Q101",
+    "candidate_answer": "Uncheck the Approval box and the S-TAPs should start connecting .",
+    "generation_seconds": 1.0497972000011941,
+    "input_tokens": 1162,
+    "peak_gpu_gib": 2.9919605255126953
+  },
+  {
+    "id": "DEV_Q218",
+    "candidate_answer": "Because of an interface change in IBM Pure Application System 2.1.2.0, and in 2.2.0.0 and greater, installation and upgrade of IBM MQ at the latest maintenance level contained in the pattern-type failed. The installation appeared to succeed, but IBM MQ 8.0.0.2 was installed and the subsequent fixpack update was not applied.",
+    "generation_seconds": 4.927889999999024,
+    "input_tokens": 1106,
+    "peak_gpu_gib": 2.9875588417053223
+  },
+  {
+    "id": "DEV_Q277",
+    "candidate_answer": "Transient user support [http://www-01.ibm.com/support/knowledgecenter/SSHRKX_8.5.0/mp/overview/new_cf08.dita?lang=en] has been introduced for SAML TAI [http://www-01.ibm.com/support/knowledgecenter/SSHRKX_8.5.0/mp/wcm/wcm_secure_int_tai_auth.dita?lang=en] starting with Cumulative Fix (CF) #8 for 8.5.",
+    "generation_seconds": 7.54504309999902,
+    "input_tokens": 1189,
+    "peak_gpu_gib": 2.994140148162842
+  },
+  {
+    "id": "DEV_Q031",
+    "candidate_answer": "There are multiple http requests made from Decision Center to SSP in order to start the test suite run and check its status. When a load balancer is used, it is not guaranteed that each http request from the Decision Center is routed to the same SSP.",
+    "generation_seconds": 3.3933132000020123,
+    "input_tokens": 1104,
+    "peak_gpu_gib": 2.9874215126037598
+  },
+  {
+    "id": "TRAIN_Q158",
+    "candidate_answer": "The create_web_client_war.sh script that creates the web_client.war file contains a change directory (CD) operating system command so the WorkplaceXT directory will be included in the archive. This CD command fails with a \"No such file or directory\" error.",
+    "generation_seconds": 3.4132692999992287,
+    "input_tokens": 1113,
+    "peak_gpu_gib": 2.9889960289001465
+  },
+  {
+    "id": "DEV_Q302",
+    "candidate_answer": "Each HSM has a special key inside of it, the key-wrapping key, that is used to encrypt exported private keys (and to decrypt imported private keys). If the goal is to restore exported keys to the same appliance, then you don't need to worry about hsm-clone-kwk, red keys, or the hsm-domain parameter.",
+    "generation_seconds": 4.317572100000689,
+    "input_tokens": 977,
+    "peak_gpu_gib": 2.9749326705932617
+  },
+  {
+    "id": "DEV_Q199",
+    "candidate_answer": "The Job Log might also report the threads as hung, as per\n   WebSphere Application Server hung thread detection processing.",
+    "generation_seconds": 1.9013272000011057,
+    "input_tokens": 1445,
+    "peak_gpu_gib": 3.0164570808410645
+  },
+  {
+    "id": "DEV_Q261",
+    "candidate_answer": "The Portal caches attribute data independent of the user repository type, whether this is an LDAP, database or custom repository.",
+    "generation_seconds": 1.8916591000015615,
+    "input_tokens": 1125,
+    "peak_gpu_gib": 2.989619731903076
+  },
+  {
+    "id": "DEV_Q275",
+    "candidate_answer": "Steps to get the long description out of the job tasks:\n\nSELECT PLUSCDSINSTRID FROM PLUSCDSINSTR WHERE DSPLANNUM ='NEWDS' AND REVISIONNUM='0' AND HASLD=1 AND ASSETFUNCTION=10\n\noutput:\nPLUSCDSINSTRID = 21\n\n\nThen take output from the query above and put it in the query below:",
+    "generation_seconds": 5.723937299997488,
+    "input_tokens": 1200,
+    "peak_gpu_gib": 2.995083808898926
+  },
+  {
+    "id": "TRAIN_Q397",
+    "candidate_answer": "There is no impact of this time addition to Web GUI.",
+    "generation_seconds": 0.8527109999995446,
+    "input_tokens": 612,
+    "peak_gpu_gib": 2.9433541297912598
+  },
+  {
+    "id": "DEV_Q143",
+    "candidate_answer": "Tomcat on Windows platforms must be installed from a base distribution, that is extracting a .zip file named like apache-tomcat-7.0.62.zip, even though one plans to start Tomcat only as a Window Service, and not with a startup script.",
+    "generation_seconds": 3.6428168999991613,
+    "input_tokens": 968,
+    "peak_gpu_gib": 2.9741339683532715
+  },
+  {
+    "id": "TRAIN_Q150",
+    "candidate_answer": "1) Open the WAS admin console.\n   2) Navigate to Resources > Resource environment providers > WP\n   ScriptingService > Custom properties.\n   3) You should see an entry with the name\n   \"ServerExt.applications\" and value\n   \"com.ibm.wps.scripting.server.ApplicationServerExtensions\"\n   4) Delete this entry, save, and restart the server.",
+    "generation_seconds": 4.960685800004285,
+    "input_tokens": 1191,
+    "peak_gpu_gib": 2.994311809539795
+  },
+  {
+    "id": "TRAIN_Q318",
+    "candidate_answer": "Upgrade to version v9.2.4.0.",
+    "generation_seconds": 1.027001399997971,
+    "input_tokens": 1080,
+    "peak_gpu_gib": 2.9847793579101562
+  },
+  {
+    "id": "TRAIN_Q053",
+    "candidate_answer": "Changes made to the setCenteraLibPath.sh or setCenteraLibPath were not picked up by the WAS startup script. The WAS Content Engine instance was restarted from within the WAS console and not from the command line. In this Instance the setCenteraLibPath.sh file was added to the setupcmdLine.sh file but was not recognized . This caused the CenteraSDK path to not be loaded.",
+    "generation_seconds": 6.2510307999982615,
+    "input_tokens": 1218,
+    "peak_gpu_gib": 2.996631145477295
+  },
+  {
+    "id": "TRAIN_Q371",
+    "candidate_answer": "IBM has provided customers with a Software Product Compatibility Reports (SPCR) tool where you can locate and find complete lists of supported operating systems, system requirements, prerequisites, and optional supported software for WebSphere MQ 8.0.",
+    "generation_seconds": 3.1306982999958564,
+    "input_tokens": 923,
+    "peak_gpu_gib": 2.9701409339904785
+  },
+  {
+    "id": "TRAIN_Q347",
+    "candidate_answer": "IBM Sterling B2B Integrator; SFTP; SSH TECHNOTE (FAQ)",
+    "generation_seconds": 1.1545425999938743,
+    "input_tokens": 1049,
+    "peak_gpu_gib": 2.982119083404541
+  },
+  {
+    "id": "TRAIN_Q329",
+    "candidate_answer": "FRLOG has NULL, NONE, REDO, UNDO, and ALL options. By default I would think FRLOG(ALL) option will give everything in the log. However when using this option, customer cannot run their batch update job after the alter. The file cannot be opened by the batch job. We were told by Classic team to use the FRLOG=NONE option and this option actually worked. I am really confused because according to the manual NONE option will not log any changes.",
+    "generation_seconds": 6.316428899997845,
+    "input_tokens": 1360,
+    "peak_gpu_gib": 3.01115083694458
+  },
+  {
+    "id": "DEV_Q297",
+    "candidate_answer": "Deploying a large number of XOM files to Rule Execution Server can get cumbersome. To speed up the task, use the ANT task \"res-deploy-xom\" if possible.",
+    "generation_seconds": 2.6415320000014617,
+    "input_tokens": 1053,
+    "peak_gpu_gib": 2.9824624061584473
+  },
+  {
+    "id": "TRAIN_Q561",
+    "candidate_answer": "The problem was solved by providing default targets to be used\n   if the application is installed on the profile but not on the\n   current server.",
+    "generation_seconds": 2.4358473000029335,
+    "input_tokens": 1259,
+    "peak_gpu_gib": 3.000150680541992
+  },
+  {
+    "id": "TRAIN_Q029",
+    "candidate_answer": "DWC 9.3 is packaged with WAS 8.5.5.4 and due to known vulnerabilities has SSLV3 disabled. However TWS 9.2 and earlier versions use SSLv3 by default and so the DWC 9.3 cannot connect",
+    "generation_seconds": 4.042337400001998,
+    "input_tokens": 1354,
+    "peak_gpu_gib": 3.010953426361084
+  },
+  {
+    "id": "TRAIN_Q469",
+    "candidate_answer": "Multiple vulnerabilities affect Java Server Faces (JSF) used by WebSphere Application Server [http://www.ibm.com/support/docview.wss?uid=swg22008707]\nfor vulnerability details and information about fixes.",
+    "generation_seconds": 3.3626168000046164,
+    "input_tokens": 1112,
+    "peak_gpu_gib": 2.988943576812744
+  },
+  {
+    "id": "TRAIN_Q544",
+    "candidate_answer": "The TEPS variable 'KFW_AUTHORIZATION_USE_EWAS'",
+    "generation_seconds": 1.039127299998654,
+    "input_tokens": 1278,
+    "peak_gpu_gib": 3.0017809867858887
+  },
+  {
+    "id": "TRAIN_Q585",
+    "candidate_answer": "The product has been updated so that the correct minimum length is passed when validating the CHLAUTH record.",
+    "generation_seconds": 1.512097700004233,
+    "input_tokens": 998,
+    "peak_gpu_gib": 2.977738857269287
+  },
+  {
+    "id": "DEV_Q050",
+    "candidate_answer": "Yes, it is expected. Due to IT09990, we changed the fomula for calculating the number of prefetchers to start at database activation time.",
+    "generation_seconds": 2.4369865999979083,
+    "input_tokens": 1041,
+    "peak_gpu_gib": 2.9814324378967285
+  },
+  {
+    "id": "DEV_Q020",
+    "candidate_answer": "Restart the ODR.",
+    "generation_seconds": 0.4342045000012149,
+    "input_tokens": 838,
+    "peak_gpu_gib": 2.9632039070129395
+  },
+  {
+    "id": "TRAIN_Q494",
+    "candidate_answer": "Due to the technote \"Advanced database support for IBM BPM Standard, IBM BPM Advanced, and IBM Business Monitor on distributed platforms\" this is a supported configuration.",
+    "generation_seconds": 2.0834988999995403,
+    "input_tokens": 1489,
+    "peak_gpu_gib": 3.0219826698303223
+  },
+  {
+    "id": "TRAIN_Q124",
+    "candidate_answer": "Portal 8 silent install fail Windows / \\ CRIMA1076E manageprofiles",
+    "generation_seconds": 1.3482140000051004,
+    "input_tokens": 1106,
+    "peak_gpu_gib": 2.9875588417053223
+  },
+  {
+    "id": "TRAIN_Q529",
+    "candidate_answer": "CVEID: CVE-2014-3569 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-3569]\nDESCRIPTION: OpenSSL is vulnerable to a denial of service, caused by the failure to properly handle attempts to use unsupported protocols by the ssl23_get_client_hello function in s23_srvr.c. A remote attacker could exploit this vulnerability using an unexpected handshake to trigger a NULL pointer dereference and cause the daemon to crash.\nCVSS Base Score: 5",
+    "generation_seconds": 8.56428120000055,
+    "input_tokens": 1217,
+    "peak_gpu_gib": 2.9965457916259766
+  },
+  {
+    "id": "TRAIN_Q223",
+    "candidate_answer": "V10.1 で DB2 のコードが変更されたため、データベースの接続要求があった場合に、オフラインバックアップがSQL1035N で受け付けられない時間が短時間だけ発生するようになりました。",
+    "generation_seconds": 3.6440383000008296,
+    "input_tokens": 1550,
+    "peak_gpu_gib": 3.0257740020751953
+  },
+  {
+    "id": "TRAIN_Q203",
+    "candidate_answer": "There are multiple ways to resolve and work around this issue if encountered. \n\n * One of the problem resolutions is to use Firmware 5.0.0 or later. \n * Consider using the syslog (UDP) log target instead of syslog-ng (TCP).",
+    "generation_seconds": 3.273700600002485,
+    "input_tokens": 1130,
+    "peak_gpu_gib": 2.9898791313171387
+  },
+  {
+    "id": "DEV_Q165",
+    "candidate_answer": "DSNT408I SQLCODE = -401, ERROR:  THE OPERANDS OF AN ARITHMETIC OR COMPARISON OPERATION ARE\nNOT COMPARABLE\nDSNT418I SQLSTATE  = 42818 SQLSTATE RETURN CODE\nDSNT415I SQLERRP   = DSNXOBFC SQL PROCEDURE DETECTING ERROR\nDSNT416I SQLERRD   = 930 0  1  -1  0  0 SQL DIAGNOSTIC INFORMATION\nDSNT416I SQLERRD   = X'000003A2' X'00000000' X'00000",
+    "generation_seconds": 11.10423129999981,
+    "input_tokens": 1673,
+    "peak_gpu_gib": 3.0370736122131348
+  },
+  {
+    "id": "TRAIN_Q341",
+    "candidate_answer": "To check the IBM® Java™ ORB build version in WebSphere® Application Server, run  * <installed_path>/was/java/bin/java -version (use back slash \"\\\" in windows systems)",
+    "generation_seconds": 2.824305300004198,
+    "input_tokens": 1046,
+    "peak_gpu_gib": 2.981861114501953
+  },
+  {
+    "id": "DEV_Q226",
+    "candidate_answer": "To check the IBM® Java™ ORB build version in WebSphere® Application Server, run  * <installed_path>/was/java/bin/java -version (use back slash \"\\\" in windows systems)",
+    "generation_seconds": 2.7389302000010503,
+    "input_tokens": 1046,
+    "peak_gpu_gib": 2.981861114501953
+  },
+  {
+    "id": "TRAIN_Q102",
+    "candidate_answer": "This fix replaces the stored procedure with explicit JDBC calls\nbetter suited for bulk operation. It postpones the orphan task\ntemp group deletion to be run once only\nafter all bpd instances have been deleted. Further the\nassociated tasks will be deleted using batch update taking into\naccount that there are likely many task entries per bpd\ninstance.",
+    "generation_seconds": 4.230451900002663,
+    "input_tokens": 917,
+    "peak_gpu_gib": 2.969608783721924
+  },
+  {
+    "id": "DEV_Q300",
+    "candidate_answer": "If the tablespaces were created prior to the 6.2 version of the Tivoli Storage Manager server code, specify RECLAIMSTORAGE=NO when issuing the EXTEND DBSPACE command to prevent the errors seen above.",
+    "generation_seconds": 3.152329999997164,
+    "input_tokens": 763,
+    "peak_gpu_gib": 2.9559431076049805
+  },
+  {
+    "id": "TRAIN_Q293",
+    "candidate_answer": "A leap second is a one-second adjustment that is occasionally applied to Coordinated Universal Time (UTC) in order to keep its time of day close to the mean solar time. Without such a correction, time reckoned by Earth's rotation drifts away from atomic time because of irregularities in the Earth's rate of rotation. Since this system of correction was implemented in 1972, 26 such leap seconds have been inserted. The most recent one happened on June 30, 2015 at 23:59:60 UTC. A leap second will again be inserted on December 31, 2016, at 23:59:60 UTC.",
+    "generation_seconds": 9.832381799998984,
+    "input_tokens": 1101,
+    "peak_gpu_gib": 2.987215995788574
+  },
+  {
+    "id": "TRAIN_Q481",
+    "candidate_answer": "Aged timeout - \nSpecifies the interval in seconds before a physical connection is discarded. \n\nSetting Aged timeout to 0 supports active physical connections remaining in the pool indefinitely. Set the Aged timeout value higher than the Reap timeout value for optimal performance.",
+    "generation_seconds": 3.3054285000034724,
+    "input_tokens": 1033,
+    "peak_gpu_gib": 2.980745792388916
+  },
+  {
+    "id": "DEV_Q251",
+    "candidate_answer": "Websphere MQ 8.0 jobs:\nAMQALMPX The checkpoint processor that periodically takes journal checkpoints.\nAMQZMUC0 Utility manager. This job executes critical queue manager utilities, for example the journal chain manager.\nAMQZXMA0 The execution controller that is the first job started by the queue manager. \nIt handles MQCONN requests, and starts agent processes to process WebSphere MQ API calls.\nAMQZFUMA Object authority manager (OAM).\nAMQZLAA0 Queue manager agents that perform most of the work for applications that connect to the queue manager using MQCNO_STANDARD_BINDING.\nAMQZLSA0 Queue manager agent.\nAMQZMUF0 Utility Manager\nAMQZMGR0 Process controller. This job is used",
+    "generation_seconds": 10.764592200001061,
+    "input_tokens": 1336,
+    "peak_gpu_gib": 3.006937026977539
+  },
+  {
+    "id": "TRAIN_Q240",
+    "candidate_answer": "CICS TS 3.2 3.1 ; EOS; end of support; out of support; product lifecyle; end of lifecycle; withdrawal from support; withdrawn from support ; out of support; withdrawal announcement letter 5655M1500 R640 640 R400 400 HCI6400 R650 650 R500 500 HCI6500 5655-M15; KIXINFO retention32 PRODUCT LIFECYCLE\n\nABSTRACT\n CICS Transaction Server for z/OS (CICS TS) V3.1 and V3.2 was withdrawn from support 31 December 2015.",
+    "generation_seconds": 9.760658799998055,
+    "input_tokens": 1341,
+    "peak_gpu_gib": 3.007352352142334
+  },
+  {
+    "id": "TRAIN_Q059",
+    "candidate_answer": "To delete the ITM i5/OS agent do the following :- \n\nFirst try DLTLICPGM 5724C04 for the Tivoli agent. If that does not work then do \nthe following i5/OS commands : \n\nDLTLIB QAUTOMON \nDLTLIB QAUTOTMP \nDLTUSRPRF QAUTOMON and choose to remove all objects owned by this user.\n\nstart qsh \ndelete /QIBM/USERDATA/IBM/ITM and all sub directories in it. \ndelete /QIBM/PRODDATA/IBM/ITM and all sub directories in it.",
+    "generation_seconds": 9.52507080000214,
+    "input_tokens": 1338,
+    "peak_gpu_gib": 3.0071029663085938
+  },
+  {
+    "id": "TRAIN_Q555",
+    "candidate_answer": "The most likely culprit is the local security software stopping SPSS Statistics from launching.",
+    "generation_seconds": 1.2535605000011856,
+    "input_tokens": 1203,
+    "peak_gpu_gib": 2.9953417778015137
+  },
+  {
+    "id": "TRAIN_Q491",
+    "candidate_answer": "IBM MQ v9.0.1",
+    "generation_seconds": 0.7368971999967471,
+    "input_tokens": 1049,
+    "peak_gpu_gib": 2.982119083404541
+  },
+  {
+    "id": "DEV_Q124",
+    "candidate_answer": "The Scripting Feature is not supported on Windows 2003 64-bit systems.",
+    "generation_seconds": 1.3925368999989587,
+    "input_tokens": 944,
+    "peak_gpu_gib": 2.9720029830932617
+  },
+  {
+    "id": "TRAIN_Q184",
+    "candidate_answer": "A package has an issue that cannot be resolved by Installation Manager.",
+    "generation_seconds": 0.9508337000006577,
+    "input_tokens": 1343,
+    "peak_gpu_gib": 3.0075182914733887
+  },
+  {
+    "id": "TRAIN_Q383",
+    "candidate_answer": "Running arssyscr -I instance_name -r during upgrade without RDF installed or enabled can lead to errors during load.",
+    "generation_seconds": 1.7979684000019915,
+    "input_tokens": 989,
+    "peak_gpu_gib": 2.9769668579101562
+  },
+  {
+    "id": "TRAIN_Q298",
+    "candidate_answer": "It is normal and expected that there is no PVU information on \nProcessors panel for cluster because hypothetically clusters can \nconsists from a not homogeneous ESX server (with different processors). \nSo it is possible that e.g. there are two server within one cluster but \none with processors charged 70PVU per core and the second charged 50PVU \nper core. \nSo this is expected behavior to not show the PVU for clusters on \nProcessors panel and that the processor type is 'Cluster x86 All'.",
+    "generation_seconds": 7.00219470000593,
+    "input_tokens": 1182,
+    "peak_gpu_gib": 2.9935388565063477
+  },
+  {
+    "id": "TRAIN_Q153",
+    "candidate_answer": "IBM i MQ Agents Patch Comments ITCAM Agent for Websphere MQ on IBM i V730 IV76825_KMQ_V730_iSeries_Fix.zip",
+    "generation_seconds": 3.28724350000266,
+    "input_tokens": 1418,
+    "peak_gpu_gib": 3.01406192779541
+  },
+  {
+    "id": "TRAIN_Q132",
+    "candidate_answer": "Open command prompt - navigate to the CMOD\\9.0\\bin directory and issue ARSTFMT as follows:\n\narstfmt -i C:\\Users\\IBM_ADMIN\\path\\to\\file -o C:\\Users\\IBM_ADMIN\\path\\to\\file\\name.txt",
+    "generation_seconds": 4.2209997000027215,
+    "input_tokens": 1245,
+    "peak_gpu_gib": 2.9989490509033203
+  },
+  {
+    "id": "DEV_Q067",
+    "candidate_answer": "This problem occurs when a hostname lookup causes a JVM slow response during the Manage Search portlet initialization.",
+    "generation_seconds": 1.5539515999989817,
+    "input_tokens": 1958,
+    "peak_gpu_gib": 3.0635509490966797
+  },
+  {
+    "id": "DEV_Q204",
+    "candidate_answer": "WTX does not work properly on Windows Vista unless this compatibility upgrade is installed. The compatibility upgrade can only be installed on top of 8.1.0.1. WTX is a 32-bit application.",
+    "generation_seconds": 3.016105900002003,
+    "input_tokens": 1115,
+    "peak_gpu_gib": 2.9890999794006348
+  },
+  {
+    "id": "TRAIN_Q283",
+    "candidate_answer": "This probe is written to support Alcatel-Lucent 5620 SAM v13 and v14.",
+    "generation_seconds": 1.856559699997888,
+    "input_tokens": 1228,
+    "peak_gpu_gib": 2.9974894523620605
+  },
+  {
+    "id": "TRAIN_Q496",
+    "candidate_answer": "Unable to create syndicator-subscriber pair, and get following error:-\n\n\"IWKWC0016E: The remote service can not be retrieved. Either the URL is incorrect, the server you indicated does not contain IBM Web Content Management or the web service has been incorrectly configured and could not be located. Check the log for more details.\"",
+    "generation_seconds": 4.26100569999835,
+    "input_tokens": 1227,
+    "peak_gpu_gib": 2.997404098510742
+  },
+  {
+    "id": "TRAIN_Q014",
+    "candidate_answer": "The installation of NMA agent from package ITM for Virtual Environment V7.2.0.3 is failing with both remote or local installation on Linux x86-64.",
+    "generation_seconds": 2.8752592999953777,
+    "input_tokens": 1208,
+    "peak_gpu_gib": 2.9957704544067383
+  },
+  {
+    "id": "DEV_Q269",
+    "candidate_answer": "When the execution of a scenario suite is requested from a client such as Decision Center, an HTTP/HTTPS request is made to the SSP, which in turn makes HTTP/HTTPS requests to the Rule Execution Server (RES) management console (to deploy and then undeploy a ruleapp for the duration of the scenario suite run).",
+    "generation_seconds": 4.739903699999559,
+    "input_tokens": 1073,
+    "peak_gpu_gib": 2.9841790199279785
+  },
+  {
+    "id": "TRAIN_Q008",
+    "candidate_answer": "The RequisitePro application will run in 32-bit emulation mode on 64-bit OS because it is a 32-bit application.",
+    "generation_seconds": 2.1174176999993506,
+    "input_tokens": 914,
+    "peak_gpu_gib": 2.9693422317504883
+  },
+  {
+    "id": "TRAIN_Q484",
+    "candidate_answer": "A fix is available in IBM UrbanCode Release 6.2.1.2",
+    "generation_seconds": 1.1999419999992824,
+    "input_tokens": 1085,
+    "peak_gpu_gib": 2.986114978790283
+  },
+  {
+    "id": "TRAIN_Q408",
+    "candidate_answer": "Fix Pack 8.0.0.6 (V8.0 Fix Pack 6) for WebSphere Message Broker V8.0 is now available.",
+    "generation_seconds": 2.3288615999990725,
+    "input_tokens": 994,
+    "peak_gpu_gib": 2.977395534515381
+  },
+  {
+    "id": "TRAIN_Q296",
+    "candidate_answer": "To remove RC4 ciphers:\n\n\n 1. Log into the Websphere Application server and navigate to:\n    SSL certificate and key management > SSL configurations > NodeDefaultSSLSettings > Quality of protection (QoP)\n    \n    \n 2. Select the *RC4* ciphers from the \"Selected ciphers\" list, and then click the \"<<Remove\" button.\n    \n    \n 3.  Click the \"Apply\" button, and then the \"Save (to the master configuration)\" link.\n    \n    \n 4. Restart TIP.",
+    "generation_seconds": 8.891716199999792,
+    "input_tokens": 763,
+    "peak_gpu_gib": 2.9559431076049805
+  },
+  {
+    "id": "TRAIN_Q278",
+    "candidate_answer": "Regarding the older release ITCAM for SOA 7.1.1, there is no a mechanism to automatically regularly prune the KD4SDMS database. The following Wiki page has been published on the topic:\nhttps://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/Tivoli+Composite+Application+Manager/page/Pruning+SDMS+Relationship+Metrics+Tables [https://www.ibm.com/developerworks/community/wikis/home?lang=en#!/wiki/Tivoli+Composite+Application+Manager/page/Pruning+SDMS+Relationship+Metrics+Tables]",
+    "generation_seconds": 9.528947300001164,
+    "input_tokens": 1102,
+    "peak_gpu_gib": 2.9872841835021973
+  },
+  {
+    "id": "TRAIN_Q210",
+    "candidate_answer": "You can wrap table column text according to number of characters by using property wraplength in the tablecol tag e.g.",
+    "generation_seconds": 2.053490199999942,
+    "input_tokens": 805,
+    "peak_gpu_gib": 2.9605584144592285
+  },
+  {
+    "id": "DEV_Q180",
+    "candidate_answer": "CVEID: CVE-2015-1920 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-1920]\nDESCRIPTION: WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\nCVSS Base Score: 9.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/102404 [https://exchange.xforce.ibmcloud.com/vulnerabilities/102404] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:C/I:C/A:C)",
+    "generation_seconds": 11.924558799997612,
+    "input_tokens": 1038,
+    "peak_gpu_gib": 2.9811744689941406
+  },
+  {
+    "id": "DEV_Q022",
+    "candidate_answer": "For the IBM Java SDK updates: \n\nFor WebSphere Application Server Liberty: \nFor the IBM SDK, Java Technology Version that you use, upgrade to WebSphere Application Server Liberty Fix Packs as noted below or later fix pack level and apply one of the interim fixes below: \n\nUpgrade to WebSphere Application Server Liberty Fix Pack 8.5.5.1 or later then apply Interim Fix PI84267 [http://www-01.ibm.com/support/docview.wss?uid=swg24043903] [http://www-01.ibm.com/support/docview.wss?uid=swg24043639]: Will upgrade you to IBM SDK, Java Technology Edition, Version 6R1 Service Refresh",
+    "generation_seconds": 11.896053899996332,
+    "input_tokens": 1425,
+    "peak_gpu_gib": 3.014683246612549
+  },
+  {
+    "id": "DEV_Q197",
+    "candidate_answer": "IBM Integration Bus and WebSphere Message Broker have addressed the vulnerability that would allow an unauthorized user to obtain sensitive information about software versions, and which could lead to further attacks.",
+    "generation_seconds": 2.9717267000014544,
+    "input_tokens": 1209,
+    "peak_gpu_gib": 2.995856761932373
+  },
+  {
+    "id": "TRAIN_Q458",
+    "candidate_answer": "While attempting to upgrade Portal to CF14 the upgrade fails during the import-nodes sub-task.",
+    "generation_seconds": 1.6987852999955066,
+    "input_tokens": 1269,
+    "peak_gpu_gib": 3.001008987426758
+  },
+  {
+    "id": "DEV_Q231",
+    "candidate_answer": "AFFECTED PRODUCTS AND VERSIONS\n- IBM Business Process Manager V7.5.0.0 through V7.5.1.2",
+    "generation_seconds": 2.3333214999947813,
+    "input_tokens": 1206,
+    "peak_gpu_gib": 2.995598793029785
+  },
+  {
+    "id": "TRAIN_Q457",
+    "candidate_answer": "When tuning WebSphere Portal at version 6.0 and beyond, one of the concerns that arises is how should one tune the maximum number of Portal datasources.",
+    "generation_seconds": 2.435254399999394,
+    "input_tokens": 1010,
+    "peak_gpu_gib": 2.978768825531006
+  },
+  {
+    "id": "TRAIN_Q018",
+    "candidate_answer": "With the introduction of Managed Pages in WebSphere Portal 8.0, virtual portal deletions require more transaction time when removing from the system. This increased transaction time can lead to an error situation if either of the following timeouts is exceeded: \n\n * the total and/or maximum transaction lifetime timeout value(s) for the server \n * the WCM component's transaction timeout",
+    "generation_seconds": 4.688539200004016,
+    "input_tokens": 1227,
+    "peak_gpu_gib": 2.997404098510742
+  },
+  {
+    "id": "TRAIN_Q399",
+    "candidate_answer": "To enable the message broker to perform the appropriate SSL handshake with ICFM, you must create a keystore and truststore. You must also create a certificate for the message broker, and the WebSphere® Application Server certificate must be imported into the truststore. The message broker must be configured to know about the truststore or keystore files. Finally, the broker must be configured with the password that is used to access the truststore or keystore.",
+    "generation_seconds": 5.9815142000006745,
+    "input_tokens": 912,
+    "peak_gpu_gib": 2.9691648483276367
+  },
+  {
+    "id": "TRAIN_Q292",
+    "candidate_answer": "1. From the application server console, check if the application EAR files for the Decision Center and the RES Management are deployed and have been started. \n\n2. From the application server administration console, check the HTTP port number. Make sure you use this port number to access the console. For example, by default, the HTTP port number for WebSphere Application Server is 9080, but it might be configured to 9081 for the profile on which the ODM application is installed. \n\n3. Check that the HTTP port is not being used [http://www.ibm.com/support/docview.wss?uid=swg21264632] by another process. If it is, stop the other process and try to access the console again.\n\n4",
+    "generation_seconds": 10.785479800004396,
+    "input_tokens": 1006,
+    "peak_gpu_gib": 2.9784255027770996
+  },
+  {
+    "id": "TRAIN_Q036",
+    "candidate_answer": "The OS agent online help will be updated to document this limitation.",
+    "generation_seconds": 0.9977387000035378,
+    "input_tokens": 1183,
+    "peak_gpu_gib": 2.9936251640319824
+  },
+  {
+    "id": "TRAIN_Q188",
+    "candidate_answer": "There are two options, display information about the Page and defined widgets and wires on the page, or show information about just the widgets. Both methods are explained below. \n\nIn the upper right portion of the displayed Page, right click on the icon followed by either the \"About\" or \"Edit Page\" on the pull down menu item as shown below. \n\n[/support/docview.wss?uid=swg21976068&amp;aid=1]",
+    "generation_seconds": 6.014525999999023,
+    "input_tokens": 975,
+    "peak_gpu_gib": 2.97475528717041
+  },
+  {
+    "id": "TRAIN_Q582",
+    "candidate_answer": "If you are having trouble with the installation of SPSS or problems getting the program to run, we would be glad to assist you. Registration [http://www.ibm.com/support/docview.wss?uid=swg21592093] for this support is required. The pricing of the SPSS Grad Pack/Student Version, however, doesn't include technical support for operational or statistical questions.",
+    "generation_seconds": 6.116863999995985,
+    "input_tokens": 1183,
+    "peak_gpu_gib": 2.9936251640319824
+  },
+  {
+    "id": "DEV_Q285",
+    "candidate_answer": "Installing cumulative fixes can modify the existing system toolkits for the associated version. If your applications are associated with the latest system toolkits, they will automatically include the changes.",
+    "generation_seconds": 2.345938999998907,
+    "input_tokens": 1223,
+    "peak_gpu_gib": 2.997060775756836
+  },
+  {
+    "id": "TRAIN_Q249",
+    "candidate_answer": "CVEID: CVE-2015-4000 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4000]\nDESCRIPTION: The TLS protocol could allow a remote attacker to obtain sensitive information, caused by the failure to properly convey a DHE_EXPORT ciphersuite choice. An attacker could exploit this vulnerability using man-in-the-middle techniques to force a downgrade to 512-bit export-grade cipher.",
+    "generation_seconds": 6.191328200002317,
+    "input_tokens": 1211,
+    "peak_gpu_gib": 2.996028423309326
+  },
+  {
+    "id": "DEV_Q227",
+    "candidate_answer": "IBM BPM V8.6 Java 8* IBM BPM V8.5.7.0 Java 6 or Java 7* IBM BPM V8.5.6.0 Java 6 or Java 7* IBM BPM V8.5.5.0 Java 6 IBM BPM V8.5.0.x Java 6",
+    "generation_seconds": 4.476080400003411,
+    "input_tokens": 1267,
+    "peak_gpu_gib": 3.0008373260498047
+  },
+  {
+    "id": "DEV_Q182",
+    "candidate_answer": "There are multiple vulnerabilities in IBM® SDK Java™ Technology Edition, Version 7.1.4.10 and IBM® Runtime Environment Java™ Versions 7.0.10.10 and 7.1.4.10 used by IBM Integration Bus and WebSphere Message Broker. These issues were disclosed as part of the IBM Java SDK updates in Jul 2017.",
+    "generation_seconds": 5.951205400000617,
+    "input_tokens": 1142,
+    "peak_gpu_gib": 2.9905753135681152
+  },
+  {
+    "id": "TRAIN_Q000",
+    "candidate_answer": "To work around the issue, set environment variables that are needed by the application directly in the instance with:  * \n   \n * streamtool setproperty\n * -d <domain> -i <instance>\n   --application-ev <VARIABLE NAME>=<VARIABLE VALUE>\n *",
+    "generation_seconds": 3.753387999997358,
+    "input_tokens": 1182,
+    "peak_gpu_gib": 2.9935388565063477
+  },
+  {
+    "id": "TRAIN_Q370",
+    "candidate_answer": "This problem is generally seen when a user does not have at least read permission to the following persistence path.",
+    "generation_seconds": 1.5012150999973528,
+    "input_tokens": 1128,
+    "peak_gpu_gib": 2.9897751808166504
+  },
+  {
+    "id": "TRAIN_Q122",
+    "candidate_answer": "Changing the digest setting generates different URLs, so the updated theme resources can be loaded from the server.",
+    "generation_seconds": 1.3230875000008382,
+    "input_tokens": 956,
+    "peak_gpu_gib": 2.973067283630371
+  },
+  {
+    "id": "DEV_Q181",
+    "candidate_answer": "This is achieved within the filter expression.\n\nFirst, determine the datatype of the date field that will be compared. This will matter, as the filter expression will differ.\n\nSteps to determine the date type:\n1. Open the report.\n2. From the Report menu, click Query.\n3. Click the Profile tab, and then select Query Columns.\n4. Cross reference the type of the column.",
+    "generation_seconds": 4.809322699999029,
+    "input_tokens": 1088,
+    "peak_gpu_gib": 2.9863204956054688
+  },
+  {
+    "id": "TRAIN_Q497",
+    "candidate_answer": "The failed rollback left the install in a mixed state where some 3.1.2. code calls other 3.1.2 code that was no longer in place after the rollback attempt.",
+    "generation_seconds": 2.978615100000752,
+    "input_tokens": 980,
+    "peak_gpu_gib": 2.975198268890381
+  },
+  {
+    "id": "DEV_Q121",
+    "candidate_answer": "The JobExecutionNode, a Java-based plugin, allows you to execute operating system commands, and invoke jobs in the form of batch/shell scripts from within the message flow.",
+    "generation_seconds": 2.7569357000029413,
+    "input_tokens": 1073,
+    "peak_gpu_gib": 2.9841790199279785
+  },
+  {
+    "id": "DEV_Q250",
+    "candidate_answer": "CVEID:CVE-2017-1000381 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000381]\nDESCRIPTION:c-ares could allow a remote attacker to obtain sensitive information, caused by an out-of-bounds read in the ares_parse_naptr_reply() function when parsing NAPTR responses. By sending specially crafted DNS response packet, an attacker could exploit this vulnerability to read memory outside of the given input buffer and cause a denial of service.\nCVSS Base Score: 6.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128625 [https://exchange.xforce",
+    "generation_seconds": 10.013906499996665,
+    "input_tokens": 1170,
+    "peak_gpu_gib": 2.992513656616211
+  },
+  {
+    "id": "DEV_Q190",
+    "candidate_answer": "To take advantage of 1M pageable large pages, the following minimum prerequisites apply: IBM zEnterprise EC12 with the Flash Express feature (#0402), z/OS V1.13 with PTFs, and the z/OS V1.13 Remote Storage Manager Enablement Offering web deliverable.",
+    "generation_seconds": 4.031448199995793,
+    "input_tokens": 1104,
+    "peak_gpu_gib": 2.9874215126037598
+  },
+  {
+    "id": "TRAIN_Q418",
+    "candidate_answer": "Using the -OF1X override when executing RUN maps.",
+    "generation_seconds": 1.0550960000036866,
+    "input_tokens": 1037,
+    "peak_gpu_gib": 2.9810891151428223
+  },
+  {
+    "id": "DEV_Q216",
+    "candidate_answer": "This error message is due to the security policy of Windows which may not let your computer autoplay the SPSS CD-ROM or allow you to double click on the CD in order to run the installer. \n\nThis can be worked around by either editing a registry key or running the setup file off of your desktop.",
+    "generation_seconds": 4.587225299997954,
+    "input_tokens": 1093,
+    "peak_gpu_gib": 2.986666679382324
+  },
+  {
+    "id": "TRAIN_Q444",
+    "candidate_answer": "The Statistics program was unable to correctly evaluate the license because the computer had the incorrect system Date & Time. Therefore the error 7001 with a specific symptom of 18 was returned.",
+    "generation_seconds": 2.751141300002928,
+    "input_tokens": 1214,
+    "peak_gpu_gib": 2.9962854385375977
+  },
+  {
+    "id": "TRAIN_Q510",
+    "candidate_answer": "Java SE 8 is the recommended Java SDK because it provides the latest features and security updates.",
+    "generation_seconds": 1.4265868000002229,
+    "input_tokens": 1221,
+    "peak_gpu_gib": 2.996889114379883
+  },
+  {
+    "id": "TRAIN_Q339",
+    "candidate_answer": "The most likely cause of this problem is privileges were changed at some point and Administrator privileges were lost (or possibly other privileges).",
+    "generation_seconds": 1.8318671000015456,
+    "input_tokens": 793,
+    "peak_gpu_gib": 2.958606243133545
+  },
+  {
+    "id": "TRAIN_Q509",
+    "candidate_answer": "There are two options to resolve this issue.\nOption 1. Redeploy the agent as per instructions to incorporate the RFC libraries.\nSee detailed instructions in Related urls for SAP 7.1 Agent deployment with SAP RFC library.",
+    "generation_seconds": 3.02203659999941,
+    "input_tokens": 1136,
+    "peak_gpu_gib": 2.9901604652404785
+  },
+  {
+    "id": "DEV_Q187",
+    "candidate_answer": "Please consult the security bulletin:\nhttp://www.ibm.com/support/docview.wss?uid=swg22007002 [http://www.ibm.com/support/docview.wss?uid=swg22007002] \n\nfor vulnerability details and information about fixes.",
+    "generation_seconds": 3.7714456000030623,
+    "input_tokens": 1163,
+    "peak_gpu_gib": 2.992030143737793
+  },
+  {
+    "id": "TRAIN_Q522",
+    "candidate_answer": "This is not a supported configuration.",
+    "generation_seconds": 0.5276290000037989,
+    "input_tokens": 794,
+    "peak_gpu_gib": 2.9586944580078125
+  },
+  {
+    "id": "DEV_Q279",
+    "candidate_answer": "Unfortunately, there is no way to do ADMIN_CMD + LOAD on XA environment.",
+    "generation_seconds": 1.4793839999983902,
+    "input_tokens": 1242,
+    "peak_gpu_gib": 2.9986910820007324
+  },
+  {
+    "id": "TRAIN_Q534",
+    "candidate_answer": "Refer to the following documents for details about firmware version 7.5.",
+    "generation_seconds": 1.3052087999967625,
+    "input_tokens": 1210,
+    "peak_gpu_gib": 2.9959421157836914
+  },
+  {
+    "id": "DEV_Q272",
+    "candidate_answer": "CICS PA V3.1 supports z/OS 1.6 or later, and the following releases of CICS: \n\n * CICS TS for z/OS V4.1 (5655-S97) \n * CICS TS for z/OS V3.2 and V3.1 (5655-M15) \n * CICS TS for z/OS V2.2 and V2.3 (5697-E93)",
+    "generation_seconds": 6.913670100002491,
+    "input_tokens": 1404,
+    "peak_gpu_gib": 3.0128350257873535
+  },
+  {
+    "id": "TRAIN_Q277",
+    "candidate_answer": "The above error is seen for MySQL versions 5.7.9 and higher. For MySQL versions prior to 5.7.9, selecting from the INFORMATION_SCHEMA tables produces an empty result set with a deprecation warning.",
+    "generation_seconds": 3.0042858999950113,
+    "input_tokens": 1105,
+    "peak_gpu_gib": 2.987490653991699
+  },
+  {
+    "id": "TRAIN_Q376",
+    "candidate_answer": "CVEID: CVE-2016-1000031 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000031]\nDESCRIPTION: Apache Commons FileUpload, as used in certain products, could allow a remote attacker to execute arbitrary code on the system, caused by deserialization of untrusted data in DiskFileItem class of the FileUpload library. A remote attacker could exploit this vulnerability to execute arbitrary code under the context of the current process.\nCVSS Base Score: 9.8\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/117957 [https://exchange.xforce.ibmcloud.com/vulnerabilities",
+    "generation_seconds": 10.202223000000231,
+    "input_tokens": 1177,
+    "peak_gpu_gib": 2.993110179901123
+  },
+  {
+    "id": "DEV_Q015",
+    "candidate_answer": "A CICS 5.4 user task fails with message:\n.\nDFHTS0001 An abend (code 0C4/AKEA) has occurred at offset\nX'04C8' in module DFHTSAM.\n.\nSometime shortly afterward, CICS itself abends with message:\n.\nDFHTS1310 Temporary storage data set does not match bit map\n.\nThe 0C4 in DFHTSAM occurs on the MVCL instruction at offset\nx'4C8' (base level), because R14 is zeroes. The problem is\nthat the user application passed zeroes as its FROM address on\na WRITEQ TS request, but CICS temporary storage module DFHEITS\ndid not detect the invalid FROM address.",
+    "generation_seconds": 10.185813100004452,
+    "input_tokens": 1376,
+    "peak_gpu_gib": 3.011753559112549
+  },
+  {
+    "id": "DEV_Q004",
+    "candidate_answer": "The license server is down.",
+    "generation_seconds": 0.4890521000052104,
+    "input_tokens": 1150,
+    "peak_gpu_gib": 2.991128444671631
+  },
+  {
+    "id": "DEV_Q253",
+    "candidate_answer": "Microsoft Edge is not supported as of the time of writing this document.",
+    "generation_seconds": 0.955989199996111,
+    "input_tokens": 754,
+    "peak_gpu_gib": 2.9551444053649902
+  },
+  {
+    "id": "TRAIN_Q214",
+    "candidate_answer": "CVE-2014-8917 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-8917]",
+    "generation_seconds": 2.554535899995244,
+    "input_tokens": 1180,
+    "peak_gpu_gib": 2.9933671951293945
+  },
+  {
+    "id": "DEV_Q304",
+    "candidate_answer": "FIXES ARE AVAILABLE\nFix packs for DataPower XML Security Gateway version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034955]\nFix packs for DataPower B2B Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034956]\nFix packs for DataPower Integration Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?uid=swg24034957]\nFix packs for DataPower Low Latency Appliance version 6.0 [http://www-01.ibm.com/support/docview.wss?",
+    "generation_seconds": 11.116027900003246,
+    "input_tokens": 1244,
+    "peak_gpu_gib": 2.9988627433776855
+  },
+  {
+    "id": "TRAIN_Q281",
+    "candidate_answer": "MSSQL monitoring agent supports SQL Server 2017.",
+    "generation_seconds": 0.9894925000044168,
+    "input_tokens": 1137,
+    "peak_gpu_gib": 2.990230083465576
+  },
+  {
+    "id": "DEV_Q248",
+    "candidate_answer": "All virtual machines have the No VM Manager Data status.",
+    "generation_seconds": 0.8696515999981784,
+    "input_tokens": 1021,
+    "peak_gpu_gib": 2.9797134399414062
+  },
+  {
+    "id": "TRAIN_Q217",
+    "candidate_answer": "IBM TIV-XEforMsg-FP0003, OMXE for Messaging 7.0 Fix Pack #3 - United States",
+    "generation_seconds": 2.0181173000019044,
+    "input_tokens": 1166,
+    "peak_gpu_gib": 2.992237091064453
+  },
+  {
+    "id": "TRAIN_Q016",
+    "candidate_answer": "Websphere Support generally recommends a minimum value of 8000 for the open files ulimit setting. To increase the value to 8000 execute:\n\nulimit -n 8000",
+    "generation_seconds": 2.731652499998745,
+    "input_tokens": 1035,
+    "peak_gpu_gib": 2.980917453765869
+  },
+  {
+    "id": "TRAIN_Q020",
+    "candidate_answer": "You will need to install latest HATS fixpack at the same time as the initial HATS install of v9.0.0. \n\nTo install both the fixpack and the product you will need to add both repositories to Installation Manager by following the steps below.",
+    "generation_seconds": 3.793404299998656,
+    "input_tokens": 1031,
+    "peak_gpu_gib": 2.980574131011963
+  },
+  {
+    "id": "DEV_Q192",
+    "candidate_answer": "A FIX IS AVAILABLE\nRational DOORS fix Pack 1 ( 9.4.0.1 ) for 9.4 [http://www-01.ibm.com/support/docview.wss?uid=swg24033421]",
+    "generation_seconds": 4.294384900000296,
+    "input_tokens": 1109,
+    "peak_gpu_gib": 2.987765312194824
+  },
+  {
+    "id": "TRAIN_Q462",
+    "candidate_answer": "IBM MQ V8",
+    "generation_seconds": 0.48565099999541417,
+    "input_tokens": 1311,
+    "peak_gpu_gib": 3.0046162605285645
+  },
+  {
+    "id": "TRAIN_Q127",
+    "candidate_answer": "When you read this error, keep in mind that it is thrown from a rule within a policy of a service. This error almost always means that the policy did not receive any data. If you increase the logging from error to debug, you should see network failures surrounding the response header error.",
+    "generation_seconds": 3.902483999998367,
+    "input_tokens": 1112,
+    "peak_gpu_gib": 2.988943576812744
+  },
+  {
+    "id": "DEV_Q091",
+    "candidate_answer": "To resolve the issue, check the following: \n\n * In Application Manager, verify that the server information on the Taskmaster tab is correct. \n * In Application Manager, verify that the Service tab points to the correct datacap.xml file and that the file correctly points from there to the application folder. \n * When starting Rulerunner, verify that Application Manager and Datacap Studio are either not running or specifically in a state that does not lock any files. \n * If not specified, Rulerunner will attempt to connect through both IPv4 and IPv6. The error will be generated in the log when the unused protocol is tried. For this situation, the error can be ignored. However, the protocol can be set through the Taskmaster tab in Application Manager to eliminate this cause of the error",
+    "generation_seconds": 9.893392799996946,
+    "input_tokens": 1059,
+    "peak_gpu_gib": 2.9829773902893066
+  },
+  {
+    "id": "TRAIN_Q114",
+    "candidate_answer": "CVEID: CVE-2016-0394 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-0394]\nDESCRIPTION: IBM Integration Bus and WebSphere Message broker set incorrect permissions for an object, which could allow a local attacker to manipulate certain files. \nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/112643 [https://exchange.xforce.ibmcloud.com/vulnerabilities/112643] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:L/AC:L/PR:N/UI:N/S",
+    "generation_seconds": 10.701580399996601,
+    "input_tokens": 1171,
+    "peak_gpu_gib": 2.9925951957702637
+  },
+  {
+    "id": "DEV_Q093",
+    "candidate_answer": "1. Download the IBM Prerequisite Scanner \n\n *  http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm~Tivoli&product=ibm/Tivoli/Prerequisite+Scanner&release=All&platform=All&function=all [http://www-933.ibm.com/support/fixcentral/swg/selectFixes?parent=ibm~Tivoli&product=ibm/Tivoli/Prerequisite+Scanner&release=All&platform=All&function=all] \n   \n   \n   [/support/docview.wss?uid=swg21578654&aid=1] [/support/docview.wss?uid=swg215786",
+    "generation_seconds": 10.288295599995763,
+    "input_tokens": 982,
+    "peak_gpu_gib": 2.9753756523132324
+  }
+]

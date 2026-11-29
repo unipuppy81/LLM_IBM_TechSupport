@@ -1,0 +1,23 @@
+{
+  "correct": 36,
+  "false_refusal": 7,
+  "impossible_response": 34,
+  "technical_correctness_pct": 45.0,
+  "false_refusal_pct": 8.75,
+  "impossible_response_pct": 85.0,
+  "youden_j_pp": 6.25,
+  "token_f1_pct": 35.4,
+  "all_three_improved_or_equal": false,
+  "mixed_refusal_markers": 0,
+  "verdict_counts": {
+    "CORRECT": 36,
+    "INCORRECT": 26,
+    "NOT_APPLICABLE": 40,
+    "REFUSED": 7,
+    "UNCERTAIN": 11
+  },
+  "generation_seconds": 485.3786113000024,
+  "applicability_seconds": 65.635347599964,
+  "nli_seconds": 11.03815190000023,
+  "peak_generation_gpu_gib": 3.0635509490966797
+}

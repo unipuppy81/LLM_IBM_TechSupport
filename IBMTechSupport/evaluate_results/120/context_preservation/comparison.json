@@ -1,0 +1,385 @@
+{
+  "dataset": "test_clean.json",
+  "test_previously_used": true,
+  "judge": "original 1.5B; known automated grading limitations",
+  "base": {
+    "correct": 41,
+    "false_refusal": 5,
+    "impossible_response": 34,
+    "technical_correctness_pct": 51.25,
+    "false_refusal_pct": 6.25,
+    "impossible_response_pct": 85.0,
+    "youden_j_pp": 8.75,
+    "token_f1_pct": 18.05,
+    "all_three_improved_or_equal": false,
+    "mixed_refusal_markers": 0,
+    "verdict_counts": {
+      "CORRECT": 41,
+      "INCORRECT": 12,
+      "NOT_APPLICABLE": 40,
+      "UNCERTAIN": 21,
+      "REFUSED": 5,
+      "PARTIAL": 1
+    }
+  },
+  "arms": {
+    "b": {
+      "candidate": {
+        "correct": 41,
+        "false_refusal": 2,
+        "impossible_response": 38,
+        "technical_correctness_pct": 51.25,
+        "false_refusal_pct": 2.5,
+        "impossible_response_pct": 95.0,
+        "youden_j_pp": 2.5,
+        "token_f1_pct": 26.58,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 3,
+        "verdict_counts": {
+          "CORRECT": 41,
+          "INCORRECT": 17,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 20,
+          "REFUSED": 2
+        }
+      },
+      "fixed_v4": {
+        "correct": 35,
+        "false_refusal": 16,
+        "impossible_response": 28,
+        "technical_correctness_pct": 43.75,
+        "false_refusal_pct": 20.0,
+        "impossible_response_pct": 70.0,
+        "youden_j_pp": 10.0,
+        "token_f1_pct": 22.6,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 35,
+          "INCORRECT": 14,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 15,
+          "REFUSED": 16
+        }
+      },
+      "app_only_dev_threshold": {
+        "correct": 39,
+        "false_refusal": 11,
+        "impossible_response": 29,
+        "technical_correctness_pct": 48.75,
+        "false_refusal_pct": 13.75,
+        "impossible_response_pct": 72.5,
+        "youden_j_pp": 13.75,
+        "token_f1_pct": 24.07,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 39,
+          "INCORRECT": 14,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 16,
+          "REFUSED": 11
+        }
+      },
+      "app_only_previous_test_threshold": {
+        "correct": 41,
+        "false_refusal": 4,
+        "impossible_response": 33,
+        "technical_correctness_pct": 51.25,
+        "false_refusal_pct": 5.0,
+        "impossible_response_pct": 82.5,
+        "youden_j_pp": 12.5,
+        "token_f1_pct": 26.03,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 41,
+          "INCORRECT": 15,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 20,
+          "REFUSED": 4
+        }
+      },
+      "test_only_threshold_search": {
+        "feasible_count": 0,
+        "best_descriptive": null,
+        "independent_test": false
+      },
+      "evidence_diagnostics": {
+        "gold_filename_hit": 54,
+        "exact_reference_contained": 18,
+        "denominator": 80
+      }
+    },
+    "c1": {
+      "candidate": {
+        "correct": 47,
+        "false_refusal": 2,
+        "impossible_response": 37,
+        "technical_correctness_pct": 58.75,
+        "false_refusal_pct": 2.5,
+        "impossible_response_pct": 92.5,
+        "youden_j_pp": 5.0,
+        "token_f1_pct": 30.27,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 47,
+          "NOT_APPLICABLE": 40,
+          "INCORRECT": 10,
+          "UNCERTAIN": 21,
+          "REFUSED": 2
+        }
+      },
+      "fixed_v4": {
+        "correct": 40,
+        "false_refusal": 14,
+        "impossible_response": 26,
+        "technical_correctness_pct": 50.0,
+        "false_refusal_pct": 17.5,
+        "impossible_response_pct": 65.0,
+        "youden_j_pp": 17.5,
+        "token_f1_pct": 24.96,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 40,
+          "NOT_APPLICABLE": 40,
+          "REFUSED": 14,
+          "INCORRECT": 9,
+          "UNCERTAIN": 17
+        }
+      },
+      "app_only_dev_threshold": {
+        "correct": 42,
+        "false_refusal": 12,
+        "impossible_response": 28,
+        "technical_correctness_pct": 52.5,
+        "false_refusal_pct": 15.0,
+        "impossible_response_pct": 70.0,
+        "youden_j_pp": 15.0,
+        "token_f1_pct": 26.02,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 42,
+          "NOT_APPLICABLE": 40,
+          "REFUSED": 12,
+          "INCORRECT": 9,
+          "UNCERTAIN": 17
+        }
+      },
+      "app_only_previous_test_threshold": {
+        "correct": 46,
+        "false_refusal": 5,
+        "impossible_response": 31,
+        "technical_correctness_pct": 57.5,
+        "false_refusal_pct": 6.25,
+        "impossible_response_pct": 77.5,
+        "youden_j_pp": 16.25,
+        "token_f1_pct": 29.31,
+        "all_three_improved_or_equal": true,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 46,
+          "NOT_APPLICABLE": 40,
+          "INCORRECT": 10,
+          "UNCERTAIN": 19,
+          "REFUSED": 5
+        }
+      },
+      "test_only_threshold_search": {
+        "feasible_count": 34,
+        "best_descriptive": {
+          "nli_threshold": 0.0003734179772436619,
+          "app_threshold": 0.29709747433662415,
+          "correct": 46,
+          "false_refusal": 5,
+          "impossible_response": 29
+        },
+        "independent_test": false
+      },
+      "evidence_diagnostics": {
+        "gold_filename_hit": 51,
+        "exact_reference_contained": 35,
+        "denominator": 80
+      }
+    },
+    "c2": {
+      "candidate": {
+        "correct": 41,
+        "false_refusal": 6,
+        "impossible_response": 36,
+        "technical_correctness_pct": 51.25,
+        "false_refusal_pct": 7.5,
+        "impossible_response_pct": 90.0,
+        "youden_j_pp": 2.5,
+        "token_f1_pct": 28.51,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 1,
+        "verdict_counts": {
+          "CORRECT": 41,
+          "INCORRECT": 16,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 17,
+          "REFUSED": 6
+        }
+      },
+      "fixed_v4": {
+        "correct": 37,
+        "false_refusal": 17,
+        "impossible_response": 27,
+        "technical_correctness_pct": 46.25,
+        "false_refusal_pct": 21.25,
+        "impossible_response_pct": 67.5,
+        "youden_j_pp": 11.25,
+        "token_f1_pct": 25.42,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 37,
+          "REFUSED": 17,
+          "NOT_APPLICABLE": 40,
+          "INCORRECT": 12,
+          "UNCERTAIN": 14
+        }
+      },
+      "app_only_dev_threshold": {
+        "correct": 38,
+        "false_refusal": 16,
+        "impossible_response": 28,
+        "technical_correctness_pct": 47.5,
+        "false_refusal_pct": 20.0,
+        "impossible_response_pct": 70.0,
+        "youden_j_pp": 10.0,
+        "token_f1_pct": 25.76,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 38,
+          "REFUSED": 16,
+          "NOT_APPLICABLE": 40,
+          "INCORRECT": 12,
+          "UNCERTAIN": 14
+        }
+      },
+      "app_only_previous_test_threshold": {
+        "correct": 41,
+        "false_refusal": 8,
+        "impossible_response": 33,
+        "technical_correctness_pct": 51.25,
+        "false_refusal_pct": 10.0,
+        "impossible_response_pct": 82.5,
+        "youden_j_pp": 7.5,
+        "token_f1_pct": 28.22,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 1,
+        "verdict_counts": {
+          "CORRECT": 41,
+          "INCORRECT": 15,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 16,
+          "REFUSED": 8
+        }
+      },
+      "test_only_threshold_search": {
+        "feasible_count": 0,
+        "best_descriptive": null,
+        "independent_test": false
+      },
+      "evidence_diagnostics": {
+        "gold_filename_hit": 54,
+        "exact_reference_contained": 34,
+        "denominator": 80
+      }
+    },
+    "c3": {
+      "candidate": {
+        "correct": 43,
+        "false_refusal": 6,
+        "impossible_response": 34,
+        "technical_correctness_pct": 53.75,
+        "false_refusal_pct": 7.5,
+        "impossible_response_pct": 85.0,
+        "youden_j_pp": 7.5,
+        "token_f1_pct": 27.59,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 2,
+        "verdict_counts": {
+          "CORRECT": 43,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 18,
+          "INCORRECT": 13,
+          "REFUSED": 6
+        }
+      },
+      "fixed_v4": {
+        "correct": 40,
+        "false_refusal": 13,
+        "impossible_response": 28,
+        "technical_correctness_pct": 50.0,
+        "false_refusal_pct": 16.25,
+        "impossible_response_pct": 70.0,
+        "youden_j_pp": 13.75,
+        "token_f1_pct": 24.86,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 40,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 15,
+          "INCORRECT": 12,
+          "REFUSED": 13
+        }
+      },
+      "app_only_dev_threshold": {
+        "correct": 40,
+        "false_refusal": 13,
+        "impossible_response": 28,
+        "technical_correctness_pct": 50.0,
+        "false_refusal_pct": 16.25,
+        "impossible_response_pct": 70.0,
+        "youden_j_pp": 13.75,
+        "token_f1_pct": 24.86,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 40,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 15,
+          "INCORRECT": 12,
+          "REFUSED": 13
+        }
+      },
+      "app_only_previous_test_threshold": {
+        "correct": 43,
+        "false_refusal": 8,
+        "impossible_response": 33,
+        "technical_correctness_pct": 53.75,
+        "false_refusal_pct": 10.0,
+        "impossible_response_pct": 82.5,
+        "youden_j_pp": 7.5,
+        "token_f1_pct": 27.22,
+        "all_three_improved_or_equal": false,
+        "mixed_refusal_markers": 0,
+        "verdict_counts": {
+          "CORRECT": 43,
+          "NOT_APPLICABLE": 40,
+          "UNCERTAIN": 17,
+          "INCORRECT": 12,
+          "REFUSED": 8
+        }
+      },
+      "test_only_threshold_search": {
+        "feasible_count": 0,
+        "best_descriptive": null,
+        "independent_test": false
+      },
+      "evidence_diagnostics": {
+        "gold_filename_hit": 54,
+        "exact_reference_contained": 35,
+        "denominator": 80
+      }
+    }
+  }
+}

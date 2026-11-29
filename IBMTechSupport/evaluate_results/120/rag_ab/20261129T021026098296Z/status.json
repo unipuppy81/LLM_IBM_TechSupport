@@ -1,0 +1,5 @@
+{
+  "status": "aborted_before_generation",
+  "reason": "CPU selection preparation replaced by CUDA selection; no answer or correctness results from this attempt",
+  "replacement": "20261129T021317082612Z"
+}

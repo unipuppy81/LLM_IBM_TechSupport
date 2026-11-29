@@ -1,0 +1,1470 @@
+[
+  {
+    "id": "TRAIN_Q169",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2236
+    },
+    "cache_key": "e8f7338cba28b314d73f84fbdf4c68d02b1446214095ce0fe8c6fbdcf37ab665",
+    "reused": false,
+    "wall_seconds": 0.2275104000000283,
+    "peak_gpu_gib": 2.991812229156494
+  },
+  {
+    "id": "TRAIN_Q270",
+    "answer": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there is an unexpected error on the system that requires assistance from a system administrator. This error is likely related to the limitation of adding more than 1000 people to a matter request when using the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at one time when trying to add people to a matter request.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.17
+    },
+    "cache_key": "bdd743b717e786c95eec679238076efe05bf25c023a13504b973606bada52aaf",
+    "reused": false,
+    "wall_seconds": 0.17414269999994758,
+    "peak_gpu_gib": 2.9688310623168945
+  },
+  {
+    "id": "TRAIN_Q113",
+    "answer": "To configure logging for Atlas Extensions in Atlas 6.0.3.3, follow these steps:\n\n1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit log4.properties file.\n3. Update the path for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart Atlas application server.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2226
+    },
+    "cache_key": "7a5d6bc34128dc601b79a016744904f45128ee552f638d6ef63b4be66083da39",
+    "reused": false,
+    "wall_seconds": 0.22567900000012742,
+    "peak_gpu_gib": 2.9966039657592773
+  },
+  {
+    "id": "TRAIN_Q037",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1774
+    },
+    "cache_key": "fe7621c4fcaaffe0105ca81cb5ddbf6fd4c6319529d0a24c10093a084d411e1c",
+    "reused": false,
+    "wall_seconds": 0.18094479999990654,
+    "peak_gpu_gib": 2.971463203430176
+  },
+  {
+    "id": "TRAIN_Q025",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1668
+    },
+    "cache_key": "94168aa265f6d271c7fb6ce211ba5496bb00c0bd57c4a55f4310a6e670fdd481",
+    "reused": false,
+    "wall_seconds": 0.16949209999984305,
+    "peak_gpu_gib": 2.971047878265381
+  },
+  {
+    "id": "TRAIN_Q549",
+    "answer": "The end-file-message means that the script is unable to find a supported browser to launch the installation process. This issue is specific to the MS 'launchpad.sh' script and Firefox browser version 10.0 or higher. To resolve this problem, you should check your product's documentation for a list of supported browsers.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1744
+    },
+    "cache_key": "498616fbbc2924cc61db95139a686b57c8a85b4427bcedd9a78dba171fc84457",
+    "reused": false,
+    "wall_seconds": 0.1784294999999929,
+    "peak_gpu_gib": 2.9754457473754883
+  },
+  {
+    "id": "TRAIN_Q006",
+    "answer": "Yes, ITNM versions are affected by the Apache CXF vulnerability (CVE-2017-3156). Specifically, IBM Tivoli Network Manager IP Edition 4.2 Fix Pack 4 and earlier are affected. The details can be found in Document 1, which states that IBM Tivoli Network Manager IP Edition 4.2 Fix Pack 4 and earlier are affected by the vulnerability.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2407
+    },
+    "cache_key": "2625e0019a8e9b4125698b825d27142577780bc950985812b9b7b5440eab8a5b",
+    "reused": false,
+    "wall_seconds": 0.24654239999995298,
+    "peak_gpu_gib": 3.01577091217041
+  },
+  {
+    "id": "TRAIN_Q535",
+    "answer": "The error message \"com.ibm.websphere.ce.cm.StaleConnectionException: SYSIBMADM.DBCFG IS AN UNDEFINED NAME. SQLCODE=-204, SQLSTATE=42704, DRIVER=3.65.102\" on Z/OS Events runtime indicates that the DB2 SYSIBMADM.DBCFG table view does not exist. This can be safely ignored as per the retrieved documents.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2233
+    },
+    "cache_key": "18021c766019ffda0afec9bc3a92a4b6fdb3239bc2aebfacc343b8793d6bdc7e",
+    "reused": false,
+    "wall_seconds": 0.22794150000004265,
+    "peak_gpu_gib": 2.993056297302246
+  },
+  {
+    "id": "DEV_Q035",
+    "answer": "You can find details regarding the Security Bulletin: API Connect is affected by a Node.js denial of service vulnerability (CVE-2017-14919) in the following documents:\n\n1. swg22013168.txt\n2. swg22013088.txt\n3. swg22009964.txt\n4. swg21999445.txt\n5. swg21986144.txt\n\nThese documents provide information about the vulnerabilities affecting IBM API Connect and the steps taken to address them.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1752
+    },
+    "cache_key": "da8858ac8f519427ef96716b065013bf7ba0f1f4f00f68942994aab539df20f9",
+    "reused": false,
+    "wall_seconds": 0.17932189999987713,
+    "peak_gpu_gib": 2.9700498580932617
+  },
+  {
+    "id": "TRAIN_Q316",
+    "answer": "To restore the WebGUI access, generate a self-signed or signed SSL certificate for the DataPower WebGUI. Use the \"Generate Certificate\" action button in the WebGUI. Click on System Control's icon and scroll down to \"Generate Device Certificate\".",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1787
+    },
+    "cache_key": "dbb67fdef5a230015e6944679c8f597345ebf102095042c2a7e6cbc2d5462b1a",
+    "reused": false,
+    "wall_seconds": 0.18243029999985083,
+    "peak_gpu_gib": 2.9706335067749023
+  },
+  {
+    "id": "DEV_Q203",
+    "answer": "The WebSphere Application Server transactions are rolled back due to StaleConnectionExceptions, which occur when a connection is reset by the database server. This can happen when a JavaCompute node is performing an SQL call on a JDBC connection, causing the node and execution group to hang. The error message indicates a connection reset by peer: socket write error, which is a Java.net.SocketException. The issue is related to the WebSphere Message Broker JDBC connection pools becoming populated with stale connections, which do not get reset. This can lead to failures in commit processing, resulting in updates to non-JDBC resources in the same transaction not being rolled back.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2542
+    },
+    "cache_key": "9ff45c6c090d3c0de65930d6fc7376acbb59f5bb931b99e504e9458ede5a8ce0",
+    "reused": false,
+    "wall_seconds": 0.258655299999873,
+    "peak_gpu_gib": 3.0330076217651367
+  },
+  {
+    "id": "TRAIN_Q282",
+    "answer": "To find details regarding the Security Bulletin: Non-configured connections could cause denial of service in IBM WebSphere MQ Internet Pass-Thru (CVE-2017-1118), you can refer to the following documents:\n\n1. swg22006580.txt\n   - This document contains the summary of the Security Bulletin, including the title, summary, and details about the vulnerability.\n\n2. swg22006790.txt\n   - This document provides vulnerability details, including the CVE ID, CVSS scores, and affected products and versions.\n\n3. swg22001468.txt\n   - This document discusses IBM MQ and IBM WebSphere MQ Trace enablement could cause a denial of service.\n\n4.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2068
+    },
+    "cache_key": "90adaf076ab7badb2f770b4dda367b7f2f6d6fe01a4c0776f20d8af5dd02e4da",
+    "reused": false,
+    "wall_seconds": 0.21019330000012815,
+    "peak_gpu_gib": 2.991457462310791
+  },
+  {
+    "id": "DEV_Q157",
+    "answer": "To configure TLS/SSL for an IIB web service provider and consumer, you can use the following steps:\n\n1. Configure the HTTPInput and HTTPReply nodes to use SSL (HTTPS) in the IIB web service provider and consumer nodes. Refer to the documentation for more details on how to configure these nodes to use SSL.\n\n2. Ensure that both the Controller Web servers and the NLB appliance are configured to use the same SSL certificate.\n\n3. If you need to configure the IBM i Access Host Servers for SSL communications only, refer to the IBM Technote #1998458 for more information.\n\n4. If you are using TLSv1.1 or TLSv1.2 or SSL, TRIRIGA can be used with it. Refer to the TRIR",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2181
+    },
+    "cache_key": "83f3b97e924c532c3bfedfb6fa7cd5f294f85fc919631dfecfc3b0e82ae37f70",
+    "reused": false,
+    "wall_seconds": 0.22265749999996842,
+    "peak_gpu_gib": 3.007162570953369
+  },
+  {
+    "id": "DEV_Q167",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.3312
+    },
+    "cache_key": "e3d48e20d97c948b33b67cc4fbad7553a1cddad23ea3430813b9ea731d965ef8",
+    "reused": false,
+    "wall_seconds": 0.3346784000000298,
+    "peak_gpu_gib": 2.9738688468933105
+  },
+  {
+    "id": "DEV_Q028",
+    "answer": "The information about the multiple vulnerabilities in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911) can be found in the following documents:\n\n1. swg21968674.txt\n2. swg21975747.txt\n3. swg21976558.txt\n4. swg21985095.txt\n5. swg22006813.txt\n\nThese documents collectively provide details about the security vulnerabilities affecting WebSphere Application Server, including CVE-2015-4911, which is one of the identified vulnerabilities.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1967
+    },
+    "cache_key": "6c13f8722da63e57c738fba38d0825b16a8cb10abaecb37ecdc57ee5daf9e726",
+    "reused": false,
+    "wall_seconds": 0.19996770000011566,
+    "peak_gpu_gib": 2.9821324348449707
+  },
+  {
+    "id": "TRAIN_Q172",
+    "answer": "Yes, StoredIQ 7.6.0.5 and above support TLS 1.2. TLS 1.2 is supported both on Application Stack and Dataserver.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1451
+    },
+    "cache_key": "b00aa3cf601002bca58f00588163e2395b826615cfae4f1293bad525f3095e3f",
+    "reused": false,
+    "wall_seconds": 0.14829529999997249,
+    "peak_gpu_gib": 2.947915554046631
+  },
+  {
+    "id": "TRAIN_Q236",
+    "answer": "The issue you are experiencing with SPSS 19 not being able to authorize on a new computer running OS X Sierra is a known problem. The solution involves copying the SPSSClientUIu.jar file from the expanded zip file to the bin directory of the SPSSStatistics.app/Contents/bin directory. This can be done using the sudo command with administrative privileges. If you are unsure about the file ownership and permissions, you should check with the person who installed SPSS 19 on your system.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2085
+    },
+    "cache_key": "5d2d92e28bbb11626384a3e82ea444c09e8b90f44e3d8771bce8c8e32f94471e",
+    "reused": false,
+    "wall_seconds": 0.21210329999985333,
+    "peak_gpu_gib": 2.993588447570801
+  },
+  {
+    "id": "TRAIN_Q326",
+    "answer": "Yes, re-naming the WebSphere Portal installation directory and cell name for an existing clustered installation is possible. However, it is not recommended to use the existing installation directory as it currently exists. The installation must be reinstalled to a path without a space or underscore.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2109
+    },
+    "cache_key": "54be67584caf96023cde151f6a29b8445d19bc1a96c81aac29a02c4a974838b2",
+    "reused": false,
+    "wall_seconds": 0.215178799999876,
+    "peak_gpu_gib": 2.9919004440307617
+  },
+  {
+    "id": "TRAIN_Q307",
+    "answer": "The issue is that a second Deployment Engine (DE) was installed on the server, causing the Product upgrade to fail. The DE should only have one instance installed on a server with IBM products installed. The DE was installed as a non-root user, which resulted in the DE being installed in the user home directory and using the FQDN in the name. This caused the installation of a second, global DE, which prevented the product from being upgraded.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2501
+    },
+    "cache_key": "c156ad4c86e9ac50f2ad62d8ea1828595ff6fe3052bce10f9ade15322b68512e",
+    "reused": false,
+    "wall_seconds": 0.25514960000009523,
+    "peak_gpu_gib": 3.0143494606018066
+  },
+  {
+    "id": "DEV_Q198",
+    "answer": "CSV002I REQUESTS FOR MODULE CSQADITB EXCEED MAXIMUM USE COUNT is occurring because the use count for module CSQADITB has reached its maximum limit of 32767. This issue is resolved by relinking IMS/WMQ programs using the new version of CSQQSTUB and recycling the IMS MPRS frequently.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2281
+    },
+    "cache_key": "fd7f7f92ff932395d92880901112f1b80a95f58d419d5910e4e7b38e2a1346fe",
+    "reused": false,
+    "wall_seconds": 0.23210180000000946,
+    "peak_gpu_gib": 3.0075173377990723
+  },
+  {
+    "id": "TRAIN_Q581",
+    "answer": "The OOM exception is occurring due to insufficient heap memory. To resolve this issue, increase the heap size by editing the server.xml file for the WAS 7.2 Data Collector.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2459
+    },
+    "cache_key": "ea8d5630d6f64dac9d6d131fd4214f58e1e1714a91edf0f973139d80a2c1cbb7",
+    "reused": false,
+    "wall_seconds": 0.24977800000010575,
+    "peak_gpu_gib": 3.0099148750305176
+  },
+  {
+    "id": "TRAIN_Q295",
+    "answer": "The ITNM or Omnnibus WebGUI java applets fail to load with \"Missing Permissions manifest attribute in main jar\" because of the security enhancements introduced in Oracle's Java 7 Update 25. These updates require that applets have a manifest file with the \"Application-Name\" and \"Permissions\" attributes to work properly. Without these attributes, the applets are flagged as potentially untrusted by the Java security system, leading to the \"Missing Permissions manifest attribute in main jar\" error message.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2307
+    },
+    "cache_key": "425671c5cbb0c1d607324aa727597636cdc441b865d3777548b63d36f8644d4d",
+    "reused": false,
+    "wall_seconds": 0.23506369999995513,
+    "peak_gpu_gib": 2.9972243309020996
+  },
+  {
+    "id": "TRAIN_Q094",
+    "answer": "To inject a multiline message into your Local WAS server using an MDB, you can follow these steps:\n\n1. Develop and test your MDB using Rational Application Developer (RAD) 7.5 and WebSphere Application Server V7, while using WebSphere MQ V7 as the Java Messaging Service (JMS) Provider.\n\n2. Ensure that the MDB is configured to receive messages from the appropriate queue manager and queue.\n\n3. Use the Integrated Universal Client or SIBExplorer to inject a multiline message into the queue.\n\n4. Test the MDB to ensure that it correctly processes the multiline message.\n\n5. If necessary, configure the MDB to handle poison messages by using a message selector or by rolling back messages.\n\n6. If you are using an MDB that always rolls back a message, ensure that the MDB",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2212
+    },
+    "cache_key": "3d88053d2637243700742c4820f6471cc5b6fad0701878ec56716a7b5ed84868",
+    "reused": false,
+    "wall_seconds": 0.22545900000000074,
+    "peak_gpu_gib": 2.9997992515563965
+  },
+  {
+    "id": "TRAIN_Q385",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.4403
+    },
+    "cache_key": "0c245789c092a142d8c0198ad6fc821b84e27e250a68da4e3df4b5e08308f20a",
+    "reused": false,
+    "wall_seconds": 0.4475721999999678,
+    "peak_gpu_gib": 3.0579729080200195
+  },
+  {
+    "id": "TRAIN_Q061",
+    "answer": "The application is experiencing hung threads, which can lead to OutOfMemory errors. The hung threads are often accompanied by WSVR0605W messages in the SystemOut.log. The threads are typically identified by stack traces similar to the one provided in Document 1. These threads are often associated with socket operations and can cause the application to hang. The application is rebooting to see if it clears up the issues, but the number of hung threads grows again, indicating that the problem is not being resolved.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2246
+    },
+    "cache_key": "17f1498538fb074af56f49d546a0b11b1d8bf7d79b1c721dcdd79856afcc4a4c",
+    "reused": false,
+    "wall_seconds": 0.22846400000003086,
+    "peak_gpu_gib": 2.991013526916504
+  },
+  {
+    "id": "TRAIN_Q431",
+    "answer": "The issue you're encountering is due to the fact that the installation path \"D:\\Program Files\\IBM\\ITM\" includes spaces, which is not allowed in Windows installation paths. According to Document 1, this causes the installation to fail. To resolve this, you should specify the location without spaces, such as \"D:\\ProgramFiles\\IBM\\ITM\".",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.217
+    },
+    "cache_key": "87a8fba1434aef526a40b5b442343c2dc5974deaa88d9c71222bd44ebcd6e8a5",
+    "reused": false,
+    "wall_seconds": 0.22101090000001022,
+    "peak_gpu_gib": 2.9898252487182617
+  },
+  {
+    "id": "TRAIN_Q336",
+    "answer": "The silent install aborting with \"locked files\" errors on Windows platforms is due to a limitation in silent installations that prevents the installer from overwriting product files that are currently running. This behavior ensures that the installer does not overwrite product files that are currently running. The best practice is to shut down all components, including monitoring servers, portal server, and portal clients, before performing any product upgrade. This limitation only affects silent installations.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2594
+    },
+    "cache_key": "decf578bcdd1f4d1fc8bd8b8da9168141193d3b99d1e9f49ca620d9c656278d3",
+    "reused": false,
+    "wall_seconds": 0.2657683999998426,
+    "peak_gpu_gib": 3.0329222679138184
+  },
+  {
+    "id": "DEV_Q220",
+    "answer": "The information you're looking for is contained within the IBM Security Bulletins for the PureApplication System, PureData System for Operational Analytics, PureData System for Transactions, and IBM HTTP Server. The specific CVE-2014-8730 vulnerability affects these products and their respective versions. For detailed information, consult the security bulletin for each product.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1748
+    },
+    "cache_key": "c4f5a15a2fbce0113d0d51f0166338243b5709c57c41132c843a18eb02023f32",
+    "reused": false,
+    "wall_seconds": 0.1783728999998857,
+    "peak_gpu_gib": 2.965806484222412
+  },
+  {
+    "id": "TRAIN_Q231",
+    "answer": "The Filter Analyzer reports the error \"rule includes an unsupported expression\" when comparing two ObjectServer fields against each other in a Filter. This occurs in Netcool/Impact (all versions) when using the OMNIbusEventReader Filter Analyzer. The error can be resolved by adding the following properties to the eventreader's props file:\n- impact.<readername>.uselikeoperator=true\n- impact.<readername>.consolidatefilters=false\nThese properties will allow the actual filter condition to work in the eventreader, which is the most important thing.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2055
+    },
+    "cache_key": "e26f97e9dff226ca53d83a9f3da459770d5d48dd44ffb649167b9b99dfdb7a0e",
+    "reused": false,
+    "wall_seconds": 0.2089597000001504,
+    "peak_gpu_gib": 2.985194683074951
+  },
+  {
+    "id": "TRAIN_Q526",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1749
+    },
+    "cache_key": "f59be8137a388219068a3b920eac41eef7beeabfd8b342822d4fc865c25e94a3",
+    "reused": false,
+    "wall_seconds": 0.1777770999999575,
+    "peak_gpu_gib": 2.9639439582824707
+  },
+  {
+    "id": "TRAIN_Q343",
+    "answer": "Yes, WAS Liberty is affected by the security vulnerability identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681).",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1751
+    },
+    "cache_key": "ea8a507ba07b73657a261a3ecc0e992a76f8bcb2fe1b637f4c2b92bf7a3e8520",
+    "reused": false,
+    "wall_seconds": 0.17855949999989207,
+    "peak_gpu_gib": 2.9625320434570312
+  },
+  {
+    "id": "DEV_Q122",
+    "answer": "The error message \"BMXAA4198E - The GL attribute TLOAMNEWGLACCOUNT on object {1} requires an organization. Specify a value in the Organization field\" occurs when importing or syncing assets in Maximo, specifically when attempting to set a new GL account without specifying an organization. This issue is related to a fix made for APAR IV67500 and included in Maximo 7.5.0.6 or later ifix. The fix requires that the new organization ID is included in the message.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2065
+    },
+    "cache_key": "a4e3b69a90d4303350db18e7407732ae225a53f42103696fde5f1c6c991c3c14",
+    "reused": false,
+    "wall_seconds": 0.21055669999987003,
+    "peak_gpu_gib": 2.9892849922180176
+  },
+  {
+    "id": "TRAIN_Q222",
+    "answer": "The Composite Platform Installation Tool (CPIT) does not support IBM Tivoli Directory Server (ITDS) 6.3 on Red Hat Enterprise Linux (RHEL) 6.1. The installation of FileNet P8 platform fails due to the ITDS installation error. CPIT 5.2.1 requires ITDS 6.3, which is not supported on RHEL 7. Therefore, running CPIT 5.2.1 on RHEL 7 is not a supported configuration.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2361
+    },
+    "cache_key": "11fc9c107fbcf53752fedab5f12b25db7a087fffb44cf2b829fb83c9616211f8",
+    "reused": false,
+    "wall_seconds": 0.2396820999999818,
+    "peak_gpu_gib": 3.000774383544922
+  },
+  {
+    "id": "DEV_Q154",
+    "answer": "The corruption of DataTypes after Impact cluster failover/failback is due to the corruption of the existing DataType, which can occur as a result of an ungracious shutdown during editing. The .type file of the corrupted DataType no longer exists for the affected DataTypes. The DataTypes are corrupted and require a manual rebuild to resolve. This must be performed while the ImpactServer or the Cluster (if there is more than one ImpactServer) is shutdown.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1843
+    },
+    "cache_key": "248fc4d70b15e824056b6ed7291e423452812b2f3acd4ae8e60c4faf52c51d96",
+    "reused": false,
+    "wall_seconds": 0.18757329999994,
+    "peak_gpu_gib": 2.973205089569092
+  },
+  {
+    "id": "DEV_Q158",
+    "answer": "Yes, the TOKEN_SEPARATOR value must be enclosed in quotes for the custom scripting feature.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2449
+    },
+    "cache_key": "b28b43a59159361b84f407d03f696db9368d7c9f07ca6927b2b4adad314a1b38",
+    "reused": false,
+    "wall_seconds": 0.25001350000002276,
+    "peak_gpu_gib": 2.9854369163513184
+  },
+  {
+    "id": "TRAIN_Q456",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2568
+    },
+    "cache_key": "a0a0d28051fdf1c651b1b8a1d3b30932296b6d82f6206af332ccfaa7ed9f69e1",
+    "reused": false,
+    "wall_seconds": 0.2620972000001984,
+    "peak_gpu_gib": 3.03214693069458
+  },
+  {
+    "id": "TRAIN_Q157",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.3682
+    },
+    "cache_key": "7473d063ec586a015c5927bf846698c9d8df898279a3446c42459a64243bb616",
+    "reused": false,
+    "wall_seconds": 0.3725006999998186,
+    "peak_gpu_gib": 2.99234676361084
+  },
+  {
+    "id": "TRAIN_Q392",
+    "answer": "Yes, it is possible to remove the KD4SoapHeaderV2 header appearing in the WebServices messages after configuring ITCAM for SOA DC. The header is added by ITCAM when there is a child element for Header under the SOAP envelope for JAXWS implementation of Axis2 used by WebSphere. If the header element is not added or stripped out by other handlers in the chain, it prevents the linking between multiple systems through which the request flows in SOA, Transaction Tracking, or even in the Managing server GPS functionality.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2322
+    },
+    "cache_key": "892a4834588a80b4723d2c8d5839c6ba5930d8de564f186f8bce57c77736b976",
+    "reused": false,
+    "wall_seconds": 0.23728170000003956,
+    "peak_gpu_gib": 3.0069851875305176
+  },
+  {
+    "id": "TRAIN_Q380",
+    "answer": "To view Custodian Notes in Atlas Preservation Plan, click the \"Show Custodian Notes\" button on the Notes tab. If you want to view the custodian notes for another custodian, click the link for that custodian in the Custodians tab.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.177
+    },
+    "cache_key": "ef1a7c1efd2ca655b29e00ecf04f7ddbf34bb41ff74e6a6f06e8775cc89b4b0e",
+    "reused": false,
+    "wall_seconds": 0.1810270999999375,
+    "peak_gpu_gib": 2.965731620788574
+  },
+  {
+    "id": "TRAIN_Q171",
+    "answer": "You can find details regarding the Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730) in Document 1, Document 2, Document 3, Document 4, and Document 5.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1665
+    },
+    "cache_key": "d7dc575053405fe2cf3628bef27debebcd8b09be687328cf367fc23cb648ded5",
+    "reused": false,
+    "wall_seconds": 0.16989009999997506,
+    "peak_gpu_gib": 2.965731620788574
+  },
+  {
+    "id": "TRAIN_Q003",
+    "answer": "To configure SSL mutual authentication in IBM HTTP Server (IHS) v7, follow these steps:\n\n1. Stop the IBM HTTP server if it is currently running.\n2. Start the IBM HTTP server Key Management Utility tool by doing the following:\n   - On Windows, Click Start > Programs > IBM HTTP Server 6.0.2 > Start Key Management Utility.\n   - On UNIX systems and Linux, Navigate to the /opt/rational/common/rwp/IHS/bin directory and enter the command: ./ikeyman.\n\nThis will allow you to configure SSL mutual authentication for your IBM HTTP Server.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2152
+    },
+    "cache_key": "2f0547632bcbf2ad578891d4f53281213fd52a7a550b8b1d64782c27fa8e8e57",
+    "reused": false,
+    "wall_seconds": 0.21929560000012316,
+    "peak_gpu_gib": 3.0057435035705566
+  },
+  {
+    "id": "TRAIN_Q594",
+    "answer": "In WebSphere MQ, you are getting AMQ9776, AMQ9777 Channel was blocked errors because the inbound channel 'SYSTEM.DEF.SVRCONN' was blocked from address '127.0.0.1' because the active values of the channel matched a record configured with USERSRC(NOACCESS). The active values of the channel were 'CLNTUSER()'. This issue can be resolved by temporarily setting the channel so that it does not use shared conversations by altering the channel with the command ALTER CHANNEL(channel_name) CHLTYPE(SVRCONN) SHARECNV(0).",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2247
+    },
+    "cache_key": "d04aa0070c4e9f5b3c39a430173267f979c0a849ba4ca7a162348c2e46a5c18c",
+    "reused": false,
+    "wall_seconds": 0.22894230000019888,
+    "peak_gpu_gib": 3.0089364051818848
+  },
+  {
+    "id": "TRAIN_Q070",
+    "answer": "To search for a string that contains reserved words or characters in documents in Atlas, you need to enclose the string in double quotes. For example, to search for \"AT&T\", you would type \"AT&T\" in the search query.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1777
+    },
+    "cache_key": "39d9e7a0d45f566d7960b6ef96e82031337dd64ebfdc9aad646ea9d1f185c3a7",
+    "reused": false,
+    "wall_seconds": 0.18147389999990082,
+    "peak_gpu_gib": 2.965806484222412
+  },
+  {
+    "id": "DEV_Q107",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2742
+    },
+    "cache_key": "6e40d9bedb0a8c84716b86bc72cecef4b61a2aa11f6e70e54294c8f54d6e9277",
+    "reused": false,
+    "wall_seconds": 0.27826709999999366,
+    "peak_gpu_gib": 3.0324926376342773
+  },
+  {
+    "id": "TRAIN_Q592",
+    "answer": "Yes, the Bash Bug vulnerabilities affect WebSphere MQ Hypervisor. Specifically, the vulnerabilities CVE-2014-6271, CVE-2014-7169, CVE-2014-7186, CVE-2014-7187, CVE-2014-6277, and CVE-2014-6278 have been identified as affecting WebSphere MQ Hypervisor Edition for Red Hat Enterprise Linux Server. Customers are required to take action to address these vulnerabilities.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2071
+    },
+    "cache_key": "9e37e2360986abd427cfae85ae320b1f6079dab2c75dced911fe1051ef80e205",
+    "reused": false,
+    "wall_seconds": 0.21117920000006052,
+    "peak_gpu_gib": 2.988976001739502
+  },
+  {
+    "id": "TRAIN_Q463",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2054
+    },
+    "cache_key": "965dacec42fecefeab2095916e4429b29eb5c39faa7d0711b0e19170535d7b32",
+    "reused": false,
+    "wall_seconds": 0.20912829999997484,
+    "peak_gpu_gib": 2.989670753479004
+  },
+  {
+    "id": "TRAIN_Q221",
+    "answer": "The issue with Case Analyzer not working despite the service being running is related to an unexpected exception occurring while processing a task, specifically CAPublisher for store CASTORE. The error message indicates that the query processor ran out of internal resources and could not produce a query plan due to an extremely complex query or referencing a very large number of tables or partitions. The solution suggested is to simplify the query. If the problem persists, contact Customer Support Services for more information.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1911
+    },
+    "cache_key": "9b358231a696910e810f0838e698104263003f51f74d0ff5e3ee9e8820afd9eb",
+    "reused": false,
+    "wall_seconds": 0.19513340000003154,
+    "peak_gpu_gib": 2.976360321044922
+  },
+  {
+    "id": "DEV_Q136",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2092
+    },
+    "cache_key": "05dfb916add3a4c3c7076313cb4a5125599a9968cf9805ad04aa3df09911681e",
+    "reused": false,
+    "wall_seconds": 0.2129979999999705,
+    "peak_gpu_gib": 2.99465274810791
+  },
+  {
+    "id": "DEV_Q247",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1851
+    },
+    "cache_key": "0d0e6a8c194ca0d3662c6fdcbc38fabc66c925a5b860ebcf7979000bd9b85829",
+    "reused": false,
+    "wall_seconds": 0.1890488000001369,
+    "peak_gpu_gib": 2.9766921997070312
+  },
+  {
+    "id": "TRAIN_Q360",
+    "answer": "Yes, it is possible to monitor Memory/LPAR metrics using ITM HMC agent.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.219
+    },
+    "cache_key": "cd6938751e09efdc467f241b4424958b11fd7b2cd6b692831f32eb8fff0e11a0",
+    "reused": false,
+    "wall_seconds": 0.22411889999989398,
+    "peak_gpu_gib": 2.99385404586792
+  },
+  {
+    "id": "TRAIN_Q272",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2101
+    },
+    "cache_key": "d0e9a3d9ad0e4471c7ae9ddcdb0770084fac1180994110c999df3f0889472c08",
+    "reused": false,
+    "wall_seconds": 0.21345449999989796,
+    "peak_gpu_gib": 2.997490882873535
+  },
+  {
+    "id": "DEV_Q233",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.314
+    },
+    "cache_key": "5407d8eeba0bdf780abd9c2610516c8a5d2287d5a684d69f90beaac9be68c584",
+    "reused": false,
+    "wall_seconds": 0.3192417000000205,
+    "peak_gpu_gib": 2.9892849922180176
+  },
+  {
+    "id": "DEV_Q185",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2098
+    },
+    "cache_key": "198ff872451c8c09c610d2142a2dba3a2b20efc13ba9241693e4ff19c15c20c1",
+    "reused": false,
+    "wall_seconds": 0.21358970000005684,
+    "peak_gpu_gib": 2.9856181144714355
+  },
+  {
+    "id": "TRAIN_Q422",
+    "answer": "The Security Bulletin: Vulnerability in SSLv3 affects IBM Integration Designer and WebSphere Integration Developer (CVE-2014-3566) is related to the SSLv3 protocol, which is enabled in IBM Integration Designer and WebSphere Integration Developer. This vulnerability can be mitigated by following the instructions in the Security Bulletin: Vulnerability in SSLv3 affects IBM WebSphere Application Server (CVE-2014-3566) and the Security Bulletin: Vulnerability in SSLv3 affects IBM HTTP Server (CVE-2014-3566).",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2132
+    },
+    "cache_key": "6a7f2bcb221677c4ff85831dded87d1a95b33a82dd3dbfb5c2cd9505a571e2fa",
+    "reused": false,
+    "wall_seconds": 0.21711390000018582,
+    "peak_gpu_gib": 2.994297981262207
+  },
+  {
+    "id": "TRAIN_Q264",
+    "answer": "The data source connections to Microsoft SQL Server are failing after upgrading WebSphere Application Server v7 and Java SDK to Fix Pack v7.0.0.37. This issue is caused by the underlying network connection for a data source becoming invalid, which can occur due to a firewall policy that discards network connections that remain idle for some time. The network connection of a data source may become invalid for various reasons, such as a database server being restarted or a loss of network connectivity.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2075
+    },
+    "cache_key": "36ab14f10dd4a06b730f2a122bd43e43845be16ac8d46d0563092a215ec50bb7",
+    "reused": false,
+    "wall_seconds": 0.21262159999992036,
+    "peak_gpu_gib": 2.9932336807250977
+  },
+  {
+    "id": "TRAIN_Q165",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q233",
+    "answer": "The Security Bulletin for IBM API Connect is affected by a cross-site scripting vulnerability CVE-2018-1382. This vulnerability allows users to embed arbitrary JavaScript code in the Web UI, altering the intended functionality and potentially leading to credentials disclosure within a trusted session. The CVSS Base Score is 5.4, with a CVSS Temporal Score and Environmental Score of Undefined.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2135
+    },
+    "cache_key": "2b4e3d9ca6a2e3982d18c04aa4ad834c8d903542fed5e2336a648c0f7d4c81f7",
+    "reused": false,
+    "wall_seconds": 0.21734149999997499,
+    "peak_gpu_gib": 2.979513168334961
+  },
+  {
+    "id": "TRAIN_Q419",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.214
+    },
+    "cache_key": "08979fe6bd3ec0080ee15a12379d990c40863cc6deb045a1df411c646b9e39a9",
+    "reused": false,
+    "wall_seconds": 0.2179756999998972,
+    "peak_gpu_gib": 3.0019278526306152
+  },
+  {
+    "id": "TRAIN_Q071",
+    "answer": "The upgrade to BigFix version 9.2.5 takes a very long time because most of the time is spent upgrading the database. The installer launches the BESAdmin utility to complete this part of the upgrade, but does not provide detailed progress during this phase. For some long running upgrades, it may appear that the upgrade is hung or not progressing.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2034
+    },
+    "cache_key": "01c296d4887d80a7db56036a3346bf5fefb9c0fec65fd6cce001d0e88c1b8536",
+    "reused": false,
+    "wall_seconds": 0.20719830000007278,
+    "peak_gpu_gib": 2.988898277282715
+  },
+  {
+    "id": "DEV_Q026",
+    "answer": "To change the DNS cache so it shows the new IP address, you need to edit the <gis install directory>/jdk/jre/lib/security/java.security file and update the following parameter after uncommenting it. GIS will need to be restarted for this setting to take effect.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1992
+    },
+    "cache_key": "cba0013f283f7875ec407c9929f42b9838c17a3c6594868a629ab54b1644ed01",
+    "reused": false,
+    "wall_seconds": 0.20391539999991437,
+    "peak_gpu_gib": 2.9856181144714355
+  },
+  {
+    "id": "TRAIN_Q311",
+    "answer": "The S878 abends occurring after applying the PTF for OA45950 in CICS regions are likely due to changes in the processing in DFHMQTRU to unchain CKTI tasks when the CICS-WebSphere MQ adapter is being started. This change has been made to run serially for each task, which may cause issues with the application's performance or stability.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2329
+    },
+    "cache_key": "7df5e03f1cbabe4d5411a34620c1c5e7d0091f0c18db591906b4e487ad2c84dc",
+    "reused": false,
+    "wall_seconds": 0.2368123999999625,
+    "peak_gpu_gib": 3.0009517669677734
+  },
+  {
+    "id": "TRAIN_Q553",
+    "answer": "The information you are looking for is contained in the IBM Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457) - United States. This bulletin details multiple vulnerabilities in IBM SDK Java Technology Edition, Version 6 that is used by IBM PureApplication System, including a fix for the Padding Oracle On Downgraded Legacy Encryption (POODLE) SSLv3 vulnerability (CVE-2014-3566). The bulletin was disclosed as part of the IBM Java SDK updates in October 2014.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2179
+    },
+    "cache_key": "515e6f54e10b4dc9b2f666009575f8461d56c829ece907a2fba0007dd588378f",
+    "reused": false,
+    "wall_seconds": 0.22194170000011582,
+    "peak_gpu_gib": 3.000774383544922
+  },
+  {
+    "id": "TRAIN_Q498",
+    "answer": "The high CPU usage by JIT compilation threads in your system is likely due to certain patterns of Java bytecodes causing the JIT optimization Dead Tree Elimination to get stuck iterating over the same trees in an exponential walk, leading to sustained high CPU usage and potential JVM shutdown. To reduce the amount of CPU consumed by JIT compilation, you can use the Java command line option `-Xjit:disableDeadTreeElimination` to avoid this problem. This option may affect performance, so it can be limited by only applying it to the method(s) experiencing the problem.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2222
+    },
+    "cache_key": "7d2a11a86ad2d480921118e99d7d3754ff2b9e17e89fb23e9b665045544b8256",
+    "reused": false,
+    "wall_seconds": 0.2276469000000816,
+    "peak_gpu_gib": 2.9891304969787598
+  },
+  {
+    "id": "DEV_Q147",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2656
+    },
+    "cache_key": "4f2210114062817c7b84b4a58ca7db8fd2deaa3d7ef50239c926eecdc0e894d9",
+    "reused": false,
+    "wall_seconds": 0.2696946000000935,
+    "peak_gpu_gib": 3.0256214141845703
+  },
+  {
+    "id": "TRAIN_Q234",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2176
+    },
+    "cache_key": "8bfea40abfd25e5b969655cf34b67085ca76673533747d3a4f272154df3e1889",
+    "reused": false,
+    "wall_seconds": 0.2224122999998599,
+    "peak_gpu_gib": 2.9769415855407715
+  },
+  {
+    "id": "TRAIN_Q558",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q599",
+    "answer": "The error message indicates that the implementation being used is not part of the Windows Platform FIPS validated cryptographic algorithms. This is causing the \"Application Error\" window to pop up when saving changes in the ICC configuration manager. The specific implementation in question is SHA1Managed, which is not part of the FIPS validated cryptographic algorithms. This issue is related to the IBM Content Collector (ICC) configuration manager and affects the ability to save changes to task routes or other settings.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2383
+    },
+    "cache_key": "a63f5ec6dba7bbb56a65875bf628aac398f82176aa8cdccdbcdec6715467f4b5",
+    "reused": false,
+    "wall_seconds": 0.24269630000003417,
+    "peak_gpu_gib": 2.9868903160095215
+  },
+  {
+    "id": "TRAIN_Q086",
+    "answer": "The JDBC driver download link for DB2 10.1.0 is greyed out. You should check the IBM support documentation for the latest JDBC driver download link for DB2 10.1.0.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2797
+    },
+    "cache_key": "afe5022eb9ab5fa5c0b6a5105804dc1551949921a844394a9f1604dbf08299ab",
+    "reused": false,
+    "wall_seconds": 0.28508020000003853,
+    "peak_gpu_gib": 3.0303449630737305
+  },
+  {
+    "id": "TRAIN_Q075",
+    "answer": "You can get the Tivoli Monitoring Agent for Sybase Server 620 FP2 (6.2.0-TIV-ITM_SYB-FP0002) from the following link:\n\nhttp://www-01.ibm.com/support/docview.wss?uid=swg24044440",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2041
+    },
+    "cache_key": "41f659f3f09af0204c39d0d76961dccedc4c42b35f865c99645cd4a11159ac1d",
+    "reused": false,
+    "wall_seconds": 0.2071398999999019,
+    "peak_gpu_gib": 2.9864659309387207
+  },
+  {
+    "id": "DEV_Q252",
+    "answer": "To resolve the StaleConnectionException in WebSphere Application Server, you need to set the minimum pooled connections from the WebSphere Application server to the xmeta repository to 0. This ensures that no connections can be terminated by the firewall, and when the next request is issued by the client, a new connection is established. Restarting WAS initially will resolve the problem but will not permanently resolve it.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.3175
+    },
+    "cache_key": "b395d468189ce39fd3da05268c5d81dd73cb91ca45e645b515f633e36feaecfa",
+    "reused": false,
+    "wall_seconds": 0.3222062000002097,
+    "peak_gpu_gib": 3.0621814727783203
+  },
+  {
+    "id": "TRAIN_Q532",
+    "answer": "Yes, the Tivoli Monitoring NetApp monitoring agent supports OCUM environments.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2396
+    },
+    "cache_key": "390330998a87372d6cc46933e9c4d2e307d1c769657edf6b93f38d0802cf3af3",
+    "reused": false,
+    "wall_seconds": 0.2442367999999533,
+    "peak_gpu_gib": 2.9985575675964355
+  },
+  {
+    "id": "TRAIN_Q111",
+    "answer": "To find details of a corrupted object from the entries in db2diag.log, follow these steps:\n\n1. Identify the entries in db2diag.log that mention the corrupted object. These entries typically contain information about the object, such as its name, type, and location.\n\n2. Look for the object's name, type, and location in the entries. This information will help you determine which object is corrupted.\n\n3. Use the object's name, type, and location to search for more detailed information about the corrupted object. This information may be available in the db2diag.log or in other IBM documentation.\n\n4. If the corrupted object is an index, refer to the IBM documentation on resolving index corruption in db2 for more specific guidance.\n\n5. If the corrupted object is a table or",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2186
+    },
+    "cache_key": "285fe5baca6a162ca307756ffbd2e98f61b2dc61b2b06988800950cca696c6b4",
+    "reused": false,
+    "wall_seconds": 0.22424930000011045,
+    "peak_gpu_gib": 3.005920886993408
+  },
+  {
+    "id": "TRAIN_Q504",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1864
+    },
+    "cache_key": "0a89193b0873703a1fda971040dbc0edd63b01d538572b104c8d946f64f6090c",
+    "reused": false,
+    "wall_seconds": 0.1896359999998367,
+    "peak_gpu_gib": 2.9594273567199707
+  },
+  {
+    "id": "TRAIN_Q404",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.174
+    },
+    "cache_key": "7d09d9693c4996bd05955a7753c108ac1198fe96c2c74d9e29b9c7b9c92d1ab5",
+    "reused": false,
+    "wall_seconds": 0.17761259999997492,
+    "peak_gpu_gib": 2.9677958488464355
+  },
+  {
+    "id": "TRAIN_Q256",
+    "answer": "The error \"ORA-00942: table or view does not exist\" occurs when the krzgrant.sql script is run, but the required tables or views do not exist in the database. To resolve this issue, follow these steps:\n\n1. Run the dbverify script to generate an SQL script for the database.\n2. Execute the auto-generated SQL script on the database.\n3. Finally, run the factory setup again.\n\nIf the issue persists, it might be due to missing tables or views in the database. In this case, follow the steps for Procedure 2 on the provided document to recreate the views.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2172
+    },
+    "cache_key": "cf5c5da4a2a5b6b113568f4c3c8920d03c0530067530b40dc40f69d293cebbaa",
+    "reused": false,
+    "wall_seconds": 0.22135430000002998,
+    "peak_gpu_gib": 2.997401714324951
+  },
+  {
+    "id": "DEV_Q266",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.3276
+    },
+    "cache_key": "df9fc81528a7ae7b254a0d0c07011b57b6cfc2626cd779589278cdcb6a938ff0",
+    "reused": false,
+    "wall_seconds": 0.3317950999999084,
+    "peak_gpu_gib": 2.9800944328308105
+  },
+  {
+    "id": "DEV_Q042",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2238
+    },
+    "cache_key": "ffa547f4be94d60a366006003b85f65c1ef52dfecc7dd6c86d93c72a94f29414",
+    "reused": false,
+    "wall_seconds": 0.2278337999998712,
+    "peak_gpu_gib": 2.997936248779297
+  },
+  {
+    "id": "DEV_Q210",
+    "answer": "The \"Too many open files\" error could be caused by adding too many device drivers to the WinPE deployment engine, which resulted in deployment failures.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1966
+    },
+    "cache_key": "924b5c006062dfc14a65e5294b8e6cb9293916ccd9c6767c2124b442d24145d5",
+    "reused": false,
+    "wall_seconds": 0.19994689999998627,
+    "peak_gpu_gib": 2.9754457473754883
+  },
+  {
+    "id": "DEV_Q232",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "DEV_Q076",
+    "answer": "The Oracle agent (rz) is reporting listeners and services as 'Inactive' even when those are active because the agent only verifies the first valid address in the definition of the listener. In case the first address (such as the IPC protocol) in a listener is not active, the agent reports all addresses in this listener with inactive status unexpectedly. The agent should verify status of each address one by one in a listener to avoid false alerts.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2253
+    },
+    "cache_key": "d465b5a2c1d6953d981b3adab31f7070f793778f029b3b9741138aa0cca6a985",
+    "reused": false,
+    "wall_seconds": 0.23083540000016,
+    "peak_gpu_gib": 2.9912800788879395
+  },
+  {
+    "id": "DEV_Q184",
+    "answer": "The error message \"CWSXM0100E: Multiple replies have been produced for a single request flow in module\" indicates that a mediation primitive is wired more than once to the next mediation primitive, resulting in multiple invocations of the service invoke primitive. This can happen if the service invoke primitive is not properly configured or if there is a mistake in the wiring of the mediation flow. To resolve this issue, the code should be modified to stop outstanding processing when the Fan In primitive has stopped.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1765
+    },
+    "cache_key": "4cf8883dbb82168528b0c14e887e931c5ab65357892dc55a1b5fb8aab785c0ba",
+    "reused": false,
+    "wall_seconds": 0.17969430000016473,
+    "peak_gpu_gib": 2.9704675674438477
+  },
+  {
+    "id": "DEV_Q021",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2238
+    },
+    "cache_key": "11a96241d3b56acf1ca90412e49d393667bfaf505e9fd3a2c111707e24c054b1",
+    "reused": false,
+    "wall_seconds": 0.2277687999999216,
+    "peak_gpu_gib": 2.9928789138793945
+  },
+  {
+    "id": "TRAIN_Q436",
+    "answer": "To clean up temporary files generated by IBM Business Process Manager (BPM), you can delete the files from the following directories:\n\n1. Operating system temporary directory: /tmp (Linux) or c:\\windows\\temp (Windows)\n2. BPM temp directory: /tmp or %TEMP% (Windows) or /opt/ibm/BPM/v7.5/profiles/ProcCtr01/temp/com.ibm.bpm.fds (Linux) or /opt/ibm/BPM/v7.5/profiles/ProcCtr01/wstemp (Linux)\n\nThese directories are used for storing temporary files generated during process execution, such as TWX snapshots for export, managed asset files, and application imports/exports. The files in these directories are not automatically cleaned up, so manual deletion may",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2301
+    },
+    "cache_key": "f103995087655da930a1df729be993b6f4b7a51e369975eeaf86dd3b2acff9b1",
+    "reused": false,
+    "wall_seconds": 0.23419889999991028,
+    "peak_gpu_gib": 2.9948301315307617
+  },
+  {
+    "id": "DEV_Q224",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.373
+    },
+    "cache_key": "8fd2de35f2b32fd1b7bbe5229bf479b84d88dbf8c4dc1a2a01d74c82999b8352",
+    "reused": false,
+    "wall_seconds": 0.37745059999997466,
+    "peak_gpu_gib": 3.0009517669677734
+  },
+  {
+    "id": "DEV_Q186",
+    "answer": "The silent uninstall of the ITCAM for MQ agent fails because the License Agreement must be agreed to. The MQ_Silent_Uninstall.txt file contains the line \"License Agreement=I agree to use the software only in accordance with the installed license.\" The silent uninstall will fail without this agreement.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1718
+    },
+    "cache_key": "ddbefd95e5009427656b2d0d683a3f150c397a54f910f392bf0fa8c02d1b8ed2",
+    "reused": false,
+    "wall_seconds": 0.17568469999991976,
+    "peak_gpu_gib": 2.9747819900512695
+  },
+  {
+    "id": "TRAIN_Q415",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1755
+    },
+    "cache_key": "07da3aca9aff56bb48794273646e0bce69492993ff69d06ebd5bf478f2196df5",
+    "reused": false,
+    "wall_seconds": 0.17854170000009617,
+    "peak_gpu_gib": 2.967349052429199
+  },
+  {
+    "id": "TRAIN_Q482",
+    "answer": "No, there is not a limit to the number of items that can be listed within an \"in\" list as part of a where clause.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.152
+    },
+    "cache_key": "b5ce1484c887fd0a204f5e4462befacda8b23df1027ba1e9e1c4187505d8f4a7",
+    "reused": false,
+    "wall_seconds": 0.15430029999993167,
+    "peak_gpu_gib": 2.94655179977417
+  },
+  {
+    "id": "DEV_Q295",
+    "answer": "The high CPU and hung threads in WebSphere Application Server are likely due to a hung thread detected by the WebSphere Application Server's hung thread detector. The detected thread is active for a long time (683953 milliseconds in the given example) and may be causing the server to hang. The threads may be related to the WebSphere WLM Dispatch Thread, as indicated by the stack trace. Restarting DataStage and the WebSphere Application Server may help resolve the issue, but configuration changes to the job and service may also be necessary to prevent the error from recurring.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2681
+    },
+    "cache_key": "87f3b995a156dd93a3f24f8cd01787ada07188b5e50f588611f5427b588c252a",
+    "reused": false,
+    "wall_seconds": 0.2730495000000701,
+    "peak_gpu_gib": 3.0430526733398438
+  },
+  {
+    "id": "DEV_Q109",
+    "answer": "The Security Bulletin for the Authentication vulnerability affecting IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918) can be found in Document 1, which is titled \"IBM Security Bulletin: Authentication vulnerability affects IBM Integration Bus V10.0.0.4 onwards (CVE-2016-8918) - United States\". This document provides details about the vulnerability, including that web user accounts can be authenticated against an LDAP server in IBM Integration Bus V10.0.0.4 and later versions, and that under certain circumstances, a remote user can be authenticated without providing valid credentials.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2126
+    },
+    "cache_key": "89028cbce8c5e2841f90e0b249e4ca7f7ecd2feea4e22779076da48848958c30",
+    "reused": false,
+    "wall_seconds": 0.21743040000001201,
+    "peak_gpu_gib": 2.992967128753662
+  },
+  {
+    "id": "TRAIN_Q077",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2112
+    },
+    "cache_key": "31e2b31fa5f34137cc0dd517b6ab528204c1a826ef7f3d265fe14863c9058737",
+    "reused": false,
+    "wall_seconds": 0.21604389999993145,
+    "peak_gpu_gib": 2.996337413787842
+  },
+  {
+    "id": "TRAIN_Q493",
+    "answer": "The information about the security vulnerability in IBM WebSphere Application Server, which is shipped with, or a required product for, IBM Tivoli Network Manager IP Edition, can be found in the following documents:\n\n1. swg22013312.txt\n2. swg22015623.txt\n3. ibm10717345.txt\n4. swg22015618.txt\n5. swg22016123.txt\n\nAll of these documents contain the same information about the security vulnerability in IBM WebSphere Application Server, which is identified as CVE-2017-1741.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.206
+    },
+    "cache_key": "f4f85cd771d3b6c683c7eaed7ae0f88a0a3619632d7c9a3d47a6ec0d1129a6d7",
+    "reused": false,
+    "wall_seconds": 0.20928460000004634,
+    "peak_gpu_gib": 2.9968695640563965
+  },
+  {
+    "id": "DEV_Q100",
+    "answer": "Yes, the ITCAM Agent for WebSphere DataPower 7.1 agent supports TLS.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2208
+    },
+    "cache_key": "301a572bcc9855df51652c76865ccac9073c88dd5a6ad698def6ca5daab10ab3",
+    "reused": false,
+    "wall_seconds": 0.224113700000089,
+    "peak_gpu_gib": 2.9957170486450195
+  },
+  {
+    "id": "DEV_Q074",
+    "answer": "The Security Bulletin: Security Vulnerability in IBM WebSphere Application Server affects IBM SOA Policy Gateway Pattern for AIX Server 2.5 (CVE-2015-1920) can be found in the following documents:\n\n1. swg21959169.txt\n2. swg21970106.txt\n3. swg21972135.txt\n4. swg21959305.txt\n5. swg21970106.txt\n\nThese documents provide details about the vulnerability, summary, and affected products and versions.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2097
+    },
+    "cache_key": "7cc125f41140de3c684e0f6037c822df84b73b83b3f8048d760b907e9885b618",
+    "reused": false,
+    "wall_seconds": 0.21335529999987557,
+    "peak_gpu_gib": 2.987982749938965
+  },
+  {
+    "id": "TRAIN_Q583",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.1745
+    },
+    "cache_key": "2655cf056ea172e3420006b119a6d3cd487bea10d601b12cceca7bcbe315ab54",
+    "reused": false,
+    "wall_seconds": 0.1783912999999302,
+    "peak_gpu_gib": 2.9625320434570312
+  },
+  {
+    "id": "DEV_Q223",
+    "answer": "Yes, you can use Chrome browser for viewing Monitor 801 Cognos report viewer widget. However, some users have reported issues when trying to view Cognos reports from Report Viewer widget within Business Space using Google Chrome. The problem is related to the 'X-Frame-Options' header set to 'SAMEORIGIN' in the Cognos reports. To resolve this issue, you can try the following options:\n\n1. Launch the IBM Cognos Connection tool from the Start Menu on Microsoft Windows.\n2. Launch this tool from the Report Designer widget within the dashboards by clicking on the Advanced Authoring... link.\n3. Point your browser directly at the IBM Cognos Connection URL: http://host:port/p2pd/servlet/dispatch/ext, as in",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.229
+    },
+    "cache_key": "563bcc76598dc38b24b49e485b3408012f3a5d15f305c7f2364d51061a1e35d8",
+    "reused": false,
+    "wall_seconds": 0.23405159999992975,
+    "peak_gpu_gib": 2.9990005493164062
+  },
+  {
+    "id": "TRAIN_Q081",
+    "answer": "The 'Access is denied' error occurs when trying to install a new ICC version or fixpack on an already existing system. The error message indicates that the WASService.exe file, which is part of the installation process, cannot be created due to a lack of permissions. This issue can be resolved by running the installation as an administrator or by checking the system's registry to ensure that the necessary permissions are set correctly.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.205
+    },
+    "cache_key": "b37ac977827bf93d67fc66c8ac10b552f570cdd2358eb75571fc5f76af5c1533",
+    "reused": false,
+    "wall_seconds": 0.20934439999996357,
+    "peak_gpu_gib": 2.988821506500244
+  },
+  {
+    "id": "DEV_Q194",
+    "answer": "To generate Javacores automatically in on hung threads reported in SystemOut.log for WebSphere Application Server, set a WebSphere custom property. This will automatically generate a javacore or print a thread dump in the native_stdout.log for Solaris and HP-UX when a WSVR0605W message is written out to the SystemOut.log file.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2324
+    },
+    "cache_key": "cedd7d2d2c0425625ec5fedcc8dcc0710c97204281c31388cd197c3a7a1e4e3a",
+    "reused": false,
+    "wall_seconds": 0.23690259999989394,
+    "peak_gpu_gib": 3.0136399269104004
+  },
+  {
+    "id": "DEV_Q101",
+    "answer": "The Security Bulletin for WebSphere Message Broker Toolkit and IBM Integration Toolkit cannot connect to a remote WebSphere Message Broker broker or IBM Integration Bus node with a TLS-compliant cipher (CVE-2015-0118) can be found in the IBM Security Bulletin: WebSphere Message Broker Toolkit and IBM Integration Toolkit cannot connect to a remote WebSphere Message Broker broker or IBM Integration Bus node with a TLS-compliant cipher (CVE-2015-0118) - United States. This bulletin provides details on the issue, symptoms, and how to troubleshoot the problem.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2118
+    },
+    "cache_key": "580c225cd1371161d14e9bc2125abba272d922f01d348287c2761c0a4e6487f6",
+    "reused": false,
+    "wall_seconds": 0.21644769999988966,
+    "peak_gpu_gib": 2.9960718154907227
+  },
+  {
+    "id": "TRAIN_Q299",
+    "answer": "The change from using updateInstaller to a single package containing both the WebSphere App server fixpack and the JDK occurred with the release of WebSphere Application Server V8 and higher. For WebSphere Application Server version V7 and below, you should download the latest JDK fix pack and install it using IBM WebSphere's UpdateInstaller.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.235
+    },
+    "cache_key": "75adb440051a7c44cde6c58b60d14f3efac848057260703e07e47242f4b1376d",
+    "reused": false,
+    "wall_seconds": 0.23984870000003866,
+    "peak_gpu_gib": 3.015416145324707
+  },
+  {
+    "id": "TRAIN_Q541",
+    "answer": "To remove the 'Cognos Advanced Workspace' icon from Cognos Connection and prevent users from opening reports within Cognos Advanced Workspace, follow these steps:\n\n1. Open Cognos Connection.\n2. Click 'Launch' -> IBM Cognos Administration.\n3. Select the 'Security' tab.\n4. Select the 'User Interface Profiles' tab on the left.\n5. Click the 'drop down' arrow on the 'Express' selection.\n6. Click the Properties button to open up a new window.\n7. Remove 'Express Authors' from the groups and roles.\n\nAfter performing these steps, when you log on as that particular user, they will have the Report Studio Capabilities but will not be able to view the 'Cognos Advanced Workspace' icon.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.2097
+    },
+    "cache_key": "aa6a7ed3b134282cf3c55ec87dd88d0b4b3112acfc75045c0a75f0d4093c29db",
+    "reused": false,
+    "wall_seconds": 0.2135127999999895,
+    "peak_gpu_gib": 2.9876794815063477
+  },
+  {
+    "id": "TRAIN_Q487",
+    "answer": "The Security Bulletin for IBM API Connect Portal is affected by multiple Drupal vulnerabilities, including CVE-2017-6924, CVE-2017-6923, CVE-2015-7875, and CVE-2017-6925. These vulnerabilities were addressed in the IBM Security Bulletin.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.1621
+    },
+    "cache_key": "0b3c667670addf43859f5219022c3003a31950a56f3719014d14ef09ef96630d",
+    "reused": false,
+    "wall_seconds": 0.16463870000006864,
+    "peak_gpu_gib": 2.9610238075256348
+  },
+  {
+    "id": "TRAIN_Q208",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_UNCERTAIN",
+    "verification": {
+      "decision": "UNCERTAIN",
+      "raw": "UNCERTAIN",
+      "seconds": 0.2858
+    },
+    "cache_key": "546b391ba6e372b9f59c22b38fbad3733a890f4ace688aa296cae2ee2d27299f",
+    "reused": false,
+    "wall_seconds": 0.28857330000005277,
+    "peak_gpu_gib": 2.9754457473754883
+  },
+  {
+    "id": "TRAIN_Q414",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "GENERATOR_ABSTAINED",
+    "verification": null,
+    "cache_key": null,
+    "reused": false,
+    "wall_seconds": 0.0,
+    "peak_gpu_gib": null
+  },
+  {
+    "id": "TRAIN_Q410",
+    "answer": "To disable clickjacking in IBM Content Navigator 2.0.3 Fixpack (FileNet P8 5.2.1 FP5, OS AIX 7.1), you can follow these steps:\n\n1. Add the following line to the http.conf file:\n   \"Header always append X-Frame-Options DENY\"\n\n2. Load the headers module:\n   #LoadModule headers_module modules/mod_headers.so\n\n3. Restart the web server.\n\nThis will ensure that the server returns the X-Frame-Options header with the value DENY, which will prevent the page from being displayed in a frame on the same origin as the page itself.",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.212
+    },
+    "cache_key": "3a9e160e32ef34d0f37e6914cef6bd825e902e01de4f9d2a2df4a32bdc0df4ca",
+    "reused": false,
+    "wall_seconds": 0.2169466000000284,
+    "peak_gpu_gib": 2.9956278800964355
+  },
+  {
+    "id": "TRAIN_Q063",
+    "answer": "INSUFFICIENT_INFORMATION",
+    "status": "ANSWER_NO",
+    "verification": {
+      "decision": "NO",
+      "raw": "NO",
+      "seconds": 0.2646
+    },
+    "cache_key": "87a1cd375c5552e1f3a4c54bf9b41faf1ebca8c8ca3a9fd8ded1edae3a89bcef",
+    "reused": false,
+    "wall_seconds": 0.2707296999999471,
+    "peak_gpu_gib": 3.037470817565918
+  },
+  {
+    "id": "TRAIN_Q537",
+    "answer": "To change the HSQLDB password in Netcool/Impact 6.1.0, follow these steps:\n\n1. Stop both Impact and GUI server.\n2. Update the hostname on the Impact host.\n3. In a Netcool/Impact split installation, use the nci_changehost script to update the host name of the Impact Server server.\n4. In a Netcool/Impact combined installation, use the nci_changehost script to update the host name of the Impact Server server.\n\nNote: The exact command may vary depending on the installation type (split or combined).",
+    "status": "ANSWER_VERIFIED",
+    "verification": {
+      "decision": "YES",
+      "raw": "YES",
+      "seconds": 0.172
+    },
+    "cache_key": "d2833a3dffc5c3d2c0cb76bd20760b22fd3110607d16aef063c9aaf1e289fa90",
+    "reused": false,
+    "wall_seconds": 0.17516920000002756,
+    "peak_gpu_gib": 2.967745780944824
+  }
+]

@@ -1,0 +1,2122 @@
+[
+  {
+    "review_id": "TRAIN_Q169_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q169_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q169_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q169_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q169_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q270_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q270_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q270_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q270_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q270_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q113_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q113_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q113_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q113_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q113_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q037_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q037_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q037_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q037_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q037_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q025_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q025_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q025_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q025_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q025_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q549_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q549_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q549_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q549_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q549_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q006_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q006_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q006_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q006_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q006_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q535_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q535_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q535_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q535_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q535_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q035_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q035_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q035_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q035_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q035_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q316_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q316_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q316_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q316_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q316_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q203_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q203_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q203_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q203_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q203_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q282_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q282_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q282_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q282_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q282_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q157_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q157_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q157_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q157_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q157_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q167_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q167_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q167_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q167_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q167_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q028_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q028_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q028_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q028_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q028_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q172_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q172_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q172_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q172_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q172_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q236_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q236_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q236_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q236_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q236_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q326_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q326_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q326_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q326_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q326_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q307_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q307_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q307_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q307_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q307_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q198_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q198_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q198_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q198_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q198_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q581_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q581_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q581_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q581_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q581_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q295_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q295_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q295_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q295_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q295_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q094_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q094_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q094_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q094_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q094_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q385_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q385_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q385_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q385_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q385_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q061_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q061_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q061_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q061_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q061_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q431_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q431_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q431_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q431_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q431_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q336_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q336_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q336_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q336_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q336_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q220_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q220_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q220_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q220_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q220_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q231_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q231_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q231_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q231_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q231_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q526_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q526_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q526_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q526_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q526_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q343_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q343_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q343_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q343_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q343_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q122_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q122_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q122_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q122_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q122_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q222_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q222_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q222_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q222_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q222_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q154_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q154_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q154_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q154_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q154_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q158_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q158_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q158_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q158_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q158_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q456_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q456_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q456_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q456_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q456_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q157_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q157_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q157_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q157_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q157_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q392_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q392_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q392_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q392_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q392_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q380_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q380_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q380_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q380_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q380_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q171_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q171_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q171_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q171_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q171_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q003_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q003_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q003_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q003_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q003_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q594_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q594_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q594_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q594_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q594_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q070_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q070_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q070_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q070_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q070_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q107_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q107_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q107_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q107_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q107_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q592_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q592_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q592_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q592_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q592_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q463_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q463_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q463_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q463_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q463_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q221_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q221_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q221_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q221_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q221_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q136_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q136_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q136_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q136_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q136_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q247_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q247_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q247_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q247_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q247_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q360_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q360_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q360_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q360_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q360_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q272_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q272_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q272_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q272_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q272_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q233_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q233_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q233_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q233_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q233_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q185_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q185_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q185_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q185_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q185_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q422_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q422_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q422_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q422_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q422_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q264_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q264_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q264_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q264_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q264_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q165_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q165_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q165_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q165_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q165_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q233_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q233_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q233_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q233_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q233_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q419_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q419_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q419_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q419_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q419_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q071_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q071_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q071_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q071_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q071_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q026_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q026_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q026_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q026_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q026_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q311_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q311_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q311_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q311_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q311_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q553_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q553_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q553_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q553_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q553_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q498_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q498_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q498_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q498_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q498_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q147_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q147_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q147_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q147_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q147_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q234_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q234_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q234_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q234_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q234_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q558_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q558_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q558_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q558_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q558_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q599_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q599_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q599_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q599_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q599_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q086_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q086_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q086_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q086_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q086_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q075_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q075_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q075_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q075_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q075_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q252_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q252_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q252_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q252_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q252_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q532_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q532_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q532_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q532_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q532_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q111_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q111_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q111_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q111_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q111_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q504_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q504_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q504_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q504_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q504_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q404_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q404_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q404_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q404_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q404_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q256_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q256_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q256_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q256_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q256_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q266_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q266_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q266_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q266_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q266_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q042_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q042_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q042_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q042_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q042_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q210_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q210_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q210_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q210_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q210_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q232_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q232_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q232_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q232_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q232_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q076_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q076_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q076_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q076_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q076_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q184_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q184_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q184_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q184_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q184_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q021_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q021_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q021_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q021_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q021_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q436_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q436_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q436_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q436_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q436_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q224_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q224_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q224_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q224_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q224_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q186_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q186_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q186_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q186_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q186_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q415_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q415_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q415_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q415_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q415_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q482_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q482_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q482_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q482_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q482_4",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q295_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q295_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q295_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q295_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q295_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q109_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q109_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q109_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q109_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q109_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q077_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q077_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q077_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q077_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q077_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q493_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q493_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q493_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q493_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q493_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q100_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q100_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q100_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q100_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q100_4",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q074_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q074_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q074_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q074_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q074_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q583_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q583_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q583_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q583_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q583_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q223_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q223_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q223_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q223_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q223_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q081_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q081_1",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q081_2",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q081_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q081_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q194_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q194_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q194_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q194_3",
+    "variant": "b"
+  },
+  {
+    "review_id": "DEV_Q194_4",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q101_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "DEV_Q101_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "DEV_Q101_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "DEV_Q101_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "DEV_Q101_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q299_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q299_1",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q299_2",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q299_3",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q299_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q541_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q541_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q541_2",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q541_3",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q541_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q487_0",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q487_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q487_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q487_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q487_4",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q208_0",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q208_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q208_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q208_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q208_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q414_0",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q414_1",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q414_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q414_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q414_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q410_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q410_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q410_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q410_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q410_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q063_0",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q063_1",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q063_2",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q063_3",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q063_4",
+    "variant": "b"
+  },
+  {
+    "review_id": "TRAIN_Q537_0",
+    "variant": "a"
+  },
+  {
+    "review_id": "TRAIN_Q537_1",
+    "variant": "strict"
+  },
+  {
+    "review_id": "TRAIN_Q537_2",
+    "variant": "focused"
+  },
+  {
+    "review_id": "TRAIN_Q537_3",
+    "variant": "base"
+  },
+  {
+    "review_id": "TRAIN_Q537_4",
+    "variant": "b"
+  }
+]
