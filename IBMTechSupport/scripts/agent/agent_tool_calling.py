@@ -61,6 +61,54 @@ def action_state(found, evidence, remaining):
     }
 
 
+
+def unread_ranges(found, evidence, budget):
+    """Return only nonoverlapping, unread ranges within the evidence budget."""
+    result = {}
+    if budget <= 0:
+        return result
+    for chunk_id, doc in found.items():
+        size = len(doc["text"])
+        spans = sorted((max(0, item["start"]), min(size, item["end"]))
+                       for item in evidence.values() if item["chunk_id"] == chunk_id)
+        cursor, gaps = 0, []
+        for start, end in spans:
+            if start > cursor:
+                gaps.append((cursor, start))
+            cursor = max(cursor, end)
+        if cursor < size:
+            gaps.append((cursor, size))
+        options = list(dict.fromkeys(f"{start}:{min(length, end-start, budget)}"
+                                    for start, end in gaps if end > start
+                                    for length in (1000, 4000, 6000)))
+        if options:
+            result[chunk_id] = options
+    return result
+
+
+def optimized_action_state(found, evidence, remaining, seen, evidence_budget):
+    state = action_state(found, evidence, remaining)
+    budget = evidence_budget - sum(len(d["text"]) for d in evidence.values())
+    ranges = unread_ranges(found, evidence, budget) if remaining > 0 else {}
+    # Also exclude exact failed read calls; original execution-time guard remains.
+    for chunk_id, options in list(ranges.items()):
+        keep = []
+        for option in options:
+            offset, length = map(int, option.split(":"))
+            args = {"chunk_id": chunk_id, "offset": offset, "max_chars": length}
+            if json.dumps(["read_document", args], sort_keys=True) not in seen:
+                keep.append(option)
+        if keep:
+            ranges[chunk_id] = keep
+        else:
+            del ranges[chunk_id]
+    state["available_chunk_ids"] = list(ranges)
+    state["read_ranges"] = ranges
+    if not ranges and "read_document" in state["allowed_actions"]:
+        state["allowed_actions"].remove("read_document")
+    return state
+
+
 def action_examples(state):
     """Valid JSON examples only; the LLM selects the actual tool and arguments."""
     examples = {}
@@ -69,8 +117,10 @@ def action_examples(state):
             examples[action] = {"type": "tool_call", "name": "search",
                                 "arguments": {"query": "relevant search query", "strategy": "hybrid", "top_k": 3}}
         elif action == "read_document":
+            chunk = state["available_chunk_ids"][0]
+            offset, length = map(int, state.get("read_ranges", {}).get(chunk, ["0:4000"])[0].split(":"))
             examples[action] = {"type": "tool_call", "name": "read_document",
-                                "arguments": {"chunk_id": state["available_chunk_ids"][0], "offset": 0, "max_chars": 4000}}
+                                "arguments": {"chunk_id": chunk, "offset": offset, "max_chars": length}}
         elif action == "final":
             examples[action] = {"type": "final", "answer": "answer supported by read evidence",
                                 "evidence_ids": [state["available_evidence_ids"][0]]}
@@ -132,7 +182,8 @@ def compose_action(data, choose, generate_text):
             obs = item.get("observation", {})
             if obs.get("ok") and obs.get("chunk_id") == chunk and type(obs.get("next_offset")) is int:
                 offsets.add(obs["next_offset"])
-        ranges = [f"{offset}:{length}" for offset in sorted(offsets) for length in (1000, 4000, 6000)]
+        ranges = (state["read_ranges"][chunk] if "read_ranges" in state else
+                  [f"{offset}:{length}" for offset in sorted(offsets) for length in (1000, 4000, 6000)])
         choice = select("read_range", "Choose offset:max_chars. Offset 0 starts at the beginning. "
                         "Other offsets are actual continuation positions. Avoid repeated reads.", ranges, {"chunk_id": chunk})
         offset, length = map(int, choice.split(":"))
@@ -489,17 +540,27 @@ class ModelProcess:
 
 
 class Harness:
-    def __init__(self, backend, limits=Limits()):
+    def __init__(self, backend, limits=Limits(), *, optimize_reads=False):
         limits.validate()
         self.backend, self.limits = backend, limits
+        self.optimize_reads = optimize_reads
 
-    def run(self, question):
+    def run(self, question, on_progress=None):
+        """Optional observer receives only public, non-answer progress metadata."""
         question = text_arg(question, "question", 6000)
         started = time.monotonic()
         history, trace, evidence, found, seen = [], [], {}, {}, set()
         stats = Counter()
         final_answer, final_ids, reason = ABSTAIN, [], "step_limit"
         invalid_streak = 0
+
+        def emit(kind, **metadata):
+            if on_progress is not None:
+                try:
+                    on_progress({"event": kind, **metadata})
+                except Exception:
+                    # Observability must not affect the inference policy.
+                    pass
 
         def invoke(operation, data):
             remaining = self.limits.question_timeout - (time.monotonic() - started)
@@ -510,9 +571,13 @@ class Harness:
         for step in range(1, self.limits.max_steps + 1):
             event = {"step": step}
             trace.append(event)
+            emit("planning", step=step)
             try:
                 state = action_state(found, evidence,
                                      self.limits.max_tool_calls - stats["tool_requests"])
+                if self.optimize_reads:
+                    state = optimized_action_state(found, evidence, state["remaining_tool_calls"],
+                                                   seen, self.limits.max_evidence_chars)
                 event["state"] = state
                 response = invoke("plan", {
                     "original_question": question,
@@ -536,6 +601,11 @@ class Harness:
                             break
                         raise ActionError("Tool unavailable in current state; search before read_document",
                                           "invalid_arguments")
+                    if self.optimize_reads and action["type"] == "tool_call" and action["name"] == "read_document":
+                        args = action["arguments"]
+                        requested = f'{args["offset"]}:{args["max_chars"]}'
+                        if requested not in state["read_ranges"].get(args["chunk_id"], []):
+                            raise ActionError("Read range is unavailable or already covered", "invalid_arguments")
                     if action["type"] == "final" and action["answer"] == ABSTAIN and action["evidence_ids"]:
                         raise ActionError("Refusal must have empty evidence_ids")
                 except (ValueError, TypeError, KeyError) as error:
@@ -578,10 +648,12 @@ class Harness:
                             reason = "invalid_action_limit"
                             break
                         continue
+                    emit("verification_started", step=step)
                     verification = invoke("verify", {"question": question, "answer": answer,
                                                       "documents": [evidence[i] for i in ids]})
                     stats["verification_calls"] += 1
                     event["verification"] = verification
+                    emit("verification_completed", step=step, passed=bool(verification["passed"]))
                     if verification["passed"]:
                         final_answer, final_ids, reason = answer, ids, "answered"
                         break
@@ -602,12 +674,14 @@ class Harness:
                 if fingerprint in seen:
                     stats["repeated_calls"] += 1
                     observation = {"ok": False, "error": "repeated_call", "detail": "Choose a different call or finish."}
+                    emit("tool_skipped", step=step, tool=name, reason="repeated_call")
                 else:
                     seen.add(fingerprint)
                     stats["tool_executions"] += 1
                     tool_start = time.monotonic()
                     try:
                         if name == "search":
+                            emit("search_started", step=step)
                             docs = invoke("search", args)
                             items = []
                             for doc in docs:
@@ -615,6 +689,7 @@ class Harness:
                                 items.append({"chunk_id": doc["chunk_id"], "filename": doc["filename"],
                                               "preview": doc["text"][:450], "characters": len(doc["text"])})
                             observation = {"ok": True, "results": items}
+                            emit("search_completed", step=step, count=len(items))
                         else:
                             if args["chunk_id"] not in found:
                                 raise ValueError("chunk_id must come from a successful search")
@@ -622,6 +697,7 @@ class Harness:
                             offset = args["offset"]
                             if offset >= len(doc["text"]):
                                 raise ValueError("offset is outside the chunk")
+                            emit("document_read_started", step=step)
                             body = doc["text"][offset:offset + args["max_chars"]]
                             if sum(len(d["text"]) for d in evidence.values()) + len(body) > self.limits.max_evidence_chars:
                                 raise ValueError("Evidence character budget exceeded. Finish using evidence already read.")
@@ -631,9 +707,12 @@ class Harness:
                             next_offset = offset + len(body)
                             observation = {"ok": True, "evidence_id": eid, **evidence[eid],
                                            "next_offset": next_offset if next_offset < len(doc["text"]) else None}
+                        if name == "read_document":
+                            emit("document_read_completed", step=step, evidence_id=eid)
                         stats["tool_successes"] += 1
                     except (ValueError, KeyError, BackendError) as error:
                         stats["tool_errors"] += 1
+                        emit("tool_failed", step=step, tool=name)
                         observation = {"ok": False, "error": type(error).__name__, "detail": str(error)}
                         if name == "read_document" and isinstance(error, (ValueError, KeyError)):
                             stats["invalid_arguments"] += 1

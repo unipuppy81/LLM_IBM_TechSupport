@@ -1,4 +1,4 @@
-IBM TechSupport — Stage 6 Serving 개발 기록
+﻿IBM TechSupport — Stage 6 Serving 개발 기록
 작성 기준: 2026-11-30
 기록 방식: 단계별 구현, 실행 방법, 검증 결과, 한계를 아래에 순차적으로 추가한다.
 ======================================================================
@@ -10,10 +10,10 @@ Stage 5에서 구현한 LLM Tool Calling Agent/Harness를 HTTP API로 제공한�
 답변 품질 튜닝은 보류하며, Serving에서는 실행 안정성 및 추론 자원 관리에 집중한다.
 
 6-1. FastAPI 연결 및 모델 재사용                  : 기본 구현 완료
-6-2. 동시 요청 처리 및 FIFO 대기열                 : 예정
-6-3. Streaming (검색·조회 진행 상태, 검증 후 답변)  : 예정
-6-4. 실패 처리 및 Worker 장애 대응·복구            : 예정
-6-5. 성능 측정 및 최적화                           : 예정
+6-2. 동시 요청 처리 및 FIFO 대기열                 : 기본 구현 및 실제 CUDA 4개 동시 요청 검증 완료
+6-3. Streaming (검색·조회 진행 상태, 검증 후 답변)  : 기본 구현 및 실제 CUDA SSE 검증 완료
+6-4. 실패 처리 및 Worker 장애 대응·복구            : 기본 구현 및 실제 장애 시나리오 3/3 검증 완료
+6-5. 성능 측정 및 최적화                           : 실제 측정 완료 / 최적화 적용 보류
 
 ======================================================================
 Stage 6-1. FastAPI 연결 및 모델 재사용
@@ -256,5 +256,970 @@ Windows의 torch.distributed.elastic redirects 관련 NOTE가 출력되었지만
       실제 단위 테스트 재실행 여부는 확인하지 않았다.
 
 ======================================================================
-Stage 6-2. 동시 요청 처리 및 대기열 (다음 개발 단계)
+Stage 6-2. 동시 요청 처리 및 대기열
 ======================================================================
+
+1. 목적 및 변경 파일
+----------------------------------------------------------------------
+Stage 6-1에서는 동시 요청을 503 worker_busy로 즉시 거절했다.
+Stage 6-2에서는 동시 HTTP 요청을 수락하되 단일 모델 Worker에 FIFO 순서로
+전달한다. GPU 병렬 추론 및 배치 처리는 적용하지 않는다.
+
+IBMTechSupport/scripts/agent/
+    agent_tool_calling.py  : 기존 코드 유지
+    serve_agent.py         : Stage 6-2 버전으로 교체
+    test_serve_agent.py    : Stage 6-2 버전으로 교체
+    check_concurrent.py   : 실제 서버 동시 요청 Smoke Test (신규)
+
+2. 구현 구조
+----------------------------------------------------------------------
+Client -> FastAPI /ask -> 입력 검증 및 request_id 생성
+       -> asyncio.Queue (FIFO, 기본 8개 대기 항목)
+       -> 단일 Consumer -> run_in_threadpool -> 요청별 Harness.run()
+       -> 기존 ModelProcess (서버 시작 시 한 번 로딩)
+       -> Future에 결과 전달 -> HTTP 응답
+
+- 모델 Worker는 하나이며 단일 Consumer만 모델 Pipe를 사용한다.
+- 대기열 용량은 아직 Consumer가 가져가지 않은 요청 8개다. 실행 중 요청은
+  대기열 크기에 포함되지 않는다. 대기열 포화 시 HTTP 503 queue_full 반환.
+- 모든 요청에서 별도 Harness를 생성하며 history, trace, evidence, found 등은
+  기존 Harness.run()의 지역 상태로 유지한다.
+- GPU 추론을 스레드풀로 위임하여 이벤트 루프에서 /health를 처리할 수 있다.
+- 요청의 Future는 shield로 보호한다. 클라이언트 연결이 끊겨도 이미 수락된
+  작업은 계속 수행하며, 다음 GPU 실행과 중첩되지 않는다.
+- 정상 서버 종료 시 수락된 요청을 처리한 뒤 Worker를 종료한다.
+- 모델·검색·검증 정책은 변경하지 않았다. 반복 도구 호출 최적화는 보류한다.
+
+3. API 변경
+----------------------------------------------------------------------
+GET /health: 기존 status, worker_alive, busy, startup_seconds 유지.
+             queue_depth (현재 대기 요청 수), queue_capacity (최대 대기 수) 추가.
+POST /ask: 기존 answer, reason, normal_termination, sources, stats 유지.
+           queue_seconds     : 서버 요청 수락 시각부터 Consumer 실행 시작까지
+           execution_seconds : Consumer 시작부터 Harness 처리 완료까지
+           seconds           : 서버 endpoint 내부의 대기+실행 포함 총 시간
+           클라이언트 HTTP 왕복 시간과는 별도 지표.
+
+HTTP 503 queue_full : 대기열 포화 (실행하지 않음).
+HTTP 504 timeout : 기존 Harness 실행 시간 초과. Worker 종료.
+HTTP 503 worker_unavailable : Worker가 사용 불가능하면 신규/대기 요청 거절.
+기존 422/502/500 오류 정책 유지. 별도의 대기 시간 제한과 Worker 자동 복구는
+Stage 6-4에 구현할 예정이며, 실행 시간 제한은 기존 Harness의 설정을 따른다.
+
+4. 검증 및 실행 명령어 (저장소 루트, PowerShell)
+----------------------------------------------------------------------
+    $env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+    python -m unittest agent.test_serve_agent -v
+    python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+
+별도 터미널:
+    python .\IBMTechSupport\scripts\agent\check_concurrent.py --concurrency 4
+    Invoke-RestMethod http://127.0.0.1:8000/health
+
+5. 현재 검증 결과
+----------------------------------------------------------------------
+제공된 Stage 6-1 소스와 최종 structured Tool Calling 소스 기반으로 구현했다.
+Python 문법 검사 통과. 실제 Harness와 가짜 모델 Worker를 연결한 API 테스트
+9개 모두 통과 (개발 환경). 기존 테스트 5개 유지, 기존 busy 거절 테스트를
+FIFO 테스트로 교체, 추가 테스트 3개 작성.
+- FIFO 순차 실행 및 대기 시간: 통과 (4개 요청)
+- 대기열 포화 거절: 통과
+- Worker 시간 초과 이후 대기 요청 처리: 통과
+- 요청별 근거/대화 상태 격리: 통과
+- 기존 모델 재사용, 입력 검증, 거부, 비정상 Action, Timeout 처리: 통과
+
+코드 작성 당시에는 실제 Windows/CUDA 서버의 동시 요청 검증을 수행하지
+않았으며, check_concurrent.py는 문법 및 CLI 도움말 확인만 완료했다.
+이후 사용자 환경에서 실제 동시 요청 테스트를 실행했으며 결과는 아래 6절에
+기록한다. 동일한 질문에 대한 정상 종료는 기술 정답률 평가가 아니다.
+GPU 메모리, p50/p95 및 처리량 비교는 Stage 6-5에서 수행한다.
+
+6. 실제 CUDA 동시 요청 테스트 결과 (2026-11-30)
+----------------------------------------------------------------------
+실행 환경: Windows PowerShell, .venv, 기존 단일 CUDA ModelProcess.
+실행 명령어:
+    python .\IBMTechSupport\scripts\agent\check_concurrent.py --concurrency 4
+
+테스트 방식:
+- 클라이언트 스레드 4개에서 Barrier를 사용해 POST /ask 요청을 동시 전송.
+- 기본 질문: Does StoredIQ support TLS 1.2?
+- 별도 HTTP 클라이언트로 /health를 주기적으로 조회.
+- 동일 질문 4회에 대한 실행 안정성 및 순차 처리 검증이며, 서로 다른
+  질문의 답변 정확도 평가나 지속 부하 테스트는 아니다.
+
+[요청별 측정 결과 — 초, 소수점 셋째 자리 반올림]
+요청  HTTP  종료 사유  정상 종료  대기 시간  실행 시간  서버 시간  클라이언트 시간
+  1   200   answered   True         0.000      6.656      6.656       6.656
+  2   200   answered   True         6.656      5.922     12.578      12.578
+  3   200   answered   True        12.578      6.000     18.578      18.578
+  4   200   answered   True        18.578      6.000     24.578      24.578
+
+Request ID:
+    1: 5c774974e40e4587993d7174a722af39
+    2: bbf1fa37023c4a15a84608d4da0ce84c
+    3: fa2fd63d049a41d1ad3317572d2dfd8e
+    4: acb5cbd768724f1c93a7b3ddba78b500
+
+[집계 결과]
+    concurrency                : 4
+    HTTP 200 / answered        : 4/4 (100%)
+    observed_peak_queue_depth  : 3
+    health_poll_errors          : 0
+    batch_seconds               : 24.593
+    unique_request_ids          : True
+    all_normal_termination      : True
+    idle_after                  : True
+
+[Health Check — 실행 전/후 동일]
+    status          : ready
+    worker_alive    : True
+    busy            : False
+    startup_seconds : 11.765 (원본 11.764999999999418)
+    queue_depth     : 0
+    queue_capacity  : 8
+
+7. 실제 실행 결과 해석
+----------------------------------------------------------------------
+- 4개 동시 요청 모두 정상 수락 및 answered 상태로 종료했다.
+- 각 요청의 대기 시간은 앞선 요청들의 누적 실행 시간과 일치한다.
+  따라서 이번 테스트에서 FIFO 순차 처리와 단일 실행 구조가 확인되었다.
+- 최대 관측 대기 요청 수는 3개이며 실행 중인 요청은 포함하지 않는다.
+  대기열 크기는 주기적 Health Check 샘플링 결과이므로 연속 관측값은 아니다.
+- 모든 요청 ID는 서로 달랐다. 요청별 상태 격리는 기존 모의 테스트에서
+  확인했으나 이번 실제 테스트만으로 서로 다른 질문 간 근거 격리를
+  완전히 검증한 것은 아니다.
+- 실행 전후 Worker ready 상태와 startup_seconds가 유지되었다.
+  코드의 단일 Worker 재사용 구조와 일치하며, 실제 요청 사이 모델 로딩
+  반복은 보고되지 않았다. Worker PID 변화는 별도로 측정하지 않았다.
+- Health Check 오류 0건, 종료 후 busy=False 및 queue_depth=0을 확인했다.
+- 요청 실행 시간은 5.922~6.656초, 전체 응답 시간은 6.656~24.578초였다.
+  순차 처리 특성상 대기열 후반 요청의 전체 지연이 증가한다.
+- 서버 시간과 클라이언트 시간은 별도로 측정되었으며 이번 로그에서는
+  동일한 수치가 보고되었다. 네트워크 오버헤드가 항상 0이라는 뜻은 아니다.
+- 초기 모델 준비 시간 11.765초는 Batch 처리 시간 24.593초에 포함하지 않는다.
+- answered 및 HTTP 200은 응답 승인 및 실행 성공을 의미한다. 실제 기술적
+  정답률은 이번 테스트에서 채점하지 않았다.
+
+8. 완료 범위 및 남은 한계
+----------------------------------------------------------------------
+완료: 실제 CUDA 서버의 동시 요청 4개 수락, FIFO 순차 처리, 대기 시간 및
+      실행 시간 분리 측정, 요청 ID 분리, Health API 정상 동작, 유휴 상태 복귀.
+미검증 또는 보류:
+- 사용자 PC에서 9개 API 단위 테스트를 직접 실행한 결과는 제공되지 않았다.
+  개발 환경 모의 테스트 9/9 통과 기록과 구분한다.
+- 실제 CUDA 환경의 대기열 초과(503 queue_full), Timeout, Worker 장애,
+  연결 해제 및 서로 다른 질문 간 상태 격리 추가 검증.
+- 별도의 대기 시간 제한, Worker 자동 복구, 연결 해제 시 작업 취소 미구현.
+- 반복 도구 호출 감소 및 GPU 배치 추론/병렬화 미적용.
+- 동시 요청 1/2/4개 반복 비교, p50/p95, 처리량, GPU 메모리 측정은 6-5 예정.
+- 장시간 운영 안정성과 기술적 답변 정확성은 미검증.
+
+결론: Stage 6-2 기본 구현 및 실제 4개 동시 요청 Smoke Test 완료.
+근거: Stage 6-2 제공 소스(serve_agent.py, check_concurrent.py) 및
+      사용자가 제공한 실제 동시 요청 실행 로그. 원격 PC 상태는 직접 확인하지 않았다.
+
+9. 서버 종료 방법
+----------------------------------------------------------------------
+Uvicorn 서버가 실행 중인 터미널에서 Ctrl+C를 누른다.
+기존 lifespan 종료 로직은 수락된 요청을 순차 처리한 후 Worker를 종료한다.
+이번 테스트 종료 시 busy=False, queue_depth=0으로 보고되었다.
+실제 서버 종료 로그는 아직 확인되지 않았다.
+
+======================================================================
+Stage 6-3. Streaming (다음 단계)
+======================================================================
+예정: 대기, 검색, 문서 조회 및 검증 진행 상태 전송. 최종 답변은 검증 통과 후
+      전달하며 검증 전 후보 답변은 사용자에게 노출하지 않는다.
+구현 및 검증 결과는 이후 이 파일에 이어서 기록한다.
+
+
+
+======================================================================
+Stage 6-3. Streaming — SSE 구현 및 개발 환경 검증
+======================================================================
+1. 목적
+----------------------------------------------------------------------
+Stage 6-2의 단일 GPU Worker, FIFO 대기열(최대 대기 8개), 요청별 상태를 유지한다.
+POST /ask/stream으로 진행 상태를 전달한다. 검증 전 후보 답변, 원문 청크,
+LLM raw 출력은 전송하지 않는다. 최종 답변은 기존 Harness 검증 통과 이후에만
+전송한다. 정상적인 응답 거부는 final 이벤트로 별도 구분한다.
+기존 POST /ask 및 GET /health는 유지한다.
+
+2. 변경 파일 (IBMTechSupport/scripts/agent/)
+----------------------------------------------------------------------
+agent_tool_calling.py: Harness.run(question, on_progress=None) 콜백 추가.
+기존 모델, 검색, 검증, 예산 및 반복 호출 정책은 유지한다.
+serve_agent.py: /ask/stream, 요청별 SSE 이벤트 큐, thread-safe 이벤트 전달 추가.
+두 API는 동일한 FIFO 큐와 단일 Worker를 공유한다.
+test_serve_agent.py: 기존 9개 테스트 유지, SSE 관련 6개 추가.
+check_streaming.py: 실제 SSE 클라이언트, 이벤트 수신 시간 및 검증 순서 확인.
+기존 check_concurrent.py는 변경하지 않는다.
+
+3. SSE 이벤트
+----------------------------------------------------------------------
+queued: 대기열 등록, queue_depth(등록 직후 대기열 크기)
+started: 실행 시작, queue_seconds
+planning: LLM 판단 시작
+search_started / search_completed: 실제 검색 시작 및 완료, 결과 개수
+ document_read_started / document_read_completed: 문서 조회 시작 및 완료, 근거 ID
+verification_started / verification_completed: 검증 시작 및 완료, passed
+ tool_skipped: 반복 호출 차단, tool_failed: 도구 실행 오류
+final: answered 또는 model_refused, 최종 답변/출처/통계/시간
+error: 실행 실패, reason, http_status, answer=null
+모든 데이터 이벤트에는 request_id, seq를 포함한다. 이벤트 사이 10초간
+전송할 데이터가 없으면 heartbeat 주석을 보낸다. SSE 토큰 단위 생성 스트리밍이
+아니라 진행 상태 스트리밍 + 검증 완료 답변 일괄 전송 방식이다.
+스트림 수락 전 입력 오류/대기열 초과/Worker 사용 불가는 HTTP 422/503 JSON.
+스트림 수락 후 발생한 실패는 HTTP 상태를 변경할 수 없으므로 error 이벤트로
+실패 사유와 논리적 HTTP 상태를 전달한다. 연결이 끊겨도 수락한 작업은 완료한다.
+
+4. 적용 및 실행 명령 (PowerShell)
+----------------------------------------------------------------------
+$env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+python .\IBMTechSupport\scripts\agent\agent_tool_calling.py --self-test
+python -m unittest agent.test_serve_agent -v
+python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+새 터미널:
+python .\IBMTechSupport\scripts\agent\check_streaming.py
+기존 6-2 동시 요청 테스트도 그대로 사용할 수 있다.
+
+5. 개발 환경 검증 결과
+----------------------------------------------------------------------
+기존 Harness 자체 테스트: 25/25 통과.
+API 테스트: 15/15 통과(기존 9 + SSE 6).
+SSE 추가 검증: 이벤트 순서/후보 답변 비노출, 정상 거부, 검증 실패,
+Timeout, 기존 /ask와 FIFO 공유 및 대기열 초과, 잘못된 입력.
+실제 로컬 Uvicorn + 모의 모델 Worker + HTTPX 연결 테스트: 통과.
+검증기를 의도적으로 대기시킨 상태에서 verification_started가 클라이언트에
+먼저 도달하고 검증기 해제 후 verification_completed 및 final을 받는 것을 확인했다.
+실제 CUDA/Qwen SSE 요청 결과: 아래 7~8절에 추가 기록.
+
+6. 한계 및 후속 작업
+----------------------------------------------------------------------
+Worker 자동 복구, 별도 대기 시간 제한, 연결 해제 시 취소, 장시간 부하 테스트는
+미구현/미검증이다. Heartbeat는 구현했으나 실제 장시간 연결 검증은 수행하지 않았다.
+리버스 프록시 버퍼링 및 운영 배포 환경에서의 전송 지연은 별도 검증 필요.
+답변 품질, 반복 호출 최적화 및 p50/p95/처리량/GPU 메모리 측정은 기존 계획대로 보류.
+기존 Stage 6-1/6-2 실제 결과는 변경하지 않는다.
+
+7. 사용자 PC 단위 테스트 및 수정 과정 (2026-11-30)
+----------------------------------------------------------------------
+실행 명령:
+    $env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+    python .\IBMTechSupport\scripts\agent\agent_tool_calling.py --self-test
+    python -m unittest agent.test_serve_agent -v
+
+[최초 실행 결과]
+    Harness 자체 테스트 : 25/25 통과 (0.173초)
+    Serving API 테스트  : 14/15 통과 (0.267초, 실패 1개)
+실패 테스트: test_stream_shares_fifo_with_ask
+실패 위치: test_serve_agent.py 286행
+    self.assertGreater(rows[1][1]["queue_seconds"], 0)
+    AssertionError: 0.0 not greater than 0
+
+[원인 분석 및 수정]
+기존 테스트에는 실제 대기열 등록을 확인하는 로직이 있었으나, 측정된
+대기 시간이 반드시 양수여야 한다는 조건도 포함되어 있었다. 짧은 모의
+실행에서는 시간 측정 해상도 등의 영향으로 0.0초가 기록될 수 있다.
+해당 로그만으로 실제 0.0초의 원인을 확정하지는 못했다.
+수정된 test_serve_agent.py는 양수 시간 대신 다음 사항을 직접 확인한다.
+- 첫 번째 요청의 실행 중 상태 및 두 번째 요청의 대기열 등록.
+- 첫 번째 요청이 해제되기 전 두 번째 요청의 실행 금지.
+- /ask와 /ask/stream의 실행 순서 및 동일 대기열 사용.
+- 대기열 초과 시 HTTP 503, queue_full 반환.
+- 요청별 ID, Worker 로딩 1회, 실행 후 유휴 상태 및 빈 대기열.
+- 대기 시간과 실행 시간은 0 이상이어야 하며 합계 일관성을 검사.
+기존 FIFO 테스트의 양수 대기 시간 조건도 0 이상으로 변경했다.
+수정 파일: test_serve_agent.py만 교체. serve_agent.py 및 Harness 변경 없음.
+수정 후 개발 환경 테스트 15/15 통과로 보고되었다.
+사용자 PC에서 수정된 테스트를 다시 실행한 결과는 아직 제공되지 않았다.
+
+8. 실제 CUDA Streaming 실행 결과 (2026-11-30)
+----------------------------------------------------------------------
+실행 환경: Windows PowerShell, .venv, 기존 단일 CUDA ModelProcess.
+서버 실행:
+    python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+별도 터미널 실행:
+    python .\IBMTechSupport\scripts\agent\check_streaming.py
+
+질문: Does StoredIQ support TLS 1.2?
+Request ID: c1cab328be5c444698d0f0e1e0390fc7
+
+[수신 이벤트 전체 순서 — 클라이언트 경과 시간, 초]
+ seq   시간       이벤트                         세부 내용
+  1    0.219      queued                         queue_depth=1
+  2    0.219      started                        queue_seconds=0.0
+  3    0.219      planning                       step=1
+  4    1.219      search_started                 step=1
+  5    1.282      search_completed               count=1
+  6    1.282      planning                       step=2
+  7    1.953      document_read_started          step=2
+  8    1.953      document_read_completed        evidence_id=e1
+  9    1.953      planning                       step=3
+ 10    2.766      tool_skipped                   repeated_call, read_document
+ 11    2.766      planning                       step=4
+ 12    3.610      tool_skipped                   repeated_call, read_document
+ 13    3.610      planning                       step=5
+ 14    4.469      tool_skipped                   repeated_call, read_document
+ 15    4.469      planning                       step=6
+ 16    5.360      tool_skipped                   repeated_call, read_document
+ 17    5.360      planning                       step=7
+ 18    6.625      verification_started           step=7
+ 19    6.797      verification_completed         passed=true
+ 20    6.797      final                          answered, HTTP 200
+
+[최종 응답]
+Yes, StoredIQ 7.6.0.5 and above support TLS 1.2. TLS 1.2 is supported both
+on Application Stack and Dataserver.
+출처: evidence_id=e1, chunk_id=doc_24594_chunk_0000, filename=swg21998312.txt
+
+[측정 결과]
+    event_count             : 20
+    first_event_seconds     : 0.219
+    total_seconds           : 6.797
+    queue_seconds           : 0.000
+    execution_seconds       : 6.578
+    controller_calls        : 7
+    tool_requests           : 6
+    tool_executions         : 2
+    tool_successes          : 2
+    repeated_calls          : 4
+    verification_calls      : 1
+    reason                  : answered
+    normal_termination      : True
+    verified_before_answer  : True
+    terminal_event          : final
+
+9. 결과 해석 및 한계
+----------------------------------------------------------------------
+- 첫 진행 이벤트가 0.219초에 도착했고 최종 답변은 6.797초에 도착했다.
+  이번 실제 HTTP 연결에서 진행 상태가 최종 답변 전에 전달됨을 확인했다.
+- 0.219초는 첫 진행 이벤트 수신 시간이며 첫 답변 토큰 시간(TTFT)이 아니다.
+- 이벤트 번호 1~20이 순차적이고 동일 request_id로 기록되었다.
+- verification_completed(passed=true)가 final에 앞서 수신되었다.
+  이번 로그에서는 검증 전 후보 답변이나 원문 청크가 전송되지 않았다.
+- 검증 통과는 자동 검증 정책의 승인으로, 일반적인 기술 정답률을 보장하지 않는다.
+- 실제 검색과 문서 조회는 각 1회 성공했다. 나머지 4개 요청은 중복 조회로
+  차단되었으며, 6-5에서 반복 호출 선택지를 최적화할 예정이다.
+- 단일 질문 SSE Smoke Test이므로 실제 동시 Streaming 요청, /ask 혼합 부하,
+  대기열 초과, Worker 장애, 장시간 연결 및 연결 해제 동작은 미검증이다.
+- 수정된 API 테스트의 사용자 PC 재실행 결과는 미확인 상태이다.
+- 토큰 단위 Streaming은 적용하지 않았다. 진행 상태 + 검증된 답변 전송 설계이다.
+- Worker 자동 복구 및 별도 대기 시간 제한은 6-4 이후 과제이다.
+
+결론: Stage 6-3 기본 구현 및 실제 CUDA SSE Smoke Test 완료.
+서버 종료: Uvicorn 실행 터미널에서 Ctrl+C. 실제 종료 로그는 미확인.
+
+======================================================================
+현재 Serving 개발 상태 (6-3 종료 시점)
+======================================================================
+6-1 FastAPI 연결             : 실제 API 질문 처리 완료
+6-2 동시 요청 처리           : 실제 동시 요청 4/4 정상 종료, FIFO 확인
+6-3 Streaming                : 실제 SSE 20개 이벤트, 검증 후 final 전송 확인
+6-4 실패 처리 및 Worker 복구 : 다음 단계
+6-5 성능 측정 및 최적화       : 예정
+
+======================================================================
+Stage 6-4. 실패 처리 및 Worker 장애 대응·복구 (다음 단계)
+======================================================================
+예정 범위: 실행/대기 시간 초과, 대기열 초과, Worker 장애의 명시적 API 결과,
+실패 이후 Worker 복구 및 후속 요청 처리 검증. 구현과 실제 결과는 추후 추가.
+
+
+======================================================================
+Stage 6-4. 실패 처리 및 Worker 장애 대응·복구 구현
+======================================================================
+1. 개발 목적
+----------------------------------------------------------------------
+기존 FastAPI, FIFO 단일 GPU Worker, SSE 진행 상태 스트리밍을 유지하면서
+대기열 초과, 대기 시간 초과, 추론 시간 초과, Worker 장애를 구분한다.
+실패 요청의 자동 재실행은 하지 않고 후속 요청을 위한 Worker 복구를 수행한다.
+검색/생성/근거 검증 정책 및 반복 도구 호출 정책은 변경하지 않는다.
+
+2. 변경 파일
+----------------------------------------------------------------------
+IBMTechSupport/scripts/agent/serve_agent.py       : 교체
+IBMTechSupport/scripts/agent/test_serve_agent.py  : 교체
+IBMTechSupport/scripts/agent/check_failures.py    : 추가
+agent_tool_calling.py, check_concurrent.py, check_streaming.py는 6-3 버전 유지.
+
+3. 구현 세부 사항
+----------------------------------------------------------------------
+- FIFO 대기열: deque와 asyncio.Event로 관리. 단일 소비자가 순차 실행한다.
+- 대기 중인 요청마다 timer 및 deadline 부여. 만료 시 즉시 제거하고
+  대기열 슬롯을 반환하며 GPU 추론은 실행하지 않는다.
+- 실행 제한: 기존 ModelProcess/Harness의 개별 호출 및 질문 시간 제한 유지.
+  추론 호출 시간 초과 시 기존 모델 프로세스를 종료한다.
+- 모델 복구: 추론 시간 초과, backend_error 또는 Worker 사망 시 단일 소비자가
+  기존 프로세스 종료를 확인한 뒤 신규 모델 프로세스를 로딩한다.
+  유휴 상태에서도 0.25초 간격으로 Worker 상태를 확인한다.
+- 복구 중 신규 요청은 503으로 거절. 기존 대기 요청은 FIFO로 유지하고
+  대기 제한 내에 복구되면 실행한다. 대기 시간이 초과되면 504를 반환한다.
+- 장애마다 복구 1회 시도. 복구 실패 또는 이전 프로세스 종료 실패 시
+  신규 Worker 생성/요청 실행을 차단하고 대기 요청을 503으로 종료한다.
+  복구 실패 이후 서버 수동 재시작 필요.
+- /health: ready/recovering/unavailable, worker_generation, restart_attempts,
+  restart_successes, last_recovery_seconds, recovery_failed, worker_pid 등 제공.
+  PID는 로컬 장애 주입 테스트용이며 외부 공개 서비스에서는 노출 검토 필요.
+- /ask/stream: 수락 이전 오류는 HTTP JSON 오류; SSE 연결 이후에는
+  error 이벤트와 http_status 필드로 실패를 전달한다(HTTP 상태는 이미 200).
+  대기 중 만료 시 queued -> error, started 없이 종료 가능.
+- 기존 요청별 상태 분리, 검증된 최종 답변만 전달하는 정책을 유지한다.
+
+4. API 오류 정책
+----------------------------------------------------------------------
+422 empty_question / 요청 스키마 오류 : 잘못된 입력
+503 queue_full                       : 대기열 초과
+504 queue_timeout                    : 실행 전 대기 제한 초과
+504 timeout                          : Harness 추론 시간 초과
+503 worker_unavailable               : Worker 장애 또는 복구 실패
+503 worker_recovering                 : 복구 중 신규 요청 거절
+502 invalid_action_limit 등          : Harness 비정상 종료
+500 internal_error                   : 기타 내부 오류
+200 model_refused                     : 정상적인 모델 응답 거부(오류 아님)
+실패 응답의 answer는 null이다. 정상적인 모델 거부는 INSUFFICIENT_INFORMATION.
+FastAPI 기본 스키마 오류는 기존 422 detail 형식을 유지한다.
+
+5. 기본 실행 설정 및 장애 주입 설정
+----------------------------------------------------------------------
+대기열 최대 8개(실행 중 1개 별도), 대기 시간 제한 120초.
+개별 모델 호출 제한 90초, 질문 실행 제한 300초, 모델 시작 제한 300초.
+위 값은 운영 성능 최적화 결과가 아닌 초기 설정값이다.
+환경 변수: AGENT_MAX_WAITING, AGENT_QUEUE_TIMEOUT, AGENT_CALL_TIMEOUT,
+AGENT_QUESTION_TIMEOUT, AGENT_STARTUP_TIMEOUT. 서버 시작 시 읽는다.
+
+6. 검증 결과(코드 작성 환경)
+----------------------------------------------------------------------
+Python 문법 검사: 통과.
+Harness 자체 테스트: 25/25 통과(6-3 소스 유지, 실제 fixture 프로세스 timeout 포함).
+Serving 테스트: 23/23 통과(기존 15개 회귀 및 신규 8개, 모의 모델 사용).
+신규 테스트: 대기 만료 및 슬롯 반환, SSE 대기 만료, timeout 후 모델 교체,
+유휴 Worker 장애 복구, BackendError 및 대기 요청 FIFO 유지, 복구 중 신규 요청
+거절 및 대기 만료, 복구 실패 차단, 기존 Worker 종료 실패 시 중복 로딩 방지.
+개발 환경에서의 테스트이며 사용자 Windows/CUDA 재검증은 아직 수행하지 않았다.
+
+7. 실행 및 실제 검증 절차(PowerShell, 저장소 루트)
+----------------------------------------------------------------------
+$env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+python .\IBMTechSupport\scripts\agent\agent_tool_calling.py --self-test
+python -m unittest agent.test_serve_agent -v
+
+[실험 A: 대기열 초과/대기 만료 및 유휴 Worker 장애 복구]
+서버 터미널:
+$env:AGENT_MAX_WAITING = '1'
+$env:AGENT_QUEUE_TIMEOUT = '2'
+python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+새 터미널:
+python .\IBMTechSupport\scripts\agent\check_failures.py --scenario queue
+python .\IBMTechSupport\scripts\agent\check_failures.py --scenario recovery --kill-worker
+주의: recovery 명령은 전용 로컬 테스트 서버의 유휴 모델 Worker를 의도적으로
+종료한다. 다른 사용자가 요청하는 서버에서는 실행하지 않는다.
+예상: queue_full 503, queue_timeout 504, 기존 실행 요청 정상 종료;
+Worker PID 변경 및 worker_generation 증가, 이후 질문 정상 종료.
+실험 A 종료 후 서버 Ctrl+C.
+
+[실험 B: 추론 시간 초과 및 복구]
+서버 터미널:
+Remove-Item Env:AGENT_MAX_WAITING, Env:AGENT_QUEUE_TIMEOUT -ErrorAction SilentlyContinue
+$env:AGENT_CALL_TIMEOUT = '0.001'
+python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+새 터미널:
+python .\IBMTechSupport\scripts\agent\check_failures.py --scenario timeout
+예상: timeout 504, 기존 Worker 종료 및 새 Worker 로딩.
+실험 B 종료 후 서버 Ctrl+C, 설정 제거:
+Remove-Item Env:AGENT_CALL_TIMEOUT -ErrorAction SilentlyContinue
+기본 설정으로 서버 재시작 후 /health, /ask 및 /ask/stream 확인.
+0.001초는 장애 주입 전용 설정이며 정상 서빙에 사용하지 않는다.
+
+8. 기술적 한계 및 추가 검증 (구현 당시)
+----------------------------------------------------------------------
+- 구현 당시 실제 Windows/CUDA 대기열 포화/Worker 강제 종료/재로딩은
+  미검증 상태였으며, 아래 실제 실험 결과에서 갱신한다.
+- timeout은 기존 프로세스 호출/질문 예산을 활용하며 프로세스 정리 시간,
+  OS IPC 전송/스케줄링까지 포함하는 엄밀한 HTTP end-to-end hard deadline은 아니다.
+- 복구 시 모델 및 인덱스 재로딩 비용이 발생한다. 복구 실패 시 자동 무한 재시도 없음.
+- 서버 시작 자체 실패는 애플리케이션 시작 실패로 처리한다(서비스 미기동).
+- 클라이언트 연결 해제 후 실행 중인 작업 취소는 미구현. 수락한 요청은
+  기존 예산과 대기 제한에 따라 처리한다.
+- 실제 대기열 테스트는 최초 요청 실행이 2초 이상 유지되는 조건을 전제로 한다.
+- 장애 주입 테스트는 로컬 전용. 외부 배포 보안, 다중 GPU, 인증 등은 범위 외.
+- 반복 호출 최적화 및 정량적 성능 비교는 6-5에서 진행한다.
+
+구현 당시 상태: 6-4 구현 및 개발 환경 테스트 완료, 실제 CUDA 장애 검증 대기.
+실제 실험 A/B 결과 및 현재 상태는 아래에 기록한다.
+
+======================================================================
+Stage 6-4. 실제 Windows/CUDA 장애 대응 검증 결과 (2026-11-30)
+======================================================================
+검증 기준: 사용자가 제공한 PowerShell 실행 결과. 아래 실제 결과는 위의
+구현 당시 개발 환경 테스트 및 미검증 항목을 갱신한다.
+실행 환경: Windows, Python 3.12 (.venv), 로컬 FastAPI/Uvicorn 단일 Worker,
+기존 Stage 5 LLM Tool Calling Harness 및 CUDA 추론 환경.
+
+9. 최초 연결 오류 및 해결
+----------------------------------------------------------------------
+명령: python .\IBMTechSupport\scripts\agent\check_failures.py --scenario queue
+오류: httpx.ConnectError: [WinError 10061] (TCP 연결 거부)
+발생 위치: health()에서 GET /health 요청.
+해석: 테스트가 API에 연결하지 못했으며 대기열 로직 실행 전 발생한 오류다.
+서버 미기동 또는 startup 미완료 등 연결 불가 원인이 가능하나 로그만으로
+정확한 원인을 확정하지 않았다. 서버 실행 및 준비 상태 확인 후 재실행했다.
+소스코드 수정 없이 이후 실험 A/B 모두 passed=true를 확인했다.
+
+10. 실제 실험 A-1 — 대기열 포화 및 대기 시간 초과
+----------------------------------------------------------------------
+서버 환경 변수: AGENT_MAX_WAITING=1, AGENT_QUEUE_TIMEOUT=2.
+초기 상태: ready, worker_alive=true, busy=false, queue_depth=0.
+초기 로딩 시간: 11.859초. Worker PID=35388, Generation=1.
+
+요청 유형        HTTP   종료 사유       대기(초)    실행(초)   전체(초)
+---------------------------------------------------------------------
+대기열 초과      503    queue_full       0.000       0.000      0.000
+대기 시간 초과   504    queue_timeout    2.016       0.000      2.016
+기존 실행 요청   200    answered         0.000       6.609      6.609
+
+대기열 초과 및 만료 요청: answer=null, normal_termination=false.
+기존 실행 요청: normal_termination=true. 답변 및 근거 문서:
+  Yes, StoredIQ 7.6.0.5 and above support TLS 1.2. TLS 1.2 is supported both on Application Stack and Dataserver.
+  evidence_id=e1, chunk_id=doc_24594_chunk_0000, filename=swg21998312.txt.
+기존 실행 요청 통계: controller_calls=7, tool_requests=6,
+  tool_executions=2, tool_successes=2, repeated_calls=4, verification_calls=1.
+종료 상태: ready, worker_alive=true, busy=false, queue_depth=0,
+  PID=35388, Generation=1, restart_attempts=0, restart_successes=0,
+  recovery_failed=false, last_recovery_seconds=null.
+판정: passed=true.
+해석: 대기열 포화는 503으로 거절하고, 2초 대기 제한을 넘은 요청은 504로
+종료했다. 만료된 요청은 GPU 추론을 실행하지 않았다. 기존 실행 요청은
+정상 완료했으며, 이 장애 상황에서 모델 재로딩은 발생하지 않았다.
+
+11. 실제 실험 A-2 — 유휴 Worker 강제 종료 및 자동 복구
+----------------------------------------------------------------------
+명령: python .\IBMTechSupport\scripts\agent\check_failures.py --scenario recovery --kill-worker
+기존 실험 A의 서버 및 환경 변수 설정 유지. 유휴 Worker를 의도적으로 종료.
+
+항목                       복구 전       복구 후
+---------------------------------------------------------------------
+Worker PID                 35388         35020
+Worker Generation          1             2
+restart_attempts           0             1
+restart_successes          0             1
+status                     ready         ready
+worker_alive               true          true
+busy                       false         false
+queue_depth                0             0
+recovery_failed            false         false
+last_recovery_seconds      null          10.328
+
+복구 이후 다음 요청: HTTP 200, reason=answered, normal_termination=true.
+대기 시간=0.000초, 실행 및 전체 시간=6.469초.
+답변 및 근거: 실험 A-1의 StoredIQ TLS 1.2 답변 및 동일 문서.
+호출 통계: controller_calls=7, tool_requests=6, tool_executions=2,
+  tool_successes=2, repeated_calls=4, verification_calls=1.
+판정: passed=true.
+해석: FastAPI 서버를 재시작하지 않고 모델 Worker가 교체되었으며
+새 Worker에서 후속 질문 처리가 성공했다. 이번 검증은 유휴 Worker의
+강제 종료 시나리오이며 실행 중 임의 장애를 주입한 검증은 아니다.
+
+12. 실제 실험 B — 추론 호출 시간 초과 및 자동 복구
+----------------------------------------------------------------------
+실험 A 종료 후 서버 재시작. 대기열 관련 임시 환경 변수 제거.
+장애 주입 전용 설정: AGENT_CALL_TIMEOUT=0.001초.
+대기열 기본값 복원: queue_capacity=8, queue_timeout_seconds=120.0.
+명령: python .\IBMTechSupport\scripts\agent\check_failures.py --scenario timeout
+
+실패 요청:
+  HTTP 상태            : 504
+  reason               : timeout
+  answer               : null
+  normal_termination   : false
+  queue_seconds        : 0.000
+  execution_seconds    : 0.266
+  seconds              : 0.266
+
+항목                       복구 전       복구 후
+---------------------------------------------------------------------
+Worker PID                 39088         984
+Worker Generation          1             2
+startup_seconds            10.407        10.407
+restart_attempts           0             1
+restart_successes          0             1
+status                     ready         ready
+worker_alive               true          true
+busy                       false         false
+queue_depth                0             0
+recovery_failed            false         false
+last_recovery_seconds      null          10.719
+
+판정: passed=true.
+해석: 강제 설정한 추론 호출 제한에서 HTTP 504를 반환하고 Worker를 교체했다.
+0.001초는 모델 호출의 장애 주입 기준이며, 실제 실패 요청 실행 시간은
+0.266초다. 두 수치의 차이는 프로세스 정리 및 실행 제어 비용 등을 포함할 수
+있지만 세부 소요 시간은 이번 로그로 분해할 수 없다.
+복구 이후 health가 ready로 돌아온 것을 확인했다. Timeout 설정이 유지된
+상태이므로 정상 추론까지 재검증한 것은 아니며, 기본값 복원 및 재시작이 필요하다.
+
+13. 6-4 실제 검증 종합
+----------------------------------------------------------------------
+대기열 초과 HTTP 503 반환                 : PASS
+대기 시간 초과 HTTP 504 반환              : PASS
+만료된 요청 GPU 미실행                    : PASS
+기존 실행 요청 정상 완료                  : PASS
+유휴 Worker 강제 종료 후 자동 복구        : PASS (10.328초)
+복구 후 후속 요청 정상 완료               : PASS (6.469초)
+추론 시간 초과 HTTP 504 반환              : PASS (0.266초)
+추론 Timeout 이후 Worker 교체 및 ready 복귀: PASS (10.719초)
+실제 장애 시나리오: 3/3 passed=true.
+개발 환경 모의 테스트: Harness 25/25, Serving 23/23 통과 기록 유지.
+6-4 변경 이후 사용자 Windows 단위 테스트 전체 재실행 로그는 미제공.
+
+14. 테스트 종료 및 정상 설정 복원
+----------------------------------------------------------------------
+서버 터미널에서 Ctrl+C로 종료하고 동일 터미널에서 실행:
+  Remove-Item Env:AGENT_MAX_WAITING, Env:AGENT_QUEUE_TIMEOUT, Env:AGENT_CALL_TIMEOUT -ErrorAction SilentlyContinue
+정상 설정으로 서버를 재시작한 후 /health 및 /ask를 확인한다.
+실제 서버 종료, 환경 변수 제거 및 정상 설정 복원 후 추론 결과는 아직 미확인.
+
+15. 남은 기술적 한계 및 6-5 연계
+----------------------------------------------------------------------
+- 이번 세 장애 시나리오로 기본 실패 처리 및 Worker 복구는 실제 환경에서 검증했다.
+- 장시간 부하, 반복 장애, 실행 중 임의 Worker 강제 종료, 실제 복구 실패,
+  실제 CUDA OOM 및 장애 상황 SSE 스트림은 이번 실제 테스트에서 미검증이다.
+- 자동 복구는 실패 요청의 재실행을 보장하지 않는다. 실패 요청은 오류로 반환한다.
+- 자동 복구에 약 10초의 모델 재로딩 비용이 발생한 두 사례를 관측했다.
+  두 건만으로 평균적인 복구 성능이나 운영 SLA를 확정할 수 없다.
+- 클라이언트 연결 해제 시 작업 취소 및 엄밀한 전체 HTTP hard deadline은 미구현이다.
+- 실제 요청에서 중복 도구 호출 4회가 여전히 관측되었다. 6-5에서 줄일 예정이다.
+- API/Harness 정상 종료 및 검증 통과는 전체 데이터셋 기술 정답률을 보장하지 않는다.
+
+======================================================================
+현재 Serving 개발 상태 (6-4 실제 장애 테스트 종료 시점)
+======================================================================
+6-1 FastAPI 연결 및 모델 재사용                  : 완료
+6-2 동시 요청 처리 및 FIFO 대기열                 : 완료
+6-3 Streaming (진행 상태 + 검증 후 최종 답변)      : 완료
+6-4 실패 처리 및 Worker 장애 대응·복구            : 완료 (실제 3개 시나리오)
+6-5 성능 측정 및 최적화                           : 다음 단계
+
+Stage 6-5 예정 범위:
+- 동시 요청 1/2/4개 조건의 대기 시간, 전체 응답 시간 p50/p95,
+  처리량 및 GPU 메모리 측정.
+- 반복 도구 호출 감소 및 변경 전후 비교.
+- 기본 API, FIFO, SSE, 오류 처리 및 Worker 복구 기능 회귀 검증.
+- 성능 측정 조건 및 결과는 실제 실행 후 동일 파일에 추가한다.
+
+
+======================================================================
+Stage 6-5. 성능 측정 및 반복 문서 조회 최적화 (구현, 실제 측정 대기)
+======================================================================
+
+1. 목적 및 비교 방법
+----------------------------------------------------------------------
+6-4의 실제 장애 검증까지 완료된 FastAPI/FIFO/SSE/Worker 복구 구조를 유지한다.
+동시 요청 1, 2, 4개에서 최적화 전후를 동일한 질문 순서와 실행 예산으로 비교한다.
+GPU 작업은 동시에 하나만 실행한다. 배치 추론 및 모델/검증기 튜닝은 이번 범위가 아니다.
+
+2. 파일 변경
+----------------------------------------------------------------------
+IBMTechSupport/scripts/agent/
+  agent_tool_calling.py         : 교체. 선택 가능한 미조회 범위 계산 및 검증.
+  serve_agent.py                : 교체. 환경 변수로 정책 선택, health에 정책 표시,
+                                  Harness 결과가 있는 실패 응답에도 호출 통계 포함.
+  benchmark_serving.py          : 신규. HTTP 부하 측정, GPU 메모리 샘플링 및 비교.
+  test_serving_optimization.py  : 신규. 최적화 및 측정 산식 테스트 7개.
+  test_serve_agent.py            : 6-4 파일 유지 (변경 없음).
+  check_streaming.py 등         : 기존 유지.
+
+3. 최적화 내용
+----------------------------------------------------------------------
+AGENT_OPTIMIZE_READS=0: 기존 read_document 선택 정책을 유지하는 기준선.
+AGENT_OPTIMIZE_READS=1: 조회가 끝난 문서/범위를 선택 후보에서 제외.
+- 증거의 start/end를 이용해 미조회 구간을 계산하고, 남은 evidence 문자 예산을 적용.
+- 전체 조회된 문서를 선택지에서 제거하되 일부만 읽은 문서는 미조회 구간을 유지.
+- 조회 가능한 구간이 없으면 read_document Action을 제외.
+- 실패했던 동일 조회 인자도 후보에서 제외하고 실제 Action에 대해 범위 유효성을 검증.
+- 검색 및 final/refuse 선택은 기존 방식대로 LLM이 결정.
+- 중복 호출 검사, 요청별 상태 분리, 실행 예산, 최종 C1 기반 검증은 유지.
+- 반복 검색은 여전히 가능하므로 모든 반복 호출 제거를 보장하지 않는다.
+- 조회 범위 선택 변화로 답변과 종료 사유가 바뀔 수 있으므로 성능만으로 우수성을 판단하지 않는다.
+기본 환경 변수 값은 0이다. 최적화 정책의 실제 효과를 확인하기 전 자동 활성화하지 않는다.
+
+4. 검증 기록 (개발 환경, CUDA 미사용)
+----------------------------------------------------------------------
+Python 문법 검사: 통과.
+기존 Harness 자체 테스트: 25/25 통과.
+기존 Serving API 테스트: 23/23 통과.
+신규 최적화 및 측정 테스트: 7/7 통과.
+합계: 55/55 통과.
+실제 HTTP 요청을 사용하는 로컬 모의 Worker 테스트: 기준선 및 최적화 모드 각각
+동시성 1/2/4 조건별 4개 요청 정상 처리, JSON 결과 및 비교 생성 확인.
+위 수치는 모의 Worker 기능 검증이며 실제 GPU 성능 결과가 아니다.
+
+5. 실제 측정 명령어 (PowerShell, 저장소 루트)
+----------------------------------------------------------------------
+$env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+python .\IBMTechSupport\scripts\agent\agent_tool_calling.py --self-test
+python -m unittest agent.test_serve_agent agent.test_serving_optimization -v
+
+기존 서버 종료 후 서버 터미널에서 정상 환경 복원:
+Remove-Item Env:AGENT_MAX_WAITING, Env:AGENT_QUEUE_TIMEOUT, Env:AGENT_CALL_TIMEOUT, Env:AGENT_QUESTION_TIMEOUT, Env:AGENT_STARTUP_TIMEOUT -ErrorAction SilentlyContinue
+$env:AGENT_OPTIMIZE_READS = "0"
+python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+
+별도 터미널에서 기준선 측정:
+python .\IBMTechSupport\scripts\agent\benchmark_serving.py --dataset .\IBMTechSupport\data\processed\val_106.json --limit 5 --requests 12 --policy baseline --output .\IBMTechSupport\evaluate_results\agent\serving_baseline.json
+
+기준선 종료 후 서버 터미널 Ctrl+C, 다음 실행:
+$env:AGENT_OPTIMIZE_READS = "1"
+python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+
+별도 터미널에서 최적화 측정:
+python .\IBMTechSupport\scripts\agent\benchmark_serving.py --dataset .\IBMTechSupport\data\processed\val_106.json --limit 5 --requests 12 --policy optimized --baseline .\IBMTechSupport\evaluate_results\agent\serving_baseline.json --output .\IBMTechSupport\evaluate_results\agent\serving_optimized.json
+
+측정 파일은 덮어쓰지 않는다. 재실행 시 새 파일명 사용.
+테스트 후 서버 종료 및 Remove-Item Env:AGENT_OPTIMIZE_READS -ErrorAction SilentlyContinue.
+
+6. 측정 정의 및 제한
+----------------------------------------------------------------------
+- 동일한 처음 5문항을 순환하여 각 동시성에서 총 12개 측정 요청을 전송한다.
+- 각 정책 총 36개 측정 요청, 별도 StoredIQ 워밍업 1개.
+- 동시성별 요청 그룹을 동시에 발송한 뒤 다음 그룹으로 이동하는 closed-loop 방식.
+- client_all_seconds / client_normal_seconds: 클라이언트 왕복 시간 분포.
+- queue_normal_seconds / execution_normal_seconds: 정상 종료 요청의 서버 대기/실행 시간 분포.
+- p50/p95: 선형 보간 분위수. 적은 표본의 기술통계이며 SLA 추정치가 아니다.
+- normal_requests_per_second, answered_requests_per_second: 정상 종료 및 답변 처리량.
+- 정상 종료는 model_refused도 포함한다. answered도 기술적 정답을 보장하지 않는다.
+- nvidia-smi로 GPU별 device-wide memory.used/total을 0.5초 주기 목표로 샘플링.
+  초기 모델 상주 메모리 및 관측 최대 사용량을 기록한다. 다른 프로세스 포함,
+  샘플링 간격 사이의 최대 사용량은 놓칠 수 있다. PyTorch allocator peak는 아니다.
+  GPU 도구 또는 측정값 사용 불가 시 null/미측정으로 취급하고 원인을 기록한다.
+- 반복 호출률 = repeated_calls / tool_requests. 통계가 반환된 요청만 집계한다.
+- 동일 요청 순서로 종료 사유 전환과 양쪽 answered일 때 답변 문자열 변화도 기록.
+- Worker 재시작 여부를 기록하며, 발생하면 성능 비교 해석에 주의한다.
+- 모델/데이터 및 다른 GPU 사용량을 동일하게 유지해야 비교 의미가 있다.
+- 실제 CUDA에서의 응답 시간, 처리량, GPU 메모리 및 개선 효과: 아직 미측정.
+
+7. 다음 작업
+----------------------------------------------------------------------
+기준선/최적화 JSON 결과를 수집해 지표 및 종료 사유 변화 분석 후 이 파일에 누적한다.
+6-5는 코드 및 모의 검증 완료 상태이며 실제 환경 성능 검증 전에는 완료로 표기하지 않는다.
+
+======================================================================
+Stage 6-5. 실제 CUDA 성능 측정 결과 및 최종 정책 결정
+======================================================================
+
+8. 실제 실행 조건 및 결과 출처
+----------------------------------------------------------------------
+실행일: 2026-11-30.
+데이터셋: IBMTechSupport/data/processed/val_106.json.
+처음 5개 질문을 순환, 동시성 1/2/4 각각 12개 요청, 정책당 36개 측정 요청.
+Baseline과 Optimized 합계 72개 측정 요청 (워밍업 제외).
+서버: FastAPI / Uvicorn, 127.0.0.1:8000, ASGI Worker 1개, GPU 추론 Worker 1개.
+Baseline: AGENT_OPTIMIZE_READS=0.
+Optimized: AGENT_OPTIMIZE_READS=1.
+출력 파일:
+  IBMTechSupport/evaluate_results/agent/serving_baseline.json
+  IBMTechSupport/evaluate_results/agent/serving_optimized.json
+근거: 사용자가 제공한 Baseline 콘솔 출력 및 Optimized 콘솔 출력/비교 로그.
+위 두 JSON 원본의 요청별 상세 기록이나 Trace는 별도로 확인하지 않았다.
+6-5 사용자 Windows 단위 테스트 55개 재실행 결과는 미제공 상태이다.
+
+9. Baseline 실제 측정
+----------------------------------------------------------------------
+지표                                      동시성 1     동시성 2     동시성 4
+요청 수                                         12           12           12
+정상 종료                                        9            9            9
+답변 승인                                        4            4            4
+정상 종료율(%)                               75.00        75.00        75.00
+전체 응답 mean(s)                           12.565       26.354       46.077
+전체 응답 p50(s)                            11.742       26.297       46.617
+전체 응답 p95(s)                            19.154       39.585       75.394
+정상 응답 mean(s)                           12.934       24.057       48.670
+정상 응답 p50(s)                            11.750       21.047       52.750
+정상 응답 p95(s)                            19.722       35.425       76.088
+정상 대기 mean(s)                            0.000        6.851       30.814
+정상 대기 p50(s)                             0.000        0.000       34.015
+정상 대기 p95(s)                             0.000       18.119       55.728
+정상 실행 mean(s)                           12.929       17.196       17.844
+정상 실행 p50(s)                            11.750       18.250       20.562
+정상 실행 p95(s)                            19.716       21.994       21.347
+전체 처리량(req/s)                         0.07795      0.05518      0.05458
+정상 처리량(req/s)                         0.05847      0.04139      0.04094
+답변 처리량(req/s)                         0.02598      0.01839      0.01819
+측정 구간 wall(s)                          153.938      217.469      219.843
+GPU 관측 최대 사용량(MiB)                     8669         8715         8681
+반복 호출률(%)                               55.56        55.56        55.56
+도구 실행 성공률(%)                         100.00       100.00       100.00
+
+각 동시성에서 동일한 종료 집계: answered 4, model_refused 5,
+invalid_action_limit 3. HTTP 200=9, HTTP 502=3.
+각 동시성 호출 집계: Controller 74, invalid_actions 9, tool_requests 54,
+tool_executions 24, tool_successes 24, repeated_calls 30,
+verification_calls 6, verification_rejections 2.
+통계 제공 요청: 12/12 (각 동시성).
+
+해석: 동시성 증가에 따라 FIFO 대기 시간이 증가했다. 실행 시간 자체도 증가했기
+때문에 전체 지연을 대기열만으로 설명할 수는 없다. 단일 GPU Worker를 사용하는
+현재 구조에서 동시 요청 증가는 처리량 개선으로 이어지지 않았다.
+
+10. Optimized 실제 측정
+----------------------------------------------------------------------
+지표                                      동시성 1     동시성 2     동시성 4
+요청 수                                         12           12           12
+정상 종료                                        7            7            7
+답변 승인                                        2            2            2
+정상 종료율(%)                               58.33        58.33        58.33
+전체 응답 mean(s)                           29.559       44.103       56.598
+전체 응답 p50(s)                            18.446       27.227       40.890
+전체 응답 p95(s)                            97.707      113.562      131.093
+정상 응답 mean(s)                           14.058       37.333       32.743
+정상 응답 p50(s)                            15.313       29.766       27.500
+정상 응답 p95(s)                            18.749       91.196       62.039
+정상 대기 mean(s)                            0.000       23.279       18.607
+정상 대기 p50(s)                             0.000       19.969       10.015
+정상 대기 p95(s)                             0.000       71.806       49.190
+정상 실행 mean(s)                           14.054       14.051       14.132
+정상 실행 p50(s)                            15.313       15.563       15.766
+정상 실행 p95(s)                            18.749       19.378       18.986
+전체 처리량(req/s)                         0.03343      0.03396      0.03631
+정상 처리량(req/s)                         0.01950      0.01981      0.02118
+답변 처리량(req/s)                         0.00557      0.00566      0.00605
+측정 구간 wall(s)                          358.984      353.375      330.453
+GPU 관측 최대 사용량(MiB)                    12010        12018        11997
+반복 호출률(%)                               66.00        66.00        66.00
+도구 실행 성공률(%)                         100.00       100.00       100.00
+
+종료 사유 및 HTTP 상태:
+  동시성 1/2: answered 2, model_refused 5, invalid_action_limit 3, step_limit 2.
+              HTTP 200=7, 502=5 (각 조건).
+  동시성 4:   answered 2, model_refused 5, invalid_action_limit 2,
+              step_limit 2, queue_timeout 1. HTTP 200=7, 502=4, 504=1.
+호출 통계:
+  동시성 1/2: Controller 78, invalid_actions 9 (각 조건).
+  동시성 4:   Controller 75, invalid_actions 6.
+  각 조건 공통: tool_requests 50, tool_executions 17, tool_successes 17,
+                repeated_calls 33, verification_calls 14, verification_rejections 12.
+통계 제공 요청: 동시성 1/2는 12/12, 동시성 4는 11/12.
+동시성 4의 queue_timeout 요청은 추론 호출 통계 집계에서 제외되었다.
+
+11. 정책별 전체 비교 (각 36개 측정 요청)
+----------------------------------------------------------------------
+지표                                 Baseline       Optimized        변화
+정상 종료                                27               21           -6
+정상 종료율(%)                        75.00            58.33    -16.67%p
+답변 승인                                12                6           -6
+모델 거부                                15               15            0
+비정상 종료                               9               15           +6
+invalid_action_limit                      9                8           -1
+step_limit                                0                6           +6
+queue_timeout                             0                1           +1
+HTTP 200                                 27               21           -6
+HTTP 502                                  9               14           +5
+HTTP 504                                  0                1           +1
+Controller 호출                          222              231           +9
+invalid_actions                           27               24           -3
+도구 요청                                162              150          -12
+실제 도구 실행                            72               51          -21
+도구 실행 성공                            72               51          -21
+반복 호출                                 90               99           +9
+반복 호출률(%)                        55.56            66.00    +10.44%p
+검증 호출                                 18               42          +24
+검증 거절                                  6               36          +30
+도구 실행 성공률(%)                   100.00           100.00            0
+관측 최대 GPU 메모리(MiB)               8715            12018        +3303
+측정 구간 합계(s)                    591.250         1042.812     +451.562
+
+- 측정 구간 합계는 약 9분 51초 -> 17분 23초 (약 76.4% 증가).
+  서버 시작, 워밍업, 측정 구간 사이의 부대 시간은 별도이며 전체 실험 벽시계 시간과
+  동일하다고 단정하지 않는다.
+- 관측 최대 GPU 메모리는 약 37.9% 증가했다. nvidia-smi 장치 전체 사용량이며,
+  모델/Agent 단독 VRAM 증가를 의미하지 않는다. 초기 GPU 사용량과 다른 프로세스
+  사용량의 상세 비교는 콘솔 출력에 없어 미확인이다.
+- 전체 응답 p95는 세 동시성에서 모두 증가했고, 전체/정상/답변 처리량은 모두 감소했다.
+- 동시성 4에서는 전체 응답 p50 및 정상 종료 집합의 일부 지연 지표가 감소했다.
+  그러나 정상 종료 집합 자체가 9건에서 7건으로 달라졌으므로 동일 요청의 속도 개선으로
+  해석할 수 없다. 정상 종료율과 전체 응답 p95를 함께 평가해야 한다.
+- 반복 호출률은 55.56%에서 66.00%로 상승했다. 전체 요청 통계가 아닌
+  반환된 도구 호출 통계(162회/150회)를 분모로 계산한 비율이다.
+
+12. 동일 요청 기준 종료 사유 전환
+----------------------------------------------------------------------
+전환                                      동시성 1    동시성 2    동시성 4    합계
+invalid_action_limit -> invalid_action_limit     3           3           2       8
+model_refused -> model_refused                   5           5           5      15
+answered -> answered                             2           2           2       6
+answered -> step_limit                           2           2           2       6
+invalid_action_limit -> queue_timeout             0           0           1       1
+
+양쪽 정책에서 answered인 6개 측정 요청의 답변 문자열 변화는 0건이다.
+Baseline에서 승인됐던 6개 측정 요청이 Optimized에서 step_limit으로 종료됐다.
+새로 승인된 요청은 없다. 이 전환은 36회 측정 요청에 대한 결과이며 서로 다른
+6개 질문에서 답변을 잃었다는 의미가 아니다. 기술적 정확성 Judge는 수행하지 않았다.
+
+13. 실패 원인 분석 및 최종 정책 선택
+----------------------------------------------------------------------
+목표: 조회 완료 문서/범위를 선택지에서 제거하여 반복 호출과 추론 비용을 감소시키는 것.
+결과: 목표 미달. 반복 호출률, 정상 종료율, 전체 p95, 처리량 및 관측 VRAM 등
+주요 지표의 악화가 관측되었다. Optimized 정책은 채택하지 않는다.
+
+확인된 사실:
+- 조회 선택 제한을 활성화한 조건에서 검증 호출 및 검증 거절이 증가했다.
+- 이전 승인 요청 중 일부가 step_limit에 도달했으며 대기 시간 초과도 1건 발생했다.
+- 실행된 도구 자체의 성공률은 두 정책 모두 100%였다.
+
+가설/미확정 원인:
+- 조회 선택지 변경이 후속 검색 또는 final 행동을 변경하여 반복 호출과 검증 실패를
+  유발했을 가능성이 있다. 다만 반복 호출 종류별 세부 Trace, 후보 답변 및 근거 검증
+  기록을 확인하지 않았으므로 정확한 실행 경로 및 인과관계는 확정할 수 없다.
+- GPU 메모리 증가 및 추론 지연의 세부 원인은 분리 측정하지 않았다.
+- 반복 조회 제한은 반복 검색까지 제어하는 정책이 아니다. 실제 반복 검색이 얼마나
+  증가했는지는 도구별 로그를 확인해야 한다.
+
+최종 결정: Baseline(AGENT_OPTIMIZE_READS=0) 유지.
+최적화 코드는 비교 실험 및 향후 개선용으로 보존하고 활성화하지 않는다.
+기존 검색/검증 정책, FIFO, SSE, Worker 복구 기능은 유지한다.
+서버를 Ctrl+C로 종료한 후 서버 터미널에서 정상 설정을 복원한다.
+
+  Remove-Item Env:AGENT_MAX_WAITING, Env:AGENT_QUEUE_TIMEOUT, Env:AGENT_CALL_TIMEOUT, Env:AGENT_QUESTION_TIMEOUT, Env:AGENT_STARTUP_TIMEOUT -ErrorAction SilentlyContinue
+  $env:AGENT_OPTIMIZE_READS = "0"
+
+정상 모드로 다시 실행할 경우:
+  $env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+  python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+
+서버 종료/환경 변수 복원 및 Baseline으로 재전환한 후의 추가 실측은 미확인이다.
+
+14. 최종 Serving 기술적 한계 및 후속 과제
+----------------------------------------------------------------------
+- GPU 단일 순차 Worker 방식으로 동시 요청 증가 시 FIFO 대기 지연 발생.
+- Baseline 정상 종료율 75%, 반복 호출률 55.56%로 실행 정책 개선 필요.
+- 정상 종료에는 모델의 정상 응답 거부도 포함한다. 도구 성공률이나 answered 수를
+  기술적 정답률로 해석하지 않는다. Stage 5의 답변 품질 한계는 별도로 유지된다.
+- 5개 고유 질문의 반복 측정, 각 조건 12개 표본이므로 전체 데이터셋 일반화 성능,
+  장기 운영 안정성 및 서비스 SLA를 보장하지 않는다. 정책별 1회 측정이며
+  교차 순서 반복 측정, 동일 GPU 부하 통제, 독립 표본 기반 유의성 검정은 미수행.
+- GPU 메모리는 샘플링된 장치 전체 사용량이며 allocator peak는 미측정이다.
+- 토큰 단위 답변 스트리밍 미적용: 진행 상태 SSE 및 검증 후 최종 답변 전송 유지.
+- 연결 해제 시 작업 취소, 엄밀한 전체 HTTP hard deadline, 장시간/반복 장애 및
+  실제 복구 실패/OOM 대응 검증은 미완료이다.
+- 운영 보안: 127.0.0.1에 바인딩한 로컬 개발 서버이며, 인증/권한 관리, TLS,
+  외부 배포 및 사내 보안 정책 적합성은 별도 검증이 필요하다.
+  사내 자료나 민감정보가 포함된 로그는 외부 공유 및 Git Push 전에 확인한다.
+- 최적화 재시도 시 요청별 Trace를 통해 반복 호출을 도구별로 분류하고, 승인 답변
+  보존 여부와 실행 예산을 함께 검증한 뒤 동일 조건으로 재측정한다.
+
+======================================================================
+Stage 6 Serving 최종 개발 상태 (6-5 실제 성능 실험 종료)
+======================================================================
+6-1 FastAPI 연결 및 모델 재사용                  : 기본 구현/실제 API 검증 완료
+6-2 동시 요청 처리 및 FIFO 대기열                 : 기본 구현/실제 4개 동시 요청 검증 완료
+6-3 Streaming (진행 상태 + 검증 후 답변)          : 기본 구현/실제 CUDA SSE 검증 완료
+6-4 실패 처리 및 Worker 장애 대응·복구            : 기본 구현/실제 장애 시나리오 3/3 통과
+6-5 성능 측정 및 비교                             : 실제 Baseline/Optimized 측정 완료
+6-5 반복 문서 조회 최적화                         : 실험 실패, 적용 보류 (Baseline 유지)
+
+최종 판정: Stage 6의 계획된 Serving 기본 기능과 성능 측정 완료.
+최적화의 성능 개선 목표는 달성하지 못했으며 프로덕션 수준의 안정성이나
+기술 답변 정확성이 확보됐다는 의미는 아니다.
+개발 환경 회귀/최적화 테스트 55/55 통과 기록과 실제 사용자 환경 측정 결과는
+서로 다른 검증 범위로 유지한다. 사용자 Windows의 6-5 전체 단위 테스트 로그는 미확인.
+이후 새로운 실험이나 기능을 진행할 경우 본 파일에 추가 기록한다.
