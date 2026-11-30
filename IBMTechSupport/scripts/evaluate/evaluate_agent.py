@@ -2,6 +2,7 @@
 
 import argparse
 import json
+import re
 import sys
 from collections import Counter
 from contextlib import redirect_stdout
@@ -37,6 +38,22 @@ def summarize(rows):
         "token_f1_pct": percentage(sum(token_f1(r["answer"], r["reference"]) for r in answerable), n),
         "grade_counts": dict(Counter(row["grade"]["verdict"] for row in rows)),
     }
+
+
+def normalize_judge_format(grade):
+    # Normalize only an isolated known label; do not repair semantic misjudgments.
+    raw = grade.get("raw")
+    if grade.get("format_valid") is not False or not isinstance(raw, str):
+        return grade
+    lines = raw.strip().splitlines()
+    if not lines:
+        return grade
+    match = re.fullmatch(r"(?:\*\*)?(CORRECT|INCORRECT|UNCERTAIN)(?:\*\*)?", lines[0].strip(), re.I)
+    if not match:
+        return grade
+    return {**grade, "original_verdict": grade["verdict"],
+            "verdict": match.group(1).upper(), "format_normalized": True,
+            "reason": "\n".join(lines[1:]).strip()}
 
 
 def graded_row(record, answer, judge, **extra):
@@ -104,7 +121,7 @@ def run_live(dataset, limit):
                 },
                 quality.CORRECT_LABELS,
             )
-        return grades[key]
+        return normalize_judge_format(grades[key])
 
     arms = {"c1": [], "agent": []}
     for record, pair in zip(records, predictions, strict=True):

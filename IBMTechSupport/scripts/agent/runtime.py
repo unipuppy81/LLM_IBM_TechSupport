@@ -3,6 +3,7 @@
 from pathlib import Path
 
 from .harness import SupportAgent, Verification
+from .evidence import audit_claims
 
 ROOT = Path(__file__).resolve().parents[2]
 CONFIG = ROOT / "configs/rag/v3.yaml"
@@ -96,4 +97,32 @@ def build_agent():
         )["grounding"]
         return Verification(grounding, scores["YES"], scores["NO"], scores["UNCERTAIN"])
 
-    return SupportAgent(search=search, rewrite=guarded_rewrite, generate=generate, verify=verify)
+    def score_claim(text, claim):
+        # Window the source so the NLI input stays within 512 tokens.
+        claim_ids = nli_tokenizer.encode(claim, add_special_tokens=False, verbose=False)
+        budget = 512 - len(claim_ids) - nli_tokenizer.num_special_tokens_to_add(pair=True)
+        if budget < 32:
+            return None
+        ids = nli_tokenizer.encode(text, add_special_tokens=False, verbose=False)
+        if not ids:
+            return None
+        best = 0.0
+        stride = max(1, budget - 64)
+        with torch.inference_mode():
+            for offset in range(0, len(ids), stride):
+                window = ids[offset:offset + budget]
+                encoded = nli_tokenizer.prepare_for_model(
+                    window, pair_ids=claim_ids, add_special_tokens=True,
+                    return_attention_mask=True, return_tensors="pt",
+                )
+                logits = nli_model(**{k: v.to("cuda") for k, v in encoded.items()}).logits
+                best = max(best, float(logits.softmax(-1)[0, 1].item()))
+                if offset + budget >= len(ids):
+                    break
+        return best
+
+    def audit(question, answer, documents):
+        return audit_claims(question, answer, documents, score_claim)
+
+    return SupportAgent(search=search, rewrite=guarded_rewrite, generate=generate,
+                        verify=verify, audit=audit)

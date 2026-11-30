@@ -43,6 +43,10 @@ class Attempt:
     verification: Verification | None = None
     tools: dict[str, float] = field(default_factory=dict)
 
+    documents: list[dict] = field(default_factory=list)
+    evidence_audit: dict | None = None
+    generation_finish_reason: str | None = None
+
     def decision(self, *, agent):
         if not self.sources:
             return "no_evidence"
@@ -52,6 +56,8 @@ class Attempt:
             return "c1_verifier_rejected"
         if agent and not self.verification.passes_agent():
             return "applicability_not_yes"
+        if agent and self.evidence_audit is not None and not self.evidence_audit["passed"]:
+            return self.evidence_audit["reason"]
         return "accepted"
 
 
@@ -72,6 +78,10 @@ class Result:
                 "strategy": attempt.strategy,
                 "query": attempt.query,
                 "sources": attempt.sources,
+                "candidate": None if skipped else attempt.candidate,
+                "input_documents": attempt.documents,
+                "evidence_audit": attempt.evidence_audit,
+                "generation_finish_reason": attempt.generation_finish_reason,
                 "c1_decision": None if skipped else attempt.decision(agent=False),
                 "agent_decision": None if skipped else attempt.decision(agent=True),
                 "verification": attempt.verification.as_dict() if attempt.verification else None,
@@ -98,11 +108,13 @@ class SupportAgent:
         rewrite: Callable[[str], str],
         generate: Callable[[str, list[dict]], str],
         verify: Callable[[str, list[dict], str], Verification],
+        audit=None,
     ):
         self.search = search
         self.rewrite = rewrite
         self.generate = generate
         self.verify = verify
+        self.audit = audit
 
     def _search(self, query, strategy):
         start = perf_counter()
@@ -114,7 +126,7 @@ class SupportAgent:
             {"chunk_id": doc["chunk_id"], "filename": doc["filename"]}
             for doc in documents
         ]
-        return Attempt(strategy, query, sources, tools={"search": seconds}), documents
+        return Attempt(strategy, query, sources, tools={"search": seconds}, documents=documents), documents
 
     def _generate_and_verify(self, question, attempt, documents):
         if not documents:
@@ -127,6 +139,12 @@ class SupportAgent:
             start = perf_counter()
             attempt.verification = self.verify(question, documents, attempt.candidate)
             attempt.tools["verify"] = perf_counter() - start
+
+    def _audit(self, question, attempt, documents):
+        if self.audit is not None and attempt.decision(agent=True) == "accepted":
+            start = perf_counter()
+            attempt.evidence_audit = self.audit(question, attempt.candidate, documents)
+            attempt.tools["evidence_audit"] = perf_counter() - start
 
     @staticmethod
     def _result(attempts, *, agent, start, rewrite_seconds=None, retry_skipped=None):
@@ -150,8 +168,11 @@ class SupportAgent:
         first, documents = self._search(question, "stage3")
         self._generate_and_verify(question, first, documents)
         baseline = self._result([first], agent=False, start=start)
-        if not retry or first.decision(agent=True) == "accepted":
+        if not retry:
             return baseline, baseline
+        self._audit(question, first, documents)
+        if first.decision(agent=True) == "accepted":
+            return baseline, self._result([first], agent=True, start=start)
 
         rewrite_start = perf_counter()
         rewritten = self.rewrite(question).strip()
@@ -165,6 +186,7 @@ class SupportAgent:
             retry_skipped = "identical_context"
         else:
             self._generate_and_verify(question, second, retry_docs)
+            self._audit(question, second, retry_docs)
         return baseline, self._result(
             [first, second], agent=True, start=start, rewrite_seconds=rewrite_seconds,
             retry_skipped=retry_skipped,
