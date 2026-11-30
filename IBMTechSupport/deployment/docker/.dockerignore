@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!requirements.lock.txt
+!preflight.py
+!build_context/
+!build_context/**

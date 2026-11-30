@@ -1,0 +1,71 @@
+services:
+  agent:
+    image: ibm-techsupport-agent:stage7-monitoring
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        AGENT_TORCH_VERSION: ${AGENT_TORCH_VERSION:?Run prepare_docker.py first}
+        AGENT_TORCH_INDEX: ${AGENT_TORCH_INDEX:?Run prepare_docker.py first}
+    init: true
+    restart: "no"
+    logging:
+      driver: local
+      options:
+        max-size: "5m"
+        max-file: "3"
+    stop_grace_period: 30s
+    ports:
+      - "127.0.0.1:${AGENT_HOST_PORT:-8000}:8000"
+    environment:
+      AGENT_LOG_DIR: /var/log/ibm-agent
+      AGENT_LOG_MAX_BYTES: "5242880"
+      AGENT_LOG_BACKUPS: "3"
+      AGENT_GPU_SAMPLE_SECONDS: "5"
+      AGENT_OPTIMIZE_READS: "0"
+      AGENT_MAX_WAITING: "${AGENT_MAX_WAITING:-8}"
+      AGENT_QUEUE_TIMEOUT: "${AGENT_QUEUE_TIMEOUT:-120}"
+      AGENT_CALL_TIMEOUT: "${AGENT_CALL_TIMEOUT:-90}"
+      AGENT_QUESTION_TIMEOUT: "${AGENT_QUESTION_TIMEOUT:-300}"
+      AGENT_STARTUP_TIMEOUT: "${AGENT_STARTUP_TIMEOUT:-300}"
+      HF_HOME: /tmp/huggingface
+      HF_HUB_CACHE: /assets/hf-hub
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+    volumes:
+      - agent_logs:/var/log/ibm-agent
+      - type: bind
+        source: ${AGENT_MODELS_DIR:-../../models}
+        target: /app/IBMTechSupport/models
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${AGENT_DATA_DIR:-../../data}
+        target: /app/IBMTechSupport/data
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ${AGENT_HF_CACHE:?Set AGENT_HF_CACHE to the existing Hugging Face hub cache}
+        target: /assets/hf-hub
+        read_only: true
+        bind:
+          create_host_path: false
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)); assert d['status']=='ready' and d['worker_alive'] and not d['optimize_reads']"]
+      interval: 10s
+      timeout: 5s
+      start_period: 320s
+      retries: 3
+
+volumes:
+  agent_logs:

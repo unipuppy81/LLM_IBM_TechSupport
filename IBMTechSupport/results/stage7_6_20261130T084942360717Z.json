@@ -1,0 +1,270 @@
+{
+  "started_utc": "20261130T084942360717Z",
+  "checks": {
+    "local_config": {
+      "status": "PASS",
+      "result": {
+        "port": 8000,
+        "container_id": "f9147fe676fbadf2313f13d890218eb7c33fc59d5fff97b3ac346a036165c3d0",
+        "health": {
+          "status": "ready",
+          "worker_alive": true,
+          "busy": false,
+          "startup_seconds": 18.89673518199993,
+          "queue_depth": 0,
+          "queue_capacity": 8,
+          "optimize_reads": false,
+          "queue_timeout_seconds": 120.0,
+          "worker_generation": 1,
+          "worker_pid": 10,
+          "restart_attempts": 0,
+          "restart_successes": 0,
+          "last_recovery_seconds": null,
+          "recovery_failed": false
+        }
+      }
+    },
+    "metrics_before": {
+      "status": "PASS",
+      "result": {
+        "run_id": "3a14b22fb52149d4b6b56662ea746083",
+        "uptime_seconds": 716.696761796,
+        "requests_total": 0,
+        "normal_termination_total": 0,
+        "normal_termination_pct": null,
+        "server_errors_total": 0,
+        "server_error_pct": null,
+        "client_rejections_total": 0,
+        "validation_errors_total": 0,
+        "status_counts": {},
+        "reason_counts": {},
+        "requests_per_second_since_start": 0.0,
+        "latency_sample_count": 0,
+        "latency_window": 1000,
+        "latency_seconds": {
+          "queue": {
+            "mean": null,
+            "p50": null,
+            "p95": null
+          },
+          "execution": {
+            "mean": null,
+            "p50": null,
+            "p95": null
+          },
+          "total": {
+            "mean": null,
+            "p50": null,
+            "p95": null
+          }
+        },
+        "gpu": {
+          "available": true,
+          "reason": null,
+          "devices": [
+            {
+              "index": "0",
+              "name": "NVIDIA GeForce RTX 3080 Ti",
+              "utilization_percent": 1.0,
+              "memory_used_mib": 5714.0,
+              "memory_total_mib": 12288.0
+            }
+          ],
+          "sampled_at": "2026-11-30T08:49:41.883049+00:00",
+          "age_seconds": 1.7189774920000218
+        },
+        "log_errors_total": 0,
+        "log_open": true,
+        "worker": {
+          "status": "ready",
+          "worker_alive": true,
+          "busy": false,
+          "startup_seconds": 18.89673518199993,
+          "queue_depth": 0,
+          "queue_capacity": 8,
+          "optimize_reads": false,
+          "queue_timeout_seconds": 120.0,
+          "worker_generation": 1,
+          "worker_pid": 10,
+          "restart_attempts": 0,
+          "restart_successes": 0,
+          "last_recovery_seconds": null,
+          "recovery_failed": false
+        }
+      }
+    },
+    "ui_assets": {
+      "status": "PASS",
+      "result": {
+        "assets": 3
+      }
+    },
+    "ask": {
+      "status": "PASS",
+      "result": {
+        "http_status": 200,
+        "request_id": "4594646cbfd64ebaaaf366f57cb6dc4d",
+        "reason": "answered",
+        "normal_termination": true,
+        "queue_seconds": 7.891399991422077e-05,
+        "execution_seconds": 5.770296539000128,
+        "seconds": 5.770381101000112,
+        "source_count": 1
+      }
+    },
+    "sse": {
+      "status": "PASS",
+      "result": {
+        "http_status": 200,
+        "request_id": "f4d9acda7e2a4bb88b733e43de598210",
+        "reason": "answered",
+        "normal_termination": true,
+        "queue_seconds": 0.00013264999984130554,
+        "execution_seconds": 4.462112736000108,
+        "seconds": 4.462250514999823,
+        "source_count": 1,
+        "event_count": 20,
+        "verified_before_answer": true,
+        "first_event_seconds": 0.04699999999957072,
+        "client_seconds": 4.515999999999622
+      }
+    },
+    "validation": {
+      "status": "PASS",
+      "result": {
+        "http_status": 422
+      }
+    },
+    "outside_domain_diagnostic": {
+      "status": "PASS",
+      "result": {
+        "http_status": 200,
+        "request_id": "d58c34086d3e44019af36d8ab642c509",
+        "reason": "answered",
+        "normal_termination": true,
+        "queue_seconds": 9.041099997375568e-05,
+        "execution_seconds": 3.1263485849999597,
+        "seconds": 3.126441980999971,
+        "source_count": 1
+      }
+    },
+    "concurrent_4": {
+      "status": "PASS",
+      "result": {
+        "requests": [
+          {
+            "http_status": 200,
+            "request_id": "bb9307ab79254b94a44765816b49e00e",
+            "reason": "answered",
+            "normal_termination": true,
+            "queue_seconds": 15.150206824999941,
+            "execution_seconds": 5.210919446999924,
+            "seconds": 20.361129312999992,
+            "source_count": 1
+          },
+          {
+            "http_status": 200,
+            "request_id": "42b90ac38fda4beba4a0c056f7856d53",
+            "reason": "answered",
+            "normal_termination": true,
+            "queue_seconds": 5.231045924,
+            "execution_seconds": 5.025854847999881,
+            "seconds": 10.25690422599996,
+            "source_count": 1
+          },
+          {
+            "http_status": 200,
+            "request_id": "105bc17376da45c29408b52f5c051c30",
+            "reason": "answered",
+            "normal_termination": true,
+            "queue_seconds": 0.00011619799988693558,
+            "execution_seconds": 5.230909908000058,
+            "seconds": 5.231029225999919,
+            "source_count": 1
+          },
+          {
+            "http_status": 200,
+            "request_id": "90965f2d8efd44b3b458ad849c2b31bb",
+            "reason": "answered",
+            "normal_termination": true,
+            "queue_seconds": 10.236816839000085,
+            "execution_seconds": 4.913366696999901,
+            "seconds": 15.150186597000129,
+            "source_count": 1
+          }
+        ],
+        "elapsed_seconds": 20.59400000000005,
+        "accepted": 4,
+        "queue_full": 0,
+        "accepted_per_second": 0.19423132951345004
+      }
+    },
+    "queue_saturation": {
+      "status": "SKIP"
+    },
+    "metrics_delta": {
+      "status": "PASS",
+      "result": {
+        "requests_delta": 8,
+        "status_delta": {
+          "200": 7,
+          "422": 1
+        },
+        "gpu": {
+          "available": true,
+          "reason": null,
+          "devices": [
+            {
+              "index": "0",
+              "name": "NVIDIA GeForce RTX 3080 Ti",
+              "utilization_percent": 70.0,
+              "memory_used_mib": 6021.0,
+              "memory_total_mib": 12288.0
+            }
+          ],
+          "sampled_at": "2026-11-30T08:50:17.202011+00:00",
+          "age_seconds": 0.8321031589998711
+        },
+        "log_errors_total": 0
+      }
+    },
+    "request_logs": {
+      "status": "PASS",
+      "result": {
+        "matched_request_logs": 7,
+        "raw_text_fields_found": false
+      }
+    },
+    "worker_recovery": {
+      "status": "SKIP"
+    },
+    "container_recovery": {
+      "status": "SKIP"
+    },
+    "final_health": {
+      "status": "PASS",
+      "result": {
+        "status": "ready",
+        "worker_alive": true,
+        "busy": false,
+        "startup_seconds": 18.89673518199993,
+        "queue_depth": 0,
+        "queue_capacity": 8,
+        "optimize_reads": false,
+        "queue_timeout_seconds": 120.0,
+        "worker_generation": 1,
+        "worker_pid": 10,
+        "restart_attempts": 0,
+        "restart_successes": 0,
+        "last_recovery_seconds": null,
+        "recovery_failed": false
+      }
+    }
+  },
+  "limitations": [
+    "Smoke checks do not establish answer accuracy, sustained throughput or home PC compatibility.",
+    "Out-of-domain response is diagnostic; manual answer review required."
+  ],
+  "outside_domain_review_required": true,
+  "status": "PASS_WITH_SKIPS"
+}

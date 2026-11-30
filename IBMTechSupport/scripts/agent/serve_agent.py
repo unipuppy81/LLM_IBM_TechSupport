@@ -17,12 +17,16 @@ from contextlib import asynccontextmanager
 from dataclasses import dataclass
 from uuid import uuid4
 
-from fastapi import FastAPI
+from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.responses import JSONResponse, StreamingResponse
 from pydantic import BaseModel, Field, StrictStr
 from starlette.concurrency import run_in_threadpool
 
 from agent.agent_tool_calling import ABSTAIN, Harness, Limits, ModelProcess, find_project
+
+from agent.monitoring import monitor_from_env
 
 logger = logging.getLogger(__name__)
 MAX_WAITING = 8
@@ -92,7 +96,7 @@ def execute_request(worker, harness_factory, limits, question, request_id, on_pr
 
 
 def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None,
-               max_waiting=MAX_WAITING, queue_timeout=QUEUE_TIMEOUT, optimize_reads=False):
+               max_waiting=MAX_WAITING, queue_timeout=QUEUE_TIMEOUT, optimize_reads=False, monitor=None):
     limits = limits if limits is not None else Limits()
     limits.validate()
     if optimize_reads:
@@ -104,11 +108,16 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
 
     def response(code, payload, request_id, submitted_at, queue_seconds=0.0,
                  execution_seconds=0.0):
+        elapsed = time.monotonic() - submitted_at
+        if monitor is not None:
+            monitor.request(request_id=request_id, status=code, reason=payload["reason"],
+                            normal=payload["normal_termination"], queue=queue_seconds,
+                            execution=execution_seconds, elapsed=elapsed)
         return JSONResponse(status_code=code, content={
             "request_id": request_id, **payload,
             "queue_seconds": queue_seconds,
             "execution_seconds": execution_seconds,
-            "seconds": time.monotonic() - submitted_at,
+            "seconds": elapsed,
         })
 
     def complete(job, code, payload, queue_seconds=0.0, execution_seconds=0.0):
@@ -146,6 +155,8 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
             return
         state.recovering = True
         state.restart_attempts += 1
+        if monitor is not None:
+            monitor.event("worker_recovery_started", attempt=state.restart_attempts)
         started = time.monotonic()
         old = state.worker
         try:
@@ -168,6 +179,9 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
         finally:
             state.last_recovery_seconds = time.monotonic() - started
             state.recovering = False
+            if monitor is not None:
+                monitor.event("worker_recovery_completed", success=not state.recovery_failed,
+                              generation=state.worker_generation, seconds=state.last_recovery_seconds)
 
     async def consume(app):
         state = app.state
@@ -244,6 +258,9 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
         state.last_recovery_seconds = None
         started = time.monotonic()
         consumer = None
+        gpu_task = None
+        if monitor is not None:
+            monitor.start()
         try:
             state.worker = await run_in_threadpool(worker_factory, limits)
             state.startup_seconds = time.monotonic() - started
@@ -252,15 +269,26 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
             state.worker_generation = 1
             state.accepting = True
             consumer = asyncio.create_task(consume(app))
+            if monitor is not None:
+                monitor.event("server_ready", startup_seconds=state.startup_seconds)
+                gpu_task = asyncio.create_task(monitor.poll_gpu())
             yield
         finally:
             state.accepting = False
             state.wake.set()
-            if consumer is not None:
-                await consumer
-            if state.worker is not None:
-                await run_in_threadpool(state.worker.close)
-            state.worker = None
+            try:
+                if gpu_task is not None:
+                    gpu_task.cancel()
+                    await asyncio.gather(gpu_task, return_exceptions=True)
+                if consumer is not None:
+                    await consumer
+                if state.worker is not None:
+                    await run_in_threadpool(state.worker.close)
+                state.worker = None
+            finally:
+                if monitor is not None:
+                    monitor.event("server_stopped" if consumer is not None else "startup_failed")
+                    monitor.close()
 
     app = FastAPI(title="IBM TechSupport Agent", version="0.5.0", lifespan=lifespan)
 
@@ -288,6 +316,20 @@ def create_app(worker_factory=build_worker, harness_factory=Harness, limits=None
             "last_recovery_seconds": getattr(state, "last_recovery_seconds", None),
             "recovery_failed": failed,
         })
+
+    if monitor is not None:
+        @app.get("/metrics")
+        async def metrics():
+            health_response = await health()
+            return {**monitor.snapshot(), "worker": json.loads(health_response.body)}
+
+        @app.exception_handler(RequestValidationError)
+        async def validation_error(request: Request, exc: RequestValidationError):
+            if request.method == "POST" and request.url.path in {"/ask", "/ask/stream"}:
+                monitor.validation += 1
+                monitor.request(request_id=uuid4().hex, status=422, reason="validation_error",
+                                normal=False, queue=None, execution=None, elapsed=None)
+            return await request_validation_exception_handler(request, exc)
 
     def admit(body: AskRequest, streaming=False):
         state = app.state
@@ -363,7 +405,8 @@ def app_from_env():
         raise ValueError("AGENT_OPTIMIZE_READS must be 0 or 1")
     return create_app(limits=limits, optimize_reads=optimize == "1",
         max_waiting=int(os.getenv("AGENT_MAX_WAITING", MAX_WAITING)),
-        queue_timeout=float(os.getenv("AGENT_QUEUE_TIMEOUT", QUEUE_TIMEOUT)))
+        queue_timeout=float(os.getenv("AGENT_QUEUE_TIMEOUT", QUEUE_TIMEOUT)),
+        monitor=monitor_from_env())
 
 
 app = app_from_env()

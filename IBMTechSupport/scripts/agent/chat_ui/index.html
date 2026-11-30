@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IBM TechSupport Agent</title>
+  <link rel="stylesheet" href="/chat-assets/chat.css">
+  <script defer src="/chat-assets/chat.js"></script>
+</head>
+<body>
+  <header><div class="brand">IBM TechSupport <span>Agent</span></div><div id="health" role="status">서버 확인 중</div></header>
+  <main>
+    <section class="intro"><p class="eyebrow">LOCAL TECHNICAL SUPPORT</p><h1>기술지원 챗봇</h1><p>검색된 기술 문서를 바탕으로 답변을 검증합니다. 각 질문은 독립적으로 처리됩니다.</p></section>
+    <section id="conversation" aria-label="대화 내역" aria-live="polite"></section>
+    <form id="ask-form">
+      <label for="question">기술지원 질문</label>
+      <textarea id="question" rows="3" maxlength="6000" required placeholder="Does StoredIQ support TLS 1.2?"></textarea>
+      <div class="actions"><span id="hint">검증된 최종 답변만 표시 · 서버에는 현재 질문만 전달</span><button id="send" type="submit">질문 보내기</button></div>
+    </form>
+    <footer>로컬 개발용 · 인증 및 HTTPS 미적용</footer>
+  </main>
+</body>
+</html>

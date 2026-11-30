@@ -1,0 +1,4 @@
+# Local lifecycle override; leaves the tested Stage 7-4 base file unchanged.
+services:
+  agent:
+    restart: "on-failure:3"
