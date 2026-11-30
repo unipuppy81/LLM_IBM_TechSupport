@@ -1,0 +1,1856 @@
+{
+  "mode": "live_paired",
+  "dataset": "C:\\Projects\\LLM_IBM_TechSupport\\IBMTechSupport\\data\\processed\\val_106.json",
+  "dataset_sha256": "51740842406b7f8e6814dc5a57c57d09da4b72fc0c94e62b430e8cf8ccfb45ae",
+  "technical_judge": "Qwen2.5-1.5B-Instruct automatic judge",
+  "arms": {
+    "c1": {
+      "answerable": 3,
+      "unanswerable": 2,
+      "technical_correct": 2,
+      "technical_correctness_pct": 66.67,
+      "false_refusal": 0,
+      "false_refusal_pct": 0.0,
+      "impossible_response": 2,
+      "impossible_response_pct": 100.0,
+      "token_f1_pct": 51.52,
+      "grade_counts": {
+        "NOT_APPLICABLE": 2,
+        "CORRECT": 2,
+        "INCORRECT": 1
+      },
+      "retries": 0,
+      "retry_strategies": {},
+      "identical_context_skips": 0,
+      "retry_answers_accepted": 0,
+      "retry_technical_correct": 0,
+      "p50_seconds": 7.2671,
+      "p95_seconds": 9.6663
+    },
+    "agent": {
+      "answerable": 3,
+      "unanswerable": 2,
+      "technical_correct": 0,
+      "technical_correctness_pct": 0.0,
+      "false_refusal": 3,
+      "false_refusal_pct": 100.0,
+      "impossible_response": 0,
+      "impossible_response_pct": 0.0,
+      "token_f1_pct": 0.0,
+      "grade_counts": {
+        "NOT_APPLICABLE": 2,
+        "REFUSED": 3
+      },
+      "retries": 5,
+      "retry_strategies": {
+        "stage3": 4,
+        "hybrid": 1
+      },
+      "identical_context_skips": 1,
+      "retry_answers_accepted": 0,
+      "retry_technical_correct": 0,
+      "p50_seconds": 11.0348,
+      "p95_seconds": 17.0601
+    }
+  },
+  "rows": {
+    "c1": [
+      {
+        "id": "TRAIN_Q169",
+        "is_impossible": true,
+        "reference": "-",
+        "answer": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:\n\ncom.ibm.bpe.staff.*\n\nThis trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments. By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+        "grade": {
+          "verdict": "NOT_APPLICABLE",
+          "reason": "No reference answer",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "What is right trace for investigate the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" in SystemOut.log\n\nHello, after upgrading from Websphere Process Server 7 to Business Process Manager Advanced - Process Server 8.5.6 we are seeing many CWTKE0021W in the SystemOut.log on two different test environments. We use Standalone LDAP repository.\nAccording to very brief (none) description at http://www-01.ibm.com/support/knowledgecenter/SS9KLH_8.5.6/com.ibm.wbpm.ref.doc/CWTKE0021W.html there should be further info in SystemOut.log (some exception I suppose) but in our case there is not - the logs are clear, the CWTKE0021W is only information. AFAIK we are not aware of any problems with our staff queries, so far it is only disturbing message in the logs but we want to get rid of them before we hit production with 8.5.6.\nI found the http://www-01.ibm.com/support/docview.wss but I guess that is not our case, we dont see any timeout messages in the logs.\nI wanted to enable the trace but Im not sure what trace string to use, there are many trace code packages which I consider as candidates (com.ibm.task., com.ibm.bpe.staff., com.ibm.bpe.query.*) but those enviroments are heavily used so I dont want to blindly enable all as I need to make smallest performance impact as possible.\nPlease could you advice with right trace string to use (or other means for resolving the problem without the traces) ?",
+        "trace": {
+          "answer": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:\n\ncom.ibm.bpe.staff.*\n\nThis trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments. By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+          "reason": "accepted",
+          "sources": [
+            {
+              "chunk_id": "doc_24411_chunk_0017",
+              "filename": "swg21995397.txt"
+            },
+            {
+              "chunk_id": "doc_14326_chunk_0002",
+              "filename": "swg21468819.txt"
+            },
+            {
+              "chunk_id": "doc_11953_chunk_0005",
+              "filename": "swg21313113.txt"
+            }
+          ],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "What is right trace for investigate the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" in SystemOut.log\n\nHello, after upgrading from Websphere Process Server 7 to Business Process Manager Advanced - Process Server 8.5.6 we are seeing many CWTKE0021W in the SystemOut.log on two different test environments. We use Standalone LDAP repository.\nAccording to very brief (none) description at http://www-01.ibm.com/support/knowledgecenter/SS9KLH_8.5.6/com.ibm.wbpm.ref.doc/CWTKE0021W.html there should be further info in SystemOut.log (some exception I suppose) but in our case there is not - the logs are clear, the CWTKE0021W is only information. AFAIK we are not aware of any problems with our staff queries, so far it is only disturbing message in the logs but we want to get rid of them before we hit production with 8.5.6.\nI found the http://www-01.ibm.com/support/docview.wss but I guess that is not our case, we dont see any timeout messages in the logs.\nI wanted to enable the trace but Im not sure what trace string to use, there are many trace code packages which I consider as candidates (com.ibm.task., com.ibm.bpe.staff., com.ibm.bpe.query.*) but those enviroments are heavily used so I dont want to blindly enable all as I need to make smallest performance impact as possible.\nPlease could you advice with right trace string to use (or other means for resolving the problem without the traces) ?",
+              "sources": [
+                {
+                  "chunk_id": "doc_24411_chunk_0017",
+                  "filename": "swg21995397.txt"
+                },
+                {
+                  "chunk_id": "doc_14326_chunk_0002",
+                  "filename": "swg21468819.txt"
+                },
+                {
+                  "chunk_id": "doc_11953_chunk_0005",
+                  "filename": "swg21313113.txt"
+                }
+              ],
+              "candidate": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:\n\ncom.ibm.bpe.staff.*\n\nThis trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments. By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_24411_chunk_0017",
+                  "filename": "swg21995397.txt",
+                  "text": " if you are using Advanced format for your SystemOut.log / trace.log: \n\nApplies to: \nAll currently supported WebSphere Application Server releases. \n\nChange your log/trace format to Advanced. The Advanced format contains the full thread name, as does the javacore. \n\nAdvanced format Log: \n\n[4/14/11 9:41:45:218 EDT] 00000021 W UOW= source=com.ibm.somelogger.QuickLogTest org= prod= component= thread=[WebContainer : 4] \nThe javacore contains the same thread name: \n\n3XMTHREADINFO \"WebContainer : 4\" J9VMThread:0x1578D700, j9thread_t:0x150D0D04, java/lang/Thread:0x02517CE0, state:R, prio=5\n3XMTHREADINFO1 (native thread ID:0x15B0, native priority:0x5, native policy:UNKNOWN)\n3XMTHREADINFO3 Java callstack:\n4XESTACKTRACE at com/ibm/io/async/AsyncLibrary.aio_getioev2(Native Method) \nWhat to do next \nIf the preceding troubleshooting did not help solve your problem, see the Mustgather [http://www-01.ibm.com/support/docview.wss?uid=swg21321060]for logging problems to continue investigation.",
+                  "start": 0,
+                  "end": 990
+                },
+                {
+                  "chunk_id": "doc_14326_chunk_0002",
+                  "filename": "swg21468819.txt",
+                  "text": "root>/logs/WebSphere_Portal/SystemOut.log\n-<wp_profile_root>/logs/WebSphere_Portal/SystemErr.log\n-<wp_profile_root>/logs/WebSphere_Portal/trace.log \n\nBe certain to indicate the relevant details (date and time, test case, user ID, etc) to IBM Support in your communications, and use specific entries from the log to illustrate the problem reported if possible. \n\nNote: Ideally trace files should contain only the trace output for the application in question, although this is not always possible.\n\n2. Confirm environmental information where you encountered the problem: \n\n-WebSphere Application Server version \n-WebSphere Portal version (standalone? test environment?), \n-WebSphere Application Server Developer and Rational Application Developer versions if applicable, \n-Any fixes, fixpacks applied (send event.history for both WebSphere Application Server and WebSphere Portal)\n\n3. Collect and submit logs and configuration data\n\n- Reproduce the problem.\n\n- Run the following script from <wp_profile>/PortalServer/bin to collect the data:\n\nWindows: wpcollector.bat\nLinux/Unix/i: wpcollector.sh\n\n",
+                  "start": 0,
+                  "end": 1096
+                },
+                {
+                  "chunk_id": "doc_11953_chunk_0005",
+                  "filename": "swg21313113.txt",
+                  "text": "l:com.ibm.wps.auth.*=all:\ncom.ibm.wps.state.services.SessionSuspendResumeServiceImpl=all:\ncom.ibm.ws.session.*=all:com.ibm.ws.webcontainer.srt.*=all\n\n4. Click the Add icon. Enable Tracing updates the field Current trace settings.\n\nNote: Restarting WebSphere Portal will remove traces that were set by using the Enable Tracing Administration portlet.\n\nII. Collecting and submitting logs and configuration data \n\n1. Reproduce the problem and immediately copy (if possible) the trace logs to prevent rolling over. Confirm that the timestamp for the issue is included in the trace logs, and then collect the following information for review: \n\n * Step-by-step details of test case including screenshots, user ID, and approximate timestamps \n * <WP_profile_root>/logs/WebSphere_Portal/SystemOut.log \n * <WP_profile_root>/logs/WebSphere_Portal/SystemErr.log \n * <WP_profile_root>/logs/WebSphere_Portal/trace.log (s) \n * <WP_profile_root>/PortalServer/log/VersionInfo.log \n * <WP_profile_root>/config/cells/<cellname>/security.xml \n * <WP_profile_root>/config/cells/<cellname>/nodes/<nodename>/servers/WebSphere_Portal/resources.xml (located in /clusters/<cluster_name> for clustered server) \n",
+                  "start": 0,
+                  "end": 1186
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:",
+                    "best": {
+                      "entailment": 0.7393519878387451,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "com.ibm.bpe.staff.*",
+                    "best": {
+                      "entailment": 0.29110127687454224,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "This trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments.",
+                    "best": {
+                      "entailment": 0.053678855299949646,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+                    "best": {
+                      "entailment": 0.00834663212299347,
+                      "chunk_id": "doc_11953_chunk_0005"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.00808592140674591,
+                "yes": 0.9752544164657593,
+                "no": 0.021546177566051483,
+                "uncertain": 0.0031994073651731014
+              },
+              "tool_seconds": {
+                "search": 0.6845993999995699,
+                "generate": 6.223883300000125,
+                "verify": 0.8164444000003641,
+                "evidence_audit": 0.1787363000003097
+              }
+            }
+          ],
+          "seconds": 7.724972300000445,
+          "rewrite_seconds": null,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q270",
+        "is_impossible": false,
+        "reference": "To work around the limitation, when you add people from the clipboard, add fewer than 1000 people at one time.",
+        "answer": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+        "grade": {
+          "verdict": "CORRECT",
+          "reason": "Reason: The candidate answer correctly identifies the cause of the error as exceeding the limit of adding more than 1000 people at once, and provides a workaround by recommending adding fewer than 1000 people at a time. This aligns with the reference documentation provided.",
+          "raw": "CORRECT\nReason: The candidate answer correctly identifies the cause of the error as exceeding the limit of adding more than 1000 people at once, and provides a workaround by recommending adding fewer than 1000 people at a time. This aligns with the reference documentation provided.",
+          "format_valid": true,
+          "input_tokens": 590
+        },
+        "question": "How to resolve \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\"\n\n\n\nWhen trying to add people to a matter request when there are more than 1000 people in the clipboard, the following error is reported:\n\nAn unexpected error occurred. Contact your system administrator. ICWPA1001E\"",
+        "trace": {
+          "answer": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+          "reason": "accepted",
+          "sources": [
+            {
+              "chunk_id": "doc_28144_chunk_0000",
+              "filename": "swg27046675.txt"
+            },
+            {
+              "chunk_id": "doc_01336_chunk_0000",
+              "filename": "swg1HE12432.txt"
+            },
+            {
+              "chunk_id": "doc_06259_chunk_0001",
+              "filename": "swg1LO77915.txt"
+            }
+          ],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How to resolve \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\"\n\n\n\nWhen trying to add people to a matter request when there are more than 1000 people in the clipboard, the following error is reported:\n\nAn unexpected error occurred. Contact your system administrator. ICWPA1001E\"",
+              "sources": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt"
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt"
+                },
+                {
+                  "chunk_id": "doc_06259_chunk_0001",
+                  "filename": "swg1LO77915.txt"
+                }
+              ],
+              "candidate": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt",
+                  "text": "Title: IBM Known limitation: You cannot add people to a matter request if there are more than 1000 people selected in the clipboard. - United States\n\nText:\n PRODUCT DOCUMENTATION\n\nABSTRACT\n If you try to add people to a matter request when there are more than 1000 people in the clipboard, the following error will occur:\nAn unexpected error occurred.\nContact your system administrator.\nICWPA1001E \n\nCONTENT\nTo work around the limitation, when you add people from the clipboard, add fewer than 1000 people at one time.",
+                  "start": 0,
+                  "end": 518
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt",
+                  "text": "Title: IBM HE12432: UNEXPECTED ERROR IS THROWN IN ATLAS WHEN YOU CLICK EDIT WHILE METRICS TAB IS SELECTED IN THE MATTER DASHBOARD - United States\n\nText:\n  A FIX IS AVAILABLE\nDownload IBM Atlas Policy Suite Version 6.0.3 Fix Pack 3 [http://www-01.ibm.com/support/docview.wss?uid=swg24041515]\n\n\nSUBSCRIBE\nYou can track all active APARs for this component.\n\n\n\nAPAR STATUS\n * CLOSED AS PROGRAM ERROR.\n    \n   \n   \n\nERROR DESCRIPTION\n *  An error  with the message \"ICWPA1001E An unexpected error\n   occurred\" is thrown in Atlas when you click edit while\n   metrics tab is selected in the Matter Dashboard\n   \n   \n    \n   \n   \n\nLOCAL FIX\n *  Use the exceptions and scheduled events tabs to edit the matter\n   \n   \n    \n   \n   \n\nPROBLEM SUMMARY\n *  When a user opens a matter and clicks on the Metrics tab and\n   then clicks on the Edit link (to edit the matter), they recieve\n   the error below.\n   \n   ICWPA1001E An unexpected error occurred.\n   An unexpected error occurred.\n   Contact your system administrator.\n   \n   This only happens when you are clicking on the Edit link from\n   the Metrics tab. Does not happen from the other 2 tabs at the\n   Dashboard.\n   \n   \n    \n   \n   \n\n",
+                  "start": 0,
+                  "end": 1180
+                },
+                {
+                  "chunk_id": "doc_06259_chunk_0001",
+                  "filename": "swg1LO77915.txt",
+                  "text": "le\n   handler\n   at https://myadpdev.adpcorp.com/communities/calendar/handleEvent [https://myadpdev.adpcorp.com/communities/calendar/handleEvent]\n   \n   returned bad response: 500 - Internal Server Error\n   [XXXXXXXXXXXXXXXXX] 00000082 AddWidgetActi E\n   com.ibm.lconn.widgets.actions.AddWidgetAction execute\n   CLFWZ0026E: An\n   unexpected error has occurred. Please contact your system\n   administrator.\n   \n   com.ibm.lconn.widgets.model.RemoteCommunicationException:\n   CLFWZ0026E:\n   An unexpected error has occurred. Please contact your system\n   administrator.\n   at\n   com.ibm.lconn.widgets.service.EventPropagater.postRemoteEvent(Ev\n   entPropa\n   gater.java:565)\n   \n   Symption:-\n   /handleEvent for adding calendar widget to Communities  is\n   protected by role \"everyone\".\n   \n   Resolution:-\n   Apply this iFix which updates the role to \"widget-admin\".\n   \n   \n    \n   \n   \n\nLOCAL FIX\n\nPROBLEM SUMMARY\n *  Fixed in 4.5 CR3\n   \n   \n    \n   \n   \n\nPROBLEM CONCLUSION\n *   Fixed in 4.5 CR3\n   \n   \n    \n   \n   \n\nTEMPORARY FIX\n\nCOMMENTS\n\n",
+                  "start": 0,
+                  "end": 1047
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The error message \"An unexpected error occurred.",
+                    "best": {
+                      "entailment": 0.9679657220840454,
+                      "chunk_id": "doc_06259_chunk_0001"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Contact your system administrator.",
+                    "best": {
+                      "entailment": 0.42234569787979126,
+                      "chunk_id": "doc_06259_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard.",
+                    "best": {
+                      "entailment": 0.023568715900182724,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+                    "best": {
+                      "entailment": 0.9531210660934448,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.02356879971921444,
+                "yes": 0.9722154140472412,
+                "no": 0.01646854728460312,
+                "uncertain": 0.011316094547510147
+              },
+              "tool_seconds": {
+                "search": 0.25989769999978307,
+                "generate": 4.575921799999378,
+                "verify": 0.4934551999995165,
+                "evidence_audit": 0.16868929999964166
+              }
+            }
+          ],
+          "seconds": 5.3293169000007765,
+          "rewrite_seconds": null,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q113",
+        "is_impossible": false,
+        "reference": "In Atlas 6.0.3.3, the Atlas Extensions logging configuration has moved to log4j.properties file. \n\n 1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder \n 2. Edit log4.properties file \n 3. Update the path Information for the following three properties  1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log \n     2. log4j.appender.PERSON_APPENDER.File=person_adapter.log \n     3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n    \n    \n 4. Save the file \n 5. Restart Atlas application server",
+        "answer": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:\n\n1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit log4.properties file.\n3. Update the paths for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart Atlas application server.",
+        "grade": {
+          "verdict": "CORRECT",
+          "reason": "The candidate answer accurately describes the process of configuring logging for Atlas Extensions in Atlas 6.0.3.3 as provided by the reference document. The steps mentioned match those given in both the candidate and reference answers.",
+          "raw": "CORRECT\nThe candidate answer accurately describes the process of configuring logging for Atlas Extensions in Atlas 6.0.3.3 as provided by the reference document. The steps mentioned match those given in both the candidate and reference answers.",
+          "format_valid": true,
+          "input_tokens": 803
+        },
+        "question": "How do I configure logging for Atlas Extensions in Atlas 6.0.3.3?\n\nHow do I configure logging for Atlas Extensions in Atlas 6.0.3.3?",
+        "trace": {
+          "answer": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:\n\n1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit log4.properties file.\n3. Update the paths for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart Atlas application server.",
+          "reason": "accepted",
+          "sources": [
+            {
+              "chunk_id": "doc_23347_chunk_0000",
+              "filename": "swg21981881.txt"
+            },
+            {
+              "chunk_id": "doc_01363_chunk_0000",
+              "filename": "swg1HE12524.txt"
+            },
+            {
+              "chunk_id": "doc_23201_chunk_0000",
+              "filename": "swg21980203.txt"
+            }
+          ],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How do I configure logging for Atlas Extensions in Atlas 6.0.3.3?\n\nHow do I configure logging for Atlas Extensions in Atlas 6.0.3.3?",
+              "sources": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt"
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt"
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt"
+                }
+              ],
+              "candidate": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:\n\n1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit log4.properties file.\n3. Update the paths for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart Atlas application server.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt",
+                  "text": "Title: IBM Configuring logging for Atlas Extensions in Atlas 6.0.3.3 - United States\n\nText:\n TECHNOTE (FAQ)\n\nQUESTION\n How do I configure logging for Atlas Extensions in Atlas 6.0.3.3? \n\nCAUSE\nAtlas Extensions log files are not being generated\n\nANSWER\nIn Atlas 6.0.3.3, the Atlas Extensions logging configuration has moved to log4j.properties file. \n\n 1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder \n 2. Edit log4.properties file \n 3. Update the path Information for the following three properties  1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log \n     2. log4j.appender.PERSON_APPENDER.File=person_adapter.log \n     3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n    \n    \n 4. Save the file \n 5. Restart Atlas application server",
+                  "start": 0,
+                  "end": 769
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt",
+                  "text": "Title: IBM HE12524: Document the steps to run the Upgrade Scripts for Atlas Extensions in Atlas 6.0.3.3. - United States\n\nText:\n  DIRECT LINKS TO FIXES\n6.0.3-ATLAS-WINDOWS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-WINDOWS-FP0004&source=SAR]\n6.0.3-ATLAS-SOLARIS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-SOLARIS-FP0004&source=SAR]\n6.0.3-ATLAS-LINUX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-LINUX-FP0004&source=SAR]\n6.0.3-ATLAS-AIX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-AIX-FP0004&source=SAR]\n6.0.3.3-ATLAS-IF001-README.pdf [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3.3-ATLAS-IF001-README&source=SAR]\n",
+                  "start": 0,
+                  "end": 1194
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt",
+                  "text": "Title: IBM Adapters not showing up when logging into Atlas Extensions - United States\n\nText:\n TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n After logging into Atlas Extensions, the adapters (HRLoader, MatterLoad, OULoader) are not listed. \n\nCAUSE\nIncorrect syntax in the atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), or application server temp file issues.\n\nRESOLVING THE PROBLEM\nIf you've customized the <atlas install location./properties/atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), this situation is possible. Typically, the only customizations that should be necessary in these files is modifying CRON expressions in the atlas-quartz-jobs.xml file. After any changes are undone to these files, a restart of the AtlasExtensions application is necessary.\n\nIf you are certain that these files do not have any customization issues, or you have returned these files to their default settings and the issue persists, you will need to empty your Application Server's temporary directories.\n\nClear the application server cache by removing directories that are contained in the AtlasSuite profile (or domain) and the AtlasReports profile (or domain).\n\n",
+                  "start": 0,
+                  "end": 1182
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:",
+                    "best": {
+                      "entailment": 0.1663862019777298,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Navigate to <Atlas_Install_folder>/Atlas/Properties folder.",
+                    "best": {
+                      "entailment": 0.08566868305206299,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Edit log4.properties file.",
+                    "best": {
+                      "entailment": 0.14539167284965515,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Update the paths for the following three properties:",
+                    "best": {
+                      "entailment": 0.7315134406089783,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.MATTER_APPENDER.File=matter_adapter.log",
+                    "best": {
+                      "entailment": 0.7326067686080933,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.PERSON_APPENDER.File=person_adapter.log",
+                    "best": {
+                      "entailment": 0.7566858530044556,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log",
+                    "best": {
+                      "entailment": 0.7579003572463989,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Save the file.",
+                    "best": {
+                      "entailment": 0.022797534242272377,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Restart Atlas application server.",
+                    "best": {
+                      "entailment": 0.948398232460022,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.02391348034143448,
+                "yes": 0.9828921556472778,
+                "no": 0.01276554074138403,
+                "uncertain": 0.004342332947999239
+              },
+              "tool_seconds": {
+                "search": 0.23420639999949344,
+                "generate": 6.126586600000337,
+                "verify": 0.9062591000001703,
+                "evidence_audit": 0.38419750000048225
+              }
+            }
+          ],
+          "seconds": 7.267082200000004,
+          "rewrite_seconds": null,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q037",
+        "is_impossible": false,
+        "reference": "Only TIP version 2.1 and higher support multiple logins using same user Id. \n\nFollow below steps to configure Tivoli Integrated Portal to allow multiple users to log in using the same user Id and password. \n\n1. Log in as an administrative user. \n\n2. Navigate to: \n\ntip_home_dir/profiles/TIPProfile/config/cells/TIPCell/applications/isc.ear/deployments/isc/isclite.war/WEB-INF/ \n\n3. Edit consoleProperties.xml. \n\n4. Locate the property with a id attribute of ENABLE.CONCURRENT.LOGIN and set its value to true. \n\n5. Save the file and exit from the text editor. \n\n6. Restart TIP server.",
+        "answer": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session. According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine. This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.\n\nTo achieve this, follow these steps:\n\n1. Identify and close any existing browser sessions opened to the TDWC instance.\n2. Attempt to log in again using the desired user ID.\n\nIf the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+        "grade": {
+          "verdict": "INCORRECT",
+          "reason": "Reason:\nThe given answer does not address how multiple users can log in without one user needing to logout. Instead, it provides instructions on configuring Tivoli Integrated Portal to allow multiple users to log in using the same user ID and password. The provided solution does not directly solve the problem of allowing simultaneous logins by multiple users who share the same TWS user ID.",
+          "raw": "INCORRECT\n\nReason:\nThe given answer does not address how multiple users can log in without one user needing to logout. Instead, it provides instructions on configuring Tivoli Integrated Portal to allow multiple users to log in using the same user ID and password. The provided solution does not directly solve the problem of allowing simultaneous logins by multiple users who share the same TWS user ID.",
+          "format_valid": true,
+          "input_tokens": 984
+        },
+        "question": "How can multiple TDWC users logon into TDWC with same TWS user id?\n\n\n\nGiven that one TDWC user is already accessing TDWC and a second TDWC user using the same logon id wants to logon to TDWC sees the following error:\n\nAnother user is currently logged in with the same user ID. Select from the following options:\n\n    List item\n\nLog out the other user with the same user ID. You can recover changes made during the other user's session.\n\n    List item\n\nReturn to the Login page and enter a different user ID.\n\nHow can multiple users logon without one user needing to logout?",
+        "trace": {
+          "answer": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session. According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine. This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.\n\nTo achieve this, follow these steps:\n\n1. Identify and close any existing browser sessions opened to the TDWC instance.\n2. Attempt to log in again using the desired user ID.\n\nIf the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+          "reason": "accepted",
+          "sources": [
+            {
+              "chunk_id": "doc_17560_chunk_0000",
+              "filename": "swg21624858.txt"
+            },
+            {
+              "chunk_id": "doc_21070_chunk_0000",
+              "filename": "swg21699908.txt"
+            },
+            {
+              "chunk_id": "doc_12007_chunk_0001",
+              "filename": "swg21316928.txt"
+            }
+          ],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How can multiple TDWC users logon into TDWC with same TWS user id?\n\n\n\nGiven that one TDWC user is already accessing TDWC and a second TDWC user using the same logon id wants to logon to TDWC sees the following error:\n\nAnother user is currently logged in with the same user ID. Select from the following options:\n\n    List item\n\nLog out the other user with the same user ID. You can recover changes made during the other user's session.\n\n    List item\n\nReturn to the Login page and enter a different user ID.\n\nHow can multiple users logon without one user needing to logout?",
+              "sources": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt"
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt"
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0001",
+                  "filename": "swg21316928.txt"
+                }
+              ],
+              "candidate": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session. According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine. This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.\n\nTo achieve this, follow these steps:\n\n1. Identify and close any existing browser sessions opened to the TDWC instance.\n2. Attempt to log in again using the desired user ID.\n\nIf the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt",
+                  "text": "Title: IBM TDWC logon fails no node found - United States\n\nText:\nwebui logon fails node TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Once we enter the username and password for a logon to the TDWC it returns error, \" WebGui: com.ibm.isclite.runtime.CoreException: no node found \". \n\nSYMPTOM\nTDWC logon failure, browser returns message :- \n\nWebGui: com.ibm.isclite.runtime.CoreException: no node found \n\n\nCAUSE\nThere is more than one browser session active to the same TDWC on the same physical server. The ISC runs as a finite-state machine. As a result, the same session on a windows machine is used when you open a second windows on the browser.\n\n\nENVIRONMENT\nInternet Explorer and/or Firefox on Windows.\n\n\n\nDIAGNOSING THE PROBLEM\nCheck the machine to see which browsers are already open, including the browser tabs. If you already have a browser session open to the TDWC then use that and do not start another.\n\n\n\nRESOLVING THE PROBLEM\nDo not have multiple browsers running on the same physical machine with connections to the same TDWC. This is not supported.",
+                  "start": 0,
+                  "end": 1065
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt",
+                  "text": "Title: IBM TDWC prompts for ID and password every time an engine connection is made - United States\n\nText:\nsso TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Although you have already loggged on to Tivoli Dynamic Workload Console (TDWC), you are prompted for User Credentials each time you attempt to make an engine connection. \n\nCAUSE\nTivoli Workload Scheduler (TWS) and TDWC are installed in separated WebSphere Application Server (WAS) instances or on different workstations.\nFor TWS v9.1 and TDWC v9.1 and above, by default installation even on the same workstation, they are different WAS instances.\n\nRESOLVING THE PROBLEM\n \n\n * Share the engine connection credentials:\n\n\nTDWC > Manage Engines > Engine Connection Properties > Connection Credentials, at the right side check \"Share credentials\". \n\nNOTE: This will also share the engine connection user's rights with any other users. This means that users who have restricted rights defined in the TWS Security file will not work as expected. \n\nOR  * Enable Single Sign-On (SSO) between TDWC and TWS: \n\n\n",
+                  "start": 0,
+                  "end": 1058
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0001",
+                  "filename": "swg21316928.txt",
+                  "text": "name to the stanzas for all users that need to login to TWS through the TDWC / ISC interface will resolve this issue. \n\nPerform the following steps:\n\n1. Use the dumpsec command on the TWS MDM to create a text version of the TWS Security file. \n\n dumpsec > twsSec.orig \n\n cp twsSec.orig twsSec.new \n\n \n\n2. Modify the twsSec.new file so that a user stanza such as this has the master's CPU included. The CPU name can be specified or the wildcard character can be used. \n\n USER MAESTRO2\nCPU=F842+LOGON=f842\nBEGIN\n.....\n\n3. Where F842 is a Fault Tolerant Agent (FTA) workstation name and f842 is a valid user on the MDM host and the master's workstation name is MDM83 change the stanza from above to look like this:\n\nUSER MAESTRO2\nCPU=MDM83,F842+LOGON=f842\nBEGIN\n...\n\n- or -\n\nUSER MAESTRO2\nCPU=MDM@,F842+LOGON=f842\nBEGIN\n...\n\n- or -\n\nUSER MAESTRO2\nCPU=@+LOGON=f842\nBEGIN\n...\n\nNOTE: The point is to allow LOGON for the user in question on the Master.\n\n4. Save the changes in the file twsSec.new and load the changes using makesec:\n\nmakesec twsSec.new\n\n5. Perform a test connection from TDWC / ISC to the TWS engine specifying the user credentials in question.\n\n \n\nPRODUCT ALIAS/SYNONYM\n Maestro\nTWS\nTWA\nTDWC\nDWC",
+                  "start": 0,
+                  "end": 1206
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session.",
+                    "best": {
+                      "entailment": 0.0457565002143383,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine.",
+                    "best": {
+                      "entailment": 0.08250454813241959,
+                      "chunk_id": "doc_12007_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.",
+                    "best": {
+                      "entailment": 0.021227603778243065,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "To achieve this, follow these steps:",
+                    "best": {
+                      "entailment": 0.9009490609169006,
+                      "chunk_id": "doc_12007_chunk_0001"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Identify and close any existing browser sessions opened to the TDWC instance.",
+                    "best": {
+                      "entailment": 0.1009046733379364,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Attempt to log in again using the desired user ID.",
+                    "best": {
+                      "entailment": 0.015578795224428177,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "If the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+                    "best": {
+                      "entailment": 0.012051468715071678,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.012051441706717014,
+                "yes": 0.6976252198219299,
+                "no": 0.19372351467609406,
+                "uncertain": 0.10865127295255661
+              },
+              "tool_seconds": {
+                "search": 0.5481653999995615,
+                "generate": 8.290886799999498,
+                "verify": 0.827207900000758,
+                "evidence_audit": 0.2852491000003283
+              }
+            }
+          ],
+          "seconds": 9.666288899999927,
+          "rewrite_seconds": null,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q025",
+        "is_impossible": true,
+        "reference": "-",
+        "answer": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly. The JVM needs to have access to this directory to function correctly.",
+        "grade": {
+          "verdict": "NOT_APPLICABLE",
+          "reason": "No reference answer",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "We are experiencing issues after we cleared the  /tmp/javasharedresources location and restarted the jvm.\n\n\n\nWe experienced an issue when we cleared the /tmp/javasharedresources location and restarted jvm. We found a behavior where our website is serving a blank page and also cache monitor is not reflecting the statistics.\n\nPlease help us to understand why we cannot clear the /tmp/javasharedresources ?",
+        "trace": {
+          "answer": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly. The JVM needs to have access to this directory to function correctly.",
+          "reason": "accepted",
+          "sources": [
+            {
+              "chunk_id": "doc_19342_chunk_0001",
+              "filename": "swg21671740.txt"
+            },
+            {
+              "chunk_id": "doc_24721_chunk_0000",
+              "filename": "swg21999967.txt"
+            },
+            {
+              "chunk_id": "doc_11645_chunk_0001",
+              "filename": "swg21283827.txt"
+            }
+          ],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "We are experiencing issues after we cleared the  /tmp/javasharedresources location and restarted the jvm.\n\n\n\nWe experienced an issue when we cleared the /tmp/javasharedresources location and restarted jvm. We found a behavior where our website is serving a blank page and also cache monitor is not reflecting the statistics.\n\nPlease help us to understand why we cannot clear the /tmp/javasharedresources ?",
+              "sources": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt"
+                },
+                {
+                  "chunk_id": "doc_24721_chunk_0000",
+                  "filename": "swg21999967.txt"
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt"
+                }
+              ],
+              "candidate": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly. The JVM needs to have access to this directory to function correctly.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt",
+                  "text": "2. Add the following line after the line that was mentioned in the previous step: \n    chmod 1777 /tmp/javasharedresources\n\n\nCentral Server 2 and 4 \n\nOn Central Servers 2 and 4, Java runs under WebSphere Application Server. You can resolve the issue with the Java cache directory permissions by adding the following generic Java virtual machine argument to the servers: \n-Xshareclasses:none \n\n \n\nAfter you configure the argument and you restart WebSphere Application Server, the /temp/javasharedresources directory is not used. You can delete the directory on these two systems.The directory should not be automatically recreated after it has been deleted. \n\n \n\nThe generic JVM arguments are used to configure and adjust how the JVM functions. After the changes are made and applied, the server.xml file, which is the master configuration file, is updated. When the JVM is restarted, the new argument takes affect.\n\nUse the following steps to set the generic JVM arguments in the Administration Console for WebSphere Application Server on Central Server 2 and Central Server 4: \n\n",
+                  "start": 0,
+                  "end": 1080
+                },
+                {
+                  "chunk_id": "doc_24721_chunk_0000",
+                  "filename": "swg21999967.txt",
+                  "text": "Title: IBM Improve overall Streams performance on upgrade by clearing java class cache - United States\n\nText:\npeformance cache streams TECHNOTE (FAQ)\n\nQUESTION\n Why do you see a performance degredation with streamtool commands after a Streams upgrade? \n\nCAUSE\nThe java class cache is filled with old class files from the old product location, so new classes don't get cached\n\nANSWER\nIn order to populate the cache with the new classes you need to clear the java class cache. To do this perform the steps below. \n\n 1. List the class caches on each node with\n    $java -Xshareclasses:listAllCaches\n    Note the names of the caches that begin with com.ibm.streams \n 2.  Clear each of the streams java class caches on each node with\n    $ java -Xshareclasses:name=<cache_name>,destroy\n\n\nThis is done on all nodes. It can be done while streams is started but the new cleared cache won't be used until the process restarts, for example, new streamtool executions. It is not required to restart streams as the performance issue is only on process start. \n\nBelow is an example: \n\n$ java -Xshareclasses:listAllCaches \n\nListing all caches in cacheDir /tmp/javasharedresources/ \n\nCache name level cache-type feature OS shmid OS semid last detach time \n\n",
+                  "start": 0,
+                  "end": 1242
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt",
+                  "text": "de Agent is waiting for initialization. Sometimes you may see an actual error message pointing to the cache as the problem in the native_stderr.log. \nJava technology, IBM style: Class sharing [http://www.ibm.com/developerworks/java/library/j-ibmjava4/]\n\n\nANSWER\nTo resolve this issue we will need to clear the cache. \n\nYou can not delete the cache while any of the JVM's are running and using the cache. \n\nRun the following script from WAS_HOME/bin/clearClassCache.bat/sh [http://publib.boulder.ibm.com/infocenter/wasinfo/v6r1/topic/com.ibm.websphere.nd.doc/info/ae/ae/urun_rconfproc_jvm.html]. \n\n \n\n**For Windows the clearClassCache.bat may not work if customer is using Windows Services. They will need to follow the below steps: \n\nClear the following directory contents: \n\nFor Windows XP/Windows 2003: \n\nC:\\Documents and Settings\\DefaultUser\\Local Settings\\ ApplicationData\\javasharedresources\\ \n\nFor Window Vista/Windows 7/Windows 2008: \n\nC:\\Users\\[WSAS_User]\\AppData\\Local\\javasharedresources\\ \n\nFor Windows 64 bit machines check for this additional location\nC:\\Windows\\SysWOW64\\config\\systemprofile\\AppData\\Local\\javasharedresources\n\n**For Linux\n\nCheck under the /tmp directory for /javasharedresouces. If found, clear the contents.",
+                  "start": 0,
+                  "end": 1238
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly.",
+                    "best": {
+                      "entailment": 0.0007165165152400732,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "The JVM needs to have access to this directory to function correctly.",
+                    "best": {
+                      "entailment": 0.0035738544538617134,
+                      "chunk_id": "doc_19342_chunk_0001"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.004039591643959284,
+                "yes": 0.5444510579109192,
+                "no": 0.28690552711486816,
+                "uncertain": 0.16864344477653503
+              },
+              "tool_seconds": {
+                "search": 0.3150943999999072,
+                "generate": 2.162330199999815,
+                "verify": 0.4839185999999245,
+                "evidence_audit": 0.09283130000039819
+              }
+            }
+          ],
+          "seconds": 2.961378699999841,
+          "rewrite_seconds": null,
+          "retry_skipped": null
+        }
+      }
+    ],
+    "agent": [
+      {
+        "id": "TRAIN_Q169",
+        "is_impossible": true,
+        "reference": "-",
+        "answer": "INSUFFICIENT_INFORMATION",
+        "grade": {
+          "verdict": "NOT_APPLICABLE",
+          "reason": "No reference answer",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "What is right trace for investigate the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" in SystemOut.log\n\nHello, after upgrading from Websphere Process Server 7 to Business Process Manager Advanced - Process Server 8.5.6 we are seeing many CWTKE0021W in the SystemOut.log on two different test environments. We use Standalone LDAP repository.\nAccording to very brief (none) description at http://www-01.ibm.com/support/knowledgecenter/SS9KLH_8.5.6/com.ibm.wbpm.ref.doc/CWTKE0021W.html there should be further info in SystemOut.log (some exception I suppose) but in our case there is not - the logs are clear, the CWTKE0021W is only information. AFAIK we are not aware of any problems with our staff queries, so far it is only disturbing message in the logs but we want to get rid of them before we hit production with 8.5.6.\nI found the http://www-01.ibm.com/support/docview.wss but I guess that is not our case, we dont see any timeout messages in the logs.\nI wanted to enable the trace but Im not sure what trace string to use, there are many trace code packages which I consider as candidates (com.ibm.task., com.ibm.bpe.staff., com.ibm.bpe.query.*) but those enviroments are heavily used so I dont want to blindly enable all as I need to make smallest performance impact as possible.\nPlease could you advice with right trace string to use (or other means for resolving the problem without the traces) ?",
+        "trace": {
+          "answer": "INSUFFICIENT_INFORMATION",
+          "reason": "unsupported_claim",
+          "sources": [],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "What is right trace for investigate the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" in SystemOut.log\n\nHello, after upgrading from Websphere Process Server 7 to Business Process Manager Advanced - Process Server 8.5.6 we are seeing many CWTKE0021W in the SystemOut.log on two different test environments. We use Standalone LDAP repository.\nAccording to very brief (none) description at http://www-01.ibm.com/support/knowledgecenter/SS9KLH_8.5.6/com.ibm.wbpm.ref.doc/CWTKE0021W.html there should be further info in SystemOut.log (some exception I suppose) but in our case there is not - the logs are clear, the CWTKE0021W is only information. AFAIK we are not aware of any problems with our staff queries, so far it is only disturbing message in the logs but we want to get rid of them before we hit production with 8.5.6.\nI found the http://www-01.ibm.com/support/docview.wss but I guess that is not our case, we dont see any timeout messages in the logs.\nI wanted to enable the trace but Im not sure what trace string to use, there are many trace code packages which I consider as candidates (com.ibm.task., com.ibm.bpe.staff., com.ibm.bpe.query.*) but those enviroments are heavily used so I dont want to blindly enable all as I need to make smallest performance impact as possible.\nPlease could you advice with right trace string to use (or other means for resolving the problem without the traces) ?",
+              "sources": [
+                {
+                  "chunk_id": "doc_24411_chunk_0017",
+                  "filename": "swg21995397.txt"
+                },
+                {
+                  "chunk_id": "doc_14326_chunk_0002",
+                  "filename": "swg21468819.txt"
+                },
+                {
+                  "chunk_id": "doc_11953_chunk_0005",
+                  "filename": "swg21313113.txt"
+                }
+              ],
+              "candidate": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:\n\ncom.ibm.bpe.staff.*\n\nThis trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments. By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_24411_chunk_0017",
+                  "filename": "swg21995397.txt",
+                  "text": " if you are using Advanced format for your SystemOut.log / trace.log: \n\nApplies to: \nAll currently supported WebSphere Application Server releases. \n\nChange your log/trace format to Advanced. The Advanced format contains the full thread name, as does the javacore. \n\nAdvanced format Log: \n\n[4/14/11 9:41:45:218 EDT] 00000021 W UOW= source=com.ibm.somelogger.QuickLogTest org= prod= component= thread=[WebContainer : 4] \nThe javacore contains the same thread name: \n\n3XMTHREADINFO \"WebContainer : 4\" J9VMThread:0x1578D700, j9thread_t:0x150D0D04, java/lang/Thread:0x02517CE0, state:R, prio=5\n3XMTHREADINFO1 (native thread ID:0x15B0, native priority:0x5, native policy:UNKNOWN)\n3XMTHREADINFO3 Java callstack:\n4XESTACKTRACE at com/ibm/io/async/AsyncLibrary.aio_getioev2(Native Method) \nWhat to do next \nIf the preceding troubleshooting did not help solve your problem, see the Mustgather [http://www-01.ibm.com/support/docview.wss?uid=swg21321060]for logging problems to continue investigation.",
+                  "start": 0,
+                  "end": 990
+                },
+                {
+                  "chunk_id": "doc_14326_chunk_0002",
+                  "filename": "swg21468819.txt",
+                  "text": "root>/logs/WebSphere_Portal/SystemOut.log\n-<wp_profile_root>/logs/WebSphere_Portal/SystemErr.log\n-<wp_profile_root>/logs/WebSphere_Portal/trace.log \n\nBe certain to indicate the relevant details (date and time, test case, user ID, etc) to IBM Support in your communications, and use specific entries from the log to illustrate the problem reported if possible. \n\nNote: Ideally trace files should contain only the trace output for the application in question, although this is not always possible.\n\n2. Confirm environmental information where you encountered the problem: \n\n-WebSphere Application Server version \n-WebSphere Portal version (standalone? test environment?), \n-WebSphere Application Server Developer and Rational Application Developer versions if applicable, \n-Any fixes, fixpacks applied (send event.history for both WebSphere Application Server and WebSphere Portal)\n\n3. Collect and submit logs and configuration data\n\n- Reproduce the problem.\n\n- Run the following script from <wp_profile>/PortalServer/bin to collect the data:\n\nWindows: wpcollector.bat\nLinux/Unix/i: wpcollector.sh\n\n",
+                  "start": 0,
+                  "end": 1096
+                },
+                {
+                  "chunk_id": "doc_11953_chunk_0005",
+                  "filename": "swg21313113.txt",
+                  "text": "l:com.ibm.wps.auth.*=all:\ncom.ibm.wps.state.services.SessionSuspendResumeServiceImpl=all:\ncom.ibm.ws.session.*=all:com.ibm.ws.webcontainer.srt.*=all\n\n4. Click the Add icon. Enable Tracing updates the field Current trace settings.\n\nNote: Restarting WebSphere Portal will remove traces that were set by using the Enable Tracing Administration portlet.\n\nII. Collecting and submitting logs and configuration data \n\n1. Reproduce the problem and immediately copy (if possible) the trace logs to prevent rolling over. Confirm that the timestamp for the issue is included in the trace logs, and then collect the following information for review: \n\n * Step-by-step details of test case including screenshots, user ID, and approximate timestamps \n * <WP_profile_root>/logs/WebSphere_Portal/SystemOut.log \n * <WP_profile_root>/logs/WebSphere_Portal/SystemErr.log \n * <WP_profile_root>/logs/WebSphere_Portal/trace.log (s) \n * <WP_profile_root>/PortalServer/log/VersionInfo.log \n * <WP_profile_root>/config/cells/<cellname>/security.xml \n * <WP_profile_root>/config/cells/<cellname>/nodes/<nodename>/servers/WebSphere_Portal/resources.xml (located in /clusters/<cluster_name> for clustered server) \n",
+                  "start": 0,
+                  "end": 1186
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "Based on the provided information, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue would be:",
+                    "best": {
+                      "entailment": 0.7393519878387451,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "com.ibm.bpe.staff.*",
+                    "best": {
+                      "entailment": 0.29110127687454224,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "This trace string targets the BPEL process engine staff-related components, which may provide more detailed information about the staff query results and potential issues related to expired assignments.",
+                    "best": {
+                      "entailment": 0.053678855299949646,
+                      "chunk_id": "doc_24411_chunk_0017"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "By enabling this trace level, you can gather more specific error messages or exceptions that might give clues about why the refresh operation is failing.",
+                    "best": {
+                      "entailment": 0.00834663212299347,
+                      "chunk_id": "doc_11953_chunk_0005"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.00808592140674591,
+                "yes": 0.9752544164657593,
+                "no": 0.021546177566051483,
+                "uncertain": 0.0031994073651731014
+              },
+              "tool_seconds": {
+                "search": 0.6845993999995699,
+                "generate": 6.223883300000125,
+                "verify": 0.8164444000003641,
+                "evidence_audit": 0.1787363000003097
+              }
+            },
+            {
+              "strategy": "stage3",
+              "query": "What is right trace for investigate the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" in SystemOut.log Hello, after upgrading from Websphere Process Server 7 to Business Process Manager Advanced - Process Server 8.5.6 we are seeing many CWTKE0021W in the SystemOut.log on two different test environments. According to very brief (none) description at http://www-01.ibm.com/support/knowledgecenter/SS9KLH_8.5.6/com.ibm.wbpm.ref.doc/CWTKE0021W.html there should be further info in SystemOut.log (some exception I suppose) but in our case there is not - the logs are clear, the CWTKE0021W is only information.",
+              "sources": [
+                {
+                  "chunk_id": "doc_13938_chunk_0001",
+                  "filename": "swg21448425.txt"
+                },
+                {
+                  "chunk_id": "doc_14903_chunk_0001",
+                  "filename": "swg21498277.txt"
+                },
+                {
+                  "chunk_id": "doc_19559_chunk_0000",
+                  "filename": "swg21675325.txt"
+                }
+              ],
+              "candidate": "Based on the retrieved documents, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue is:\n\n*=info:com.ibm.ws.sibx.*=all:com.ibm.wsspi.sibx.*=all:com.ibm.websphere.sibx.*=all:com.ibm.ws.sib.processor.utils.UserTrace=all:com.ibm.wbiserver.transform.*=all\n\nThis trace string enables detailed logging for various components related to SIBX, WS-Security, and SIB processor utilities, which may help identify the cause of the expired token issues.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_13938_chunk_0001",
+                  "filename": "swg21448425.txt",
+                  "text": "or some systems, this chunk size may not be small enough.\n\nDIAGNOSING THE PROBLEM\nIf the resolution of staff queries takes too long the transaction \n\ntimeout can be exceeded leading to rollbacks, messages on the HTM Hold \nQueue and staff queries not being refreshed. Symptoms similar to the \nfollowing will be seen in the SystemOut.log: \n\nCWTKE0073I: The people assignment refresh daemon (staff query refresh \ndaemon) has completed 100 of 909 refresh operations. \n[9/15/10 19:52:40:479 PDT] 00001936 ExceptionUtil E CNTR0019E: EJB \nthrew an unexpected (non-declared) exception during invocation of method \n\"executeInTx\". Exception data: \ncom.ibm.websphere.csi.CSITransactionRolledbackException: Transaction \nrolled back; nested exception is: \njavax.transaction.TransactionRolledbackException: Transaction is marked \nrollback only due to timeout \nat \ncom.ibm.ejs.csi.TransactionControlImpl.completeTxTimeout(TransactionCont \nrolImpl.java:1403) \nat \ncom.ibm.ejs.csi.TransactionControlImpl.preInvoke(TransactionControlImpl. \njava:295) \nat com.ibm.ejs.csi.UOWControlImpl.preInvoke(UOWControlImpl.java:253) \nat \ncom.ibm.ejs.container.EJSContainer.preInvokeActivate(EJSContainer.java:3 \n468) \n",
+                  "start": 0,
+                  "end": 1187
+                },
+                {
+                  "chunk_id": "doc_14903_chunk_0001",
+                  "filename": "swg21498277.txt",
+                  "text": "diation. Two different digest values (part of the SCA message security header) are seen for the request and response message in the mediation flow.\n\n\nCAUSE\nThe exceptions are thrown immediately after the LTPA Token Timeout value is reached, which suggests that the Timeoutleniency value is not taken into account at all. This scenario occurs because the digest check returns a false value. As a result of the SCA security implementation, the LTPA Token is not refreshed after it has expired. Consequently, you see the warning messages and TokenExpiredExceptions exceptions.\n\n\nDIAGNOSING THE PROBLEM\nThe SystemOut.log file shows the previously mentioned SECJ0371W warning message. \n\nIn addition, you can enable the following trace string on the server, reproduce the issue, and check the trace.log file for the digest values:\n*=info:com.ibm.ws.sibx.*=all:com.ibm.wsspi.sibx.*=all:com.ibm.websphere.sibx.*=all:com.ibm.ws.sib.processor.utils.UserTrace=all:com.ibm.wbiserver.transform.*=all \n\nIf the values from the request and response message for the explained scenario are different and you see 'digestChecked = false' for the SCA message in question, you might have run into the described issue.\n\n\n",
+                  "start": 0,
+                  "end": 1198
+                },
+                {
+                  "chunk_id": "doc_19559_chunk_0000",
+                  "filename": "swg21675325.txt",
+                  "text": "Title: IBM Unexpected WebSphere Application Server warnings about expired LPTA tokens and asynchronous processing can exist in the SystemOut.log file for the Process Center in IBM Business Process Manager (BPM) Advanced - United States\n\nText:\nibpma855relnotes; LTPA; asynchronous servlet; Process Designer; SECJ0371W; SRVE8092W TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n In IBM Business Process Manager (BPM) Advanced, if the Process Designer web editor is open for a long period of time, you might notice unexpected messages in the SystemOut.log file for the Process Center. For eample, you might see 0000035e, SRVE8092W, 000001b0, or SECJ0371W messages. \n\nSYMPTOM\nThe following text displays with the previously mentioned error codes: \n\n0000035e async W com.ibm.ws.webcontainer.async.ListenerHelper _invokeAsyncErrorHandling \nSRVE8092W: An exception occurred invoking the async error mechanism.\n000001b0 LTPAServerObj W\nSECJ0371W: Validation of the LTPA token failed because the token expired\n\nThe full message text is similar to the following text:\n\n[4/15/14 10:03:03:611 CEST] 0000035e asyncW com.ibm.ws.webcontainer.async.ListenerHelper _invokeAsyncErrorHandling SRVE8092W: An exception occurred invoking the asyncerror mechanism. \n\n",
+                  "start": 0,
+                  "end": 1242
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "Based on the retrieved documents, the appropriate trace string to use for investigating the \"CWTKE0021W: The expired people assignment (staff query result) cannot be refreshed\" issue is:",
+                    "best": {
+                      "entailment": 0.1262148916721344,
+                      "chunk_id": "doc_14903_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "*=info:com.ibm.ws.sibx.*=all:com.ibm.wsspi.sibx.*=all:com.ibm.websphere.sibx.*=all:com.ibm.ws.sib.processor.utils.UserTrace=all:com.ibm.wbiserver.transform.*=all",
+                    "best": {
+                      "entailment": 0.9776949286460876,
+                      "chunk_id": "doc_19559_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "This trace string enables detailed logging for various components related to SIBX, WS-Security, and SIB processor utilities, which may help identify the cause of the expired token issues.",
+                    "best": {
+                      "entailment": 0.2475278526544571,
+                      "chunk_id": "doc_14903_chunk_0001"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.12621553242206573,
+                "yes": 0.872352659702301,
+                "no": 0.11090719699859619,
+                "uncertain": 0.016740066930651665
+              },
+              "tool_seconds": {
+                "search": 0.32516949999990175,
+                "generate": 7.142584199999874,
+                "verify": 0.824527599999783,
+                "evidence_audit": 0.12803839999924094
+              }
+            }
+          ],
+          "seconds": 16.331989899999826,
+          "rewrite_seconds": 0.007850799999687297,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q270",
+        "is_impossible": false,
+        "reference": "To work around the limitation, when you add people from the clipboard, add fewer than 1000 people at one time.",
+        "answer": "INSUFFICIENT_INFORMATION",
+        "grade": {
+          "verdict": "REFUSED",
+          "reason": "Exact refusal marker",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "How to resolve \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\"\n\n\n\nWhen trying to add people to a matter request when there are more than 1000 people in the clipboard, the following error is reported:\n\nAn unexpected error occurred. Contact your system administrator. ICWPA1001E\"",
+        "trace": {
+          "answer": "INSUFFICIENT_INFORMATION",
+          "reason": "unsupported_claim",
+          "sources": [],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How to resolve \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\"\n\n\n\nWhen trying to add people to a matter request when there are more than 1000 people in the clipboard, the following error is reported:\n\nAn unexpected error occurred. Contact your system administrator. ICWPA1001E\"",
+              "sources": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt"
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt"
+                },
+                {
+                  "chunk_id": "doc_06259_chunk_0001",
+                  "filename": "swg1LO77915.txt"
+                }
+              ],
+              "candidate": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt",
+                  "text": "Title: IBM Known limitation: You cannot add people to a matter request if there are more than 1000 people selected in the clipboard. - United States\n\nText:\n PRODUCT DOCUMENTATION\n\nABSTRACT\n If you try to add people to a matter request when there are more than 1000 people in the clipboard, the following error will occur:\nAn unexpected error occurred.\nContact your system administrator.\nICWPA1001E \n\nCONTENT\nTo work around the limitation, when you add people from the clipboard, add fewer than 1000 people at one time.",
+                  "start": 0,
+                  "end": 518
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt",
+                  "text": "Title: IBM HE12432: UNEXPECTED ERROR IS THROWN IN ATLAS WHEN YOU CLICK EDIT WHILE METRICS TAB IS SELECTED IN THE MATTER DASHBOARD - United States\n\nText:\n  A FIX IS AVAILABLE\nDownload IBM Atlas Policy Suite Version 6.0.3 Fix Pack 3 [http://www-01.ibm.com/support/docview.wss?uid=swg24041515]\n\n\nSUBSCRIBE\nYou can track all active APARs for this component.\n\n\n\nAPAR STATUS\n * CLOSED AS PROGRAM ERROR.\n    \n   \n   \n\nERROR DESCRIPTION\n *  An error  with the message \"ICWPA1001E An unexpected error\n   occurred\" is thrown in Atlas when you click edit while\n   metrics tab is selected in the Matter Dashboard\n   \n   \n    \n   \n   \n\nLOCAL FIX\n *  Use the exceptions and scheduled events tabs to edit the matter\n   \n   \n    \n   \n   \n\nPROBLEM SUMMARY\n *  When a user opens a matter and clicks on the Metrics tab and\n   then clicks on the Edit link (to edit the matter), they recieve\n   the error below.\n   \n   ICWPA1001E An unexpected error occurred.\n   An unexpected error occurred.\n   Contact your system administrator.\n   \n   This only happens when you are clicking on the Edit link from\n   the Metrics tab. Does not happen from the other 2 tabs at the\n   Dashboard.\n   \n   \n    \n   \n   \n\n",
+                  "start": 0,
+                  "end": 1180
+                },
+                {
+                  "chunk_id": "doc_06259_chunk_0001",
+                  "filename": "swg1LO77915.txt",
+                  "text": "le\n   handler\n   at https://myadpdev.adpcorp.com/communities/calendar/handleEvent [https://myadpdev.adpcorp.com/communities/calendar/handleEvent]\n   \n   returned bad response: 500 - Internal Server Error\n   [XXXXXXXXXXXXXXXXX] 00000082 AddWidgetActi E\n   com.ibm.lconn.widgets.actions.AddWidgetAction execute\n   CLFWZ0026E: An\n   unexpected error has occurred. Please contact your system\n   administrator.\n   \n   com.ibm.lconn.widgets.model.RemoteCommunicationException:\n   CLFWZ0026E:\n   An unexpected error has occurred. Please contact your system\n   administrator.\n   at\n   com.ibm.lconn.widgets.service.EventPropagater.postRemoteEvent(Ev\n   entPropa\n   gater.java:565)\n   \n   Symption:-\n   /handleEvent for adding calendar widget to Communities  is\n   protected by role \"everyone\".\n   \n   Resolution:-\n   Apply this iFix which updates the role to \"widget-admin\".\n   \n   \n    \n   \n   \n\nLOCAL FIX\n\nPROBLEM SUMMARY\n *  Fixed in 4.5 CR3\n   \n   \n    \n   \n   \n\nPROBLEM CONCLUSION\n *   Fixed in 4.5 CR3\n   \n   \n    \n   \n   \n\nTEMPORARY FIX\n\nCOMMENTS\n\n",
+                  "start": 0,
+                  "end": 1047
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The error message \"An unexpected error occurred.",
+                    "best": {
+                      "entailment": 0.9679657220840454,
+                      "chunk_id": "doc_06259_chunk_0001"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Contact your system administrator.",
+                    "best": {
+                      "entailment": 0.42234569787979126,
+                      "chunk_id": "doc_06259_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "ICWPA1001E\" typically indicates that there was an internal server error during the attempt to add people to a matter request when there were more than 1000 people in the clipboard.",
+                    "best": {
+                      "entailment": 0.023568715900182724,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+                    "best": {
+                      "entailment": 0.9531210660934448,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.02356879971921444,
+                "yes": 0.9722154140472412,
+                "no": 0.01646854728460312,
+                "uncertain": 0.011316094547510147
+              },
+              "tool_seconds": {
+                "search": 0.25989769999978307,
+                "generate": 4.575921799999378,
+                "verify": 0.4934551999995165,
+                "evidence_audit": 0.16868929999964166
+              }
+            },
+            {
+              "strategy": "stage3",
+              "query": "ICWPA1001E\" When trying to add people to a matter request when there are more than 1000 people in the clipboard, the following error is reported: An unexpected error occurred. ICWPA1001E\"",
+              "sources": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt"
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt"
+                },
+                {
+                  "chunk_id": "doc_01334_chunk_0000",
+                  "filename": "swg1HE12427.txt"
+                }
+              ],
+              "candidate": "The error message \"An unexpected error occurred. Contact your system administrator. ICWPA1001E\" typically indicates that there was an unexpected error during the operation of adding people to a matter request when there were more than 1000 people in the clipboard. To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_28144_chunk_0000",
+                  "filename": "swg27046675.txt",
+                  "text": "Title: IBM Known limitation: You cannot add people to a matter request if there are more than 1000 people selected in the clipboard. - United States\n\nText:\n PRODUCT DOCUMENTATION\n\nABSTRACT\n If you try to add people to a matter request when there are more than 1000 people in the clipboard, the following error will occur:\nAn unexpected error occurred.\nContact your system administrator.\nICWPA1001E \n\nCONTENT\nTo work around the limitation, when you add people from the clipboard, add fewer than 1000 people at one time.",
+                  "start": 0,
+                  "end": 518
+                },
+                {
+                  "chunk_id": "doc_01336_chunk_0000",
+                  "filename": "swg1HE12432.txt",
+                  "text": "Title: IBM HE12432: UNEXPECTED ERROR IS THROWN IN ATLAS WHEN YOU CLICK EDIT WHILE METRICS TAB IS SELECTED IN THE MATTER DASHBOARD - United States\n\nText:\n  A FIX IS AVAILABLE\nDownload IBM Atlas Policy Suite Version 6.0.3 Fix Pack 3 [http://www-01.ibm.com/support/docview.wss?uid=swg24041515]\n\n\nSUBSCRIBE\nYou can track all active APARs for this component.\n\n\n\nAPAR STATUS\n * CLOSED AS PROGRAM ERROR.\n    \n   \n   \n\nERROR DESCRIPTION\n *  An error  with the message \"ICWPA1001E An unexpected error\n   occurred\" is thrown in Atlas when you click edit while\n   metrics tab is selected in the Matter Dashboard\n   \n   \n    \n   \n   \n\nLOCAL FIX\n *  Use the exceptions and scheduled events tabs to edit the matter\n   \n   \n    \n   \n   \n\nPROBLEM SUMMARY\n *  When a user opens a matter and clicks on the Metrics tab and\n   then clicks on the Edit link (to edit the matter), they recieve\n   the error below.\n   \n   ICWPA1001E An unexpected error occurred.\n   An unexpected error occurred.\n   Contact your system administrator.\n   \n   This only happens when you are clicking on the Edit link from\n   the Metrics tab. Does not happen from the other 2 tabs at the\n   Dashboard.\n   \n   \n    \n   \n   \n\n",
+                  "start": 0,
+                  "end": 1180
+                },
+                {
+                  "chunk_id": "doc_01334_chunk_0000",
+                  "filename": "swg1HE12427.txt",
+                  "text": "Title: IBM HE12427: Error occurs when User goes to Matter > Holds > <Hold_Notice>>Rules>Recipients page. - United States\n\nText:\n  DIRECT LINKS TO FIXES\n6.0.3.3-ATLAS-IF001-README.pdf [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3.3-ATLAS-IF001-README&source=SAR]\n6.0.3.3-ATLAS-IF001 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3.3-ATLAS-IF001&source=SAR]\nDownload IBM Atlas Policy Suite V6.0.3.3 Interim Fix 1 [http://www-01.ibm.com/support/docview.wss?uid=swg24042026]\n\n\nSUBSCRIBE\nYou can track all active APARs for this component.\n\n\n\nAPAR STATUS\n * CLOSED AS PROGRAM ERROR.\n    \n   \n   \n\nERROR DESCRIPTION\n *  When a user goes to the Matter > Holds > <hold_notice> > Rules >\n   Recipients page, an error \"ICWPA1001E An unexpected error\n   occurred. Contact your system administrator\" appears.\n   \n   The logs show the following stack trace:\n   2015-10-05 10:01:38,796!ERROR http-/9.30.55.24:8080-8       ?!\n   doFilter(): Rethrowing Exception = JasperException:\n   java.lang.NumberFormatException: For input string: \"null\"\n   .\n   .\n",
+                  "start": 0,
+                  "end": 1242
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The error message \"An unexpected error occurred.",
+                    "best": {
+                      "entailment": 0.986315131187439,
+                      "chunk_id": "doc_01334_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Contact your system administrator.",
+                    "best": {
+                      "entailment": 0.046860937029123306,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "ICWPA1001E\" typically indicates that there was an unexpected error during the operation of adding people to a matter request when there were more than 1000 people in the clipboard.",
+                    "best": {
+                      "entailment": 0.8519003987312317,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "To work around this limitation, it is recommended to add fewer than 1000 people at once when attempting to add them to a matter request.",
+                    "best": {
+                      "entailment": 0.9531210660934448,
+                      "chunk_id": "doc_28144_chunk_0000"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.8519001603126526,
+                "yes": 0.9727392792701721,
+                "no": 0.017268190160393715,
+                "uncertain": 0.009992450475692749
+              },
+              "tool_seconds": {
+                "search": 0.2733071000002383,
+                "generate": 4.482518100000561,
+                "verify": 0.5914898999999423,
+                "evidence_audit": 0.18755419999979495
+              }
+            }
+          ],
+          "seconds": 11.034787400000823,
+          "rewrite_seconds": 0.0018368000000918983,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q113",
+        "is_impossible": false,
+        "reference": "In Atlas 6.0.3.3, the Atlas Extensions logging configuration has moved to log4j.properties file. \n\n 1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder \n 2. Edit log4.properties file \n 3. Update the path Information for the following three properties  1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log \n     2. log4j.appender.PERSON_APPENDER.File=person_adapter.log \n     3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n    \n    \n 4. Save the file \n 5. Restart Atlas application server",
+        "answer": "INSUFFICIENT_INFORMATION",
+        "grade": {
+          "verdict": "REFUSED",
+          "reason": "Exact refusal marker",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "How do I configure logging for Atlas Extensions in Atlas 6.0.3.3?\n\nHow do I configure logging for Atlas Extensions in Atlas 6.0.3.3?",
+        "trace": {
+          "answer": "INSUFFICIENT_INFORMATION",
+          "reason": "unsupported_claim",
+          "sources": [],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How do I configure logging for Atlas Extensions in Atlas 6.0.3.3?\n\nHow do I configure logging for Atlas Extensions in Atlas 6.0.3.3?",
+              "sources": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt"
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt"
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt"
+                }
+              ],
+              "candidate": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:\n\n1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder.\n2. Edit log4.properties file.\n3. Update the paths for the following three properties:\n   - log4j.appender.MATTER_APPENDER.File=matter_adapter.log\n   - log4j.appender.PERSON_APPENDER.File=person_adapter.log\n   - log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n4. Save the file.\n5. Restart Atlas application server.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt",
+                  "text": "Title: IBM Configuring logging for Atlas Extensions in Atlas 6.0.3.3 - United States\n\nText:\n TECHNOTE (FAQ)\n\nQUESTION\n How do I configure logging for Atlas Extensions in Atlas 6.0.3.3? \n\nCAUSE\nAtlas Extensions log files are not being generated\n\nANSWER\nIn Atlas 6.0.3.3, the Atlas Extensions logging configuration has moved to log4j.properties file. \n\n 1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder \n 2. Edit log4.properties file \n 3. Update the path Information for the following three properties  1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log \n     2. log4j.appender.PERSON_APPENDER.File=person_adapter.log \n     3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n    \n    \n 4. Save the file \n 5. Restart Atlas application server",
+                  "start": 0,
+                  "end": 769
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt",
+                  "text": "Title: IBM HE12524: Document the steps to run the Upgrade Scripts for Atlas Extensions in Atlas 6.0.3.3. - United States\n\nText:\n  DIRECT LINKS TO FIXES\n6.0.3-ATLAS-WINDOWS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-WINDOWS-FP0004&source=SAR]\n6.0.3-ATLAS-SOLARIS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-SOLARIS-FP0004&source=SAR]\n6.0.3-ATLAS-LINUX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-LINUX-FP0004&source=SAR]\n6.0.3-ATLAS-AIX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-AIX-FP0004&source=SAR]\n6.0.3.3-ATLAS-IF001-README.pdf [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3.3-ATLAS-IF001-README&source=SAR]\n",
+                  "start": 0,
+                  "end": 1194
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt",
+                  "text": "Title: IBM Adapters not showing up when logging into Atlas Extensions - United States\n\nText:\n TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n After logging into Atlas Extensions, the adapters (HRLoader, MatterLoad, OULoader) are not listed. \n\nCAUSE\nIncorrect syntax in the atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), or application server temp file issues.\n\nRESOLVING THE PROBLEM\nIf you've customized the <atlas install location./properties/atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), this situation is possible. Typically, the only customizations that should be necessary in these files is modifying CRON expressions in the atlas-quartz-jobs.xml file. After any changes are undone to these files, a restart of the AtlasExtensions application is necessary.\n\nIf you are certain that these files do not have any customization issues, or you have returned these files to their default settings and the issue persists, you will need to empty your Application Server's temporary directories.\n\nClear the application server cache by removing directories that are contained in the AtlasSuite profile (or domain) and the AtlasReports profile (or domain).\n\n",
+                  "start": 0,
+                  "end": 1182
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "To configure logging for Atlas Extensions in Atlas 6.0.3.3:",
+                    "best": {
+                      "entailment": 0.1663862019777298,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Navigate to <Atlas_Install_folder>/Atlas/Properties folder.",
+                    "best": {
+                      "entailment": 0.08566868305206299,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Edit log4.properties file.",
+                    "best": {
+                      "entailment": 0.14539167284965515,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Update the paths for the following three properties:",
+                    "best": {
+                      "entailment": 0.7315134406089783,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.MATTER_APPENDER.File=matter_adapter.log",
+                    "best": {
+                      "entailment": 0.7326067686080933,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.PERSON_APPENDER.File=person_adapter.log",
+                    "best": {
+                      "entailment": 0.7566858530044556,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "- log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log",
+                    "best": {
+                      "entailment": 0.7579003572463989,
+                      "chunk_id": "doc_01363_chunk_0000"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Save the file.",
+                    "best": {
+                      "entailment": 0.022797534242272377,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Restart Atlas application server.",
+                    "best": {
+                      "entailment": 0.948398232460022,
+                      "chunk_id": "doc_23347_chunk_0000"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.02391348034143448,
+                "yes": 0.9828921556472778,
+                "no": 0.01276554074138403,
+                "uncertain": 0.004342332947999239
+              },
+              "tool_seconds": {
+                "search": 0.23420639999949344,
+                "generate": 6.126586600000337,
+                "verify": 0.9062591000001703,
+                "evidence_audit": 0.38419750000048225
+              }
+            },
+            {
+              "strategy": "hybrid",
+              "query": "How do I configure logging for Atlas Extensions in Atlas 6.0.3.3?\n\nHow do I configure logging for Atlas Extensions in Atlas 6.0.3.3?",
+              "sources": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt"
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt"
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt"
+                }
+              ],
+              "candidate": null,
+              "input_documents": [
+                {
+                  "chunk_id": "doc_23347_chunk_0000",
+                  "filename": "swg21981881.txt",
+                  "text": "Title: IBM Configuring logging for Atlas Extensions in Atlas 6.0.3.3 - United States\n\nText:\n TECHNOTE (FAQ)\n\nQUESTION\n How do I configure logging for Atlas Extensions in Atlas 6.0.3.3? \n\nCAUSE\nAtlas Extensions log files are not being generated\n\nANSWER\nIn Atlas 6.0.3.3, the Atlas Extensions logging configuration has moved to log4j.properties file. \n\n 1. Navigate to <Atlas_Install_folder>/Atlas/Properties folder \n 2. Edit log4.properties file \n 3. Update the path Information for the following three properties  1. log4j.appender.MATTER_APPENDER.File=matter_adapter.log \n     2. log4j.appender.PERSON_APPENDER.File=person_adapter.log \n     3. log4j.appender.ORG_UNIT_APPENDER.File=org_unit_adapter.log\n    \n    \n 4. Save the file \n 5. Restart Atlas application server",
+                  "start": 0,
+                  "end": 769
+                },
+                {
+                  "chunk_id": "doc_01363_chunk_0000",
+                  "filename": "swg1HE12524.txt",
+                  "text": "Title: IBM HE12524: Document the steps to run the Upgrade Scripts for Atlas Extensions in Atlas 6.0.3.3. - United States\n\nText:\n  DIRECT LINKS TO FIXES\n6.0.3-ATLAS-WINDOWS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-WINDOWS-FP0004&source=SAR]\n6.0.3-ATLAS-SOLARIS-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-SOLARIS-FP0004&source=SAR]\n6.0.3-ATLAS-LINUX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-LINUX-FP0004&source=SAR]\n6.0.3-ATLAS-AIX-FP0004 [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3-ATLAS-AIX-FP0004&source=SAR]\n6.0.3.3-ATLAS-IF001-README.pdf [http://www.ibm.com/support/fixcentral/quickorder?product=ibm%2FInformation+Management%2FGlobal+Retention+Policy+and+Schedule+Management&fixids=6.0.3.3-ATLAS-IF001-README&source=SAR]\n",
+                  "start": 0,
+                  "end": 1194
+                },
+                {
+                  "chunk_id": "doc_23201_chunk_0000",
+                  "filename": "swg21980203.txt",
+                  "text": "Title: IBM Adapters not showing up when logging into Atlas Extensions - United States\n\nText:\n TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n After logging into Atlas Extensions, the adapters (HRLoader, MatterLoad, OULoader) are not listed. \n\nCAUSE\nIncorrect syntax in the atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), or application server temp file issues.\n\nRESOLVING THE PROBLEM\nIf you've customized the <atlas install location./properties/atlas-quartz-jobs.xml and/or atlas-quartz.properties file(s), this situation is possible. Typically, the only customizations that should be necessary in these files is modifying CRON expressions in the atlas-quartz-jobs.xml file. After any changes are undone to these files, a restart of the AtlasExtensions application is necessary.\n\nIf you are certain that these files do not have any customization issues, or you have returned these files to their default settings and the issue persists, you will need to empty your Application Server's temporary directories.\n\nClear the application server cache by removing directories that are contained in the AtlasSuite profile (or domain) and the AtlasReports profile (or domain).\n\n",
+                  "start": 0,
+                  "end": 1182
+                }
+              ],
+              "evidence_audit": null,
+              "generation_finish_reason": null,
+              "c1_decision": null,
+              "agent_decision": null,
+              "verification": null,
+              "tool_seconds": {
+                "search": 0.047647900000811205
+              }
+            }
+          ],
+          "seconds": 7.699893899999552,
+          "rewrite_seconds": 0.0009155999996437458,
+          "retry_skipped": "identical_context"
+        }
+      },
+      {
+        "id": "TRAIN_Q037",
+        "is_impossible": false,
+        "reference": "Only TIP version 2.1 and higher support multiple logins using same user Id. \n\nFollow below steps to configure Tivoli Integrated Portal to allow multiple users to log in using the same user Id and password. \n\n1. Log in as an administrative user. \n\n2. Navigate to: \n\ntip_home_dir/profiles/TIPProfile/config/cells/TIPCell/applications/isc.ear/deployments/isc/isclite.war/WEB-INF/ \n\n3. Edit consoleProperties.xml. \n\n4. Locate the property with a id attribute of ENABLE.CONCURRENT.LOGIN and set its value to true. \n\n5. Save the file and exit from the text editor. \n\n6. Restart TIP server.",
+        "answer": "INSUFFICIENT_INFORMATION",
+        "grade": {
+          "verdict": "REFUSED",
+          "reason": "Exact refusal marker",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "How can multiple TDWC users logon into TDWC with same TWS user id?\n\n\n\nGiven that one TDWC user is already accessing TDWC and a second TDWC user using the same logon id wants to logon to TDWC sees the following error:\n\nAnother user is currently logged in with the same user ID. Select from the following options:\n\n    List item\n\nLog out the other user with the same user ID. You can recover changes made during the other user's session.\n\n    List item\n\nReturn to the Login page and enter a different user ID.\n\nHow can multiple users logon without one user needing to logout?",
+        "trace": {
+          "answer": "INSUFFICIENT_INFORMATION",
+          "reason": "unsupported_claim",
+          "sources": [],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "How can multiple TDWC users logon into TDWC with same TWS user id?\n\n\n\nGiven that one TDWC user is already accessing TDWC and a second TDWC user using the same logon id wants to logon to TDWC sees the following error:\n\nAnother user is currently logged in with the same user ID. Select from the following options:\n\n    List item\n\nLog out the other user with the same user ID. You can recover changes made during the other user's session.\n\n    List item\n\nReturn to the Login page and enter a different user ID.\n\nHow can multiple users logon without one user needing to logout?",
+              "sources": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt"
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt"
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0001",
+                  "filename": "swg21316928.txt"
+                }
+              ],
+              "candidate": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session. According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine. This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.\n\nTo achieve this, follow these steps:\n\n1. Identify and close any existing browser sessions opened to the TDWC instance.\n2. Attempt to log in again using the desired user ID.\n\nIf the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt",
+                  "text": "Title: IBM TDWC logon fails no node found - United States\n\nText:\nwebui logon fails node TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Once we enter the username and password for a logon to the TDWC it returns error, \" WebGui: com.ibm.isclite.runtime.CoreException: no node found \". \n\nSYMPTOM\nTDWC logon failure, browser returns message :- \n\nWebGui: com.ibm.isclite.runtime.CoreException: no node found \n\n\nCAUSE\nThere is more than one browser session active to the same TDWC on the same physical server. The ISC runs as a finite-state machine. As a result, the same session on a windows machine is used when you open a second windows on the browser.\n\n\nENVIRONMENT\nInternet Explorer and/or Firefox on Windows.\n\n\n\nDIAGNOSING THE PROBLEM\nCheck the machine to see which browsers are already open, including the browser tabs. If you already have a browser session open to the TDWC then use that and do not start another.\n\n\n\nRESOLVING THE PROBLEM\nDo not have multiple browsers running on the same physical machine with connections to the same TDWC. This is not supported.",
+                  "start": 0,
+                  "end": 1065
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt",
+                  "text": "Title: IBM TDWC prompts for ID and password every time an engine connection is made - United States\n\nText:\nsso TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Although you have already loggged on to Tivoli Dynamic Workload Console (TDWC), you are prompted for User Credentials each time you attempt to make an engine connection. \n\nCAUSE\nTivoli Workload Scheduler (TWS) and TDWC are installed in separated WebSphere Application Server (WAS) instances or on different workstations.\nFor TWS v9.1 and TDWC v9.1 and above, by default installation even on the same workstation, they are different WAS instances.\n\nRESOLVING THE PROBLEM\n \n\n * Share the engine connection credentials:\n\n\nTDWC > Manage Engines > Engine Connection Properties > Connection Credentials, at the right side check \"Share credentials\". \n\nNOTE: This will also share the engine connection user's rights with any other users. This means that users who have restricted rights defined in the TWS Security file will not work as expected. \n\nOR  * Enable Single Sign-On (SSO) between TDWC and TWS: \n\n\n",
+                  "start": 0,
+                  "end": 1058
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0001",
+                  "filename": "swg21316928.txt",
+                  "text": "name to the stanzas for all users that need to login to TWS through the TDWC / ISC interface will resolve this issue. \n\nPerform the following steps:\n\n1. Use the dumpsec command on the TWS MDM to create a text version of the TWS Security file. \n\n dumpsec > twsSec.orig \n\n cp twsSec.orig twsSec.new \n\n \n\n2. Modify the twsSec.new file so that a user stanza such as this has the master's CPU included. The CPU name can be specified or the wildcard character can be used. \n\n USER MAESTRO2\nCPU=F842+LOGON=f842\nBEGIN\n.....\n\n3. Where F842 is a Fault Tolerant Agent (FTA) workstation name and f842 is a valid user on the MDM host and the master's workstation name is MDM83 change the stanza from above to look like this:\n\nUSER MAESTRO2\nCPU=MDM83,F842+LOGON=f842\nBEGIN\n...\n\n- or -\n\nUSER MAESTRO2\nCPU=MDM@,F842+LOGON=f842\nBEGIN\n...\n\n- or -\n\nUSER MAESTRO2\nCPU=@+LOGON=f842\nBEGIN\n...\n\nNOTE: The point is to allow LOGON for the user in question on the Master.\n\n4. Save the changes in the file twsSec.new and load the changes using makesec:\n\nmakesec twsSec.new\n\n5. Perform a test connection from TDWC / ISC to the TWS engine specifying the user credentials in question.\n\n \n\nPRODUCT ALIAS/SYNONYM\n Maestro\nTWS\nTWA\nTDWC\nDWC",
+                  "start": 0,
+                  "end": 1206
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The problem described involves two users trying to access the same instance of TDWC simultaneously, leading to a login failure due to the presence of another active session.",
+                    "best": {
+                      "entailment": 0.0457565002143383,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "According to Document 2, if both users are attempting to connect to the same TDWC instance via their respective browsers, they should first ensure that there is only one browser session active on the same physical machine.",
+                    "best": {
+                      "entailment": 0.08250454813241959,
+                      "chunk_id": "doc_12007_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "This prevents conflicts and allows them to proceed with logging in without encountering the \"no node found\" error.",
+                    "best": {
+                      "entailment": 0.021227603778243065,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "To achieve this, follow these steps:",
+                    "best": {
+                      "entailment": 0.9009490609169006,
+                      "chunk_id": "doc_12007_chunk_0001"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "Identify and close any existing browser sessions opened to the TDWC instance.",
+                    "best": {
+                      "entailment": 0.1009046733379364,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Attempt to log in again using the desired user ID.",
+                    "best": {
+                      "entailment": 0.015578795224428177,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "If the issue persists after closing all previous sessions, consider sharing the engine connection credentials or enabling Single Sign-On (SSO) between TDWC and",
+                    "best": {
+                      "entailment": 0.012051468715071678,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.012051441706717014,
+                "yes": 0.6976252198219299,
+                "no": 0.19372351467609406,
+                "uncertain": 0.10865127295255661
+              },
+              "tool_seconds": {
+                "search": 0.5481653999995615,
+                "generate": 8.290886799999498,
+                "verify": 0.827207900000758,
+                "evidence_audit": 0.2852491000003283
+              }
+            },
+            {
+              "strategy": "stage3",
+              "query": "How can multiple TDWC users logon into TDWC with same TWS user id? Given that one TDWC user is already accessing TDWC and a second TDWC user using the same logon id wants to logon to TDWC sees the following error: Another user is currently logged in with the same user ID.",
+              "sources": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt"
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt"
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0000",
+                  "filename": "swg21316928.txt"
+                }
+              ],
+              "candidate": "The problem described involves two users trying to log in to TDWC with the same TWS user ID, resulting in an error where another user is already logged in with the same user ID. According to Document 2, if both users are using the same TWS instance, they should share the engine connection credentials instead of having separate sessions. This can be done by checking the \"Share credentials\" option under the \"Manage Engines\" section in TDWC. Alternatively, enabling Single Sign-On (SSO) between TDWC and TWS could also solve the issue.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_17560_chunk_0000",
+                  "filename": "swg21624858.txt",
+                  "text": "Title: IBM TDWC logon fails no node found - United States\n\nText:\nwebui logon fails node TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Once we enter the username and password for a logon to the TDWC it returns error, \" WebGui: com.ibm.isclite.runtime.CoreException: no node found \". \n\nSYMPTOM\nTDWC logon failure, browser returns message :- \n\nWebGui: com.ibm.isclite.runtime.CoreException: no node found \n\n\nCAUSE\nThere is more than one browser session active to the same TDWC on the same physical server. The ISC runs as a finite-state machine. As a result, the same session on a windows machine is used when you open a second windows on the browser.\n\n\nENVIRONMENT\nInternet Explorer and/or Firefox on Windows.\n\n\n\nDIAGNOSING THE PROBLEM\nCheck the machine to see which browsers are already open, including the browser tabs. If you already have a browser session open to the TDWC then use that and do not start another.\n\n\n\nRESOLVING THE PROBLEM\nDo not have multiple browsers running on the same physical machine with connections to the same TDWC. This is not supported.",
+                  "start": 0,
+                  "end": 1065
+                },
+                {
+                  "chunk_id": "doc_21070_chunk_0000",
+                  "filename": "swg21699908.txt",
+                  "text": "Title: IBM TDWC prompts for ID and password every time an engine connection is made - United States\n\nText:\nsso TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n Although you have already loggged on to Tivoli Dynamic Workload Console (TDWC), you are prompted for User Credentials each time you attempt to make an engine connection. \n\nCAUSE\nTivoli Workload Scheduler (TWS) and TDWC are installed in separated WebSphere Application Server (WAS) instances or on different workstations.\nFor TWS v9.1 and TDWC v9.1 and above, by default installation even on the same workstation, they are different WAS instances.\n\nRESOLVING THE PROBLEM\n \n\n * Share the engine connection credentials:\n\n\nTDWC > Manage Engines > Engine Connection Properties > Connection Credentials, at the right side check \"Share credentials\". \n\nNOTE: This will also share the engine connection user's rights with any other users. This means that users who have restricted rights defined in the TWS Security file will not work as expected. \n\nOR  * Enable Single Sign-On (SSO) between TDWC and TWS: \n\n\n",
+                  "start": 0,
+                  "end": 1058
+                },
+                {
+                  "chunk_id": "doc_12007_chunk_0000",
+                  "filename": "swg21316928.txt",
+                  "text": "Title: IBM TDWC AWSUI0778E authentication failure - United States\n\nText:\nAWSWUI0778E; AWSUI0778E; AWSJCO028E; invalid; credentials; Security TECHNOTE (TROUBLESHOOTING)\n\nPROBLEM(ABSTRACT)\n The AWSUI0778E error occurs when the user specified does not have logon access to the master CPU and is attempting to connect to a Tivoli Workload Scheduler (TWS) engine defined in the Tivoli Dynamic Workload Console (TDWC)/ISC Console. \n\nSYMPTOM\nLogin to TDWC / ISC is successful, but login to the TWS engine from TDWC / ISC results in the above error. Also, look in the TWS WebSphere log: \n\n\nTWS v8.3 and v8.4:\n<TWSHome>/appserver/profiles/twsprofile/logs/server1/SystemOut.log\n\nTWS v8.5 and v8.5.1:\n<TWAHome>/eWAS/profiles/twaprofile/logs/twaserver<#>/SystemOut.log\n\nTWS v8.6: \n\n<InstallHome>/eWAS/profiles/TIPProfile/logs/server1/SystemOut.log\n\n....for entries such as:\n\n\"AWSJCO028E The object cannot be accessed because the user \"f842\" is not defined in the Security file. f842 staff,staff\"\n\n\nCAUSE\nTDWC / ISC to TWS Security requirements\n\n\nRESOLVING THE PROBLEM\nAdding the master's CPU name to the stanzas for all users that need to login to TWS through the TDWC / ISC interface will resolve this issue. \n\nPerform the following steps:\n\n",
+                  "start": 0,
+                  "end": 1230
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "The problem described involves two users trying to log in to TDWC with the same TWS user ID, resulting in an error where another user is already logged in with the same user ID.",
+                    "best": {
+                      "entailment": 0.06114652752876282,
+                      "chunk_id": "doc_12007_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "According to Document 2, if both users are using the same TWS instance, they should share the engine connection credentials instead of having separate sessions.",
+                    "best": {
+                      "entailment": 0.016211695969104767,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "This can be done by checking the \"Share credentials\" option under the \"Manage Engines\" section in TDWC.",
+                    "best": {
+                      "entailment": 0.009251902811229229,
+                      "chunk_id": "doc_17560_chunk_0000"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "Alternatively, enabling Single Sign-On (SSO) between TDWC and TWS could also solve the issue.",
+                    "best": {
+                      "entailment": 0.010044503025710583,
+                      "chunk_id": "doc_21070_chunk_0000"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.009251863695681095,
+                "yes": 0.8899978399276733,
+                "no": 0.07656148076057434,
+                "uncertain": 0.033440738916397095
+              },
+              "tool_seconds": {
+                "search": 0.471386999999595,
+                "generate": 5.818733200000679,
+                "verify": 0.6377631999994264,
+                "evidence_audit": 0.174474100000225
+              }
+            }
+          ],
+          "seconds": 17.060086200000114,
+          "rewrite_seconds": 0.0061054999996486,
+          "retry_skipped": null
+        }
+      },
+      {
+        "id": "TRAIN_Q025",
+        "is_impossible": true,
+        "reference": "-",
+        "answer": "INSUFFICIENT_INFORMATION",
+        "grade": {
+          "verdict": "NOT_APPLICABLE",
+          "reason": "No reference answer",
+          "raw": null,
+          "format_valid": null
+        },
+        "question": "We are experiencing issues after we cleared the  /tmp/javasharedresources location and restarted the jvm.\n\n\n\nWe experienced an issue when we cleared the /tmp/javasharedresources location and restarted jvm. We found a behavior where our website is serving a blank page and also cache monitor is not reflecting the statistics.\n\nPlease help us to understand why we cannot clear the /tmp/javasharedresources ?",
+        "trace": {
+          "answer": "INSUFFICIENT_INFORMATION",
+          "reason": "unsupported_claim",
+          "sources": [],
+          "attempts": [
+            {
+              "strategy": "stage3",
+              "query": "We are experiencing issues after we cleared the  /tmp/javasharedresources location and restarted the jvm.\n\n\n\nWe experienced an issue when we cleared the /tmp/javasharedresources location and restarted jvm. We found a behavior where our website is serving a blank page and also cache monitor is not reflecting the statistics.\n\nPlease help us to understand why we cannot clear the /tmp/javasharedresources ?",
+              "sources": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt"
+                },
+                {
+                  "chunk_id": "doc_24721_chunk_0000",
+                  "filename": "swg21999967.txt"
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt"
+                }
+              ],
+              "candidate": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly. The JVM needs to have access to this directory to function correctly.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt",
+                  "text": "2. Add the following line after the line that was mentioned in the previous step: \n    chmod 1777 /tmp/javasharedresources\n\n\nCentral Server 2 and 4 \n\nOn Central Servers 2 and 4, Java runs under WebSphere Application Server. You can resolve the issue with the Java cache directory permissions by adding the following generic Java virtual machine argument to the servers: \n-Xshareclasses:none \n\n \n\nAfter you configure the argument and you restart WebSphere Application Server, the /temp/javasharedresources directory is not used. You can delete the directory on these two systems.The directory should not be automatically recreated after it has been deleted. \n\n \n\nThe generic JVM arguments are used to configure and adjust how the JVM functions. After the changes are made and applied, the server.xml file, which is the master configuration file, is updated. When the JVM is restarted, the new argument takes affect.\n\nUse the following steps to set the generic JVM arguments in the Administration Console for WebSphere Application Server on Central Server 2 and Central Server 4: \n\n",
+                  "start": 0,
+                  "end": 1080
+                },
+                {
+                  "chunk_id": "doc_24721_chunk_0000",
+                  "filename": "swg21999967.txt",
+                  "text": "Title: IBM Improve overall Streams performance on upgrade by clearing java class cache - United States\n\nText:\npeformance cache streams TECHNOTE (FAQ)\n\nQUESTION\n Why do you see a performance degredation with streamtool commands after a Streams upgrade? \n\nCAUSE\nThe java class cache is filled with old class files from the old product location, so new classes don't get cached\n\nANSWER\nIn order to populate the cache with the new classes you need to clear the java class cache. To do this perform the steps below. \n\n 1. List the class caches on each node with\n    $java -Xshareclasses:listAllCaches\n    Note the names of the caches that begin with com.ibm.streams \n 2.  Clear each of the streams java class caches on each node with\n    $ java -Xshareclasses:name=<cache_name>,destroy\n\n\nThis is done on all nodes. It can be done while streams is started but the new cleared cache won't be used until the process restarts, for example, new streamtool executions. It is not required to restart streams as the performance issue is only on process start. \n\nBelow is an example: \n\n$ java -Xshareclasses:listAllCaches \n\nListing all caches in cacheDir /tmp/javasharedresources/ \n\nCache name level cache-type feature OS shmid OS semid last detach time \n\n",
+                  "start": 0,
+                  "end": 1242
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt",
+                  "text": "de Agent is waiting for initialization. Sometimes you may see an actual error message pointing to the cache as the problem in the native_stderr.log. \nJava technology, IBM style: Class sharing [http://www.ibm.com/developerworks/java/library/j-ibmjava4/]\n\n\nANSWER\nTo resolve this issue we will need to clear the cache. \n\nYou can not delete the cache while any of the JVM's are running and using the cache. \n\nRun the following script from WAS_HOME/bin/clearClassCache.bat/sh [http://publib.boulder.ibm.com/infocenter/wasinfo/v6r1/topic/com.ibm.websphere.nd.doc/info/ae/ae/urun_rconfproc_jvm.html]. \n\n \n\n**For Windows the clearClassCache.bat may not work if customer is using Windows Services. They will need to follow the below steps: \n\nClear the following directory contents: \n\nFor Windows XP/Windows 2003: \n\nC:\\Documents and Settings\\DefaultUser\\Local Settings\\ ApplicationData\\javasharedresources\\ \n\nFor Window Vista/Windows 7/Windows 2008: \n\nC:\\Users\\[WSAS_User]\\AppData\\Local\\javasharedresources\\ \n\nFor Windows 64 bit machines check for this additional location\nC:\\Windows\\SysWOW64\\config\\systemprofile\\AppData\\Local\\javasharedresources\n\n**For Linux\n\nCheck under the /tmp directory for /javasharedresouces. If found, clear the contents.",
+                  "start": 0,
+                  "end": 1238
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "It is not possible to clear the /tmp/javasharedresources location because doing so would cause the JVM to stop working properly.",
+                    "best": {
+                      "entailment": 0.0007165165152400732,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "The JVM needs to have access to this directory to function correctly.",
+                    "best": {
+                      "entailment": 0.0035738544538617134,
+                      "chunk_id": "doc_19342_chunk_0001"
+                    },
+                    "passed": false
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.004039591643959284,
+                "yes": 0.5444510579109192,
+                "no": 0.28690552711486816,
+                "uncertain": 0.16864344477653503
+              },
+              "tool_seconds": {
+                "search": 0.3150943999999072,
+                "generate": 2.162330199999815,
+                "verify": 0.4839185999999245,
+                "evidence_audit": 0.09283130000039819
+              }
+            },
+            {
+              "strategy": "stage3",
+              "query": "We are experiencing issues after we cleared the /tmp/javasharedresources location and restarted the jvm. us to understand why we cannot clear the /tmp/javasharedresources ?",
+              "sources": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt"
+                },
+                {
+                  "chunk_id": "doc_16682_chunk_0004",
+                  "filename": "swg21598372.txt"
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt"
+                }
+              ],
+              "candidate": "It is not possible to clear the /tmp/javasharedresources directory while any of the JVMs are running and using the cache. To resolve the issue, run the clearClassCache.bat/sh script from WAS_HOME/bin located at C:\\Program Files\\IBM\\WebSphere\\AppServer\\bin. For Windows users, they may need to manually clear the contents of the specified directories. On Linux, check the /tmp directory for javasharedresources and clear its contents.",
+              "input_documents": [
+                {
+                  "chunk_id": "doc_19342_chunk_0001",
+                  "filename": "swg21671740.txt",
+                  "text": "2. Add the following line after the line that was mentioned in the previous step: \n    chmod 1777 /tmp/javasharedresources\n\n\nCentral Server 2 and 4 \n\nOn Central Servers 2 and 4, Java runs under WebSphere Application Server. You can resolve the issue with the Java cache directory permissions by adding the following generic Java virtual machine argument to the servers: \n-Xshareclasses:none \n\n \n\nAfter you configure the argument and you restart WebSphere Application Server, the /temp/javasharedresources directory is not used. You can delete the directory on these two systems.The directory should not be automatically recreated after it has been deleted. \n\n \n\nThe generic JVM arguments are used to configure and adjust how the JVM functions. After the changes are made and applied, the server.xml file, which is the master configuration file, is updated. When the JVM is restarted, the new argument takes affect.\n\nUse the following steps to set the generic JVM arguments in the Administration Console for WebSphere Application Server on Central Server 2 and Central Server 4: \n\n",
+                  "start": 0,
+                  "end": 1080
+                },
+                {
+                  "chunk_id": "doc_16682_chunk_0004",
+                  "filename": "swg21598372.txt",
+                  "text": "ONMENT\nSametime System Console 8.5.2 on IBM i\n\n\n\nRESOLVING THE PROBLEM\nRemove/Delete temporary JVM files in the directory /tmp/javasharedresources. \n\nOnce cleared, clean up the failed SSC install and perform the install again. The WAS profile (dmgr) will now successfully start, allowing the install to complete.",
+                  "start": 0,
+                  "end": 312
+                },
+                {
+                  "chunk_id": "doc_11645_chunk_0001",
+                  "filename": "swg21283827.txt",
+                  "text": "de Agent is waiting for initialization. Sometimes you may see an actual error message pointing to the cache as the problem in the native_stderr.log. \nJava technology, IBM style: Class sharing [http://www.ibm.com/developerworks/java/library/j-ibmjava4/]\n\n\nANSWER\nTo resolve this issue we will need to clear the cache. \n\nYou can not delete the cache while any of the JVM's are running and using the cache. \n\nRun the following script from WAS_HOME/bin/clearClassCache.bat/sh [http://publib.boulder.ibm.com/infocenter/wasinfo/v6r1/topic/com.ibm.websphere.nd.doc/info/ae/ae/urun_rconfproc_jvm.html]. \n\n \n\n**For Windows the clearClassCache.bat may not work if customer is using Windows Services. They will need to follow the below steps: \n\nClear the following directory contents: \n\nFor Windows XP/Windows 2003: \n\nC:\\Documents and Settings\\DefaultUser\\Local Settings\\ ApplicationData\\javasharedresources\\ \n\nFor Window Vista/Windows 7/Windows 2008: \n\nC:\\Users\\[WSAS_User]\\AppData\\Local\\javasharedresources\\ \n\nFor Windows 64 bit machines check for this additional location\nC:\\Windows\\SysWOW64\\config\\systemprofile\\AppData\\Local\\javasharedresources\n\n**For Linux\n\nCheck under the /tmp directory for /javasharedresouces. If found, clear the contents.",
+                  "start": 0,
+                  "end": 1238
+                }
+              ],
+              "evidence_audit": {
+                "passed": false,
+                "reason": "unsupported_claim",
+                "missing_cves": [],
+                "claims": [
+                  {
+                    "claim": "It is not possible to clear the /tmp/javasharedresources directory while any of the JVMs are running and using the cache.",
+                    "best": {
+                      "entailment": 0.9505891799926758,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": true
+                  },
+                  {
+                    "claim": "To resolve the issue, run the clearClassCache.bat/sh script from WAS_HOME/bin located at C:\\Program Files\\IBM\\WebSphere\\AppServer\\bin.",
+                    "best": {
+                      "entailment": 0.010509336367249489,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "For Windows users, they may need to manually clear the contents of the specified directories.",
+                    "best": {
+                      "entailment": 0.05399831011891365,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": false
+                  },
+                  {
+                    "claim": "On Linux, check the /tmp directory for javasharedresources and clear its contents.",
+                    "best": {
+                      "entailment": 0.6949415802955627,
+                      "chunk_id": "doc_11645_chunk_0001"
+                    },
+                    "passed": true
+                  }
+                ],
+                "threshold": 0.5
+              },
+              "generation_finish_reason": null,
+              "c1_decision": "accepted",
+              "agent_decision": "unsupported_claim",
+              "verification": {
+                "grounding": 0.5192185640335083,
+                "yes": 0.8147162199020386,
+                "no": 0.06792912632226944,
+                "uncertain": 0.11735471338033676
+              },
+              "tool_seconds": {
+                "search": 0.2758665999999721,
+                "generate": 4.838483100000303,
+                "verify": 0.5068236000006436,
+                "evidence_audit": 0.18058810000002268
+              }
+            }
+          ],
+          "seconds": 8.85834960000011,
+          "rewrite_seconds": 0.0023070999995979946,
+          "retry_skipped": null
+        }
+      }
+    ]
+  }
+}

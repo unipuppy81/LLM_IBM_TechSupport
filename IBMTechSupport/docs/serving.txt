@@ -1,0 +1,260 @@
+IBM TechSupport — Stage 6 Serving 개발 기록
+작성 기준: 2026-11-30
+기록 방식: 단계별 구현, 실행 방법, 검증 결과, 한계를 아래에 순차적으로 추가한다.
+======================================================================
+
+1. 개발 목적 및 전체 순서
+----------------------------------------------------------------------
+Stage 5에서 구현한 LLM Tool Calling Agent/Harness를 HTTP API로 제공한다.
+기존 모델 및 검색 자산을 서버 시작 시 한 번 로딩하고 요청 간 재사용한다.
+답변 품질 튜닝은 보류하며, Serving에서는 실행 안정성 및 추론 자원 관리에 집중한다.
+
+6-1. FastAPI 연결 및 모델 재사용                  : 기본 구현 완료
+6-2. 동시 요청 처리 및 FIFO 대기열                 : 예정
+6-3. Streaming (검색·조회 진행 상태, 검증 후 답변)  : 예정
+6-4. 실패 처리 및 Worker 장애 대응·복구            : 예정
+6-5. 성능 측정 및 최적화                           : 예정
+
+======================================================================
+Stage 6-1. FastAPI 연결 및 모델 재사용
+======================================================================
+
+2. 구현 파일 및 라이브러리
+----------------------------------------------------------------------
+IBMTechSupport/scripts/agent/
+    agent_tool_calling.py   : 기존 Stage 5 Harness 및 모델 프로세스
+    serve_agent.py          : 신규 FastAPI 서버
+    test_serve_agent.py     : 신규 API 테스트
+
+기존 agent_tool_calling.py의 검색, 생성, 검증 및 도구 실행 정책은 변경하지 않았다.
+
+FastAPI : REST API 및 요청 데이터 검증
+Uvicorn : ASGI 서버 실행
+HTTPX   : FastAPI TestClient 기반 API 테스트
+Pydantic: 요청 스키마 정의 및 자료형 검증
+
+설치 명령어 (저장소 루트, .venv 활성화 상태):
+    python -m pip install fastapi uvicorn httpx
+
+3. 실행 아키텍처
+----------------------------------------------------------------------
+Client (PowerShell / Swagger UI)
+    -> FastAPI (/ask)
+    -> 입력 검증 및 Request ID 생성
+    -> 단일 실행 Lock 획득
+    -> 요청별 신규 Harness 인스턴스
+    -> 기존 ModelProcess (요청 간 재사용)
+    -> LLM 도구 선택 / 검색 / 문서 조회 / 근거 검증
+    -> 검증된 최종 답변 또는 거부 반환
+    -> Lock 해제
+
+ModelProcess 내부에서는 기존 Qwen, Embedding, FAISS/BM25 검색 시스템,
+Reranker 및 NLI 등 Stage 5 자산을 사용한다.
+모델 프로세스와 Harness는 multiprocessing Pipe를 통해 통신한다.
+
+4. 주요 구현 내용
+----------------------------------------------------------------------
+[서버 생명주기 및 모델 재사용]
+- FastAPI lifespan과 run_in_threadpool을 사용한다.
+- 서버 시작 시 build_worker()가 ModelProcess를 생성하고 app.state.worker에 저장한다.
+- 기존 프로젝트 경로와 로컬 모델 캐시를 사용한다.
+- Worker가 준비된 뒤 API 요청을 받는다.
+- 각 요청에서는 같은 Worker를 사용하고 Harness 인스턴스는 새로 생성한다.
+- 서버 종료 시 worker.close()로 모델 프로세스를 종료한다.
+
+[요청 상태 분리 및 GPU 실행 제어]
+- Harness.run()에서 history, trace, evidence, found, seen, stats를 요청별로 생성한다.
+- threading.Lock으로 Worker와 Pipe를 한 번에 하나의 요청만 사용하도록 제한한다.
+- 동기 /ask endpoint는 Starlette의 thread pool에서 실행된다.
+- Lock을 즉시 획득할 수 없는 요청은 503 worker_busy로 반환한다.
+- 아직 대기열은 없다. 동시 요청을 대기시키는 기능은 6-2에서 추가한다.
+- finally에서 Lock을 해제한다.
+
+[입력 및 출력 검증]
+- AskRequest.question은 문자열만 허용하며 길이는 1~6000자이다.
+- 앞뒤 공백을 제거하고 공백만 있는 질문은 거절한다.
+- 요청별 request_id(UUID)를 생성한다.
+- Harness의 answered 또는 model_refused 정상 종료만 성공 응답으로 반환한다.
+- 승인된 최종 답변 및 근거 식별자만 노출한다.
+- 검증 실패 후보, 내부 Controller 원문, trace, 문서 본문은 API 응답에 포함하지 않는다.
+- model_refused는 INSUFFICIENT_INFORMATION으로 반환한다.
+
+[기존 Harness의 실행 제한 — 코드 기본값]
+- 최대 Controller 단계: 10
+- 최대 도구 요청: 6
+- 연속 Invalid Action 제한: 3
+- 근거 문자 수 제한: 16000
+- Backend 호출 제한 시간: 90초
+- 문항 실행 제한 시간: 300초
+- Worker 시작 제한 시간: 300초
+위 값은 기존 Limits 설정을 재사용한 초기값이며 Serving 최적화 결과가 아니다.
+
+5. API 명세
+----------------------------------------------------------------------
+GET /health
+    status             : ready 또는 unavailable
+    worker_alive       : Worker 준비 여부
+    busy               : 요청 실행 Lock 점유 여부
+    startup_seconds    : 서버 시작 시 Worker 준비에 걸린 시간(초)
+    HTTP 200(ready) / 503(unavailable)
+
+POST /ask
+    요청 예시: {"question":"Does StoredIQ support TLS 1.2?"}
+    응답 항목:
+        request_id         : 요청 식별자
+        answer             : 승인된 답변 또는 INSUFFICIENT_INFORMATION
+        reason             : 종료 사유
+        normal_termination : 정상 종료 여부
+        sources            : evidence_id, chunk_id, filename
+        stats              : Controller / Tool / Verification 실행 통계
+        seconds            : API 함수 진입 이후 처리 시간(초)
+    HTTP 200: answered 또는 model_refused
+
+GET /docs
+    FastAPI Swagger UI. 브라우저에서 API 명세 확인 및 테스트 가능.
+
+실패 응답:
+    422 : 잘못된 입력 또는 empty_question
+    503 : worker_busy / worker_unavailable
+    504 : timeout
+    502 : Harness 비정상 종료 (예: invalid_action_limit)
+    500 : internal_error
+오류 발생 시 자체 오류 응답은 answer=null, normal_termination=false,
+request_id, reason, seconds를 반환한다. FastAPI 자체 입력 스키마 오류의
+422 응답은 기본 validation error 형식을 사용한다.
+시간 초과 시 Worker를 종료하고 이후 요청은 unavailable로 처리한다.
+현재 Worker 자동 재시작은 구현하지 않았다.
+
+6. 단위 및 API 통합 테스트
+----------------------------------------------------------------------
+실행 명령어:
+    $env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+    python -m unittest agent.test_serve_agent -v
+
+테스트 항목 (실제 Harness + FakeProcess, CUDA 불필요):
+    test_startup_reuse_and_shutdown
+        두 요청에서 Worker 생성 1회, 정상 응답, 근거 ID 반환, 종료 처리 확인.
+    test_validation
+        빈 문자열, 공백, 숫자, null, 6000자 초과 입력의 422 응답 확인.
+    test_refusal
+        model_refused 정상 종료 및 INSUFFICIENT_INFORMATION 반환 확인.
+    test_invalid_action
+        invalid_action_limit 발생 시 HTTP 502 반환 확인.
+    test_timeout_and_unavailable
+        HTTP 504, Worker 종료, 이후 health/ask의 HTTP 503 확인.
+    test_busy_rejects_second_request
+        첫 요청 실행 중 두 번째 요청 HTTP 503, busy 상태 확인.
+
+코드 작성 당시 보고된 결과: 6/6 통과 (모의 Backend 환경).
+사용자 PC의 해당 단위 테스트 실행 로그는 현재 기록에 포함되지 않았다.
+아래 실제 CUDA 서버 실행 및 API 호출은 사용자 실행 로그로 확인했다.
+
+7. 실제 서버 실행 및 API 테스트 (2026-11-30)
+----------------------------------------------------------------------
+환경: Windows PowerShell, Python .venv, 저장소 루트
+    C:\Projects\LLM_IBM_TechSupport
+
+터미널 1 — 서버 실행:
+    $env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
+    python -m uvicorn agent.serve_agent:app --host 127.0.0.1 --port 8000 --workers 1
+
+- 서버 실행 시 모델 로딩 후 API 요청 대기 상태로 유지된다.
+- --reload 및 다중 Uvicorn Worker는 사용하지 않는다(GPU 모델 중복 로딩 방지).
+- 127.0.0.1 바인딩이므로 로컬 PC에서만 접근 가능하다.
+- 서버는 개발 시 필요할 때 실행하며 테스트 완료 후 Ctrl+C로 종료한다.
+- 서버 운영 중 PC가 켜져 있어야 하고 절전 또는 종료 상태에서는 요청을 처리할 수 없다.
+
+실제 시작 로그:
+    Started server process [36832]
+    Waiting for application startup.
+    Device: cuda
+    Embedding Model: BAAI/bge-small-en-v1.5
+    Index Vectors: 111023
+    Index Dimension: 192
+    PCA: enabled (384 -> 192)
+    FAISS Index Type: hnsw
+    HNSW M: 32
+    HNSW efSearch: 128
+    FAISS CPU threads: 4
+    Application startup complete.
+    Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+
+Windows의 torch.distributed.elastic redirects 관련 NOTE가 출력되었지만,
+모델 로딩과 서버 시작은 정상 완료되었다.
+
+터미널 2 — 상태 확인:
+    Invoke-RestMethod http://127.0.0.1:8000/health
+
+실제 결과:
+    status          : ready
+    worker_alive    : True
+    busy            : False
+    startup_seconds : 11.047 (초, 원본 11.046999999998661)
+
+터미널 2 — 실제 질문 요청:
+    Invoke-RestMethod `
+        -Uri http://127.0.0.1:8000/ask `
+        -Method Post `
+        -ContentType "application/json" `
+        -Body '{"question":"Does StoredIQ support TLS 1.2?"}'
+
+실제 응답:
+    request_id         : 8a0bb4ce94f548dea3cd0a3e45ca9b2c
+    answer             : Yes, StoredIQ 7.6.0.5 and above support TLS 1.2.
+                         TLS 1.2 is supported both on Application Stack and Dataserver.
+    reason             : answered
+    normal_termination : True
+    sources            : evidence_id=e1
+                         chunk_id=doc_24594_chunk_0000
+                         filename=swg21998312.txt
+    stats              : controller_calls=7
+                         tool_requests=6
+                         tool_executions=2
+                         tool_successes=2
+                         repeated_calls=4
+                         verification_calls=1
+    seconds            : 6.672 (초, 원본 6.67200000000048)
+
+8. 결과 및 기술적 해석
+----------------------------------------------------------------------
+- 실제 CUDA 모델 로딩 및 FastAPI 시작 성공.
+- Health API에서 Worker ready 상태 확인.
+- HTTP 요청 -> Harness -> ModelProcess -> 최종 응답 전달 성공.
+- StoredIQ 질문의 답변은 기존 검색 문서의 지원 버전과 구성요소 설명에 일치한다.
+- 도구 실행 성공: 2/2 (100%). 답변 정확도 일반화를 의미하지 않는다.
+- 반복 도구 호출: 4/6 (66.67%). 중복 실행은 차단되었으나 요청 비용은 발생한다.
+- Controller 호출 7회, 근거 검증 1회, 정상 종료 True.
+- Worker 초기 준비 약 11.047초, API 처리 약 6.672초.
+- 초기 준비 시간과 API 처리 시간은 별도 측정값이다. 현재 API seconds는
+  서버 endpoint 내부의 측정값으로, 클라이언트 전체 왕복 지연과 동일하지 않다.
+- 요청마다 모델을 다시 생성하지 않는 구조는 코드 및 모의 테스트로 확인했다.
+  실제 CUDA 환경에서 동일 서버에 연속 두 질문을 요청한 재사용 검증은 아직 기록되지 않았다.
+- 단일 요청 성공만으로 다문항 품질, 동시 처리 성능, 운영 안정성을 확정하지 않는다.
+
+9. 현재 한계 및 후속 개발 계획
+----------------------------------------------------------------------
+- 동시 요청은 503으로 즉시 거절. FIFO 대기열과 대기 시간 측정 미구현.
+- 진행 상태 Streaming 미구현. 검증된 답변을 일반 JSON으로 반환한다.
+- 기본 오류 HTTP 매핑은 구현했지만 Worker 자동 복구 및 장애 상황의 실환경 검증 미완료.
+- 반복 도구 호출 최적화 미완료. Stage 5의 비효율을 그대로 유지한다.
+- 1/2/4개 동시 요청에서 p50/p95, 처리량 및 GPU 메모리 측정 미실시.
+- 실제 CUDA 연속 요청의 모델 재사용 및 요청 간 상태 격리 검증은 추가 확인 필요.
+- 인증, 접근 제어, 외부 네트워크 노출, TLS, 운영 배포 설정은 현재 개발 범위에 포함하지 않는다.
+
+후속 단계:
+    6-2: FIFO bounded queue, 요청별 상태 분리, 단일 GPU 추론,
+         대기 시간과 실행 시간 분리 측정.
+    6-3: 검색 및 문서 조회의 진행 상태 Streaming,
+         근거 검증 통과 후에만 최종 답변 전달.
+    6-4: Timeout, Queue Full, Worker 장애 명시적 응답 및 복구 정책 검증.
+    6-5: 동시 요청 1/2/4개의 대기 시간, 전체 응답 p50/p95,
+         처리량, GPU 메모리 측정 및 반복 도구 호출 감소.
+
+현재 결론: Stage 6-1 FastAPI 기본 연동 완료. 운영 수준 검증은 미완료.
+근거: 제공된 serve_agent.py, test_serve_agent.py, 최종 Tool Calling 코드 사본,
+      대화 내 사용자 서버 시작/health/ask 실행 로그. 로컬 저장소 최신 변경 사항과
+      실제 단위 테스트 재실행 여부는 확인하지 않았다.
+
+======================================================================
+Stage 6-2. 동시 요청 처리 및 대기열 (다음 개발 단계)
+======================================================================

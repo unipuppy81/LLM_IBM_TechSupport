@@ -111,9 +111,15 @@ def build_agent():
         with torch.inference_mode():
             for offset in range(0, len(ids), stride):
                 window = ids[offset:offset + budget]
-                encoded = nli_tokenizer.prepare_for_model(
-                    window, pair_ids=claim_ids, add_special_tokens=True,
-                    return_attention_mask=True, return_tensors="pt",
+                window_text = nli_tokenizer.decode(window, skip_special_tokens=True)
+                encoded = nli_tokenizer(
+                    window_text,
+                    claim,
+                    add_special_tokens=True,
+                    truncation="only_first",
+                    max_length=512,
+                    return_attention_mask=True,
+                    return_tensors="pt",
                 )
                 logits = nli_model(**{k: v.to("cuda") for k, v in encoded.items()}).logits
                 best = max(best, float(logits.softmax(-1)[0, 1].item()))

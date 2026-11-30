@@ -36,7 +36,7 @@ class EvidenceTests(unittest.TestCase):
         self.assertEqual(baseline.answer, 'Upgrade.')
         self.assertEqual(agent.answer, ABSTAIN)
         self.assertEqual(agent.reason, 'cve_mismatch')
-        self.assertEqual(agent.as_dict()['attempts'][0]['input_documents'], [d])
+        self.assertEqual(agent.as_dict()['attempts'][0]['input_documents'], [{**d, "start": 0, "end": len(d["text"])}])
         self.assertEqual(agent.as_dict()['attempts'][0]['candidate'], 'Upgrade.')
         self.assertEqual(agent.retry_skipped, 'identical_context')
 
