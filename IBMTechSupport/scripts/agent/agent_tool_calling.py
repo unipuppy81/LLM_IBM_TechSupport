@@ -312,12 +312,12 @@ class LocalModels:
         import torch
         import yaml
         from load_base_model import load_model
-        from rag_pipeline import load_search_system
+        from inference_core import load_search_system
         from reranker_search import RERANKER_MODEL, MAX_LENGTH
         from huggingface_hub import snapshot_download
         from sentence_transformers import CrossEncoder
         from transformers import AutoModelForSequenceClassification, AutoTokenizer
-        from evaluate.grounding_verifier_score_experiment import MODEL, REV
+        from inference_core import MODEL, REV
 
         if not torch.cuda.is_available():
             raise RuntimeError("CUDA is required by the existing local model loader")
@@ -421,7 +421,7 @@ class LocalModels:
                 "generation_error": error}
 
     def search(self, data):
-        from rag_pipeline import retrieve_all
+        from inference_core import retrieve_all
         from stage2_retrieval import get_chunk_text, retrieve_all_stage2
         if data["strategy"] == "stage3":
             groups, _ = retrieve_all_stage2(
@@ -440,8 +440,8 @@ class LocalModels:
         return result
 
     def verify(self, data):
-        from evaluate.grounding_verifier_experiment import payload
-        from evaluate.grounding_verifier_score_experiment import APPLICABILITY, label_scores, nli_scores
+        from inference_core import payload
+        from inference_core import APPLICABILITY, label_scores, nli_scores
         question, docs, answer = data["question"], data["documents"], data["answer"]
         app = label_scores(self.model, self.tokenizer, APPLICABILITY, payload(question, docs, answer))["probabilities"]
         nli = nli_scores(self.nli_model, self.nli_tokenizer, question, docs, answer, batch=8)["grounding"]

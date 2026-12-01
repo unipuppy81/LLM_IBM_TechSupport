@@ -53,7 +53,7 @@ def main():
     from agent.c1_qlora_runtime import ADAPTER, NLI_THRESHOLD, APP_THRESHOLD
     from agent.model_router import REGISTRY, DEFAULT_VERSION
     from agent.serve_chat_versions import UI_DIR, app
-    from finetuning.run_final_qlora import load_inference
+    from inference_core import load_inference
     if not callable(load_inference) or DEFAULT_VERSION != 'v2' or set(REGISTRY) != {'v1','v2'}:
         raise RuntimeError('Version registry or loader mismatch')
     if (NLI_THRESHOLD, APP_THRESHOLD) != (0.0003734179772436619, 0.29709747433662415):

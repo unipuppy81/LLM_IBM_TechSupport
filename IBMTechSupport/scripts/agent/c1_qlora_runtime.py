@@ -68,7 +68,7 @@ def retrieve(question):
     """Live Stage3 retrieval, not saved benchmark retrieval."""
     from huggingface_hub import snapshot_download
     import reranker_search
-    from rag_pipeline import load_search_system, retrieve_all
+    from inference_core import load_search_system, retrieve_all
     from stage2_retrieval import get_chunk_text
     previous = reranker_search.RERANKER_MODEL
     system = None
@@ -92,8 +92,8 @@ def retrieve(question):
 
 
 def generate(question, docs):
-    from finetuning.run_final_qlora import load_inference
-    from rag_pipeline import generate_rag_answer
+    from inference_core import load_inference
+    from inference_core import generate_rag_answer
     model = tokenizer = gen = None
     try:
         model, tokenizer, gen = load_inference(CONFIG, ADAPTER, True)
@@ -108,8 +108,8 @@ def verify(question, docs, answer):
     from load_base_model import load_model
     from huggingface_hub import snapshot_download
     from transformers import AutoTokenizer, AutoModelForSequenceClassification
-    from evaluate.grounding_verifier_experiment import payload
-    from evaluate import grounding_verifier_score_experiment as v
+    from inference_core import payload
+    import inference_core as v
     if (v.MODEL, v.REV) != (NLI_MODEL, NLI_REVISION):
         raise RuntimeError('NLI revision mismatch')
     nli_path = snapshot_download(NLI_MODEL, revision=NLI_REVISION, local_files_only=True)

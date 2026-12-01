@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from math import isfinite
 from time import perf_counter
 
-from evaluate.context_preservation_experiment import ABSTAIN, full_chunks
+from inference_core import ABSTAIN, full_chunks
 
 TOP_K = 10
 NLI_THRESHOLD = 0.0003734179772436619

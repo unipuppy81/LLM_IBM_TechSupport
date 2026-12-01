@@ -3,25 +3,42 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IBM TechSupport Agent</title>
-  <link rel="stylesheet" href="/chat-assets/chat.css">
+  <title>IBM TechSupport</title>
   <link rel="stylesheet" href="/chat-assets/versions.css">
+  <script defer src="/chat-assets/markdown-it.min.js"></script>
   <script defer src="/chat-assets/versions.js"></script>
 </head>
 <body>
-  <header><div class="brand">IBM TechSupport <span>Agent</span></div><div id="health" role="status">서버 확인 중</div></header>
-  <main>
-    <section class="intro"><p class="eyebrow">LOCAL TECHNICAL SUPPORT</p><h1>기술지원 챗봇</h1><p>버전을 선택해 동일한 질문에 대한 답변을 비교할 수 있습니다. 각 질문은 독립적으로 처리됩니다.</p></section>
-    <section id="conversation" aria-label="대화 내역" aria-live="polite"></section>
-    <form id="ask-form">
-      <label for="version">모델 버전</label>
-      <select id="version" required disabled><option value="">모델 목록 확인 중</option></select>
-      <p id="model-hint" class="muted">버전 변경 시 모델이 다시 로딩될 수 있습니다.</p>
-      <label for="question">기술지원 질문</label>
-      <textarea id="question" rows="3" maxlength="6000" required placeholder="Does StoredIQ support TLS 1.2?"></textarea>
-      <div class="actions"><span id="hint">검증된 최종 답변만 표시 · 서버에는 현재 질문과 버전만 전달</span><button id="send" type="submit" disabled>질문 보내기</button></div>
-    </form>
-    <footer>로컬 개발용 · 인증 및 HTTPS 미적용</footer>
-  </main>
+  <div class="workspace">
+    <aside id="sidebar" aria-label="대화 목록">
+      <div class="side-top"><strong>TechSupport</strong><button type="button" id="close-sidebar" class="icon-button" aria-label="사이드바 닫기">✕</button></div>
+      <button type="button" id="new-chat" class="new-chat"><span aria-hidden="true">＋</span> 새 대화</button>
+      <h2 class="side-heading">대화 내역</h2>
+      <nav id="history" aria-label="저장된 대화"></nav>
+      <div class="side-bottom"><span>로컬 브라우저에 저장</span><p id="storage-warning" role="status" hidden></p></div>
+    </aside>
+    <button id="scrim" type="button" aria-label="사이드바 닫기" hidden></button>
+    <main class="main-pane">
+      <header class="topbar">
+        <div class="top-left"><button id="open-sidebar" class="icon-button" type="button" aria-label="사이드바 열기" aria-controls="sidebar" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M9 4v16"/></svg></button><span class="app-name">IBM TechSupport</span></div>
+        <div id="health" role="status">서버 확인 중</div>
+      </header>
+      <div id="scroll-area" tabindex="0" aria-label="대화 내용">
+        <section id="welcome"><h1>기술지원 질문</h1><p>제품명, 버전, 오류 코드와 실행 환경을 함께 입력하세요.</p></section>
+        <section id="conversation" aria-label="대화" aria-live="polite"></section>
+      </div>
+      <div class="composer-area">
+        <form id="ask-form">
+          <label class="sr-only" for="question">기술지원 질문</label>
+          <textarea id="question" rows="2" maxlength="6000" required placeholder="기술지원 질문을 입력하세요" aria-describedby="hint"></textarea>
+          <div class="composer-toolbar">
+            <div class="model-control"><label class="sr-only" for="version">모델 버전</label><select id="version" required disabled><option value="">모델 확인 중</option></select></div>
+            <button id="send" type="submit" disabled aria-label="질문 보내기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
+          </div>
+        </form>
+        <p id="hint">각 질문은 독립적으로 처리됩니다. 대화 내역은 모델에 전달되지 않습니다.</p>
+      </div>
+    </main>
+  </div>
 </body>
 </html>

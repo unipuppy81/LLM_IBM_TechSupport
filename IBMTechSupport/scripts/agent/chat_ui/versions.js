@@ -39,43 +39,83 @@ class StreamState {
 const errors={queue_full:"대기열이 가득 찼습니다.",queue_timeout:"대기 시간이 초과됐습니다.",timeout:"추론 시간이 초과됐습니다.",worker_unavailable:"모델 Worker를 사용할 수 없습니다.",worker_recovering:"모델 Worker 복구 중입니다.",invalid_action_limit:"Agent가 유효한 행동을 결정하지 못했습니다.",step_limit:"Agent 실행 단계 한도를 초과했습니다.",internal_error:"서버 내부 오류가 발생했습니다.",empty_question:"질문을 입력하세요."};
 const labels={queued:"대기열 등록",started:"추론 시작 (모델 로딩 포함 가능)",planning:"다음 행동 판단",search_started:"문서 검색 중",search_completed:"검색 완료",document_read_started:"근거 문서 조회 중",document_read_completed:"문서 조회 완료",verification_started:"답변 근거 검증 중",verification_completed:"검증 완료",tool_skipped:"중복 도구 호출 차단",tool_failed:"도구 실행 실패"};
 function errorMessage(d,status){const reason=typeof d?.reason==="string"?d.reason:"";return `${Object.hasOwn(errors,reason)?errors[reason]:"요청을 처리하지 못했습니다."} (${reason||"HTTP "+status})`;}
+// History is client-side only. The server still receives exactly {question, version}.
+const HISTORY_KEY="ibm-techsupport.history.v1";
+function restoreHistory(raw){
+  const data=JSON.parse(raw);
+  if(!data||data.schema!==1||!Array.isArray(data.chats))throw new Error("Invalid history schema");
+  const chats=data.chats.filter(c=>c&&typeof c.id==="string"&&typeof c.title==="string"&&Array.isArray(c.turns)).map(c=>({
+    id:c.id,title:c.title,turns:c.turns.filter(t=>t&&typeof t.question==="string"&&Object.hasOwn(versionNames,t.version)).map(t=>({
+      question:t.question,version:t.version,
+      status:t.phase==="pending"?"연결 종료":typeof t.status==="string"?t.status:"",
+      answer:t.phase==="pending"?"페이지가 닫혀 요청 결과를 확인하지 못했습니다.":typeof t.answer==="string"?t.answer:"",
+      meta:typeof t.meta==="string"?t.meta:"",
+      phase:["answered","refused","error"].includes(t.phase)?t.phase:"error",
+      logs:Array.isArray(t.logs)?t.logs.filter(x=>typeof x==="string"):[],
+      sources:t.phase==="answered"&&Array.isArray(t.sources)?t.sources.filter(x=>typeof x==="string"):[]
+    }))
+  }));
+  return {schema:1,chats,active:chats.some(c=>c.id===data.active)?data.active:null};
+}
+// Render only final, accepted answer text. Do not enable model-supplied HTML,
+// links, automatic linking or images. Missing vendor assets degrade to text.
+function createAnswerRenderer(factory){
+  if(typeof factory!=="function")return null;
+  const md=new factory({html:false,linkify:false,typographer:false,breaks:true});
+  md.disable(["image","link","autolink"]);
+  return text=>md.render(text);
+}
 function init(){
-  const form=document.getElementById("ask-form"),input=document.getElementById("question"),send=document.getElementById("send"),conversation=document.getElementById("conversation"),health=document.getElementById("health"),select=document.getElementById("version");
-  let busy=false,modelsReady=false,loading=false;
+  const renderMarkdown=createAnswerRenderer(globalThis.markdownit);
+  const $=id=>document.getElementById(id),form=$("ask-form"),input=$("question"),send=$("send"),conversation=$("conversation"),health=$("health"),select=$("version"),history=$("history"),scroll=$("scroll-area"),workspace=document.querySelector(".workspace"),newChat=$("new-chat"),warning=$("storage-warning");
+  let store={schema:1,chats:[],active:null},busy=false,modelsReady=false,loading=false,storageOK=true;
+  function storageError(){warning.hidden=false;warning.textContent="대화 저장소를 사용할 수 없습니다. 현재 페이지에만 기록됩니다.";}
+  try{const raw=localStorage.getItem(HISTORY_KEY);if(raw)store=restoreHistory(raw);}catch{storageOK=false;storageError();}
+  function save(){if(!storageOK)return;try{localStorage.setItem(HISTORY_KEY,JSON.stringify(store));warning.hidden=true;}catch{storageError();}}
   function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
-  function controls(){send.disabled=busy||!modelsReady;select.disabled=busy||!modelsReady;input.disabled=busy;}
-  async function loadModels(){
-    if(loading||modelsReady)return;loading=true;
-    try{const r=await fetch("/models",{cache:"no-store",signal:AbortSignal.timeout(5000)});const d=await r.json();if(!r.ok||!d.models||!Object.hasOwn(versionNames,d.default)||!Object.hasOwn(d.models,d.default))throw new Error("모델 목록 오류");
-      const options=Object.keys(versionNames).filter(v=>Object.hasOwn(d.models,v)).map(v=>{const o=el("option",null,versionNames[v]);o.value=v;return o;});select.replaceChildren(...options);select.value=d.default;modelsReady=true;
-    }catch{select.replaceChildren(el("option",null,"모델 목록 연결 실패 · 재시도 중"));}finally{loading=false;controls();}
-  }
-  async function checkHealth(){
-    try{const r=await fetch("/health",{cache:"no-store",signal:AbortSignal.timeout(5000)});const d=await r.json();health.textContent=r.ok&&d.router_ready?`서버 정상 · ${d.worker_alive&&Object.hasOwn(versionNames,d.active_version)?d.active_version.toUpperCase()+" 활성":"모델 대기"} · 대기 ${d.queue_depth}개`:"서버 사용 불가";}
-    catch{health.textContent="서버 연결 불가";}if(!modelsReady)loadModels();
-  }
-  function makeTurn(question,version){const turn=el("article","turn"),reply=el("section","reply"),status=el("div","status","요청 전송 중"),answer=el("div","answer"),sources=el("div","sources"),meta=el("div","meta"),details=el("details","progress"),log=el("ol");sources.hidden=true;details.open=true;details.append(el("summary",null,"실행 진행 상태"),log);const title=el("h2");title.append(el("span","version-label",versionNames[version]));reply.append(title,status,answer,sources,meta,details);turn.append(el("div","question",question),reply);conversation.append(turn);turn.scrollIntoView({block:"end",behavior:"smooth"});return{status,answer,sources,meta,details,log};}
-  function fail(view,message){view.status.textContent="요청 실패";view.status.className="status error";view.answer.textContent=message;view.sources.hidden=true;}
-  function renderFinal(view,d){
-    if(d.reason==="model_refused"){view.status.textContent="답변 보류";view.answer.textContent="충분한 근거를 확보하지 못했습니다 (INSUFFICIENT_INFORMATION).";}
-    else{view.status.textContent="근거 검증 통과";view.answer.textContent=d.answer;const list=el("ul");for(const source of d.sources)list.append(el("li",null,[source.filename,source.chunk_id,source.evidence_id].filter(Boolean).join(" · ")));view.sources.replaceChildren(el("strong",null,d.version==="v2"?"입력 근거 청크":"출처"),list);view.sources.hidden=false;}
-    view.details.open=false;
-  }
+  const active=()=>store.chats.find(c=>c.id===store.active);
+  function sidebar(open){workspace.classList.toggle("sidebar-closed",!open);$("open-sidebar").setAttribute("aria-expanded",String(open));$("open-sidebar").setAttribute("aria-label",open?"사이드바 닫기":"사이드바 열기");$("scrim").hidden=!open;}
+  const mobile=window.matchMedia("(max-width:760px)");sidebar(!mobile.matches);
+  mobile.addEventListener("change",e=>sidebar(!e.matches));
+  $("open-sidebar").addEventListener("click",()=>sidebar(workspace.classList.contains("sidebar-closed")));
+  $("close-sidebar").addEventListener("click",()=>{sidebar(false);$("open-sidebar").focus();});
+  $("scrim").addEventListener("click",()=>{sidebar(false);$("open-sidebar").focus();});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&mobile.matches&&!workspace.classList.contains("sidebar-closed")){sidebar(false);$("open-sidebar").focus();}});
+  function controls(){send.disabled=busy||!modelsReady||!input.value.trim();select.disabled=busy||!modelsReady;input.disabled=busy;newChat.disabled=busy;for(const b of history.querySelectorAll("button"))b.disabled=busy;}
+  function bottom(){scroll.scrollTop=scroll.scrollHeight;}
+  function nearBottom(){return scroll.scrollHeight-scroll.scrollTop-scroll.clientHeight<120;}
+  function renderHistory(){history.replaceChildren();if(!store.chats.length)history.append(el("p","empty-history","저장된 대화가 없습니다."));for(const c of store.chats){const row=el("div","history-row"+(c.id===store.active?" active":"")),open=el("button","history-open",c.title),del=el("button","history-delete","×");open.type=del.type="button";open.title=c.title;open.setAttribute("aria-current",c.id===store.active?"true":"false");del.setAttribute("aria-label",`${c.title} 대화 삭제`);open.addEventListener("click",()=>{if(busy)return;store.active=c.id;input.value="";save();render();if(mobile.matches)sidebar(false);input.focus();});del.addEventListener("click",()=>{if(busy||!window.confirm("이 대화를 삭제하시겠습니까?"))return;store.chats=store.chats.filter(x=>x.id!==c.id);if(store.active===c.id){store.active=null;input.value="";}save();render();});row.append(open,del);history.append(row);}controls();}
+  function makeView(t){const turn=el("article","turn"),reply=el("section","reply"),status=el("div","status"),answer=el("div","answer"),sources=el("details","sources"),meta=el("div","meta"),details=el("details","progress"),log=el("ol"),heading=el("h2",null,versionNames[t.version]);details.append(el("summary",null,"실행 과정"),log);reply.append(heading,status,details,answer,sources,meta);turn.append(el("div","question",t.question),reply);conversation.append(turn);details.open=t.phase==="pending";const view={status,answer,sources,meta,details,log};paint(view,t);return view;}
+  function paint(v,t){v.status.textContent=t.status;v.status.className="status"+(t.phase==="error"?" error":t.phase==="answered"?" verified":"");if(v.answer.dataset.phase!==t.phase||v.answer.dataset.rendered!==t.answer){
+      v.answer.dataset.phase=t.phase;v.answer.dataset.rendered=t.answer;
+      v.answer.classList.toggle("markdown",t.phase==="answered"&&!!renderMarkdown);
+      if(t.phase==="answered"&&renderMarkdown){try{v.answer.innerHTML=renderMarkdown(t.answer);}catch{v.answer.textContent=t.answer;v.answer.classList.remove("markdown");}}
+      else v.answer.textContent=t.answer;
+    }v.meta.textContent=t.meta;v.log.replaceChildren(...t.logs.map(x=>el("li",null,x)));v.details.hidden=!t.logs.length&&t.phase!=="pending";v.sources.hidden=!t.sources.length;v.sources.replaceChildren();if(t.sources.length){v.sources.append(el("summary",null,`출처 ${t.sources.length}개${t.version==="v2"?" · 입력 근거 청크":""}`));const list=el("ul");for(const s of t.sources)list.append(el("li",null,s));v.sources.append(list);}}
+  function render(){conversation.replaceChildren();const c=active();$("welcome").hidden=!!c?.turns.length;for(const t of c?.turns||[])makeView(t);renderHistory();bottom();}
+  newChat.addEventListener("click",()=>{if(busy)return;store.active=null;input.value="";save();render();if(mobile.matches)sidebar(false);input.focus();});
+  input.addEventListener("input",controls);input.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&e.keyCode!==229){e.preventDefault();if(!send.disabled)form.requestSubmit();}});
+  async function loadModels(){if(loading||modelsReady)return;loading=true;try{const r=await fetch("/models",{cache:"no-store",signal:AbortSignal.timeout(5000)}),d=await r.json();if(!r.ok||!d.models||!Object.hasOwn(versionNames,d.default)||!Object.hasOwn(d.models,d.default))throw new Error("모델 목록 오류");const options=Object.keys(versionNames).filter(v=>Object.hasOwn(d.models,v)).map(v=>{const o=el("option",null,versionNames[v]);o.value=v;return o;});select.replaceChildren(...options);select.value=d.default;modelsReady=true;}catch{select.replaceChildren(el("option",null,"모델 연결 실패 · 재시도 중"));}finally{loading=false;controls();}}
+  async function checkHealth(){try{const r=await fetch("/health",{cache:"no-store",signal:AbortSignal.timeout(5000)}),d=await r.json();health.textContent=r.ok&&d.router_ready?`서버 정상 · ${d.worker_alive&&Object.hasOwn(versionNames,d.active_version)?d.active_version.toUpperCase()+" 활성":"모델 대기"} · 대기 ${d.queue_depth}개`:"서버 사용 불가";}catch{health.textContent="서버 연결 불가";}if(!modelsReady)loadModels();}
   form.addEventListener("submit",async e=>{
     e.preventDefault();const question=input.value.trim(),version=select.value;if(busy||!modelsReady||!question||question.length>6000||!Object.hasOwn(versionNames,version))return;
-    busy=true;controls();input.value="";const view=makeTurn(question,version),state=new StreamState(version);let reader,terminal;
+    busy=true;controls();input.value="";let c=active();if(!c){c={id:crypto.randomUUID(),title:question.replace(/\s+/g," ").slice(0,64),turns:[]};store.chats.unshift(c);store.active=c.id;}else{store.chats=store.chats.filter(x=>x.id!==c.id);store.chats.unshift(c);}
+    const t={question,version,status:"요청 전송 중",phase:"pending",answer:"",meta:"",logs:[],sources:[]};c.turns.push(t);save();$("welcome").hidden=true;const view=makeView(t);renderHistory();bottom();const state=new StreamState(version);let reader,terminal;
+    function update(){const follow=nearBottom();paint(view,t);if(follow)bottom();}
+    function fail(message){t.status="요청 실패";t.phase="error";t.answer=message;t.sources=[];}
     try{
       const r=await fetch("/ask/stream",{method:"POST",headers:{"Content-Type":"application/json","Accept":"text/event-stream"},body:JSON.stringify({question,version})});
-      if(!r.ok){const d=await r.json().catch(()=>({}));fail(view,errorMessage(d,r.status));return;}
+      if(!r.ok){const d=await r.json().catch(()=>({}));fail(errorMessage(d,r.status));return;}
       if(!(r.headers.get("content-type")||"").startsWith("text/event-stream")||!r.body)throw new Error("SSE 응답을 받지 못했습니다.");
-      const parser=new SSEParser((kind,d)=>{state.accept(kind,d);view.meta.textContent=`요청 ID: ${state.id}`;if(kind==="final"||kind==="error"){terminal={kind,d};return;}let label=Object.hasOwn(labels,kind)?labels[kind]:kind;if(kind==="queued"&&Number.isFinite(d.queue_depth))label+=` (대기열 ${d.queue_depth}개)`;if(kind==="verification_completed")label+=d.passed===true?" · 통과":" · 실패";view.status.textContent=label;view.log.append(el("li",null,`${d.seq}. ${label}`));});
+      const parser=new SSEParser((kind,d)=>{state.accept(kind,d);t.meta=`요청 ID: ${state.id}`;if(kind==="final"||kind==="error"){terminal={kind,d};return;}let label=Object.hasOwn(labels,kind)?labels[kind]:kind;if(kind==="queued"&&Number.isFinite(d.queue_depth))label+=` (대기열 ${d.queue_depth}개)`;if(kind==="verification_completed")label+=d.passed===true?" · 통과":" · 실패";t.status=label;t.logs.push(`${d.seq}. ${label}`);update();});
       reader=r.body.getReader();const decoder=new TextDecoder();while(true){const {done,value}=await reader.read();if(done){parser.feed(decoder.decode());parser.finish();break;}parser.feed(decoder.decode(value,{stream:true}));}
-      if(!terminal)throw new Error("최종 이벤트 없이 연결이 종료됐습니다.");const {kind,d}=terminal;if(kind==="error")fail(view,errorMessage(d,d.http_status));else renderFinal(view,d);
-      const timing=["queue_seconds","execution_seconds"].map(k=>Number.isFinite(d[k])?d[k].toFixed(3)+"초":"–");view.meta.textContent=`요청 ID: ${state.id} · 대기 ${timing[0]} · 실행 ${timing[1]}`;
-    }catch(err){fail(view,err instanceof TypeError?"서버 연결이 끊겼거나 요청에 실패했습니다.":err.message);}
-    finally{if(reader){try{await reader.cancel();}catch{}reader.releaseLock();}busy=false;controls();input.focus();checkHealth();}
+      if(!terminal)throw new Error("최종 이벤트 없이 연결이 종료됐습니다.");const {kind,d}=terminal;
+      if(kind==="error")fail(errorMessage(d,d.http_status));else if(d.reason==="model_refused"){t.phase="refused";t.status="답변 보류";t.answer="충분한 근거를 확보하지 못했습니다 (INSUFFICIENT_INFORMATION).";}else{t.phase="answered";t.status="근거 검증 통과";t.answer=d.answer;t.sources=d.sources.map(s=>[s.filename,s.chunk_id,s.evidence_id].filter(Boolean).join(" · "));}
+      const timing=["queue_seconds","execution_seconds"].map(k=>Number.isFinite(d[k])?d[k].toFixed(3)+"초":"–");t.meta=`요청 ID: ${state.id} · 대기 ${timing[0]} · 실행 ${timing[1]}`;
+    }catch(err){fail(err instanceof TypeError?"서버 연결이 끊겼거나 요청에 실패했습니다.":err.message);}
+    finally{if(reader){try{await reader.cancel();}catch{}reader.releaseLock();}view.details.open=false;update();save();busy=false;controls();input.focus();checkHealth();}
   });
-  controls();checkHealth();setInterval(checkHealth,5000);
+  render();checkHealth();setInterval(checkHealth,5000);
 }
-if(typeof module!=="undefined"&&module.exports)module.exports={SSEParser,StreamState,NLI_THRESHOLD,APP_THRESHOLD,ABSTAIN};
+if(typeof module!=="undefined"&&module.exports)module.exports={SSEParser,StreamState,NLI_THRESHOLD,APP_THRESHOLD,ABSTAIN,restoreHistory,createAnswerRenderer};
 if(typeof document!=="undefined")init();

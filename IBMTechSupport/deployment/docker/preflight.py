@@ -12,9 +12,9 @@ def main():
     from dense_search import CHUNKS_PATH, INDEX_PATH, MODEL_DIR
     from hybrid_search import BM25_INDEX_DIR
     from reranker_search import RERANKER_MODEL
-    from evaluate.grounding_verifier_score_experiment import MODEL, REV
+    from inference_core import MODEL, REV
     # Catch missing runtime imports before starting the server.
-    import load_base_model, rag_pipeline, stage2_retrieval
+    import load_base_model, inference_core, stage2_retrieval
     from agent.serve_chat import UI_DIR
 
     root = Path('/app/IBMTechSupport')
