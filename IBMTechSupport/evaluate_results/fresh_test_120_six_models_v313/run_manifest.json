@@ -1,0 +1,53 @@
+{
+  "dataset_sha256": "b8258ce0fede666ac1b7714c6c3b2c83a41950e29bc8ca7215bcd560bf76ab34",
+  "original_hashes": {
+    "retrieval.json": "1c1f3e0f03d61118f70a583bb38069d0e51be747ddbd04cee8f23f02d235c35d",
+    "predictions.json": "f093168bbce27cc14e32c9e0fd78ca3c4b3a31b6cf988ca662fe8d39b2a03fde",
+    "run_manifest.json": "0bdd076cb9ccd7de995d3702bac959aae933e447a186d0242dd4478cdd53f5c4",
+    "judge_v313_gold_audit/judge_inputs.jsonl": "3c68366d5d40f4380e74472d64ea8b3b37dc49d9f0a9aee5582af79fe1d817d1",
+    "judge_v313_gold_audit/judge_results.jsonl": "0a94144fbbaa04fe73261cf93b8c2fe7726d4b1a36e109a190316911c1a82329",
+    "judge_v313_gold_audit/comparison_v313.json": "54f0bdc1be584448df91a8d4ce6d5a830d774c9ad15a7c0811f03882e95678e9"
+  },
+  "audit_sha256": "947085508f1a4886d1e56e3cc3fca6a4a480218155f4dfe6e0d056368d5836d9",
+  "original_comparison_sha256": "3b3de1b0509788abe6cd385bac263101d3e2ba83667b7b3e53c7a4eb337c315e",
+  "judge_sha256": "d59e850704f8dc0cbfc61d46d3ca835e68b8078e8895568dc4af32c4b65524a4",
+  "policy_sha256": "058cba061ed4dd278d0a75a788f4dbb61b162f9d40aec043649acb42afa17fc3",
+  "model_weight_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee",
+  "script_sha256": "8fb843e16d2ec6e8b0578cff3cd8c343a5885c6f66b0df40bcd4c25079d7b312",
+  "arms": {
+    "base_lora": [
+      "closed",
+      false,
+      "models/finetuning/finetuning/train_clean_ver2/run_20261127_134955_078761/lora",
+      "5112f6b7360d7d4b39ebbc7a4c94032dbed778c71cd8b11235515599c8aa4364",
+      "edf272a0ed5f1ab81033255b5de9168b34c03f8fa267bc5a3b6492fe9941a257"
+    ],
+    "base_qlora": [
+      "closed",
+      true,
+      "models/finetuning/final_lora_qlora/matched_v1/closed/qlora",
+      "9d919004c6917324e4034c6a0aaafc4a432f7b541f9a96803fe2ac97635fc3ec",
+      "7e16d7d4703fa1709c2fab6112f4717d4735be43852c63992fb6f0bf6a8f2f45"
+    ],
+    "c1_lora": [
+      "rag",
+      false,
+      "models/finetuning/data_composition_test3/run_20261127_003107_337442/lora",
+      "9d919004c6917324e4034c6a0aaafc4a432f7b541f9a96803fe2ac97635fc3ec",
+      "9fa25749338ca594bbc2cae5de2e6f025f2decbecfc149b894e9c53228c1647e"
+    ],
+    "c1_qlora": [
+      "rag",
+      true,
+      "models/finetuning/final_lora_qlora/matched_v1/context/qlora",
+      "c7dd481e38b35a660840cf48a59278eccd8958474e03c4f9dde0a1faf370cbf1",
+      "1661b14972f9166e07c0d9e3431e50f70c9a78e3c0cdc871c767786a544f6b83"
+    ]
+  },
+  "nli_threshold": 0.0003734179772436619,
+  "app_threshold": 0.29709747433662415,
+  "nli_batch": 8,
+  "judge_schema_version": "ibm-techqa-judge-claims-v3.13",
+  "judge_max_new_tokens": 320,
+  "judge_max_attempts": 2
+}

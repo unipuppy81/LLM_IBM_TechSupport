@@ -1,0 +1,17 @@
+{
+  "auto_pass": 70,
+  "auto_pass_pct": 87.5,
+  "not_passed": 5,
+  "review_required": 3,
+  "empty_answerable": 0,
+  "false_refusal": 2,
+  "false_refusal_pct": 2.5,
+  "impossible_response": 18,
+  "impossible_response_pct": 45.0,
+  "token_f1_pct": 48.04,
+  "youden_j_pp": 52.5,
+  "technical_correctness_pct": null,
+  "predictions_sha256": "3d78380d67ff46856e074fc81077e9d374dced7c2be504310f94ff74ada53df3",
+  "judge_inputs_sha256": "2e2e70c2ed709588df759bd0a343a6e038424b86bafbce0597b6792ca4a47312",
+  "judge_results_sha256": "57c796a52eb0343541338f8e7a6e3ddf644e1d54c36f78ec03991c1a18b7cabc"
+}

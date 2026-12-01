@@ -1,0 +1,14 @@
+const {test}=require('node:test');const assert=require('node:assert/strict');
+const {SSEParser,StreamState,NLI_THRESHOLD,APP_THRESHOLD,ABSTAIN}=require('./chat_ui/versions.js');
+const e=(v,seq,extra={})=>({version:v,seq,request_id:'r1',...extra});
+const final=(v,seq,extra={})=>e(v,seq,{http_status:200,normal_termination:true,reason:'answered',answer:'TLS 1.2',sources:[{filename:'a.txt',chunk_id:'a'}],stats:{grounding:NLI_THRESHOLD,applicability_yes:APP_THRESHOLD},...extra});
+test('fragmented SSE and heartbeat',()=>{const seen=[];const p=new SSEParser((k,d)=>seen.push([k,d]));const wire=': heartbeat\r\n\r\nevent: queued\r\ndata: {"version":"v2",\r\ndata: "request_id":"r1","seq":1}\r\n\r\n';for(const c of wire)p.feed(c);p.finish();assert.deepEqual(seen,[['queued',e('v2',1)]]);});
+test('v1 verified final',()=>{const s=new StreamState('v1');s.accept('verification_completed',e('v1',1,{passed:true}));s.accept('final',final('v1',2));assert(s.terminal);});
+test('v1 unverified or reset rejected',()=>{const s=new StreamState('v1');assert.throws(()=>s.accept('final',final('v1',1)));const t=new StreamState('v1');t.accept('verification_completed',e('v1',1,{passed:true}));t.accept('verification_started',e('v1',2));assert.throws(()=>t.accept('final',final('v1',3)));});
+test('v2 final scores without V1 progress',()=>{const s=new StreamState('v2');s.accept('queued',e('v2',1));s.accept('started',e('v2',2));s.accept('final',final('v2',3));assert(s.terminal);});
+test('v2 invalid scores rejected',()=>{for(const stats of [{},{grounding:0,applicability_yes:1},{grounding:1,applicability_yes:0},{grounding:1,applicability_yes:2},{grounding:1,applicability_yes:'1'}])assert.throws(()=>new StreamState('v2').accept('final',final('v2',1,{stats})));});
+test('version, ID and sequence isolation',()=>{const s=new StreamState('v2');s.accept('queued',e('v2',1));assert.throws(()=>s.accept('started',e('v1',2)));assert.throws(()=>s.accept('started',e('v2',2,{request_id:'r2'})));assert.throws(()=>s.accept('started',e('v2',3)));});
+test('refusal both versions',()=>{for(const v of ['v1','v2']){const s=new StreamState(v);s.accept('final',final(v,1,{answer:ABSTAIN,reason:'model_refused',sources:[]}));assert(s.terminal);}});
+test('bad final rejected',()=>{for(const x of [{sources:[]},{answer:ABSTAIN},{normal_termination:false},{reason:'model_refused'}])assert.throws(()=>new StreamState('v2').accept('final',final('v2',1,x)));});
+test('terminal error and trailing events',()=>{const s=new StreamState('v2');s.accept('error',e('v2',1,{http_status:504}));assert.throws(()=>s.accept('started',e('v2',2)));});
+test('partial event rejected at EOF',()=>{const p=new SSEParser(()=>{});p.feed('data: {"seq":1}\n');assert.throws(()=>p.finish());});

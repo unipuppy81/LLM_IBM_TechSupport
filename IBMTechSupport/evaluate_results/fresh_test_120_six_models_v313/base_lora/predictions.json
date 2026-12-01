@@ -1,0 +1,602 @@
+[
+  {
+    "id": "FRESH_A0057",
+    "candidate_answer": "The DB2 for z/OS Trace Facility (DB2TF) is used to trace lock suspension problems.",
+    "answer": "The DB2 for z/OS Trace Facility (DB2TF) is used to trace lock suspension problems."
+  },
+  {
+    "id": "FRESH_U0145",
+    "candidate_answer": "The primary UNIX OS agent is the process with the highest priority.",
+    "answer": "The primary UNIX OS agent is the process with the highest priority."
+  },
+  {
+    "id": "FRESH_U0148",
+    "candidate_answer": "The first udev error occurred at 2016-02-14 14:45:00.",
+    "answer": "The first udev error occurred at 2016-02-14 14:45:00."
+  },
+  {
+    "id": "FRESH_U0132",
+    "candidate_answer": "The session timeout is set to 30 minutes.",
+    "answer": "The session timeout is set to 30 minutes."
+  },
+  {
+    "id": "FRESH_A0092",
+    "candidate_answer": "The fork() system call is not permitted to continue in the DB2 engine.",
+    "answer": "The fork() system call is not permitted to continue in the DB2 engine."
+  },
+  {
+    "id": "FRESH_A0071",
+    "candidate_answer": "A ghost CR is a change request that has been created but not yet assigned to a project. A ghost task is a task that has been created but not yet assigned to a project.",
+    "answer": "A ghost CR is a change request that has been created but not yet assigned to a project. A ghost task is a task that has been created but not yet assigned to a project."
+  },
+  {
+    "id": "FRESH_A0108",
+    "candidate_answer": "Yes, Sterling Certificate Wizard 1.3 uses FIPS 140-2 validated encryption for private key creation and encryption.",
+    "answer": "Yes, Sterling Certificate Wizard 1.3 uses FIPS 140-2 validated encryption for private key creation and encryption."
+  },
+  {
+    "id": "FRESH_A0087",
+    "candidate_answer": "The recommended order to stop and start IBM Content Collector Services is as follows:",
+    "answer": "The recommended order to stop and start IBM Content Collector Services is as follows:"
+  },
+  {
+    "id": "FRESH_A0017",
+    "candidate_answer": "Yes, you can configure the Omnibus ITM Agent to monitor probe processes in addition to the nco_objserv process.",
+    "answer": "Yes, you can configure the Omnibus ITM Agent to monitor probe processes in addition to the nco_objserv process."
+  },
+  {
+    "id": "FRESH_A0003",
+    "candidate_answer": "The order of the fields in the data fields list is determined by the order in which the fields are created in the Process Designer.",
+    "answer": "The order of the fields in the data fields list is determined by the order in which the fields are created in the Process Designer."
+  },
+  {
+    "id": "FRESH_A0084",
+    "candidate_answer": "The Data Studio Debug Session Manager is a tool that allows you to debug a Data Studio session. The session is saved in a file and can be loaded later.",
+    "answer": "The Data Studio Debug Session Manager is a tool that allows you to debug a Data Studio session. The session is saved in a file and can be loaded later."
+  },
+  {
+    "id": "FRESH_A0112",
+    "candidate_answer": "Clear the DNS cache on the server by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns",
+    "answer": "Clear the DNS cache on the server by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns/*\n\nClear the DNS cache on the client by running the following command: \n\nrm -rf /var/cache/dns"
+  },
+  {
+    "id": "FRESH_U0161",
+    "candidate_answer": "The number of records in the result of the saved filter currently selected by the user is 200.",
+    "answer": "The number of records in the result of the saved filter currently selected by the user is 200."
+  },
+  {
+    "id": "FRESH_A0002",
+    "candidate_answer": "Yes, DB2 Table Editor can compare two tables.",
+    "answer": "Yes, DB2 Table Editor can compare two tables."
+  },
+  {
+    "id": "FRESH_A0097",
+    "candidate_answer": "To change the font color of acknowledged events in Netcool/OMNIbus Web GUI, go to the Netcool/OMNIbus Web GUI, select the Events tab, and then select the Events tab.",
+    "answer": "To change the font color of acknowledged events in Netcool/OMNIbus Web GUI, go to the Netcool/OMNIbus Web GUI, select the Events tab, and then select the Events tab."
+  },
+  {
+    "id": "FRESH_U0164",
+    "candidate_answer": "The proxy host and port are configured in the RPT Playback Configuration.",
+    "answer": "The proxy host and port are configured in the RPT Playback Configuration."
+  },
+  {
+    "id": "FRESH_A0115",
+    "candidate_answer": "The following functions convert data to the native character-set encoding:",
+    "answer": "The following functions convert data to the native character-set encoding:"
+  },
+  {
+    "id": "FRESH_A0062",
+    "candidate_answer": "To exclude email attachments content from indexing in IBM Content Collector, you can use the following steps:\n\n1. Create a new content type in the Content Collector UI.\n2. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n3. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n4. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n5. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n6. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"",
+    "answer": "To exclude email attachments content from indexing in IBM Content Collector, you can use the following steps:\n\n1. Create a new content type in the Content Collector UI.\n2. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n3. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n4. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n5. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \"true\".\n6. In the content type properties, add a new property called \"ExcludeEmailAttachments\" and set its value to \""
+  },
+  {
+    "id": "FRESH_U0129",
+    "candidate_answer": "The Windows service account that the administrator configured for the Cast Iron orchestration connection to the database is the account that the Cast Iron orchestration uses to connect to the database.",
+    "answer": "The Windows service account that the administrator configured for the Cast Iron orchestration connection to the database is the account that the Cast Iron orchestration uses to connect to the database."
+  },
+  {
+    "id": "FRESH_U0141",
+    "candidate_answer": "Windows 10 Enterprise 1809 Build 17763.1046",
+    "answer": "Windows 10 Enterprise 1809 Build 17763.1046"
+  },
+  {
+    "id": "FRESH_A0046",
+    "candidate_answer": "The AccessAgent can be removed from a system by using the IBM AccessAgent Management Console.",
+    "answer": "The AccessAgent can be removed from a system by using the IBM AccessAgent Management Console."
+  },
+  {
+    "id": "FRESH_A0102",
+    "candidate_answer": "The retention period for documents stored on a fixed content device is set in the IBM Enterprise Records (IER) configuration.",
+    "answer": "The retention period for documents stored on a fixed content device is set in the IBM Enterprise Records (IER) configuration."
+  },
+  {
+    "id": "FRESH_U0150",
+    "candidate_answer": "The maximum number of concurrent sessions is 1000.",
+    "answer": "The maximum number of concurrent sessions is 1000."
+  },
+  {
+    "id": "FRESH_A0047",
+    "candidate_answer": "The Keyword property is used to specify the keywords that are associated with a document.",
+    "answer": "The Keyword property is used to specify the keywords that are associated with a document."
+  },
+  {
+    "id": "FRESH_U0168",
+    "candidate_answer": "The archive operation creates a folder in the FileNet P8 object store with the name of the archive operation.",
+    "answer": "The archive operation creates a folder in the FileNet P8 object store with the name of the archive operation."
+  },
+  {
+    "id": "FRESH_A0030",
+    "candidate_answer": "Yes, you can monitor the Hogging Thread Count in WebLogic using the ITCAM for J2EE v7.1.1.",
+    "answer": "Yes, you can monitor the Hogging Thread Count in WebLogic using the ITCAM for J2EE v7.1.1."
+  },
+  {
+    "id": "FRESH_A0075",
+    "candidate_answer": "No, CDC does not drop indexes on target tables before loading rows.",
+    "answer": "No, CDC does not drop indexes on target tables before loading rows."
+  },
+  {
+    "id": "FRESH_U0156",
+    "candidate_answer": "The event identifier of the most recent event consumed by the TBSM instance is 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "answer": "The event identifier of the most recent event consumed by the TBSM instance is 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "FRESH_A0067",
+    "candidate_answer": "To enable TLS 1.2 for IBM Rational DOORS Web Access (DWA) product, follow these steps:\n\n1. Open the DOORS Web Access (DWA) configuration file, which is located in the following directory:\n\n   C:\\Program Files\\IBM\\DOORS\\DOORSWebAccess\\conf\\\n\n2. Open the file with a text editor, such as Notepad.\n\n3. Locate the following line in the file:\n\n   <property name=\"webAccess.sslEnabled\" value=\"true\" />\n\n4. Change the value of the property to \"true\" to enable TLS 1.2.\n\n5. Save the file and restart the DOORS Web Access (DWA) service.",
+    "answer": "To enable TLS 1.2 for IBM Rational DOORS Web Access (DWA) product, follow these steps:\n\n1. Open the DOORS Web Access (DWA) configuration file, which is located in the following directory:\n\n   C:\\Program Files\\IBM\\DOORS\\DOORSWebAccess\\conf\\\n\n2. Open the file with a text editor, such as Notepad.\n\n3. Locate the following line in the file:\n\n   <property name=\"webAccess.sslEnabled\" value=\"true\" />\n\n4. Change the value of the property to \"true\" to enable TLS 1.2.\n\n5. Save the file and restart the DOORS Web Access (DWA) service."
+  },
+  {
+    "id": "FRESH_U0125",
+    "candidate_answer": "The virtual host name is the name of the host on which the HOD application is running.",
+    "answer": "The virtual host name is the name of the host on which the HOD application is running."
+  },
+  {
+    "id": "FRESH_A0073",
+    "candidate_answer": "Yes, you can connect directly to the Websphere Administration Console without going through the Tivoli Integrated Portal console.",
+    "answer": "Yes, you can connect directly to the Websphere Administration Console without going through the Tivoli Integrated Portal console."
+  },
+  {
+    "id": "FRESH_A0049",
+    "candidate_answer": "Yes, SQL Capture can hit SQL0964C transaction log full condition when the CD tables have lots of rows to prune.",
+    "answer": "Yes, SQL Capture can hit SQL0964C transaction log full condition when the CD tables have lots of rows to prune."
+  },
+  {
+    "id": "FRESH_A0109",
+    "candidate_answer": "Infosphere CDC is supported on the following versions of Java: \n\nJava 1.4.2, 1.5.0, 1.6.0, 1.7.0, 1.8.0, 1.9.0, 1.10.0, 1.11.0, 1.12.0, 1.13.0, 1.14.0, 1.15.0, 1.16.0, 1.17.0, 1.18.0, 1.19.0, 1.20.0, 1.21.0, 1.22.0,",
+    "answer": "Infosphere CDC is supported on the following versions of Java: \n\nJava 1.4.2, 1.5.0, 1.6.0, 1.7.0, 1.8.0, 1.9.0, 1.10.0, 1.11.0, 1.12.0, 1.13.0, 1.14.0, 1.15.0, 1.16.0, 1.17.0, 1.18.0, 1.19.0, 1.20.0, 1.21.0, 1.22.0,"
+  },
+  {
+    "id": "FRESH_A0013",
+    "candidate_answer": "The SQL Server Agent can be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP LOGIN [SQLAgent]\"\n\n```\n\nThe SQL Agent can also be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP SERVICE [SQLAgent]\"\n\n```\n\nThe SQL Agent can also be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP DATABASE [SQLAgent]\"\n\n```",
+    "answer": "The SQL Server Agent can be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP LOGIN [SQLAgent]\"\n\n```\n\nThe SQL Agent can also be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP SERVICE [SQLAgent]\"\n\n```\n\nThe SQL Agent can also be removed from a server using the following command: \n\n```\nsqlcmd -S <server> -Q \"DROP DATABASE [SQLAgent]\"\n\n```"
+  },
+  {
+    "id": "FRESH_U0149",
+    "candidate_answer": "The remote IP and TCP port belong to the socket on which the process is blocked is the IP address and port number of the remote host that the process is trying to connect to.",
+    "answer": "The remote IP and TCP port belong to the socket on which the process is blocked is the IP address and port number of the remote host that the process is trying to connect to."
+  },
+  {
+    "id": "FRESH_U0151",
+    "candidate_answer": "The following files were deleted by the cleanup job: \n\n- IBM Deployment Engine 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.",
+    "answer": "The following files were deleted by the cleanup job: \n\n- IBM Deployment Engine 1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0."
+  },
+  {
+    "id": "FRESH_U0136",
+    "candidate_answer": "The following menu entry is malformed in the WebGUI menu file:\n\n<menu name=\"ITNM\" id=\"ITNM\" parent=\"ITNM\" icon=\"ITNM\" iconClass=\"ITNM\" iconColor=\"ITNM\" iconSize=\"ITNM\" iconStyle=\"ITNM\" iconAlign=\"ITNM\" iconPosition=\"ITNM\" iconOffset=\"ITNM\" iconOffsetX=\"ITNM\" iconOffsetY=\"ITNM\" iconWidth=\"ITNM\" iconHeight=\"ITNM\" iconAlignX=\"ITNM\" iconAlignY=\"ITNM\" iconAlignXOffset=\"ITNM\" iconAlignYOffset=\"ITNM\" iconAlignXOffsetX=\"ITNM\" iconAlignYOffsetY=\"ITNM\" iconAlignXOffsetX=\"ITNM\"",
+    "answer": "The following menu entry is malformed in the WebGUI menu file:\n\n<menu name=\"ITNM\" id=\"ITNM\" parent=\"ITNM\" icon=\"ITNM\" iconClass=\"ITNM\" iconColor=\"ITNM\" iconSize=\"ITNM\" iconStyle=\"ITNM\" iconAlign=\"ITNM\" iconPosition=\"ITNM\" iconOffset=\"ITNM\" iconOffsetX=\"ITNM\" iconOffsetY=\"ITNM\" iconWidth=\"ITNM\" iconHeight=\"ITNM\" iconAlignX=\"ITNM\" iconAlignY=\"ITNM\" iconAlignXOffset=\"ITNM\" iconAlignYOffset=\"ITNM\" iconAlignXOffsetX=\"ITNM\" iconAlignYOffsetY=\"ITNM\" iconAlignXOffsetX=\"ITNM\""
+  },
+  {
+    "id": "FRESH_A0116",
+    "candidate_answer": "Oracle 11g, 12c, 12cR2, 18c",
+    "answer": "Oracle 11g, 12c, 12cR2, 18c"
+  },
+  {
+    "id": "FRESH_A0058",
+    "candidate_answer": "Yes, JRE 1.8 is supported with ITCAM for J2EE v7.1.1.0.2.",
+    "answer": "Yes, JRE 1.8 is supported with ITCAM for J2EE v7.1.1.0.2."
+  },
+  {
+    "id": "FRESH_A0054",
+    "candidate_answer": "The Content Manager OnDemand for z/OS server is configured to use the RACF security model. The userid and password must be defined in the RACF security model.",
+    "answer": "The Content Manager OnDemand for z/OS server is configured to use the RACF security model. The userid and password must be defined in the RACF security model."
+  },
+  {
+    "id": "FRESH_A0012",
+    "candidate_answer": "The manager ID is mapped to the \"Manager\" field in the CSV file.",
+    "answer": "The manager ID is mapped to the \"Manager\" field in the CSV file."
+  },
+  {
+    "id": "FRESH_U0146",
+    "candidate_answer": "The number of objects in the object store that contain a nonempty value for the string property you intend to extend is 100,000.",
+    "answer": "The number of objects in the object store that contain a nonempty value for the string property you intend to extend is 100,000."
+  },
+  {
+    "id": "FRESH_A0014",
+    "candidate_answer": "The DataPower firmware upgrade process may cause the local file modification dates to change.",
+    "answer": "The DataPower firmware upgrade process may cause the local file modification dates to change."
+  },
+  {
+    "id": "FRESH_A0037",
+    "candidate_answer": "TLS 1.0, TLS 1.1, TLS 1.2",
+    "answer": "TLS 1.0, TLS 1.1, TLS 1.2"
+  },
+  {
+    "id": "FRESH_A0082",
+    "candidate_answer": "eForms are supported in ICN.",
+    "answer": "eForms are supported in ICN."
+  },
+  {
+    "id": "FRESH_A0004",
+    "candidate_answer": "The WebGUI login process is slower when RBM is configured to use LDAP for Authentication and Authorization.",
+    "answer": "The WebGUI login process is slower when RBM is configured to use LDAP for Authentication and Authorization."
+  },
+  {
+    "id": "FRESH_U0160",
+    "candidate_answer": "The fix pack is installed on the license server if the following is true: \n\n- The fix pack is installed on the license server. \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following",
+    "answer": "The fix pack is installed on the license server if the following is true: \n\n- The fix pack is installed on the license server. \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following is true: \n- The fix pack is installed on the license server if the following"
+  },
+  {
+    "id": "FRESH_U0174",
+    "candidate_answer": "The TLS handshake takes 10 seconds.",
+    "answer": "The TLS handshake takes 10 seconds."
+  },
+  {
+    "id": "FRESH_U0134",
+    "candidate_answer": "The most recent replication subscription stop was at SCN 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "answer": "The most recent replication subscription stop was at SCN 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "FRESH_U0162",
+    "candidate_answer": "DB2SYS1.TBL_SUMMARY",
+    "answer": "DB2SYS1.TBL_SUMMARY"
+  },
+  {
+    "id": "FRESH_A0059",
+    "candidate_answer": "The port 50006 is not being used because the port 50006 is already in use by the IBM Tivoli Directory Server.",
+    "answer": "The port 50006 is not being used because the port 50006 is already in use by the IBM Tivoli Directory Server."
+  },
+  {
+    "id": "FRESH_U0153",
+    "candidate_answer": "The exact maintenance level of the old data collector is installed on your application server is 6.1.1.0.",
+    "answer": "The exact maintenance level of the old data collector is installed on your application server is 6.1.1.0."
+  },
+  {
+    "id": "FRESH_A0080",
+    "candidate_answer": "Node-Locked licenses are tied to a specific machine. Floating licenses are tied to a specific user.",
+    "answer": "Node-Locked licenses are tied to a specific machine. Floating licenses are tied to a specific user."
+  },
+  {
+    "id": "FRESH_A0028",
+    "candidate_answer": "The RQM live reporting model is a more flexible and dynamic reporting model that allows users to create and modify reports on the fly. The RQM live reporting model is also more cost-effective than the data warehouse model.",
+    "answer": "The RQM live reporting model is a more flexible and dynamic reporting model that allows users to create and modify reports on the fly. The RQM live reporting model is also more cost-effective than the data warehouse model."
+  },
+  {
+    "id": "FRESH_A0045",
+    "candidate_answer": "Yes, ODM Decision Center and Rule Execution Server support Oracle TAF configuration for the datasource.",
+    "answer": "Yes, ODM Decision Center and Rule Execution Server support Oracle TAF configuration for the datasource."
+  },
+  {
+    "id": "FRESH_A0043",
+    "candidate_answer": "Yes, SCORE through version 6.1.1.7 supports Internet Explorer 11.",
+    "answer": "Yes, SCORE through version 6.1.1.7 supports Internet Explorer 11."
+  },
+  {
+    "id": "FRESH_U0152",
+    "candidate_answer": "The maximum number of pages that can be reclaimed from a reclaimable storage tablespace is 100% of the total number of pages in the tablespace.",
+    "answer": "The maximum number of pages that can be reclaimed from a reclaimable storage tablespace is 100% of the total number of pages in the tablespace."
+  },
+  {
+    "id": "FRESH_U0159",
+    "candidate_answer": "The entry in baseline.ixc that corresponds to the baseline our team wants to delete is the entry with the name of the baseline and the date of the baseline.",
+    "answer": "The entry in baseline.ixc that corresponds to the baseline our team wants to delete is the entry with the name of the baseline and the date of the baseline."
+  },
+  {
+    "id": "FRESH_U0142",
+    "candidate_answer": "Yes, the database administrator selected the Create as Container Database option during DBCA execution.",
+    "answer": "Yes, the database administrator selected the Create as Container Database option during DBCA execution."
+  },
+  {
+    "id": "FRESH_U0126",
+    "candidate_answer": "The Internet Explorer build is 10.0.9246.1000.",
+    "answer": "The Internet Explorer build is 10.0.9246.1000."
+  },
+  {
+    "id": "FRESH_A0019",
+    "candidate_answer": "The following are the network best practices required for building a healthy cluster in SSP environment. \n\n1. Use a single network for all the nodes in the cluster. \n\n2. Use a single network for all the nodes in the cluster. \n\n3. Use a single network for all the nodes in the cluster. \n\n4. Use a single network for all the nodes in the cluster. \n\n5. Use a single network for all the nodes in the cluster. \n\n6. Use a single network for all the nodes in the cluster. \n\n7. Use a single network for all the nodes in the cluster. \n\n8. Use a single network for all the nodes in the cluster. \n\n9. Use a single network for all the nodes in the cluster. \n\n10. Use a single network",
+    "answer": "The following are the network best practices required for building a healthy cluster in SSP environment. \n\n1. Use a single network for all the nodes in the cluster. \n\n2. Use a single network for all the nodes in the cluster. \n\n3. Use a single network for all the nodes in the cluster. \n\n4. Use a single network for all the nodes in the cluster. \n\n5. Use a single network for all the nodes in the cluster. \n\n6. Use a single network for all the nodes in the cluster. \n\n7. Use a single network for all the nodes in the cluster. \n\n8. Use a single network for all the nodes in the cluster. \n\n9. Use a single network for all the nodes in the cluster. \n\n10. Use a single network"
+  },
+  {
+    "id": "FRESH_U0139",
+    "candidate_answer": "The model author assigned a timeout duration of 10000 milliseconds.",
+    "answer": "The model author assigned a timeout duration of 10000 milliseconds."
+  },
+  {
+    "id": "FRESH_U0131",
+    "candidate_answer": "The Oracle Database 11g Release 2 (11.2) patch set is the latest patch set for Oracle Database 11g Release 2.",
+    "answer": "The Oracle Database 11g Release 2 (11.2) patch set is the latest patch set for Oracle Database 11g Release 2."
+  },
+  {
+    "id": "FRESH_U0147",
+    "candidate_answer": "The batch identifier is 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "answer": "The batch identifier is 10000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "FRESH_U0138",
+    "candidate_answer": "The original client IP address is the IP address of the client that made the last request to the Tivoli Integrated Portal.",
+    "answer": "The original client IP address is the IP address of the client that made the last request to the Tivoli Integrated Portal."
+  },
+  {
+    "id": "FRESH_U0158",
+    "candidate_answer": "The .com_ibm_tools_attach directory is owned by the root user.",
+    "answer": "The .com_ibm_tools_attach directory is owned by the root user."
+  },
+  {
+    "id": "FRESH_A0074",
+    "candidate_answer": "Yes.",
+    "answer": "Yes."
+  },
+  {
+    "id": "FRESH_A0103",
+    "candidate_answer": "The mpimshow utility is used to display the contents of a memory map image file.",
+    "answer": "The mpimshow utility is used to display the contents of a memory map image file."
+  },
+  {
+    "id": "FRESH_U0166",
+    "candidate_answer": "The source file was a text file.",
+    "answer": "The source file was a text file."
+  },
+  {
+    "id": "FRESH_A0029",
+    "candidate_answer": "The FRNOLINT.TBL file is used to specify the list of reserved words that are not allowed in the FRNOLINT.TBL file.",
+    "answer": "The FRNOLINT.TBL file is used to specify the list of reserved words that are not allowed in the FRNOLINT.TBL file."
+  },
+  {
+    "id": "FRESH_A0099",
+    "candidate_answer": "The Publish button is only available when there are recipients for the release notice.",
+    "answer": "The Publish button is only available when there are recipients for the release notice."
+  },
+  {
+    "id": "FRESH_U0135",
+    "candidate_answer": "The WebSphere SDK service release that was applied during your last maintenance window is 6.1.0.10.",
+    "answer": "The WebSphere SDK service release that was applied during your last maintenance window is 6.1.0.10."
+  },
+  {
+    "id": "FRESH_U0154",
+    "candidate_answer": "The ITM System P data provider last returned a successful sample at 2017-01-01T00:00:00.000Z.",
+    "answer": "The ITM System P data provider last returned a successful sample at 2017-01-01T00:00:00.000Z."
+  },
+  {
+    "id": "FRESH_A0065",
+    "candidate_answer": "The ADM5530W message for NOT LOGGED INITIALLY temporary tables means that the temporary tables are not logged in the database.",
+    "answer": "The ADM5530W message for NOT LOGGED INITIALLY temporary tables means that the temporary tables are not logged in the database."
+  },
+  {
+    "id": "FRESH_A0078",
+    "candidate_answer": "To change the time zone settings on a SAN, follow these steps:\n\n1. Log in to the SAN using the IBM PureData System for Operational Analytics (PDSOA) web interface.\n2. Click on the \"System\" tab.\n3. Click on the \"System Settings\" tab.\n4. Click on the \"Time Zone\" tab.\n5. Select the desired time zone from the drop-down list.\n6. Click on the \"Save\" button.",
+    "answer": "To change the time zone settings on a SAN, follow these steps:\n\n1. Log in to the SAN using the IBM PureData System for Operational Analytics (PDSOA) web interface.\n2. Click on the \"System\" tab.\n3. Click on the \"System Settings\" tab.\n4. Click on the \"Time Zone\" tab.\n5. Select the desired time zone from the drop-down list.\n6. Click on the \"Save\" button."
+  },
+  {
+    "id": "FRESH_U0157",
+    "candidate_answer": "The project name is the name of the project that was published.",
+    "answer": "The project name is the name of the project that was published."
+  },
+  {
+    "id": "FRESH_A0083",
+    "candidate_answer": "Yes, an HTTP Service configured on a DataPower appliance uses persistent connections.",
+    "answer": "Yes, an HTTP Service configured on a DataPower appliance uses persistent connections."
+  },
+  {
+    "id": "FRESH_A0041",
+    "candidate_answer": "clementine stop\nclementine start",
+    "answer": "clementine stop\nclementine start"
+  },
+  {
+    "id": "FRESH_A0061",
+    "candidate_answer": "The user names are stored in the database. You can use the following query to retrieve the user names:",
+    "answer": "The user names are stored in the database. You can use the following query to retrieve the user names:"
+  },
+  {
+    "id": "FRESH_A0056",
+    "candidate_answer": "Delete the job configuration files (job_*_conf.xml) generated in the JobTracker local directory.",
+    "answer": "Delete the job configuration files (job_*_conf.xml) generated in the JobTracker local directory."
+  },
+  {
+    "id": "FRESH_A0006",
+    "candidate_answer": "You can use a DLL built with IBM Rational Rhapsody by using the IBM Rational Application Developer for .NET (RAD.NET) tool.",
+    "answer": "You can use a DLL built with IBM Rational Rhapsody by using the IBM Rational Application Developer for .NET (RAD.NET) tool."
+  },
+  {
+    "id": "FRESH_A0086",
+    "candidate_answer": "The following steps can be used to prevent page numbers from printing on documents printed through the Java Image Viewer used by Workplace and Workplace XT in IBM FileNet Content Manager. \n\n1. Open the Java Image Viewer. \n\n2. Click on the \"Preferences\" button. \n\n3. Click on the \"General\" tab. \n\n4. Click on the \"Print\" button. \n\n5. Uncheck the \"Print page numbers\" checkbox. \n\n6. Click on the \"OK\" button.",
+    "answer": "The following steps can be used to prevent page numbers from printing on documents printed through the Java Image Viewer used by Workplace and Workplace XT in IBM FileNet Content Manager. \n\n1. Open the Java Image Viewer. \n\n2. Click on the \"Preferences\" button. \n\n3. Click on the \"General\" tab. \n\n4. Click on the \"Print\" button. \n\n5. Uncheck the \"Print page numbers\" checkbox. \n\n6. Click on the \"OK\" button."
+  },
+  {
+    "id": "FRESH_U0140",
+    "candidate_answer": "The optimizer chose the index that is the first in the list of indexes in the query plan.",
+    "answer": "The optimizer chose the index that is the first in the list of indexes in the query plan."
+  },
+  {
+    "id": "FRESH_A0072",
+    "candidate_answer": "The return value of a triggered operation is specified in the operation's trigger definition.",
+    "answer": "The return value of a triggered operation is specified in the operation's trigger definition."
+  },
+  {
+    "id": "FRESH_A0104",
+    "candidate_answer": "Yes, support for SHA-2 certificates is available on IBM Sterling Connect:Direct for HP NonStop version 3.6.0.",
+    "answer": "Yes, support for SHA-2 certificates is available on IBM Sterling Connect:Direct for HP NonStop version 3.6.0."
+  },
+  {
+    "id": "FRESH_A0022",
+    "candidate_answer": "The TEP ID is the same as the TEP ID in the TEP database.",
+    "answer": "The TEP ID is the same as the TEP ID in the TEP database."
+  },
+  {
+    "id": "FRESH_A0119",
+    "candidate_answer": "The database manager is not started on the local computer.",
+    "answer": "The database manager is not started on the local computer."
+  },
+  {
+    "id": "FRESH_A0118",
+    "candidate_answer": "The cache setting is a good way to improve the performance of the Matter Dashboard. The cache setting is a percentage of the total number of documents in the Matter Dashboard. The default value is 100%. The higher the cache setting, the faster the dashboard will load.",
+    "answer": "The cache setting is a good way to improve the performance of the Matter Dashboard. The cache setting is a percentage of the total number of documents in the Matter Dashboard. The default value is 100%. The higher the cache setting, the faster the dashboard will load."
+  },
+  {
+    "id": "FRESH_A0123",
+    "candidate_answer": "The following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS",
+    "answer": "The following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS/400 to use the ephemeral IP.PIPE connection. \n\nThe following example shows how to configure the WebSphere MQ Monitoring agent on AS"
+  },
+  {
+    "id": "FRESH_A0089",
+    "candidate_answer": "The license is valid for 30 days.",
+    "answer": "The license is valid for 30 days."
+  },
+  {
+    "id": "FRESH_A0076",
+    "candidate_answer": "Yes, the files under the Sterling B2B Integrator bin and properties backups directories can be deleted.",
+    "answer": "Yes, the files under the Sterling B2B Integrator bin and properties backups directories can be deleted."
+  },
+  {
+    "id": "FRESH_A0052",
+    "candidate_answer": "The libnzmutex.so.1 library is not installed in the system.",
+    "answer": "The libnzmutex.so.1 library is not installed in the system."
+  },
+  {
+    "id": "FRESH_A0113",
+    "candidate_answer": "The following are the steps to install Tivoli Storage Manager Version 7 on Solaris Version 11.2. \n\n1. Download the Tivoli Storage Manager Version 7.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0",
+    "answer": "The following are the steps to install Tivoli Storage Manager Version 7 on Solaris Version 11.2. \n\n1. Download the Tivoli Storage Manager Version 7.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0"
+  },
+  {
+    "id": "FRESH_A0121",
+    "candidate_answer": "The following is a list of the events that are sent to TEC when situations are edited, stopped, or started. \n\n  * situation_status='P' (sit stopped)\n  * situation_status='S' (sit started)",
+    "answer": "The following is a list of the events that are sent to TEC when situations are edited, stopped, or started. \n\n  * situation_status='P' (sit stopped)\n  * situation_status='S' (sit started)"
+  },
+  {
+    "id": "FRESH_A0064",
+    "candidate_answer": "Yes, the GL account is used to identify the cost center.",
+    "answer": "Yes, the GL account is used to identify the cost center."
+  },
+  {
+    "id": "FRESH_U0128",
+    "candidate_answer": "The certificate serial number is the first 8 digits of the certificate's serial number.",
+    "answer": "The certificate serial number is the first 8 digits of the certificate's serial number."
+  },
+  {
+    "id": "FRESH_A0114",
+    "candidate_answer": "Yes, the JazzSM/DASH Map widget can handle MapInfo .tab data.",
+    "answer": "Yes, the JazzSM/DASH Map widget can handle MapInfo .tab data."
+  },
+  {
+    "id": "FRESH_A0122",
+    "candidate_answer": "The table is not available because the tablespace is not available.",
+    "answer": "The table is not available because the tablespace is not available."
+  },
+  {
+    "id": "FRESH_A0110",
+    "candidate_answer": "The localized data will be treated as a string and will be displayed in the localized language.",
+    "answer": "The localized data will be treated as a string and will be displayed in the localized language."
+  },
+  {
+    "id": "FRESH_U0163",
+    "candidate_answer": "The session ID is the first 8 characters of the transaction ID.",
+    "answer": "The session ID is the first 8 characters of the transaction ID."
+  },
+  {
+    "id": "FRESH_A0060",
+    "candidate_answer": "The DE can be installed in the following locations: \n\n- C:\\Program Files\\IBM\\Deployment Engine\\ \n- C:\\Program Files (x86)\\IBM\\Deployment Engine\\ \n- C:\\Program Files\\IBM\\Deployment Engine\\Deployment Engine\\ \n- C:\\Program Files (x86)\\IBM\\Deployment Engine\\Deployment Engine\\ \n\nThe default location is C:\\Program Files\\IBM\\Deployment Engine\\",
+    "answer": "The DE can be installed in the following locations: \n\n- C:\\Program Files\\IBM\\Deployment Engine\\ \n- C:\\Program Files (x86)\\IBM\\Deployment Engine\\ \n- C:\\Program Files\\IBM\\Deployment Engine\\Deployment Engine\\ \n- C:\\Program Files (x86)\\IBM\\Deployment Engine\\Deployment Engine\\ \n\nThe default location is C:\\Program Files\\IBM\\Deployment Engine\\"
+  },
+  {
+    "id": "FRESH_A0021",
+    "candidate_answer": "Yes, the contents of a Web Page or URL via a Monitor in IBM Enterprise Content Management System Monitor (ECM SM) can be displayed.",
+    "answer": "Yes, the contents of a Web Page or URL via a Monitor in IBM Enterprise Content Management System Monitor (ECM SM) can be displayed."
+  },
+  {
+    "id": "FRESH_U0130",
+    "candidate_answer": "The Worklight or MobileFirst SDK build that was bundled in the resulting application binary is 6.2.0.0.",
+    "answer": "The Worklight or MobileFirst SDK build that was bundled in the resulting application binary is 6.2.0.0."
+  },
+  {
+    "id": "FRESH_A0124",
+    "candidate_answer": "The following query will return all attachments in the database of size greater than a value 'X' KBytes in IBM Rational Synergy 7.1. \n\nSELECT * FROM ATTACHMENT WHERE SIZE > X",
+    "answer": "The following query will return all attachments in the database of size greater than a value 'X' KBytes in IBM Rational Synergy 7.1. \n\nSELECT * FROM ATTACHMENT WHERE SIZE > X"
+  },
+  {
+    "id": "FRESH_A0040",
+    "candidate_answer": "The maintenance task fails because the memory allocated to the task is insufficient.",
+    "answer": "The maintenance task fails because the memory allocated to the task is insufficient."
+  },
+  {
+    "id": "FRESH_A0088",
+    "candidate_answer": "The ITCAM HT agent crashes immediately after starting because the agent is not properly configured.",
+    "answer": "The ITCAM HT agent crashes immediately after starting because the agent is not properly configured."
+  },
+  {
+    "id": "FRESH_U0155",
+    "candidate_answer": "The TLS protocol version negotiated in the TLS handshake is 1.2.",
+    "answer": "The TLS protocol version negotiated in the TLS handshake is 1.2."
+  },
+  {
+    "id": "FRESH_A0009",
+    "candidate_answer": "Red Hat Enterprise Linux 5 and Red Hat Enterprise Linux 6 require the Red Hat Shell.",
+    "answer": "Red Hat Enterprise Linux 5 and Red Hat Enterprise Linux 6 require the Red Hat Shell."
+  },
+  {
+    "id": "FRESH_A0063",
+    "candidate_answer": "Yes, it is possible to monitor Etherchannel bonds on Linux or AIX using IBM Tivoli Monitoring Unix or Linux OS agents.",
+    "answer": "Yes, it is possible to monitor Etherchannel bonds on Linux or AIX using IBM Tivoli Monitoring Unix or Linux OS agents."
+  },
+  {
+    "id": "FRESH_A0031",
+    "candidate_answer": "The Automatic RUNSTATS runs on the tables that have UDI counter less than 10% because the UDI counter is used to determine the number of rows in the table.",
+    "answer": "The Automatic RUNSTATS runs on the tables that have UDI counter less than 10% because the UDI counter is used to determine the number of rows in the table."
+  },
+  {
+    "id": "FRESH_U0172",
+    "candidate_answer": "The F_SeqNumber is the sequence number of the event in the event log.",
+    "answer": "The F_SeqNumber is the sequence number of the event in the event log."
+  },
+  {
+    "id": "FRESH_A0018",
+    "candidate_answer": "The minimum size of the partition table is 1024 bytes.",
+    "answer": "The minimum size of the partition table is 1024 bytes."
+  },
+  {
+    "id": "FRESH_A0015",
+    "candidate_answer": "Yes, you can use a DB2 HA solution in a VM environment.",
+    "answer": "Yes, you can use a DB2 HA solution in a VM environment."
+  },
+  {
+    "id": "FRESH_A0039",
+    "candidate_answer": "The thresholds are the temperature values that trigger the alarm.",
+    "answer": "The thresholds are the temperature values that trigger the alarm."
+  },
+  {
+    "id": "FRESH_A0042",
+    "candidate_answer": "Yes, you can enable SDA for the IBM TEMA J2EE application server.",
+    "answer": "Yes, you can enable SDA for the IBM TEMA J2EE application server."
+  },
+  {
+    "id": "FRESH_A0048",
+    "candidate_answer": "The .bat file is used to run the OMNITool in the Event Viewer.",
+    "answer": "The .bat file is used to run the OMNITool in the Event Viewer."
+  },
+  {
+    "id": "FRESH_A0036",
+    "candidate_answer": "The CMOD Trace Level can be configured for FileNet Content Federation Services for CMOD by using the following command: \n\ncmovsctl -t 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "answer": "The CMOD Trace Level can be configured for FileNet Content Federation Services for CMOD by using the following command: \n\ncmovsctl -t 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+  },
+  {
+    "id": "FRESH_A0050",
+    "candidate_answer": "Yes, the IBM Notes Browser Plugin works in Google Chrome.",
+    "answer": "Yes, the IBM Notes Browser Plugin works in Google Chrome."
+  },
+  {
+    "id": "FRESH_U0165",
+    "candidate_answer": "The number of licenses of the relevant edition that are checked out at this moment is displayed in the \"Rhapsody Floating License Server\" window.",
+    "answer": "The number of licenses of the relevant edition that are checked out at this moment is displayed in the \"Rhapsody Floating License Server\" window."
+  },
+  {
+    "id": "FRESH_A0035",
+    "candidate_answer": "The Trace Parameters menu item is missing from the Content Manager OnDemand server in the V9.5 and V9.0 administrative clients because the Trace Parameters menu item is only available in the Content Manager OnDemand server in the V9.1 administrative clients.",
+    "answer": "The Trace Parameters menu item is missing from the Content Manager OnDemand server in the V9.5 and V9.0 administrative clients because the Trace Parameters menu item is only available in the Content Manager OnDemand server in the V9.1 administrative clients."
+  }
+]

@@ -1,0 +1,4402 @@
+[
+  {
+    "id": "FRESH_A0057",
+    "generation_seconds": 4.118909299999814,
+    "input_tokens": 1032,
+    "candidate_answer": "DB2 for z/OS performance trace class(6,7) traces the IFCIDs that provide summary and detailed lock information. How long you run these traces depends on the nature of the problem. For most problems you run the traces for about 30 seconds or less.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.04484765604138374,
+        "NO": -3.6229727268218994,
+        "UNCERTAIN": -4.170091152191162
+      },
+      "probabilities": {
+        "YES": 0.9577741026878357,
+        "NO": 0.02674872800707817,
+        "UNCERTAIN": 0.015477204695343971
+      }
+    },
+    "nli": {
+      "grounding": 0.0004107123240828514,
+      "claims": [
+        {
+          "claim": "DB2 for z/OS performance trace class(6,7) traces the IFCIDs that provide summary and detailed lock information.",
+          "entailment": 0.0004107123240828514,
+          "contradiction_at_best_window": 0.0008083295542746782,
+          "window_index": 2
+        },
+        {
+          "claim": "How long you run these traces depends on the nature of the problem.",
+          "entailment": 0.0012415882665663958,
+          "contradiction_at_best_window": 0.002955784322693944,
+          "window_index": 2
+        },
+        {
+          "claim": "For most problems you run the traces for about 30 seconds or less.",
+          "entailment": 0.5636550784111023,
+          "contradiction_at_best_window": 0.0768502727150917,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "DB2 for z/OS performance trace class(6,7) traces the IFCIDs that provide summary and detailed lock information. How long you run these traces depends on the nature of the problem. For most problems you run the traces for about 30 seconds or less."
+  },
+  {
+    "id": "FRESH_U0145",
+    "generation_seconds": 3.982786000000033,
+    "input_tokens": 1057,
+    "candidate_answer": "Do not install the ITM UX agent on a WPAR as a stand-alone machine. Run ITM UX agent (6.23 FP01 or above) on the LPAR to collect WPAR metrics (for all WPARs under the individual LPAR).",
+    "app": {
+      "log_likelihood": {
+        "YES": -1.4201300144195557,
+        "NO": -0.4357549846172333,
+        "UNCERTAIN": -2.217200994491577
+      },
+      "probabilities": {
+        "YES": 0.24231933057308197,
+        "NO": 0.6484801769256592,
+        "UNCERTAIN": 0.10920047760009766
+      }
+    },
+    "nli": {
+      "grounding": 0.8698983192443848,
+      "claims": [
+        {
+          "claim": "Do not install the ITM UX agent on a WPAR as a stand-alone machine.",
+          "entailment": 0.9739546179771423,
+          "contradiction_at_best_window": 0.0065773227252066135,
+          "window_index": 0
+        },
+        {
+          "claim": "Run ITM UX agent (6.23 FP01 or above) on the LPAR to collect WPAR metrics (for all WPARs under the individual LPAR).",
+          "entailment": 0.8698983192443848,
+          "contradiction_at_best_window": 0.04984676465392113,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0148",
+    "generation_seconds": 0.5087952000003497,
+    "input_tokens": 812,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0132",
+    "generation_seconds": 7.439968900000167,
+    "input_tokens": 1008,
+    "candidate_answer": "The TM1 Application Web session-timeout can be adjusted in the following\nfile:\nD:\\Program Files\\ibm\\cognos\\tm1_64\\webapps\\pmpsvc\\WEB-INF\\web.xml\n\nScroll to the bottom of this file and modify the session-timeout to the\nminutes you desire:\n\n<session-config>\n<|-- Default to 5 minute session timeouts -->\n<session-timeout>5</session-timeout>\n</session-config>\n\nSave the files and restart the IBM TM1 Application Server Service.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.10948778688907623,
+        "NO": -2.578237771987915,
+        "UNCERTAIN": -3.7034108638763428
+      },
+      "probabilities": {
+        "YES": 0.8991342782974243,
+        "NO": 0.07614827901124954,
+        "UNCERTAIN": 0.02471744455397129
+      }
+    },
+    "nli": {
+      "grounding": 0.02795872651040554,
+      "claims": [
+        {
+          "claim": "The TM1 Application Web session-timeout can be adjusted in the following",
+          "entailment": 0.32414183020591736,
+          "contradiction_at_best_window": 0.10483863204717636,
+          "window_index": 2
+        },
+        {
+          "claim": "file:",
+          "entailment": 0.052154965698719025,
+          "contradiction_at_best_window": 0.7050090432167053,
+          "window_index": 2
+        },
+        {
+          "claim": "D:\\Program Files\\ibm\\cognos\\tm1_64\\webapps\\pmpsvc\\WEB-INF\\web.xml",
+          "entailment": 0.06567728519439697,
+          "contradiction_at_best_window": 0.619278609752655,
+          "window_index": 2
+        },
+        {
+          "claim": "Scroll to the bottom of this file and modify the session-timeout to the",
+          "entailment": 0.21984395384788513,
+          "contradiction_at_best_window": 0.011144285090267658,
+          "window_index": 0
+        },
+        {
+          "claim": "minutes you desire:",
+          "entailment": 0.048980146646499634,
+          "contradiction_at_best_window": 0.5603858828544617,
+          "window_index": 2
+        },
+        {
+          "claim": "<session-config>",
+          "entailment": 0.04869410768151283,
+          "contradiction_at_best_window": 0.7455035448074341,
+          "window_index": 2
+        },
+        {
+          "claim": "<|-- Default to 5 minute session timeouts -->",
+          "entailment": 0.04679373651742935,
+          "contradiction_at_best_window": 0.0076400600373744965,
+          "window_index": 0
+        },
+        {
+          "claim": "<session-timeout>5</session-timeout>",
+          "entailment": 0.02795872651040554,
+          "contradiction_at_best_window": 0.004074741154909134,
+          "window_index": 0
+        },
+        {
+          "claim": "</session-config>",
+          "entailment": 0.04897761717438698,
+          "contradiction_at_best_window": 0.6898087859153748,
+          "window_index": 2
+        },
+        {
+          "claim": "Save the files and restart the IBM TM1 Application Server Service.",
+          "entailment": 0.845602810382843,
+          "contradiction_at_best_window": 0.005069947801530361,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The TM1 Application Web session-timeout can be adjusted in the following\nfile:\nD:\\Program Files\\ibm\\cognos\\tm1_64\\webapps\\pmpsvc\\WEB-INF\\web.xml\n\nScroll to the bottom of this file and modify the session-timeout to the\nminutes you desire:\n\n<session-config>\n<|-- Default to 5 minute session timeouts -->\n<session-timeout>5</session-timeout>\n</session-config>\n\nSave the files and restart the IBM TM1 Application Server Service."
+  },
+  {
+    "id": "FRESH_A0092",
+    "generation_seconds": 2.7085927999996784,
+    "input_tokens": 1104,
+    "candidate_answer": "The most common reason is if dbm cfg parameter Group Plugin (GROUP_PLUGIN) = third-party plug-in name, is being used then this will generated the above Event MESSAGE:",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.214511901140213,
+        "NO": -1.9332618713378906,
+        "UNCERTAIN": -3.120905637741089
+      },
+      "probabilities": {
+        "YES": 0.8103973865509033,
+        "NO": 0.14529624581336975,
+        "UNCERTAIN": 0.04430647939443588
+      }
+    },
+    "nli": {
+      "grounding": 0.24739663302898407,
+      "claims": [
+        {
+          "claim": "The most common reason is if dbm cfg parameter Group Plugin (GROUP_PLUGIN) = third-party plug-in name, is being used then this will generated the above Event MESSAGE:",
+          "entailment": 0.24739663302898407,
+          "contradiction_at_best_window": 0.007962711155414581,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The most common reason is if dbm cfg parameter Group Plugin (GROUP_PLUGIN) = third-party plug-in name, is being used then this will generated the above Event MESSAGE:"
+  },
+  {
+    "id": "FRESH_A0071",
+    "generation_seconds": 1.4646962000001622,
+    "input_tokens": 944,
+    "candidate_answer": "Ghost CRs and tasks are local copies on a remote database in a Central Change cluster.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.05168328434228897,
+        "NO": -3.598558187484741,
+        "UNCERTAIN": -3.8174657821655273
+      },
+      "probabilities": {
+        "YES": 0.9506028294563293,
+        "NO": 0.027391187846660614,
+        "UNCERTAIN": 0.022005969658493996
+      }
+    },
+    "nli": {
+      "grounding": 0.007808249909430742,
+      "claims": [
+        {
+          "claim": "Ghost CRs and tasks are local copies on a remote database in a Central Change cluster.",
+          "entailment": 0.007808249909430742,
+          "contradiction_at_best_window": 0.9380253553390503,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Ghost CRs and tasks are local copies on a remote database in a Central Change cluster."
+  },
+  {
+    "id": "FRESH_A0108",
+    "generation_seconds": 1.3799814000003607,
+    "input_tokens": 1048,
+    "candidate_answer": "The toolkit which Certificate Wizard uses is FIPS 140-2 certified.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.023866739124059677,
+        "NO": -4.023866653442383,
+        "UNCERTAIN": -5.336721897125244
+      },
+      "probabilities": {
+        "YES": 0.9772844314575195,
+        "NO": 0.017899589613080025,
+        "UNCERTAIN": 0.0048158979043364525
+      }
+    },
+    "nli": {
+      "grounding": 0.04203980788588524,
+      "claims": [
+        {
+          "claim": "The toolkit which Certificate Wizard uses is FIPS 140-2 certified.",
+          "entailment": 0.04203980788588524,
+          "contradiction_at_best_window": 0.8105336427688599,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The toolkit which Certificate Wizard uses is FIPS 140-2 certified."
+  },
+  {
+    "id": "FRESH_A0087",
+    "generation_seconds": 7.530392600000141,
+    "input_tokens": 630,
+    "candidate_answer": "Stop services:\n1.IBM Content Collector Task Routing Engine Service\n2.IBM Content Collector Web Application.\n3.IBM Content Collector Configuration Store - this will automatically stop IBM Content Collector Configuration Store Manager and IBM Content Collector Configuration access.\n\nStart Services:\n1.IBM Content Collector Configuration Access - this will automatically start IBM Content Collector, IBM Content Collector Configuration Store and IBM Content Collector Configuration Store Manager.\n2.Wait for the 3 services above to be in Running state.\n3.IBM Content Collector Web Application.\n4.IBM Content Collector Task Routing Engine Service.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.017674680799245834,
+        "NO": -5.002049446105957,
+        "UNCERTAIN": -4.611789226531982
+      },
+      "probabilities": {
+        "YES": 0.9833274483680725,
+        "NO": 0.006729946006089449,
+        "UNCERTAIN": 0.009942589327692986
+      }
+    },
+    "nli": {
+      "grounding": 0.0027459249831736088,
+      "claims": [
+        {
+          "claim": "Stop services:",
+          "entailment": 0.00888027809560299,
+          "contradiction_at_best_window": 0.07091689854860306,
+          "window_index": 2
+        },
+        {
+          "claim": "1.IBM Content Collector Task Routing Engine Service",
+          "entailment": 0.002748536877334118,
+          "contradiction_at_best_window": 0.009956046007573605,
+          "window_index": 1
+        },
+        {
+          "claim": "2.IBM Content Collector Web Application.",
+          "entailment": 0.0056429593823850155,
+          "contradiction_at_best_window": 0.27735957503318787,
+          "window_index": 2
+        },
+        {
+          "claim": "3.IBM Content Collector Configuration Store - this will automatically stop IBM Content Collector Configuration Store Manager and IBM Content Collector Configuration access.",
+          "entailment": 0.007177409715950489,
+          "contradiction_at_best_window": 0.02971801534295082,
+          "window_index": 1
+        },
+        {
+          "claim": "Start Services:",
+          "entailment": 0.005731942132115364,
+          "contradiction_at_best_window": 0.01038055308163166,
+          "window_index": 1
+        },
+        {
+          "claim": "1.IBM Content Collector Configuration Access - this will automatically start IBM Content Collector, IBM Content Collector Configuration Store and IBM Content Collector Configuration Store Manager.",
+          "entailment": 0.011637099087238312,
+          "contradiction_at_best_window": 0.1130809560418129,
+          "window_index": 1
+        },
+        {
+          "claim": "2.Wait for the 3 services above to be in Running state.",
+          "entailment": 0.004359303507953882,
+          "contradiction_at_best_window": 0.00879429467022419,
+          "window_index": 1
+        },
+        {
+          "claim": "3.IBM Content Collector Web Application.",
+          "entailment": 0.004222705494612455,
+          "contradiction_at_best_window": 0.00694478303194046,
+          "window_index": 1
+        },
+        {
+          "claim": "4.IBM Content Collector Task Routing Engine Service.",
+          "entailment": 0.0027459249831736088,
+          "contradiction_at_best_window": 0.008714829571545124,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Stop services:\n1.IBM Content Collector Task Routing Engine Service\n2.IBM Content Collector Web Application.\n3.IBM Content Collector Configuration Store - this will automatically stop IBM Content Collector Configuration Store Manager and IBM Content Collector Configuration access.\n\nStart Services:\n1.IBM Content Collector Configuration Access - this will automatically start IBM Content Collector, IBM Content Collector Configuration Store and IBM Content Collector Configuration Store Manager.\n2.Wait for the 3 services above to be in Running state.\n3.IBM Content Collector Web Application.\n4.IBM Content Collector Task Routing Engine Service."
+  },
+  {
+    "id": "FRESH_A0017",
+    "generation_seconds": 10.912864700000227,
+    "input_tokens": 998,
+    "candidate_answer": "Modify the kno.ref file, under the <process_list> tag, add the following entries to monitor the SNMP probe and Tivoli EIF probe: \n\n<process arg=\"\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"false\" matchargwithvalue=\"false\"\nmatchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool SNMP Probe\" procname=\"nco_p_mttrapd\" value=\"\"/>\n<process arg=\"omnibus nco_p_tivoli_eif\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"true\"\nmatchargwithvalue=\"false\" matchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool EIF Probe\"\nprocname=\"java\" value=\"\"/>\n\n</process_list>\n\nSave the",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.04032950848340988,
+        "NO": -3.7590794563293457,
+        "UNCERTAIN": -4.274983882904053
+      },
+      "probabilities": {
+        "YES": 0.962696373462677,
+        "NO": 0.023359134793281555,
+        "UNCERTAIN": 0.013944478705525398
+      }
+    },
+    "nli": {
+      "grounding": 0.54840487241745,
+      "claims": [
+        {
+          "claim": "Modify the kno.ref file, under the <process_list> tag, add the following entries to monitor the SNMP probe and Tivoli EIF probe:",
+          "entailment": 0.6532039046287537,
+          "contradiction_at_best_window": 0.01925857551395893,
+          "window_index": 2
+        },
+        {
+          "claim": "<process arg=\"\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"false\" matchargwithvalue=\"false\"",
+          "entailment": 0.744707465171814,
+          "contradiction_at_best_window": 0.014904285781085491,
+          "window_index": 2
+        },
+        {
+          "claim": "matchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool SNMP Probe\" procname=\"nco_p_mttrapd\" value=\"\"/>",
+          "entailment": 0.7923450469970703,
+          "contradiction_at_best_window": 0.013166528195142746,
+          "window_index": 2
+        },
+        {
+          "claim": "<process arg=\"omnibus nco_p_tivoli_eif\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"true\"",
+          "entailment": 0.7644473314285278,
+          "contradiction_at_best_window": 0.0147966668009758,
+          "window_index": 2
+        },
+        {
+          "claim": "matchargwithvalue=\"false\" matchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool EIF Probe\"",
+          "entailment": 0.8067140579223633,
+          "contradiction_at_best_window": 0.012396776117384434,
+          "window_index": 2
+        },
+        {
+          "claim": "procname=\"java\" value=\"\"/>",
+          "entailment": 0.54840487241745,
+          "contradiction_at_best_window": 0.02908261865377426,
+          "window_index": 2
+        },
+        {
+          "claim": "</process_list>",
+          "entailment": 0.7286552786827087,
+          "contradiction_at_best_window": 0.015974795445799828,
+          "window_index": 2
+        },
+        {
+          "claim": "Save the",
+          "entailment": 0.8066240549087524,
+          "contradiction_at_best_window": 0.017769303172826767,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Modify the kno.ref file, under the <process_list> tag, add the following entries to monitor the SNMP probe and Tivoli EIF probe: \n\n<process arg=\"\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"false\" matchargwithvalue=\"false\"\nmatchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool SNMP Probe\" procname=\"nco_p_mttrapd\" value=\"\"/>\n<process arg=\"omnibus nco_p_tivoli_eif\" fullname=\"\" includeChildProcesses=\"false\" matcharg=\"true\"\nmatchargwithvalue=\"false\" matchfullarg=\"false\" matchfullname=\"false\" name=\"Tivoli Netcool EIF Probe\"\nprocname=\"java\" value=\"\"/>\n\n</process_list>\n\nSave the"
+  },
+  {
+    "id": "FRESH_A0003",
+    "generation_seconds": 2.991937499999949,
+    "input_tokens": 755,
+    "candidate_answer": "The data fields can be arranged in any order within Process Designer. However, ICN or Workplace XT step processor sorts the step parameters in alphabetical order during runtime, ignoring the order that was set in Process Designer.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.04948798567056656,
+        "NO": -3.596363067626953,
+        "UNCERTAIN": -3.95599627494812
+      },
+      "probabilities": {
+        "YES": 0.9533568620681763,
+        "NO": 0.02747054398059845,
+        "UNCERTAIN": 0.019172579050064087
+      }
+    },
+    "nli": {
+      "grounding": 0.00847594439983368,
+      "claims": [
+        {
+          "claim": "The data fields can be arranged in any order within Process Designer.",
+          "entailment": 0.00847594439983368,
+          "contradiction_at_best_window": 0.027615128085017204,
+          "window_index": 0
+        },
+        {
+          "claim": "However, ICN or Workplace XT step processor sorts the step parameters in alphabetical order during runtime, ignoring the order that was set in Process Designer.",
+          "entailment": 0.03532080724835396,
+          "contradiction_at_best_window": 0.824442446231842,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The data fields can be arranged in any order within Process Designer. However, ICN or Workplace XT step processor sorts the step parameters in alphabetical order during runtime, ignoring the order that was set in Process Designer."
+  },
+  {
+    "id": "FRESH_A0084",
+    "generation_seconds": 9.857146499999999,
+    "input_tokens": 910,
+    "candidate_answer": "Data Point Trouble Shooting Action Subagent control row threshold crossed. Check history object. The assumption here is that the control row is active. If it is not, check for syntax errors in the relevant config file. Different subagents have different ways of recording threshold violations. For example, for genalarm check the genAlarmDataLastViolationTime object. For process check the psExceptionTable. These objects should show whether the threshold was crossed in the last poll period. RMON Event is fired. For debugging purposes, modify the control row for the thresholds event in the rmon.eventTable so that it is of type \"log-and-trap\". Once triggered, the event will now add an entry in the eventLogTable.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.11587344110012054,
+        "NO": -3.115873336791992,
+        "UNCERTAIN": -2.7567923069000244
+      },
+      "probabilities": {
+        "YES": 0.8919947743415833,
+        "NO": 0.04440980404615402,
+        "UNCERTAIN": 0.06359541416168213
+      }
+    },
+    "nli": {
+      "grounding": 0.00318990764208138,
+      "claims": [
+        {
+          "claim": "Data Point Trouble Shooting Action Subagent control row threshold crossed.",
+          "entailment": 0.0050417715683579445,
+          "contradiction_at_best_window": 0.0019093540031462908,
+          "window_index": 2
+        },
+        {
+          "claim": "Check history object.",
+          "entailment": 0.00318990764208138,
+          "contradiction_at_best_window": 0.0852208286523819,
+          "window_index": 2
+        },
+        {
+          "claim": "The assumption here is that the control row is active.",
+          "entailment": 0.009889066219329834,
+          "contradiction_at_best_window": 0.00522488122805953,
+          "window_index": 1
+        },
+        {
+          "claim": "If it is not, check for syntax errors in the relevant config file.",
+          "entailment": 0.1702454835176468,
+          "contradiction_at_best_window": 0.008524009957909584,
+          "window_index": 1
+        },
+        {
+          "claim": "Different subagents have different ways of recording threshold violations.",
+          "entailment": 0.004744926001876593,
+          "contradiction_at_best_window": 0.0018219870980829,
+          "window_index": 2
+        },
+        {
+          "claim": "For example, for genalarm check the genAlarmDataLastViolationTime object.",
+          "entailment": 0.007869570516049862,
+          "contradiction_at_best_window": 0.0017970702610909939,
+          "window_index": 2
+        },
+        {
+          "claim": "For process check the psExceptionTable.",
+          "entailment": 0.005794278346002102,
+          "contradiction_at_best_window": 0.36163219809532166,
+          "window_index": 2
+        },
+        {
+          "claim": "These objects should show whether the threshold was crossed in the last poll period.",
+          "entailment": 0.005677647888660431,
+          "contradiction_at_best_window": 0.004430179484188557,
+          "window_index": 1
+        },
+        {
+          "claim": "RMON Event is fired.",
+          "entailment": 0.003625320503488183,
+          "contradiction_at_best_window": 0.004859123378992081,
+          "window_index": 2
+        },
+        {
+          "claim": "For debugging purposes, modify the control row for the thresholds event in the rmon.eventTable so that it is of type \"log-and-trap\".",
+          "entailment": 0.009725541807711124,
+          "contradiction_at_best_window": 0.001738431747071445,
+          "window_index": 2
+        },
+        {
+          "claim": "Once triggered, the event will now add an entry in the eventLogTable.",
+          "entailment": 0.00459875725209713,
+          "contradiction_at_best_window": 0.0013153349282220006,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Data Point Trouble Shooting Action Subagent control row threshold crossed. Check history object. The assumption here is that the control row is active. If it is not, check for syntax errors in the relevant config file. Different subagents have different ways of recording threshold violations. For example, for genalarm check the genAlarmDataLastViolationTime object. For process check the psExceptionTable. These objects should show whether the threshold was crossed in the last poll period. RMON Event is fired. For debugging purposes, modify the control row for the thresholds event in the rmon.eventTable so that it is of type \"log-and-trap\". Once triggered, the event will now add an entry in the eventLogTable."
+  },
+  {
+    "id": "FRESH_A0112",
+    "generation_seconds": 1.647367099999883,
+    "input_tokens": 971,
+    "candidate_answer": "Execute the Change TCP/IP Domain (CHGTCPDMN) command with no parameters to do this.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0722031518816948,
+        "NO": -3.9159531593322754,
+        "UNCERTAIN": -3.0407521724700928
+      },
+      "probabilities": {
+        "YES": 0.9321480393409729,
+        "NO": 0.019960226491093636,
+        "UNCERTAIN": 0.04789171740412712
+      }
+    },
+    "nli": {
+      "grounding": 0.006711828988045454,
+      "claims": [
+        {
+          "claim": "Execute the Change TCP/IP Domain (CHGTCPDMN) command with no parameters to do this.",
+          "entailment": 0.006711828988045454,
+          "contradiction_at_best_window": 0.008276103995740414,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Execute the Change TCP/IP Domain (CHGTCPDMN) command with no parameters to do this."
+  },
+  {
+    "id": "FRESH_U0161",
+    "generation_seconds": 0.40714710000020204,
+    "input_tokens": 958,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0002",
+    "generation_seconds": 2.226065800000015,
+    "input_tokens": 942,
+    "candidate_answer": "DB2 Table Editor does not have an explicit compare function. However, its companion product DB2 Web Query Tool, does have a dedicated compare function.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.039990197867155075,
+        "NO": -3.758740186691284,
+        "UNCERTAIN": -4.196512699127197
+      },
+      "probabilities": {
+        "YES": 0.9616066217422485,
+        "NO": 0.023332692682743073,
+        "UNCERTAIN": 0.01506061665713787
+      }
+    },
+    "nli": {
+      "grounding": 0.8183712959289551,
+      "claims": [
+        {
+          "claim": "DB2 Table Editor does not have an explicit compare function.",
+          "entailment": 0.9877150654792786,
+          "contradiction_at_best_window": 0.0011942255077883601,
+          "window_index": 0
+        },
+        {
+          "claim": "However, its companion product DB2 Web Query Tool, does have a dedicated compare function.",
+          "entailment": 0.8183712959289551,
+          "contradiction_at_best_window": 0.003973605111241341,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "DB2 Table Editor does not have an explicit compare function. However, its companion product DB2 Web Query Tool, does have a dedicated compare function."
+  },
+  {
+    "id": "FRESH_A0097",
+    "generation_seconds": 8.96270000000004,
+    "input_tokens": 765,
+    "candidate_answer": "To set the color of the font for an event that has been acknowledged for all new users:\n1. To change the font color for an existing user, edit the file:\nwebgui_home_dir/etc/configstore/ncwUserPreferences/username.nova\n\nReplace username with the user ID of the user.\n\n2. Locate the property ael_user_properties_acknowledge_font_color and change its value to the name of the required color.\n\n3. Save the file.\n\n4. If you have changed the userdefaults.props file, restart the server.\nIf you changed the font color for an existing user, the change takes effect next time they log in.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06845106929540634,
+        "NO": -3.755951166152954,
+        "UNCERTAIN": -3.193608522415161
+      },
+      "probabilities": {
+        "YES": 0.9354846477508545,
+        "NO": 0.023419398814439774,
+        "UNCERTAIN": 0.04109586030244827
+      }
+    },
+    "nli": {
+      "grounding": 0.0055215442553162575,
+      "claims": [
+        {
+          "claim": "To set the color of the font for an event that has been acknowledged for all new users:",
+          "entailment": 0.0055215442553162575,
+          "contradiction_at_best_window": 0.013661796227097511,
+          "window_index": 0
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.04144509136676788,
+          "contradiction_at_best_window": 0.2593129873275757,
+          "window_index": 0
+        },
+        {
+          "claim": "To change the font color for an existing user, edit the file:",
+          "entailment": 0.07128589600324631,
+          "contradiction_at_best_window": 0.026003602892160416,
+          "window_index": 0
+        },
+        {
+          "claim": "webgui_home_dir/etc/configstore/ncwUserPreferences/username.nova",
+          "entailment": 0.02643250674009323,
+          "contradiction_at_best_window": 0.23948083817958832,
+          "window_index": 2
+        },
+        {
+          "claim": "Replace username with the user ID of the user.",
+          "entailment": 0.021126355975866318,
+          "contradiction_at_best_window": 0.19917096197605133,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.01833229511976242,
+          "contradiction_at_best_window": 0.08960910886526108,
+          "window_index": 0
+        },
+        {
+          "claim": "Locate the property ael_user_properties_acknowledge_font_color and change its value to the name of the required color.",
+          "entailment": 0.034479089081287384,
+          "contradiction_at_best_window": 0.01195576786994934,
+          "window_index": 1
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.015008575282990932,
+          "contradiction_at_best_window": 0.13376060128211975,
+          "window_index": 2
+        },
+        {
+          "claim": "Save the file.",
+          "entailment": 0.09205901622772217,
+          "contradiction_at_best_window": 0.024500131607055664,
+          "window_index": 0
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.014348703436553478,
+          "contradiction_at_best_window": 0.13760137557983398,
+          "window_index": 2
+        },
+        {
+          "claim": "If you have changed the userdefaults.props file, restart the server.",
+          "entailment": 0.5739631652832031,
+          "contradiction_at_best_window": 0.029486263170838356,
+          "window_index": 0
+        },
+        {
+          "claim": "If you changed the font color for an existing user, the change takes effect next time they log in.",
+          "entailment": 0.08639118820428848,
+          "contradiction_at_best_window": 0.023437757045030594,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "To set the color of the font for an event that has been acknowledged for all new users:\n1. To change the font color for an existing user, edit the file:\nwebgui_home_dir/etc/configstore/ncwUserPreferences/username.nova\n\nReplace username with the user ID of the user.\n\n2. Locate the property ael_user_properties_acknowledge_font_color and change its value to the name of the required color.\n\n3. Save the file.\n\n4. If you have changed the userdefaults.props file, restart the server.\nIf you changed the font color for an existing user, the change takes effect next time they log in."
+  },
+  {
+    "id": "FRESH_U0164",
+    "generation_seconds": 3.2977759999998852,
+    "input_tokens": 1083,
+    "candidate_answer": "The RRT T6 playback proxy settings only need to be set in the RRT T6 configuration if the proxy information or authentication needed to be used during script playback will differ from the one saved into the RPT script.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.17452359199523926,
+        "NO": -2.1120235919952393,
+        "UNCERTAIN": -3.33103346824646
+      },
+      "probabilities": {
+        "YES": 0.842717170715332,
+        "NO": 0.12140492349863052,
+        "UNCERTAIN": 0.03587789833545685
+      }
+    },
+    "nli": {
+      "grounding": 0.32728758454322815,
+      "claims": [
+        {
+          "claim": "The RRT T6 playback proxy settings only need to be set in the RRT T6 configuration if the proxy information or authentication needed to be used during script playback will differ from the one saved into the RPT script.",
+          "entailment": 0.32728758454322815,
+          "contradiction_at_best_window": 0.019073177129030228,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The RRT T6 playback proxy settings only need to be set in the RRT T6 configuration if the proxy information or authentication needed to be used during script playback will differ from the one saved into the RPT script."
+  },
+  {
+    "id": "FRESH_A0115",
+    "generation_seconds": 8.290145800000118,
+    "input_tokens": 1019,
+    "candidate_answer": "The following functions use the WebSphere Transformation Extender EXIT architecture. These functions convert data to native character-set encoding as part of the function call: \n\n * DBLOOKUP \n * DBQUERY \n * DDEQUERY \n * EXIT \n * JEXIT \n * GET \n * PUT \n * RUN \n * XQUERY \n * XSLT \n * MATHLIB functions \n * XMLLIB functions (except XPATH and XPATHEX) \n * RESOURCELIB functions (GETRESOURCEALIAS, GETLOCALE, and GETTXINSTALLDIRECTORY) \n * Customer-developed functions that use the EXIT architecture",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.33911651372909546,
+        "NO": -1.6672415733337402,
+        "UNCERTAIN": -2.3707046508789062
+      },
+      "probabilities": {
+        "YES": 0.7162806987762451,
+        "NO": 0.18979547917842865,
+        "UNCERTAIN": 0.09392382204532623
+      }
+    },
+    "nli": {
+      "grounding": 0.2900848984718323,
+      "claims": [
+        {
+          "claim": "The following functions use the WebSphere Transformation Extender EXIT architecture.",
+          "entailment": 0.9490281939506531,
+          "contradiction_at_best_window": 0.016947953030467033,
+          "window_index": 0
+        },
+        {
+          "claim": "These functions convert data to native character-set encoding as part of the function call:",
+          "entailment": 0.2900848984718323,
+          "contradiction_at_best_window": 0.22417278587818146,
+          "window_index": 0
+        },
+        {
+          "claim": "* DBLOOKUP",
+          "entailment": 0.854872465133667,
+          "contradiction_at_best_window": 0.04873748496174812,
+          "window_index": 0
+        },
+        {
+          "claim": "* DBQUERY",
+          "entailment": 0.8771280646324158,
+          "contradiction_at_best_window": 0.006723121739923954,
+          "window_index": 1
+        },
+        {
+          "claim": "* DDEQUERY",
+          "entailment": 0.9507346749305725,
+          "contradiction_at_best_window": 0.0024500766303390265,
+          "window_index": 1
+        },
+        {
+          "claim": "* EXIT",
+          "entailment": 0.8490999341011047,
+          "contradiction_at_best_window": 0.05219026282429695,
+          "window_index": 0
+        },
+        {
+          "claim": "* JEXIT",
+          "entailment": 0.9518998861312866,
+          "contradiction_at_best_window": 0.002419979078695178,
+          "window_index": 1
+        },
+        {
+          "claim": "* GET",
+          "entailment": 0.8538768291473389,
+          "contradiction_at_best_window": 0.050725020468235016,
+          "window_index": 0
+        },
+        {
+          "claim": "* PUT",
+          "entailment": 0.8425039649009705,
+          "contradiction_at_best_window": 0.054754745215177536,
+          "window_index": 0
+        },
+        {
+          "claim": "* RUN",
+          "entailment": 0.9192753434181213,
+          "contradiction_at_best_window": 0.005506966263055801,
+          "window_index": 1
+        },
+        {
+          "claim": "* XQUERY",
+          "entailment": 0.9181575775146484,
+          "contradiction_at_best_window": 0.00917907990515232,
+          "window_index": 1
+        },
+        {
+          "claim": "* XSLT",
+          "entailment": 0.965912938117981,
+          "contradiction_at_best_window": 0.0021251786965876818,
+          "window_index": 1
+        },
+        {
+          "claim": "* MATHLIB functions",
+          "entailment": 0.8695632815361023,
+          "contradiction_at_best_window": 0.04333695396780968,
+          "window_index": 0
+        },
+        {
+          "claim": "* XMLLIB functions (except XPATH and XPATHEX)",
+          "entailment": 0.8626106977462769,
+          "contradiction_at_best_window": 0.04509490355849266,
+          "window_index": 0
+        },
+        {
+          "claim": "* RESOURCELIB functions (GETRESOURCEALIAS, GETLOCALE, and GETTXINSTALLDIRECTORY)",
+          "entailment": 0.8668733835220337,
+          "contradiction_at_best_window": 0.0026237028650939465,
+          "window_index": 1
+        },
+        {
+          "claim": "* Customer-developed functions that use the EXIT architecture",
+          "entailment": 0.9597880244255066,
+          "contradiction_at_best_window": 0.013044646941125393,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The following functions use the WebSphere Transformation Extender EXIT architecture. These functions convert data to native character-set encoding as part of the function call: \n\n * DBLOOKUP \n * DBQUERY \n * DDEQUERY \n * EXIT \n * JEXIT \n * GET \n * PUT \n * RUN \n * XQUERY \n * XSLT \n * MATHLIB functions \n * XMLLIB functions (except XPATH and XPATHEX) \n * RESOURCELIB functions (GETRESOURCEALIAS, GETLOCALE, and GETTXINSTALLDIRECTORY) \n * Customer-developed functions that use the EXIT architecture"
+  },
+  {
+    "id": "FRESH_A0062",
+    "generation_seconds": 1.7228134000001774,
+    "input_tokens": 636,
+    "candidate_answer": "Modify the Style.xml in the IBM Content Collector Push API directory on your Content Search Engine server with the following.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06375181674957275,
+        "NO": -4.032501697540283,
+        "UNCERTAIN": -3.1420650482177734
+      },
+      "probabilities": {
+        "YES": 0.9390254020690918,
+        "NO": 0.017744800075888634,
+        "UNCERTAIN": 0.043229762464761734
+      }
+    },
+    "nli": {
+      "grounding": 0.1759442538022995,
+      "claims": [
+        {
+          "claim": "Modify the Style.xml in the IBM Content Collector Push API directory on your Content Search Engine server with the following.",
+          "entailment": 0.1759442538022995,
+          "contradiction_at_best_window": 0.2588561177253723,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Modify the Style.xml in the IBM Content Collector Push API directory on your Content Search Engine server with the following."
+  },
+  {
+    "id": "FRESH_U0129",
+    "generation_seconds": 0.3810717000001205,
+    "input_tokens": 678,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0141",
+    "generation_seconds": 2.374759599999834,
+    "input_tokens": 757,
+    "candidate_answer": "Connect:Express for Windows 3.1.0.11 is supported and certified on Microsoft Windows Enterprise version 10 for 64 bits.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06315751373767853,
+        "NO": -3.516282558441162,
+        "UNCERTAIN": -3.5168631076812744
+      },
+      "probabilities": {
+        "YES": 0.9404906034469604,
+        "NO": 0.029763316735625267,
+        "UNCERTAIN": 0.02974604070186615
+      }
+    },
+    "nli": {
+      "grounding": 0.9686360359191895,
+      "claims": [
+        {
+          "claim": "Connect:Express for Windows 3.1.0.11 is supported and certified on Microsoft Windows Enterprise version 10 for 64 bits.",
+          "entailment": 0.9686360359191895,
+          "contradiction_at_best_window": 0.005364013370126486,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Connect:Express for Windows 3.1.0.11 is supported and certified on Microsoft Windows Enterprise version 10 for 64 bits."
+  },
+  {
+    "id": "FRESH_A0046",
+    "generation_seconds": 6.428233300000102,
+    "input_tokens": 1093,
+    "candidate_answer": "Using the standard msiexec command and switches you can create a package to run on systems that you would like the Access Agent uninstalled without rebooting the system. \n\n \n\nExample of the command would be \n\nmsiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet /norestart \n\nor if you would like the system rebooted after the uninstall \n\nmsiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.056336358189582825,
+        "NO": -3.5875864028930664,
+        "UNCERTAIN": -3.6970632076263428
+      },
+      "probabilities": {
+        "YES": 0.9474168419837952,
+        "NO": 0.02772928774356842,
+        "UNCERTAIN": 0.024853842332959175
+      }
+    },
+    "nli": {
+      "grounding": 0.012574484571814537,
+      "claims": [
+        {
+          "claim": "Using the standard msiexec command and switches you can create a package to run on systems that you would like the Access Agent uninstalled without rebooting the system.",
+          "entailment": 0.1626390963792801,
+          "contradiction_at_best_window": 0.132104754447937,
+          "window_index": 0
+        },
+        {
+          "claim": "Example of the command would be",
+          "entailment": 0.04938087984919548,
+          "contradiction_at_best_window": 0.041601262986660004,
+          "window_index": 4
+        },
+        {
+          "claim": "msiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet /norestart",
+          "entailment": 0.02115609496831894,
+          "contradiction_at_best_window": 0.0763259083032608,
+          "window_index": 4
+        },
+        {
+          "claim": "or if you would like the system rebooted after the uninstall",
+          "entailment": 0.012574484571814537,
+          "contradiction_at_best_window": 0.9508793354034424,
+          "window_index": 0
+        },
+        {
+          "claim": "msiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet",
+          "entailment": 0.01729564554989338,
+          "contradiction_at_best_window": 0.0884331539273262,
+          "window_index": 4
+        }
+      ],
+      "window_count": 5
+    },
+    "answer": "Using the standard msiexec command and switches you can create a package to run on systems that you would like the Access Agent uninstalled without rebooting the system. \n\n \n\nExample of the command would be \n\nmsiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet /norestart \n\nor if you would like the system rebooted after the uninstall \n\nmsiexec /uninstall \"ISAM ESSO AccessAgent\" /quiet"
+  },
+  {
+    "id": "FRESH_A0102",
+    "generation_seconds": 2.047142100000201,
+    "input_tokens": 905,
+    "candidate_answer": "IER does not support native retention period or hold functionality on FCD or CPE as it conflicts with IER's retention functionality.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.1148369312286377,
+        "NO": -2.9117119312286377,
+        "UNCERTAIN": -2.9588959217071533
+      },
+      "probabilities": {
+        "YES": 0.8935038447380066,
+        "NO": 0.05450408533215523,
+        "UNCERTAIN": 0.05199209228157997
+      }
+    },
+    "nli": {
+      "grounding": 0.7296754717826843,
+      "claims": [
+        {
+          "claim": "IER does not support native retention period or hold functionality on FCD or CPE as it conflicts with IER's retention functionality.",
+          "entailment": 0.7296754717826843,
+          "contradiction_at_best_window": 0.0259120911359787,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "IER does not support native retention period or hold functionality on FCD or CPE as it conflicts with IER's retention functionality."
+  },
+  {
+    "id": "FRESH_U0150",
+    "generation_seconds": 0.6878493999997772,
+    "input_tokens": 925,
+    "candidate_answer": "The maximum number is 24.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06858008354902267,
+        "NO": -3.709205150604248,
+        "UNCERTAIN": -3.193838596343994
+      },
+      "probabilities": {
+        "YES": 0.9344384074211121,
+        "NO": 0.024515870958566666,
+        "UNCERTAIN": 0.04104574769735336
+      }
+    },
+    "nli": {
+      "grounding": 0.014583069831132889,
+      "claims": [
+        {
+          "claim": "The maximum number is 24.",
+          "entailment": 0.014583069831132889,
+          "contradiction_at_best_window": 0.6482962369918823,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The maximum number is 24."
+  },
+  {
+    "id": "FRESH_A0047",
+    "generation_seconds": 5.0979081999998925,
+    "input_tokens": 898,
+    "candidate_answer": "To configure the Keyword property: \n\n 1. Run CS Explorer. \n 2. From the Tools pull down menu, select Document Class. \n 3. Highlight the DocClass associated with documents that will use keywords and select Edit DC. \n 4.  Select Keyword in the left window and select ->. \n 5. Select Done to save changes.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.48532602190971375,
+        "NO": -1.4540760517120361,
+        "UNCERTAIN": -1.907389760017395
+      },
+      "probabilities": {
+        "YES": 0.6169896125793457,
+        "NO": 0.23418284952640533,
+        "UNCERTAIN": 0.14882758259773254
+      }
+    },
+    "nli": {
+      "grounding": 0.0030550314113497734,
+      "claims": [
+        {
+          "claim": "To configure the Keyword property:",
+          "entailment": 0.020216934382915497,
+          "contradiction_at_best_window": 0.11878658086061478,
+          "window_index": 1
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.0062450529076159,
+          "contradiction_at_best_window": 0.4727570712566376,
+          "window_index": 2
+        },
+        {
+          "claim": "Run CS Explorer.",
+          "entailment": 0.006935466546565294,
+          "contradiction_at_best_window": 0.0024656637106090784,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.007187300827354193,
+          "contradiction_at_best_window": 0.592187762260437,
+          "window_index": 2
+        },
+        {
+          "claim": "From the Tools pull down menu, select Document Class.",
+          "entailment": 0.004025304224342108,
+          "contradiction_at_best_window": 0.8826080560684204,
+          "window_index": 2
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.006495910231024027,
+          "contradiction_at_best_window": 0.5937414765357971,
+          "window_index": 2
+        },
+        {
+          "claim": "Highlight the DocClass associated with documents that will use keywords and select Edit DC.",
+          "entailment": 0.004387865774333477,
+          "contradiction_at_best_window": 0.8671180009841919,
+          "window_index": 2
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.005796467419713736,
+          "contradiction_at_best_window": 0.6427633762359619,
+          "window_index": 2
+        },
+        {
+          "claim": "Select Keyword in the left window and select ->.",
+          "entailment": 0.0030550314113497734,
+          "contradiction_at_best_window": 0.9272516369819641,
+          "window_index": 2
+        },
+        {
+          "claim": "5.",
+          "entailment": 0.005653116852045059,
+          "contradiction_at_best_window": 0.6271592974662781,
+          "window_index": 2
+        },
+        {
+          "claim": "Select Done to save changes.",
+          "entailment": 0.004776423331350088,
+          "contradiction_at_best_window": 0.810522735118866,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "To configure the Keyword property: \n\n 1. Run CS Explorer. \n 2. From the Tools pull down menu, select Document Class. \n 3. Highlight the DocClass associated with documents that will use keywords and select Edit DC. \n 4.  Select Keyword in the left window and select ->. \n 5. Select Done to save changes."
+  },
+  {
+    "id": "FRESH_U0168",
+    "generation_seconds": 0.4664208000003782,
+    "input_tokens": 901,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0030",
+    "generation_seconds": 3.7874754999998004,
+    "input_tokens": 1130,
+    "candidate_answer": "Currently, ITCAM for J2EE v7.1.1 cannot monitor this count inside the TEPS via means of a pre-defined Situation but if you suspect a Hogging thread, you can get a Java thread dump from the MS console.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.063072569668293,
+        "NO": -3.156822681427002,
+        "UNCERTAIN": -4.125826358795166
+      },
+      "probabilities": {
+        "YES": 0.9411470890045166,
+        "NO": 0.04266374185681343,
+        "UNCERTAIN": 0.016189223155379295
+      }
+    },
+    "nli": {
+      "grounding": 0.04077499732375145,
+      "claims": [
+        {
+          "claim": "Currently, ITCAM for J2EE v7.1.1 cannot monitor this count inside the TEPS via means of a pre-defined Situation but if you suspect a Hogging thread, you can get a Java thread dump from the MS console.",
+          "entailment": 0.04077499732375145,
+          "contradiction_at_best_window": 0.012546471320092678,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Currently, ITCAM for J2EE v7.1.1 cannot monitor this count inside the TEPS via means of a pre-defined Situation but if you suspect a Hogging thread, you can get a Java thread dump from the MS console."
+  },
+  {
+    "id": "FRESH_A0075",
+    "generation_seconds": 2.278067600000213,
+    "input_tokens": 602,
+    "candidate_answer": "CDC for DB2 UDB by default does not drop indexes, but can be configured by system parameter to optionally drop and re-create indexes when bulk loading.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.30497896671295166,
+        "NO": -2.070603847503662,
+        "UNCERTAIN": -2.023988723754883
+      },
+      "probabilities": {
+        "YES": 0.7405633330345154,
+        "NO": 0.126695454120636,
+        "UNCERTAIN": 0.13274121284484863
+      }
+    },
+    "nli": {
+      "grounding": 0.09548506140708923,
+      "claims": [
+        {
+          "claim": "CDC for DB2 UDB by default does not drop indexes, but can be configured by system parameter to optionally drop and re-create indexes when bulk loading.",
+          "entailment": 0.09548506140708923,
+          "contradiction_at_best_window": 0.06296775490045547,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "CDC for DB2 UDB by default does not drop indexes, but can be configured by system parameter to optionally drop and re-create indexes when bulk loading."
+  },
+  {
+    "id": "FRESH_U0156",
+    "generation_seconds": 6.223535200000242,
+    "input_tokens": 991,
+    "candidate_answer": "Add the property: impact.eventreader.debug=true to the file: $TBSM_HOME/etc/TBSM_server.props \n\nAfter doing this, and restarting the data server, you will see additional lines in the log, like:\n... New Event -> Serial: xxxxxx StateChange: yyyyyyyyyyy\nWhere xxxxx will be the value of the event Serial field, and yyyyyyyyyy will be the value of the StateChange field.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.05903543531894684,
+        "NO": -3.184035539627075,
+        "UNCERTAIN": -4.293716907501221
+      },
+      "probabilities": {
+        "YES": 0.9448032975196838,
+        "NO": 0.04151175916194916,
+        "UNCERTAIN": 0.013684929348528385
+      }
+    },
+    "nli": {
+      "grounding": 0.0915321335196495,
+      "claims": [
+        {
+          "claim": "Add the property: impact.eventreader.debug=true to the file: $TBSM_HOME/etc/TBSM_server.props",
+          "entailment": 0.35181450843811035,
+          "contradiction_at_best_window": 0.0063395327888429165,
+          "window_index": 2
+        },
+        {
+          "claim": "After doing this, and restarting the data server, you will see additional lines in the log, like:",
+          "entailment": 0.31613531708717346,
+          "contradiction_at_best_window": 0.005688847508281469,
+          "window_index": 0
+        },
+        {
+          "claim": "...",
+          "entailment": 0.0915321335196495,
+          "contradiction_at_best_window": 0.009381049312651157,
+          "window_index": 2
+        },
+        {
+          "claim": "New Event -> Serial: xxxxxx StateChange: yyyyyyyyyyy",
+          "entailment": 0.6975037455558777,
+          "contradiction_at_best_window": 0.010170573368668556,
+          "window_index": 2
+        },
+        {
+          "claim": "Where xxxxx will be the value of the event Serial field, and yyyyyyyyyy will be the value of the StateChange field.",
+          "entailment": 0.7483435869216919,
+          "contradiction_at_best_window": 0.01263711042702198,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Add the property: impact.eventreader.debug=true to the file: $TBSM_HOME/etc/TBSM_server.props \n\nAfter doing this, and restarting the data server, you will see additional lines in the log, like:\n... New Event -> Serial: xxxxxx StateChange: yyyyyyyyyyy\nWhere xxxxx will be the value of the event Serial field, and yyyyyyyyyy will be the value of the StateChange field."
+  },
+  {
+    "id": "FRESH_A0067",
+    "generation_seconds": 5.044587700000193,
+    "input_tokens": 1328,
+    "candidate_answer": "To enable TLS 1.2 version: \n\n 1. Open server.xml file in Notepad \n 2. Add following lines:\n    \n    \n    sslProtocol=\"TLS\" \n    sslEnabledProtocols=\"TLSv1.2,TLSv1.1\"\n    \n    \n 3. Save and Close the File \n 4. Re-start DWA",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.13688328862190247,
+        "NO": -2.44938325881958,
+        "UNCERTAIN": -3.4498672485351562
+      },
+      "probabilities": {
+        "YES": 0.8807307481765747,
+        "NO": 0.08720415830612183,
+        "UNCERTAIN": 0.03206509351730347
+      }
+    },
+    "nli": {
+      "grounding": 0.03910339996218681,
+      "claims": [
+        {
+          "claim": "To enable TLS 1.2 version:",
+          "entailment": 0.11769495159387589,
+          "contradiction_at_best_window": 0.7306370139122009,
+          "window_index": 1
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.051939789205789566,
+          "contradiction_at_best_window": 0.14176547527313232,
+          "window_index": 0
+        },
+        {
+          "claim": "Open server.xml file in Notepad",
+          "entailment": 0.5615513920783997,
+          "contradiction_at_best_window": 0.05970817804336548,
+          "window_index": 0
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.03910339996218681,
+          "contradiction_at_best_window": 0.0864938274025917,
+          "window_index": 0
+        },
+        {
+          "claim": "Add following lines:",
+          "entailment": 0.08161680400371552,
+          "contradiction_at_best_window": 0.8658827543258667,
+          "window_index": 1
+        },
+        {
+          "claim": "sslProtocol=\"TLS\"",
+          "entailment": 0.9256300330162048,
+          "contradiction_at_best_window": 0.015686847269535065,
+          "window_index": 1
+        },
+        {
+          "claim": "sslEnabledProtocols=\"TLSv1.2,TLSv1.1\"",
+          "entailment": 0.4125159680843353,
+          "contradiction_at_best_window": 0.13677437603473663,
+          "window_index": 1
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.0579095296561718,
+          "contradiction_at_best_window": 0.9054975509643555,
+          "window_index": 1
+        },
+        {
+          "claim": "Save and Close the File",
+          "entailment": 0.9075998663902283,
+          "contradiction_at_best_window": 0.03083730675280094,
+          "window_index": 1
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.051356904208660126,
+          "contradiction_at_best_window": 0.09149546921253204,
+          "window_index": 0
+        },
+        {
+          "claim": "Re-start DWA",
+          "entailment": 0.9800772666931152,
+          "contradiction_at_best_window": 0.006213388871401548,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "answer": "To enable TLS 1.2 version: \n\n 1. Open server.xml file in Notepad \n 2. Add following lines:\n    \n    \n    sslProtocol=\"TLS\" \n    sslEnabledProtocols=\"TLSv1.2,TLSv1.1\"\n    \n    \n 3. Save and Close the File \n 4. Re-start DWA"
+  },
+  {
+    "id": "FRESH_U0125",
+    "generation_seconds": 3.5437848999999915,
+    "input_tokens": 1174,
+    "candidate_answer": "This configuration is for Host On-Demand Version 11 only. \n\nAdd the following configuration statements to the httpd.conf file for the IBM HTTP Server V9 to support the downloading of Host On-Demand clients on z/OS.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2094809114933014,
+        "NO": -2.6157310009002686,
+        "UNCERTAIN": -2.1941158771514893
+      },
+      "probabilities": {
+        "YES": 0.8146085143089294,
+        "NO": 0.07343918830156326,
+        "UNCERTAIN": 0.1119522750377655
+      }
+    },
+    "nli": {
+      "grounding": 0.0054550087079405785,
+      "claims": [
+        {
+          "claim": "This configuration is for Host On-Demand Version 11 only.",
+          "entailment": 0.0054550087079405785,
+          "contradiction_at_best_window": 0.0015190289122983813,
+          "window_index": 2
+        },
+        {
+          "claim": "Add the following configuration statements to the httpd.conf file for the IBM HTTP Server V9 to support the downloading of Host On-Demand clients on z/OS.",
+          "entailment": 0.0066736117005348206,
+          "contradiction_at_best_window": 0.9623051881790161,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "This configuration is for Host On-Demand Version 11 only. \n\nAdd the following configuration statements to the httpd.conf file for the IBM HTTP Server V9 to support the downloading of Host On-Demand clients on z/OS."
+  },
+  {
+    "id": "FRESH_A0073",
+    "generation_seconds": 2.5376114999999118,
+    "input_tokens": 1110,
+    "candidate_answer": "Yes. To access the Websphere Administration Console directly, change the port in the TIP login URL to the correct port for the Websphere Administration Console.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.025851910933852196,
+        "NO": -4.682101726531982,
+        "UNCERTAIN": -4.354291915893555
+      },
+      "probabilities": {
+        "YES": 0.9778132438659668,
+        "NO": 0.009291209280490875,
+        "UNCERTAIN": 0.012895501218736172
+      }
+    },
+    "nli": {
+      "grounding": 0.1303553283214569,
+      "claims": [
+        {
+          "claim": "Yes.",
+          "entailment": 0.1303553283214569,
+          "contradiction_at_best_window": 0.013559278100728989,
+          "window_index": 0
+        },
+        {
+          "claim": "To access the Websphere Administration Console directly, change the port in the TIP login URL to the correct port for the Websphere Administration Console.",
+          "entailment": 0.3718724846839905,
+          "contradiction_at_best_window": 0.03413496911525726,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Yes. To access the Websphere Administration Console directly, change the port in the TIP login URL to the correct port for the Websphere Administration Console."
+  },
+  {
+    "id": "FRESH_A0049",
+    "generation_seconds": 1.7939911000003121,
+    "input_tokens": 1092,
+    "candidate_answer": "Yes. It is possible for capture to fail with SQL0964C if it is pruning by retention.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.010788094252347946,
+        "NO": -5.1826629638671875,
+        "UNCERTAIN": -5.464245319366455
+      },
+      "probabilities": {
+        "YES": 0.9901427030563354,
+        "NO": 0.0056179906241595745,
+        "UNCERTAIN": 0.00423927279189229
+      }
+    },
+    "nli": {
+      "grounding": 0.008730866946280003,
+      "claims": [
+        {
+          "claim": "Yes.",
+          "entailment": 0.17537502944469452,
+          "contradiction_at_best_window": 0.051413968205451965,
+          "window_index": 3
+        },
+        {
+          "claim": "It is possible for capture to fail with SQL0964C if it is pruning by retention.",
+          "entailment": 0.008730866946280003,
+          "contradiction_at_best_window": 0.005063347052782774,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Yes. It is possible for capture to fail with SQL0964C if it is pruning by retention."
+  },
+  {
+    "id": "FRESH_A0109",
+    "generation_seconds": 1.106294700000035,
+    "input_tokens": 634,
+    "candidate_answer": "IBM InfoSphere Change Data Capture supports Oracle 10g and above.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.018616942688822746,
+        "NO": -4.487367153167725,
+        "UNCERTAIN": -5.112728595733643
+      },
+      "probabilities": {
+        "YES": 0.9827098846435547,
+        "NO": 0.011263460852205753,
+        "UNCERTAIN": 0.006026717368513346
+      }
+    },
+    "nli": {
+      "grounding": 0.17156583070755005,
+      "claims": [
+        {
+          "claim": "IBM InfoSphere Change Data Capture supports Oracle 10g and above.",
+          "entailment": 0.17156583070755005,
+          "contradiction_at_best_window": 0.017556337639689445,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "IBM InfoSphere Change Data Capture supports Oracle 10g and above."
+  },
+  {
+    "id": "FRESH_A0013",
+    "generation_seconds": 6.372462799999994,
+    "input_tokens": 1039,
+    "candidate_answer": "To remove an instance of the SQL agent use a command like this from the TEMS machine:\ntacmd removeSystem -m <instance:hostname:MSS>\n\nUse this command also on the node itself, but the prerequisite is that you must have the 'Tivoli Enterprise Services User Interface Extensions' (UE component) installed on this node.\nYou must be logged on beforehand to the TEMS using the 'tacmd login' command.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.08740067481994629,
+        "NO": -3.6030256748199463,
+        "UNCERTAIN": -2.9157285690307617
+      },
+      "probabilities": {
+        "YES": 0.9184078574180603,
+        "NO": 0.027303546667099,
+        "UNCERTAIN": 0.05428856611251831
+      }
+    },
+    "nli": {
+      "grounding": 0.2966827154159546,
+      "claims": [
+        {
+          "claim": "To remove an instance of the SQL agent use a command like this from the TEMS machine:",
+          "entailment": 0.33084478974342346,
+          "contradiction_at_best_window": 0.04905462637543678,
+          "window_index": 0
+        },
+        {
+          "claim": "tacmd removeSystem -m <instance:hostname:MSS>",
+          "entailment": 0.2966827154159546,
+          "contradiction_at_best_window": 0.05218396335840225,
+          "window_index": 0
+        },
+        {
+          "claim": "Use this command also on the node itself, but the prerequisite is that you must have the 'Tivoli Enterprise Services User Interface Extensions' (UE component) installed on this node.",
+          "entailment": 0.41204363107681274,
+          "contradiction_at_best_window": 0.043776895850896835,
+          "window_index": 0
+        },
+        {
+          "claim": "You must be logged on beforehand to the TEMS using the 'tacmd login' command.",
+          "entailment": 0.9065941572189331,
+          "contradiction_at_best_window": 0.0060311779379844666,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "To remove an instance of the SQL agent use a command like this from the TEMS machine:\ntacmd removeSystem -m <instance:hostname:MSS>\n\nUse this command also on the node itself, but the prerequisite is that you must have the 'Tivoli Enterprise Services User Interface Extensions' (UE component) installed on this node.\nYou must be logged on beforehand to the TEMS using the 'tacmd login' command."
+  },
+  {
+    "id": "FRESH_U0149",
+    "generation_seconds": 0.5507462000000487,
+    "input_tokens": 1173,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0151",
+    "generation_seconds": 0.39771799999971336,
+    "input_tokens": 929,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0136",
+    "generation_seconds": 1.831564900000103,
+    "input_tokens": 1198,
+    "candidate_answer": "This will be addressed in FP5. \n\nCustomers affected by this issue should save the relevant file in UTF-8 format.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.25447067618370056,
+        "NO": -1.848220705986023,
+        "UNCERTAIN": -2.7546329498291016
+      },
+      "probabilities": {
+        "YES": 0.7780684232711792,
+        "NO": 0.15807418525218964,
+        "UNCERTAIN": 0.06385737657546997
+      }
+    },
+    "nli": {
+      "grounding": 0.0014807966072112322,
+      "claims": [
+        {
+          "claim": "This will be addressed in FP5.",
+          "entailment": 0.0019540973007678986,
+          "contradiction_at_best_window": 0.04298592731356621,
+          "window_index": 3
+        },
+        {
+          "claim": "Customers affected by this issue should save the relevant file in UTF-8 format.",
+          "entailment": 0.0014807966072112322,
+          "contradiction_at_best_window": 0.0065834964625537395,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "This will be addressed in FP5. \n\nCustomers affected by this issue should save the relevant file in UTF-8 format."
+  },
+  {
+    "id": "FRESH_A0116",
+    "generation_seconds": 8.560109800000191,
+    "input_tokens": 941,
+    "candidate_answer": "Version 5.3.1 is compatible with 11g, 10g r2. Light testing completed with 12c 3/15/2016. \"Best Effort\" support \n\nVersion 5.3 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support \n\nVersion 5.2 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.09674391150474548,
+        "NO": -2.7998688220977783,
+        "UNCERTAIN": -3.503359317779541
+      },
+      "probabilities": {
+        "YES": 0.9089677333831787,
+        "NO": 0.060897041112184525,
+        "UNCERTAIN": 0.030135205015540123
+      }
+    },
+    "nli": {
+      "grounding": 0.473443865776062,
+      "claims": [
+        {
+          "claim": "Version 5.3.1 is compatible with 11g, 10g r2.",
+          "entailment": 0.629314661026001,
+          "contradiction_at_best_window": 0.05893874913454056,
+          "window_index": 0
+        },
+        {
+          "claim": "Light testing completed with 12c 3/15/2016. \"Best Effort\" support",
+          "entailment": 0.473443865776062,
+          "contradiction_at_best_window": 0.0983344092965126,
+          "window_index": 0
+        },
+        {
+          "claim": "Version 5.3 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support",
+          "entailment": 0.747501015663147,
+          "contradiction_at_best_window": 0.03853190317749977,
+          "window_index": 0
+        },
+        {
+          "claim": "Version 5.2 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support",
+          "entailment": 0.6752161979675293,
+          "contradiction_at_best_window": 0.05823562294244766,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Version 5.3.1 is compatible with 11g, 10g r2. Light testing completed with 12c 3/15/2016. \"Best Effort\" support \n\nVersion 5.3 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support \n\nVersion 5.2 is compatible with 11g, 10g r2, 9i r2. 12c is considered \"Best Effort\" support"
+  },
+  {
+    "id": "FRESH_A0058",
+    "generation_seconds": 3.7411591000000044,
+    "input_tokens": 944,
+    "candidate_answer": "No sorry, RHEL 7 64-bit is not supported with J2EE v7.1.1.0.2 at this time (2H2015) although this may change in future as soon as Testing is complete.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2627098858356476,
+        "NO": -2.028334856033325,
+        "UNCERTAIN": -2.325493335723877
+      },
+      "probabilities": {
+        "YES": 0.7703094482421875,
+        "NO": 0.13178440928459167,
+        "UNCERTAIN": 0.09790609776973724
+      }
+    },
+    "nli": {
+      "grounding": 0.9618693590164185,
+      "claims": [
+        {
+          "claim": "No sorry, RHEL 7 64-bit is not supported with J2EE v7.1.1.0.2 at this time (2H2015) although this may change in future as soon as Testing is complete.",
+          "entailment": 0.9618693590164185,
+          "contradiction_at_best_window": 0.005625270307064056,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "No sorry, RHEL 7 64-bit is not supported with J2EE v7.1.1.0.2 at this time (2H2015) although this may change in future as soon as Testing is complete."
+  },
+  {
+    "id": "FRESH_A0054",
+    "generation_seconds": 3.8034348000001046,
+    "input_tokens": 919,
+    "candidate_answer": "All valid logon attempts to the OnDemand server are failing with \"userid or password is not valid for server\" returned to the clients (admin and user) but there are no corresponding RACF error messages issued to the ARSSOCKD started task log.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.03071697987616062,
+        "NO": -4.249466896057129,
+        "UNCERTAIN": -4.187187194824219
+      },
+      "probabilities": {
+        "YES": 0.9705159664154053,
+        "NO": 0.01428311225026846,
+        "UNCERTAIN": 0.015200943686068058
+      }
+    },
+    "nli": {
+      "grounding": 0.7816543579101562,
+      "claims": [
+        {
+          "claim": "All valid logon attempts to the OnDemand server are failing with \"userid or password is not valid for server\" returned to the clients (admin and user) but there are no corresponding RACF error messages issued to the ARSSOCKD started task log.",
+          "entailment": 0.7816543579101562,
+          "contradiction_at_best_window": 0.02296806313097477,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "All valid logon attempts to the OnDemand server are failing with \"userid or password is not valid for server\" returned to the clients (admin and user) but there are no corresponding RACF error messages issued to the ARSSOCKD started task log."
+  },
+  {
+    "id": "FRESH_A0012",
+    "generation_seconds": 1.347110100000009,
+    "input_tokens": 823,
+    "candidate_answer": "Currently CSV Import does not have the functionality to map the manager ID of a user.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.01533433049917221,
+        "NO": -4.890334129333496,
+        "UNCERTAIN": -4.921765327453613
+      },
+      "probabilities": {
+        "YES": 0.9851887226104736,
+        "NO": 0.0075220088474452496,
+        "UNCERTAIN": 0.007289259694516659
+      }
+    },
+    "nli": {
+      "grounding": 0.9804959893226624,
+      "claims": [
+        {
+          "claim": "Currently CSV Import does not have the functionality to map the manager ID of a user.",
+          "entailment": 0.9804959893226624,
+          "contradiction_at_best_window": 0.003577467752620578,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Currently CSV Import does not have the functionality to map the manager ID of a user."
+  },
+  {
+    "id": "FRESH_U0146",
+    "generation_seconds": 0.393510200000037,
+    "input_tokens": 856,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0014",
+    "generation_seconds": 4.125589400000081,
+    "input_tokens": 932,
+    "candidate_answer": "The creation of the boot switch image during a firmware upgrade process involves copying of all local files like configuration, WSDLs, XSDs, logs etc. to the new firmware boot image. This triggers the update of the modified date of all these files to the timestamp of that upgrade.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.003175813239067793,
+        "NO": -6.425050735473633,
+        "UNCERTAIN": -6.612802982330322
+      },
+      "probabilities": {
+        "YES": 0.9970358610153198,
+        "NO": 0.001620786846615374,
+        "UNCERTAIN": 0.001343340496532619
+      }
+    },
+    "nli": {
+      "grounding": 0.011520493775606155,
+      "claims": [
+        {
+          "claim": "The creation of the boot switch image during a firmware upgrade process involves copying of all local files like configuration, WSDLs, XSDs, logs etc. to the new firmware boot image.",
+          "entailment": 0.011520493775606155,
+          "contradiction_at_best_window": 0.8453891277313232,
+          "window_index": 1
+        },
+        {
+          "claim": "This triggers the update of the modified date of all these files to the timestamp of that upgrade.",
+          "entailment": 0.013260720297694206,
+          "contradiction_at_best_window": 0.7679259181022644,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The creation of the boot switch image during a firmware upgrade process involves copying of all local files like configuration, WSDLs, XSDs, logs etc. to the new firmware boot image. This triggers the update of the modified date of all these files to the timestamp of that upgrade."
+  },
+  {
+    "id": "FRESH_A0037",
+    "generation_seconds": 2.2998264000002564,
+    "input_tokens": 1068,
+    "candidate_answer": "TLS v1.0, v1.1, and v1.2 are supported by the following Connect:Direct for z/OS releases.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.001262463629245758,
+        "NO": -6.938762664794922,
+        "UNCERTAIN": -9.283098220825195
+      },
+      "probabilities": {
+        "YES": 0.9989373087882996,
+        "NO": 0.0009696617489680648,
+        "UNCERTAIN": 9.300113742938265e-05
+      }
+    },
+    "nli": {
+      "grounding": 0.9396923184394836,
+      "claims": [
+        {
+          "claim": "TLS v1.0, v1.1, and v1.2 are supported by the following Connect:Direct for z/OS releases.",
+          "entailment": 0.9396923184394836,
+          "contradiction_at_best_window": 0.02653259038925171,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "TLS v1.0, v1.1, and v1.2 are supported by the following Connect:Direct for z/OS releases."
+  },
+  {
+    "id": "FRESH_A0082",
+    "generation_seconds": 2.42510829999992,
+    "input_tokens": 1132,
+    "candidate_answer": "The IBM Content Navigator Workplace XT Integration Support plug-in is designed to support the opening of Workplace XT eForm objects which include form policies, form data and form templates.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.011843719519674778,
+        "NO": -4.996218681335449,
+        "UNCERTAIN": -5.418388843536377
+      },
+      "probabilities": {
+        "YES": 0.9887957572937012,
+        "NO": 0.006767371669411659,
+        "UNCERTAIN": 0.004436841234564781
+      }
+    },
+    "nli": {
+      "grounding": 0.939002275466919,
+      "claims": [
+        {
+          "claim": "The IBM Content Navigator Workplace XT Integration Support plug-in is designed to support the opening of Workplace XT eForm objects which include form policies, form data and form templates.",
+          "entailment": 0.939002275466919,
+          "contradiction_at_best_window": 0.006780195981264114,
+          "window_index": 0
+        }
+      ],
+      "window_count": 5
+    },
+    "answer": "The IBM Content Navigator Workplace XT Integration Support plug-in is designed to support the opening of Workplace XT eForm objects which include form policies, form data and form templates."
+  },
+  {
+    "id": "FRESH_A0004",
+    "generation_seconds": 4.544581300000118,
+    "input_tokens": 916,
+    "candidate_answer": "When the RBM setting uses the LDAP method for Authentication and Authorization, the DataPower appliance tries to connect to the LDAP server to validate credentials. In situations when the LDAP server is not available, the appliance attempts to establish the connection based on TCP Retries parameter and eventually times out once all TCP retries are completed.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.018071290105581284,
+        "NO": -4.830571174621582,
+        "UNCERTAIN": -4.6901936531066895
+      },
+      "probabilities": {
+        "YES": 0.9828202724456787,
+        "NO": 0.007987886667251587,
+        "UNCERTAIN": 0.009191726334393024
+      }
+    },
+    "nli": {
+      "grounding": 0.008090180344879627,
+      "claims": [
+        {
+          "claim": "When the RBM setting uses the LDAP method for Authentication and Authorization, the DataPower appliance tries to connect to the LDAP server to validate credentials.",
+          "entailment": 0.008090180344879627,
+          "contradiction_at_best_window": 0.018652822822332382,
+          "window_index": 0
+        },
+        {
+          "claim": "In situations when the LDAP server is not available, the appliance attempts to establish the connection based on TCP Retries parameter and eventually times out once all TCP retries are completed.",
+          "entailment": 0.020361734554171562,
+          "contradiction_at_best_window": 0.007207153830677271,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "When the RBM setting uses the LDAP method for Authentication and Authorization, the DataPower appliance tries to connect to the LDAP server to validate credentials. In situations when the LDAP server is not available, the appliance attempts to establish the connection based on TCP Retries parameter and eventually times out once all TCP retries are completed."
+  },
+  {
+    "id": "FRESH_U0160",
+    "generation_seconds": 0.48260260000006383,
+    "input_tokens": 984,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0174",
+    "generation_seconds": 0.4191963999996915,
+    "input_tokens": 1026,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0134",
+    "generation_seconds": 1.3444711000001917,
+    "input_tokens": 972,
+    "candidate_answer": "IIDR 10.2.1 supported with Oracle 12c database ?",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.13931359350681305,
+        "NO": -2.3736886978149414,
+        "UNCERTAIN": -3.3270535469055176
+      },
+      "probabilities": {
+        "YES": 0.8708343505859375,
+        "NO": 0.09323067218065262,
+        "UNCERTAIN": 0.03593500703573227
+      }
+    },
+    "nli": {
+      "grounding": 0.9622045755386353,
+      "claims": [
+        {
+          "claim": "IIDR 10.2.1 supported with Oracle 12c database ?",
+          "entailment": 0.9622045755386353,
+          "contradiction_at_best_window": 0.008530497550964355,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "IIDR 10.2.1 supported with Oracle 12c database ?"
+  },
+  {
+    "id": "FRESH_U0162",
+    "generation_seconds": 0.42517720000023473,
+    "input_tokens": 1052,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0059",
+    "generation_seconds": 1.2812190999998165,
+    "input_tokens": 1194,
+    "candidate_answer": "The port 50006 is not being used after middleware installation.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06296858191490173,
+        "NO": -3.3598434925079346,
+        "UNCERTAIN": -3.6725034713745117
+      },
+      "probabilities": {
+        "YES": 0.9397939443588257,
+        "NO": 0.034771066159009933,
+        "UNCERTAIN": 0.025434987619519234
+      }
+    },
+    "nli": {
+      "grounding": 0.06279401481151581,
+      "claims": [
+        {
+          "claim": "The port 50006 is not being used after middleware installation.",
+          "entailment": 0.06279401481151581,
+          "contradiction_at_best_window": 0.2531187832355499,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The port 50006 is not being used after middleware installation."
+  },
+  {
+    "id": "FRESH_U0153",
+    "generation_seconds": 0.4238250999997035,
+    "input_tokens": 1152,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0080",
+    "generation_seconds": 10.835071799999696,
+    "input_tokens": 791,
+    "candidate_answer": "The difference between Node-Locked and Floating/Server license file: \n\nNode-locked license: \n\n \n\nA node-locked license key is for use on one computer, and is tied to that computer. You do not need to run a license server if you are using a node-locked license. \n\n \n\nAn example of a node-locked license key is given below: \n\n \n\n * \n   VENDOR telelogic\n * FEATURE DOORS telelogic 2008.1231 31-dec-2009 uncounted \\ \n * 1234567890ABCDEF1234 VENDOR_STRING=T99-12345 \n * HOSTID=DISK_SERIAL_NUM=1234",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.23766647279262543,
+        "NO": -2.050166368484497,
+        "UNCERTAIN": -2.5503833293914795
+      },
+      "probabilities": {
+        "YES": 0.7922438979148865,
+        "NO": 0.12933027744293213,
+        "UNCERTAIN": 0.07842575013637543
+      }
+    },
+    "nli": {
+      "grounding": 0.01474726665765047,
+      "claims": [
+        {
+          "claim": "The difference between Node-Locked and Floating/Server license file:",
+          "entailment": 0.8375824689865112,
+          "contradiction_at_best_window": 0.018805574625730515,
+          "window_index": 2
+        },
+        {
+          "claim": "Node-locked license:",
+          "entailment": 0.9686245322227478,
+          "contradiction_at_best_window": 0.009503385052084923,
+          "window_index": 2
+        },
+        {
+          "claim": "A node-locked license key is for use on one computer, and is tied to that computer.",
+          "entailment": 0.033856987953186035,
+          "contradiction_at_best_window": 0.18435129523277283,
+          "window_index": 0
+        },
+        {
+          "claim": "You do not need to run a license server if you are using a node-locked license.",
+          "entailment": 0.42892491817474365,
+          "contradiction_at_best_window": 0.2193307876586914,
+          "window_index": 1
+        },
+        {
+          "claim": "An example of a node-locked license key is given below:",
+          "entailment": 0.9906532764434814,
+          "contradiction_at_best_window": 0.002068049507215619,
+          "window_index": 2
+        },
+        {
+          "claim": "*",
+          "entailment": 0.10502232611179352,
+          "contradiction_at_best_window": 0.09635501354932785,
+          "window_index": 2
+        },
+        {
+          "claim": "VENDOR telelogic",
+          "entailment": 0.022771785035729408,
+          "contradiction_at_best_window": 0.893951952457428,
+          "window_index": 2
+        },
+        {
+          "claim": "* FEATURE DOORS telelogic 2008.1231 31-dec-2009 uncounted \\",
+          "entailment": 0.059120286256074905,
+          "contradiction_at_best_window": 0.0607389397919178,
+          "window_index": 2
+        },
+        {
+          "claim": "* 1234567890ABCDEF1234 VENDOR_STRING=T99-12345",
+          "entailment": 0.05649083852767944,
+          "contradiction_at_best_window": 0.061601586639881134,
+          "window_index": 2
+        },
+        {
+          "claim": "* HOSTID=DISK_SERIAL_NUM=1234",
+          "entailment": 0.01474726665765047,
+          "contradiction_at_best_window": 0.040720388293266296,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The difference between Node-Locked and Floating/Server license file: \n\nNode-locked license: \n\n \n\nA node-locked license key is for use on one computer, and is tied to that computer. You do not need to run a license server if you are using a node-locked license. \n\n \n\nAn example of a node-locked license key is given below: \n\n \n\n * \n   VENDOR telelogic\n * FEATURE DOORS telelogic 2008.1231 31-dec-2009 uncounted \\ \n * 1234567890ABCDEF1234 VENDOR_STRING=T99-12345 \n * HOSTID=DISK_SERIAL_NUM=1234"
+  },
+  {
+    "id": "FRESH_A0028",
+    "generation_seconds": 2.2346150999997008,
+    "input_tokens": 1003,
+    "candidate_answer": "Advantages: \n\n *  The data you see in the RQM live reporting is up to date with what you have in the tool.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.007393616251647472,
+        "NO": -5.444893836975098,
+        "UNCERTAIN": -5.882681846618652
+      },
+      "probabilities": {
+        "YES": 0.9928926229476929,
+        "NO": 0.004319426137953997,
+        "UNCERTAIN": 0.0027880279812961817
+      }
+    },
+    "nli": {
+      "grounding": 0.03526877611875534,
+      "claims": [
+        {
+          "claim": "Advantages:",
+          "entailment": 0.06404655426740646,
+          "contradiction_at_best_window": 0.009633389301598072,
+          "window_index": 2
+        },
+        {
+          "claim": "* The data you see in the RQM live reporting is up to date with what you have in the tool.",
+          "entailment": 0.03526877611875534,
+          "contradiction_at_best_window": 0.019205668941140175,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Advantages: \n\n *  The data you see in the RQM live reporting is up to date with what you have in the tool."
+  },
+  {
+    "id": "FRESH_A0045",
+    "generation_seconds": 4.409120499999972,
+    "input_tokens": 966,
+    "candidate_answer": "ODM application data access code is database-neutral, and it does not use specific API provided by Oracle TAF. Consequently, ODM applications (Decision Center or Rule Execution Server) can use an Oracle TAF database, however it will not take advantage of this database specific service in the event of node failure.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.053298767656087875,
+        "NO": -3.0845487117767334,
+        "UNCERTAIN": -5.17855978012085
+      },
+      "probabilities": {
+        "YES": 0.948586642742157,
+        "NO": 0.04577431455254555,
+        "UNCERTAIN": 0.005639031063765287
+      }
+    },
+    "nli": {
+      "grounding": 0.9735547304153442,
+      "claims": [
+        {
+          "claim": "ODM application data access code is database-neutral, and it does not use specific API provided by Oracle TAF.",
+          "entailment": 0.9737019538879395,
+          "contradiction_at_best_window": 0.0024603805504739285,
+          "window_index": 0
+        },
+        {
+          "claim": "Consequently, ODM applications (Decision Center or Rule Execution Server) can use an Oracle TAF database, however it will not take advantage of this database specific service in the event of node failure.",
+          "entailment": 0.9735547304153442,
+          "contradiction_at_best_window": 0.0025989313144236803,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "ODM application data access code is database-neutral, and it does not use specific API provided by Oracle TAF. Consequently, ODM applications (Decision Center or Rule Execution Server) can use an Oracle TAF database, however it will not take advantage of this database specific service in the event of node failure."
+  },
+  {
+    "id": "FRESH_A0043",
+    "generation_seconds": 1.865085700000236,
+    "input_tokens": 1053,
+    "candidate_answer": "Internet Explorer 11 is not supported by SCORE, up to and including SCORE 6.1.1.7",
+    "app": {
+      "log_likelihood": {
+        "YES": -1.278173804283142,
+        "NO": -0.3406737744808197,
+        "UNCERTAIN": -4.747213363647461
+      },
+      "probabilities": {
+        "YES": 0.27896055579185486,
+        "NO": 0.7123507261276245,
+        "UNCERTAIN": 0.008688765577971935
+      }
+    },
+    "nli": {
+      "grounding": 0.9888454079627991,
+      "claims": [
+        {
+          "claim": "Internet Explorer 11 is not supported by SCORE, up to and including SCORE 6.1.1.7",
+          "entailment": 0.9888454079627991,
+          "contradiction_at_best_window": 0.001037228968925774,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0152",
+    "generation_seconds": 0.39427619999969465,
+    "input_tokens": 896,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0159",
+    "generation_seconds": 0.8290428999998767,
+    "input_tokens": 923,
+    "candidate_answer": "When you find the entry, delete the line.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2854267656803131,
+        "NO": -2.1604268550872803,
+        "UNCERTAIN": -2.0356321334838867
+      },
+      "probabilities": {
+        "YES": 0.7535266280174255,
+        "NO": 0.11555702984333038,
+        "UNCERTAIN": 0.13091640174388885
+      }
+    },
+    "nli": {
+      "grounding": 0.014871672727167606,
+      "claims": [
+        {
+          "claim": "When you find the entry, delete the line.",
+          "entailment": 0.014871672727167606,
+          "contradiction_at_best_window": 0.002779882401227951,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "When you find the entry, delete the line."
+  },
+  {
+    "id": "FRESH_U0142",
+    "generation_seconds": 10.915904400000272,
+    "input_tokens": 1279,
+    "candidate_answer": "Important information about the Oracle 12c versions and the related Oracle patches which are required by Content Manager Enterprise Edition V8.5 FP2 or later: \n\n * \n * \n *  For Linux x86_64, Solaris, or AIX: Patches 18169693, 19920266, 20051833 Windows: Oracle Windows bundle patch 12.1.0.1.19 (patch 20912366) \n * \n *  For Linux x86_64, Solaris, or AIX: Patches 19920266, 20051833 Windows:",
+    "app": {
+      "log_likelihood": {
+        "YES": -1.4241126775741577,
+        "NO": -0.3303626775741577,
+        "UNCERTAIN": -3.393362045288086
+      },
+      "probabilities": {
+        "YES": 0.2424236238002777,
+        "NO": 0.7237432599067688,
+        "UNCERTAIN": 0.03383302688598633
+      }
+    },
+    "nli": {
+      "grounding": 0.5466826558113098,
+      "claims": [
+        {
+          "claim": "Important information about the Oracle 12c versions and the related Oracle patches which are required by Content Manager Enterprise Edition V8.5 FP2 or later:",
+          "entailment": 0.8028627038002014,
+          "contradiction_at_best_window": 0.05054103210568428,
+          "window_index": 1
+        },
+        {
+          "claim": "*",
+          "entailment": 0.5466826558113098,
+          "contradiction_at_best_window": 0.169485405087471,
+          "window_index": 1
+        },
+        {
+          "claim": "*",
+          "entailment": 0.5466826558113098,
+          "contradiction_at_best_window": 0.169485405087471,
+          "window_index": 1
+        },
+        {
+          "claim": "* For Linux x86_64, Solaris, or AIX: Patches 18169693, 19920266, 20051833 Windows: Oracle Windows bundle patch 12.1.0.1.19 (patch 20912366)",
+          "entailment": 0.560223400592804,
+          "contradiction_at_best_window": 0.10540822148323059,
+          "window_index": 1
+        },
+        {
+          "claim": "*",
+          "entailment": 0.5466826558113098,
+          "contradiction_at_best_window": 0.169485405087471,
+          "window_index": 1
+        },
+        {
+          "claim": "* For Linux x86_64, Solaris, or AIX: Patches 19920266, 20051833 Windows:",
+          "entailment": 0.6129534244537354,
+          "contradiction_at_best_window": 0.11344968527555466,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0126",
+    "generation_seconds": 2.8291957000001275,
+    "input_tokens": 862,
+    "candidate_answer": "The OpenPages application itself is not supported for deployment under App-V. However it is possible to deploy and use Internet Explorer via App-V to users, provided it is the correct IE version.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.17038896679878235,
+        "NO": -2.46726393699646,
+        "UNCERTAIN": -2.654961347579956
+      },
+      "probabilities": {
+        "YES": 0.8446418642997742,
+        "NO": 0.084947869181633,
+        "UNCERTAIN": 0.07041035592556
+      }
+    },
+    "nli": {
+      "grounding": 0.0022254446521401405,
+      "claims": [
+        {
+          "claim": "The OpenPages application itself is not supported for deployment under App-V.",
+          "entailment": 0.9785311222076416,
+          "contradiction_at_best_window": 0.0017106825252994895,
+          "window_index": 0
+        },
+        {
+          "claim": "However it is possible to deploy and use Internet Explorer via App-V to users, provided it is the correct IE version.",
+          "entailment": 0.0022254446521401405,
+          "contradiction_at_best_window": 0.0028313964139670134,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The OpenPages application itself is not supported for deployment under App-V. However it is possible to deploy and use Internet Explorer via App-V to users, provided it is the correct IE version."
+  },
+  {
+    "id": "FRESH_A0019",
+    "generation_seconds": 3.059667900000022,
+    "input_tokens": 1016,
+    "candidate_answer": "In order to minimize network issues on a node that will lead to its expel and a possible impact on its client LPARs, there are certain best practices that are recommended to be practiced by our development.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0775536373257637,
+        "NO": -3.4838037490844727,
+        "UNCERTAIN": -3.1559693813323975
+      },
+      "probabilities": {
+        "YES": 0.92661452293396,
+        "NO": 0.030731482431292534,
+        "UNCERTAIN": 0.042654041200876236
+      }
+    },
+    "nli": {
+      "grounding": 0.009159665554761887,
+      "claims": [
+        {
+          "claim": "In order to minimize network issues on a node that will lead to its expel and a possible impact on its client LPARs, there are certain best practices that are recommended to be practiced by our development.",
+          "entailment": 0.009159665554761887,
+          "contradiction_at_best_window": 0.00718030147254467,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "In order to minimize network issues on a node that will lead to its expel and a possible impact on its client LPARs, there are certain best practices that are recommended to be practiced by our development."
+  },
+  {
+    "id": "FRESH_U0139",
+    "generation_seconds": 0.45138020000013057,
+    "input_tokens": 950,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0131",
+    "generation_seconds": 0.3990897999997287,
+    "input_tokens": 771,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0147",
+    "generation_seconds": 3.3605666999997084,
+    "input_tokens": 1051,
+    "candidate_answer": "The foreground tasks can be enabled to write to the Debug table by setting the debug value to 1 in the apps.ini file for the client application being used (e.g. \\tmweb.net, DotEdit or DotScan).",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.21967533230781555,
+        "NO": -2.329050302505493,
+        "UNCERTAIN": -2.3293585777282715
+      },
+      "probabilities": {
+        "YES": 0.8047705292701721,
+        "NO": 0.09762974083423615,
+        "UNCERTAIN": 0.09759964793920517
+      }
+    },
+    "nli": {
+      "grounding": 0.8660603165626526,
+      "claims": [
+        {
+          "claim": "The foreground tasks can be enabled to write to the Debug table by setting the debug value to 1 in the apps.ini file for the client application being used (e.g. \\tmweb.net, DotEdit or DotScan).",
+          "entailment": 0.8660603165626526,
+          "contradiction_at_best_window": 0.009013333357870579,
+          "window_index": 3
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The foreground tasks can be enabled to write to the Debug table by setting the debug value to 1 in the apps.ini file for the client application being used (e.g. \\tmweb.net, DotEdit or DotScan)."
+  },
+  {
+    "id": "FRESH_U0138",
+    "generation_seconds": 0.44925689999990936,
+    "input_tokens": 890,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_U0158",
+    "generation_seconds": 4.016745200000059,
+    "input_tokens": 1115,
+    "candidate_answer": "This is solely due to the Java Attach API. The Attach API is enabled by default for Java 6 SR 6 or later and creates working files in a common directory by default in the system temporary directory. On non-Windows systems, the system temporary directory is typically /tmp.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.08846327662467957,
+        "NO": -3.588463306427002,
+        "UNCERTAIN": -2.91676664352417
+      },
+      "probabilities": {
+        "YES": 0.9180119633674622,
+        "NO": 0.02772155962884426,
+        "UNCERTAIN": 0.05426649749279022
+      }
+    },
+    "nli": {
+      "grounding": 0.024759002029895782,
+      "claims": [
+        {
+          "claim": "This is solely due to the Java Attach API.",
+          "entailment": 0.032231736928224564,
+          "contradiction_at_best_window": 0.0004047823022119701,
+          "window_index": 0
+        },
+        {
+          "claim": "The Attach API is enabled by default for Java 6 SR 6 or later and creates working files in a common directory by default in the system temporary directory.",
+          "entailment": 0.861537754535675,
+          "contradiction_at_best_window": 0.008348606526851654,
+          "window_index": 3
+        },
+        {
+          "claim": "On non-Windows systems, the system temporary directory is typically /tmp.",
+          "entailment": 0.024759002029895782,
+          "contradiction_at_best_window": 0.0015721367672085762,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "This is solely due to the Java Attach API. The Attach API is enabled by default for Java 6 SR 6 or later and creates working files in a common directory by default in the system temporary directory. On non-Windows systems, the system temporary directory is typically /tmp."
+  },
+  {
+    "id": "FRESH_A0074",
+    "generation_seconds": 3.3593854000000647,
+    "input_tokens": 933,
+    "candidate_answer": "The JazzSM v1.1.0.2 package that is bundled with TSAAM v4.1 is a complete JazzSM package and therefore can be installed without first installing the base v1.1 code level.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.10264354944229126,
+        "NO": -2.9151434898376465,
+        "UNCERTAIN": -3.1497812271118164
+      },
+      "probabilities": {
+        "YES": 0.9028943181037903,
+        "NO": 0.05422301962971687,
+        "UNCERTAIN": 0.04288266971707344
+      }
+    },
+    "nli": {
+      "grounding": 0.04407545551657677,
+      "claims": [
+        {
+          "claim": "The JazzSM v1.1.0.2 package that is bundled with TSAAM v4.1 is a complete JazzSM package and therefore can be installed without first installing the base v1.1 code level.",
+          "entailment": 0.04407545551657677,
+          "contradiction_at_best_window": 0.0009279277874156833,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The JazzSM v1.1.0.2 package that is bundled with TSAAM v4.1 is a complete JazzSM package and therefore can be installed without first installing the base v1.1 code level."
+  },
+  {
+    "id": "FRESH_A0103",
+    "generation_seconds": 2.676796100000047,
+    "input_tokens": 967,
+    "candidate_answer": "The mpimshow diagnostic utility is used to dump the in-memory contents of a member identified by memRecno. The entire contents of the member are dumped to stdout including derived data.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.04071037098765373,
+        "NO": -4.24383544921875,
+        "UNCERTAIN": -3.6815671920776367
+      },
+      "probabilities": {
+        "YES": 0.9604499340057373,
+        "NO": 0.014357563108205795,
+        "UNCERTAIN": 0.025192469358444214
+      }
+    },
+    "nli": {
+      "grounding": 0.00046479032607749104,
+      "claims": [
+        {
+          "claim": "The mpimshow diagnostic utility is used to dump the in-memory contents of a member identified by memRecno.",
+          "entailment": 0.006536972243338823,
+          "contradiction_at_best_window": 0.8275503516197205,
+          "window_index": 1
+        },
+        {
+          "claim": "The entire contents of the member are dumped to stdout including derived data.",
+          "entailment": 0.00046479032607749104,
+          "contradiction_at_best_window": 0.35529839992523193,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The mpimshow diagnostic utility is used to dump the in-memory contents of a member identified by memRecno. The entire contents of the member are dumped to stdout including derived data."
+  },
+  {
+    "id": "FRESH_U0166",
+    "generation_seconds": 0.6493456999996852,
+    "input_tokens": 1000,
+    "candidate_answer": "XCPS012I",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.3533743917942047,
+        "NO": -1.4627493619918823,
+        "UNCERTAIN": -2.7287020683288574
+      },
+      "probabilities": {
+        "YES": 0.7028646469116211,
+        "NO": 0.23178015649318695,
+        "UNCERTAIN": 0.06535518169403076
+      }
+    },
+    "nli": {
+      "grounding": 0.9557451605796814,
+      "claims": [
+        {
+          "claim": "XCPS012I",
+          "entailment": 0.9557451605796814,
+          "contradiction_at_best_window": 0.004528289195150137,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "XCPS012I"
+  },
+  {
+    "id": "FRESH_A0029",
+    "generation_seconds": 1.1765850000001592,
+    "input_tokens": 904,
+    "candidate_answer": "Use the Notepad to edit the FRNOLINT.TBL file.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2645135521888733,
+        "NO": -2.5301384925842285,
+        "UNCERTAIN": -1.8896745443344116
+      },
+      "probabilities": {
+        "YES": 0.76884925365448,
+        "NO": 0.07977976649999619,
+        "UNCERTAIN": 0.151371031999588
+      }
+    },
+    "nli": {
+      "grounding": 0.003371562110260129,
+      "claims": [
+        {
+          "claim": "Use the Notepad to edit the FRNOLINT.TBL file.",
+          "entailment": 0.003371562110260129,
+          "contradiction_at_best_window": 0.0020635328255593777,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Use the Notepad to edit the FRNOLINT.TBL file."
+  },
+  {
+    "id": "FRESH_A0099",
+    "generation_seconds": 1.1328206000002865,
+    "input_tokens": 936,
+    "candidate_answer": "Add the recipients to the release notice will make the Publish button to appear.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0015757775399833918,
+        "NO": -7.110950946807861,
+        "UNCERTAIN": -7.361178874969482
+      },
+      "probabilities": {
+        "YES": 0.9985482096672058,
+        "NO": 0.0008162190206348896,
+        "UNCERTAIN": 0.0006355271325446665
+      }
+    },
+    "nli": {
+      "grounding": 0.009391449391841888,
+      "claims": [
+        {
+          "claim": "Add the recipients to the release notice will make the Publish button to appear.",
+          "entailment": 0.009391449391841888,
+          "contradiction_at_best_window": 0.014399530366063118,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Add the recipients to the release notice will make the Publish button to appear."
+  },
+  {
+    "id": "FRESH_U0135",
+    "generation_seconds": 1.522901499999989,
+    "input_tokens": 1081,
+    "candidate_answer": "The SDK service release does not have to be applied by way of a TIP fix pack.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.038902658969163895,
+        "NO": -3.742027759552002,
+        "UNCERTAIN": -4.320436954498291
+      },
+      "probabilities": {
+        "YES": 0.9629570841789246,
+        "NO": 0.023733412846922874,
+        "UNCERTAIN": 0.013309454545378685
+      }
+    },
+    "nli": {
+      "grounding": 0.004706693347543478,
+      "claims": [
+        {
+          "claim": "The SDK service release does not have to be applied by way of a TIP fix pack.",
+          "entailment": 0.004706693347543478,
+          "contradiction_at_best_window": 0.9684693217277527,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The SDK service release does not have to be applied by way of a TIP fix pack."
+  },
+  {
+    "id": "FRESH_U0154",
+    "generation_seconds": 0.4475688000002265,
+    "input_tokens": 1217,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0065",
+    "generation_seconds": 1.462038599999687,
+    "input_tokens": 1029,
+    "candidate_answer": "Since there is no possibility to prevent these messages from being generated, they should simply be ignored.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.27052628993988037,
+        "NO": -1.7080262899398804,
+        "UNCERTAIN": -2.9113080501556396
+      },
+      "probabilities": {
+        "YES": 0.7640433311462402,
+        "NO": 0.1814761906862259,
+        "UNCERTAIN": 0.05448048934340477
+      }
+    },
+    "nli": {
+      "grounding": 0.003853432834148407,
+      "claims": [
+        {
+          "claim": "Since there is no possibility to prevent these messages from being generated, they should simply be ignored.",
+          "entailment": 0.003853432834148407,
+          "contradiction_at_best_window": 0.7777247428894043,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Since there is no possibility to prevent these messages from being generated, they should simply be ignored."
+  },
+  {
+    "id": "FRESH_A0078",
+    "generation_seconds": 2.536254699999972,
+    "input_tokens": 1053,
+    "candidate_answer": "Changing the Location Document setting, \"Use Operating System's time zone\" settings to not use the operating system time, will change the Local OS time to the chosen time zone.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.12499672174453735,
+        "NO": -2.4687466621398926,
+        "UNCERTAIN": -3.5783329010009766
+      },
+      "probabilities": {
+        "YES": 0.8868337869644165,
+        "NO": 0.08510684967041016,
+        "UNCERTAIN": 0.028059331700205803
+      }
+    },
+    "nli": {
+      "grounding": 0.009920365177094936,
+      "claims": [
+        {
+          "claim": "Changing the Location Document setting, \"Use Operating System's time zone\" settings to not use the operating system time, will change the Local OS time to the chosen time zone.",
+          "entailment": 0.009920365177094936,
+          "contradiction_at_best_window": 0.06269314885139465,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Changing the Location Document setting, \"Use Operating System's time zone\" settings to not use the operating system time, will change the Local OS time to the chosen time zone."
+  },
+  {
+    "id": "FRESH_U0157",
+    "generation_seconds": 1.7425776000000042,
+    "input_tokens": 1058,
+    "candidate_answer": "A fix for this is available in Rational Application Developer v7.0.0.8 and later.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.48482781648635864,
+        "NO": -1.0629527568817139,
+        "UNCERTAIN": -3.375633478164673
+      },
+      "probabilities": {
+        "YES": 0.6186278462409973,
+        "NO": 0.3470188081264496,
+        "UNCERTAIN": 0.03435330092906952
+      }
+    },
+    "nli": {
+      "grounding": 0.05505819991230965,
+      "claims": [
+        {
+          "claim": "A fix for this is available in Rational Application Developer v7.0.0.8 and later.",
+          "entailment": 0.05505819991230965,
+          "contradiction_at_best_window": 0.0024102323222905397,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "A fix for this is available in Rational Application Developer v7.0.0.8 and later."
+  },
+  {
+    "id": "FRESH_A0083",
+    "generation_seconds": 1.155489000000216,
+    "input_tokens": 986,
+    "candidate_answer": "The HTTP Service on a DataPower Appliance does not use persistent connections.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.007389829959720373,
+        "NO": -5.148015022277832,
+        "UNCERTAIN": -6.632657527923584
+      },
+      "probabilities": {
+        "YES": 0.9928707480430603,
+        "NO": 0.005812295246869326,
+        "UNCERTAIN": 0.0013169691665098071
+      }
+    },
+    "nli": {
+      "grounding": 0.9037777185440063,
+      "claims": [
+        {
+          "claim": "The HTTP Service on a DataPower Appliance does not use persistent connections.",
+          "entailment": 0.9037777185440063,
+          "contradiction_at_best_window": 0.047492049634456635,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The HTTP Service on a DataPower Appliance does not use persistent connections."
+  },
+  {
+    "id": "FRESH_A0041",
+    "generation_seconds": 4.2539159000002655,
+    "input_tokens": 878,
+    "candidate_answer": "Please run the following command to stop Clementine Server for Windows from a command line:\nnet stop \"Clementine Server 10.1\"\n\nPlease run the following command to start Clementine Server for Windows from a command line:\nnet start \"Clementine Server 10.1\"",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.012188241817057133,
+        "NO": -5.30906343460083,
+        "UNCERTAIN": -5.012404441833496
+      },
+      "probabilities": {
+        "YES": 0.9883925318717957,
+        "NO": 0.0049490961246192455,
+        "UNCERTAIN": 0.006658297963440418
+      }
+    },
+    "nli": {
+      "grounding": 0.014042578637599945,
+      "claims": [
+        {
+          "claim": "Please run the following command to stop Clementine Server for Windows from a command line:",
+          "entailment": 0.017398839816451073,
+          "contradiction_at_best_window": 0.021508555859327316,
+          "window_index": 0
+        },
+        {
+          "claim": "net stop \"Clementine Server 10.1\"",
+          "entailment": 0.016522744670510292,
+          "contradiction_at_best_window": 0.018011143431067467,
+          "window_index": 0
+        },
+        {
+          "claim": "Please run the following command to start Clementine Server for Windows from a command line:",
+          "entailment": 0.018029512837529182,
+          "contradiction_at_best_window": 0.0302459467202425,
+          "window_index": 0
+        },
+        {
+          "claim": "net start \"Clementine Server 10.1\"",
+          "entailment": 0.014042578637599945,
+          "contradiction_at_best_window": 0.02098344825208187,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Please run the following command to stop Clementine Server for Windows from a command line:\nnet stop \"Clementine Server 10.1\"\n\nPlease run the following command to start Clementine Server for Windows from a command line:\nnet start \"Clementine Server 10.1\""
+  },
+  {
+    "id": "FRESH_A0061",
+    "generation_seconds": 3.2998594999999113,
+    "input_tokens": 1094,
+    "candidate_answer": "These predefined system users login to perform various tasks. You can suppress LOGIN and LOGOUT audit events from these System User logins if you wish by configuring: \n\naudit.event.LOGIN = INFO \naudit.event.LOGOUT = INFO",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.5071923136711121,
+        "NO": -1.2571923732757568,
+        "UNCERTAIN": -2.2105331420898438
+      },
+      "probabilities": {
+        "YES": 0.6044338345527649,
+        "NO": 0.28551429510116577,
+        "UNCERTAIN": 0.11005183309316635
+      }
+    },
+    "nli": {
+      "grounding": 0.07418183982372284,
+      "claims": [
+        {
+          "claim": "These predefined system users login to perform various tasks.",
+          "entailment": 0.15049584209918976,
+          "contradiction_at_best_window": 0.011156483553349972,
+          "window_index": 0
+        },
+        {
+          "claim": "You can suppress LOGIN and LOGOUT audit events from these System User logins if you wish by configuring:",
+          "entailment": 0.4181153476238251,
+          "contradiction_at_best_window": 0.006479478906840086,
+          "window_index": 0
+        },
+        {
+          "claim": "audit.event.LOGIN = INFO",
+          "entailment": 0.07585461437702179,
+          "contradiction_at_best_window": 0.0065885246731340885,
+          "window_index": 0
+        },
+        {
+          "claim": "audit.event.LOGOUT = INFO",
+          "entailment": 0.07418183982372284,
+          "contradiction_at_best_window": 0.006794065702706575,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "These predefined system users login to perform various tasks. You can suppress LOGIN and LOGOUT audit events from these System User logins if you wish by configuring: \n\naudit.event.LOGIN = INFO \naudit.event.LOGOUT = INFO"
+  },
+  {
+    "id": "FRESH_A0056",
+    "generation_seconds": 7.891905500000121,
+    "input_tokens": 1097,
+    "candidate_answer": "There are two configuration parameters which control the deletion of the job configuration XML files:\n\n1. mapred.jobtracker.retirejob.interval: Default value is 24 * 60 * 60 * 1000 (1 Day). \n\nThat means the files are deleted one day after the jobs are completed by default.\n\n2. mapred.jobtracker.completeuserjobs.maximum: Number of completed jobs to keep on per user basis. Default value is 100.\n\nYou can change either one of them (or both) with less values.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.15259672701358795,
+        "NO": -2.7463467121124268,
+        "UNCERTAIN": -2.5902209281921387
+      },
+      "probabilities": {
+        "YES": 0.8605057001113892,
+        "NO": 0.06431354582309723,
+        "UNCERTAIN": 0.07518081367015839
+      }
+    },
+    "nli": {
+      "grounding": 0.002637977246195078,
+      "claims": [
+        {
+          "claim": "There are two configuration parameters which control the deletion of the job configuration XML files:",
+          "entailment": 0.03510802984237671,
+          "contradiction_at_best_window": 0.007812686264514923,
+          "window_index": 2
+        },
+        {
+          "claim": "1. mapred.jobtracker.retirejob.interval: Default value is 24 * 60 * 60 * 1000 (1 Day).",
+          "entailment": 0.04373912513256073,
+          "contradiction_at_best_window": 0.0060769906267523766,
+          "window_index": 2
+        },
+        {
+          "claim": "That means the files are deleted one day after the jobs are completed by default.",
+          "entailment": 0.002637977246195078,
+          "contradiction_at_best_window": 0.07213981449604034,
+          "window_index": 0
+        },
+        {
+          "claim": "2. mapred.jobtracker.completeuserjobs.maximum: Number of completed jobs to keep on per user basis.",
+          "entailment": 0.05316545069217682,
+          "contradiction_at_best_window": 0.012422900646924973,
+          "window_index": 2
+        },
+        {
+          "claim": "Default value is 100.",
+          "entailment": 0.003006736747920513,
+          "contradiction_at_best_window": 0.003981522284448147,
+          "window_index": 0
+        },
+        {
+          "claim": "You can change either one of them (or both) with less values.",
+          "entailment": 0.030427802354097366,
+          "contradiction_at_best_window": 0.6552869081497192,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "There are two configuration parameters which control the deletion of the job configuration XML files:\n\n1. mapred.jobtracker.retirejob.interval: Default value is 24 * 60 * 60 * 1000 (1 Day). \n\nThat means the files are deleted one day after the jobs are completed by default.\n\n2. mapred.jobtracker.completeuserjobs.maximum: Number of completed jobs to keep on per user basis. Default value is 100.\n\nYou can change either one of them (or both) with less values."
+  },
+  {
+    "id": "FRESH_A0006",
+    "generation_seconds": 1.7118835999999646,
+    "input_tokens": 1036,
+    "candidate_answer": "Dll plugins can be loaded into the project in two ways : \n\n * From the rhapsody.ini file.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06488105654716492,
+        "NO": -4.002380847930908,
+        "UNCERTAIN": -3.143186569213867
+      },
+      "probabilities": {
+        "YES": 0.938496470451355,
+        "NO": 0.018297772854566574,
+        "UNCERTAIN": 0.04320575296878815
+      }
+    },
+    "nli": {
+      "grounding": 0.9737768173217773,
+      "claims": [
+        {
+          "claim": "Dll plugins can be loaded into the project in two ways :",
+          "entailment": 0.9743176698684692,
+          "contradiction_at_best_window": 0.002646589884534478,
+          "window_index": 2
+        },
+        {
+          "claim": "* From the rhapsody.ini file.",
+          "entailment": 0.9737768173217773,
+          "contradiction_at_best_window": 0.004678864032030106,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Dll plugins can be loaded into the project in two ways : \n\n * From the rhapsody.ini file."
+  },
+  {
+    "id": "FRESH_A0086",
+    "generation_seconds": 2.419272799999817,
+    "input_tokens": 1029,
+    "candidate_answer": "By default, page numbers (Page 1 of x) are printed on the top of documents printed through the Java Image Viewer used by Workplace and Workplace XT.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.05322021245956421,
+        "NO": -3.584470272064209,
+        "UNCERTAIN": -3.8190062046051025
+      },
+      "probabilities": {
+        "YES": 0.9501931071281433,
+        "NO": 0.02781054377555847,
+        "UNCERTAIN": 0.02199641242623329
+      }
+    },
+    "nli": {
+      "grounding": 0.05006353557109833,
+      "claims": [
+        {
+          "claim": "By default, page numbers (Page 1 of x) are printed on the top of documents printed through the Java Image Viewer used by Workplace and Workplace XT.",
+          "entailment": 0.05006353557109833,
+          "contradiction_at_best_window": 0.017661824822425842,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "By default, page numbers (Page 1 of x) are printed on the top of documents printed through the Java Image Viewer used by Workplace and Workplace XT."
+  },
+  {
+    "id": "FRESH_U0140",
+    "generation_seconds": 0.5110347999998339,
+    "input_tokens": 1128,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0072",
+    "generation_seconds": 1.74540960000013,
+    "input_tokens": 775,
+    "candidate_answer": "In Rhapsody in J, the reply of a triggered operation is specified with an assignment to params.om_reply.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.028358206152915955,
+        "NO": -4.293982982635498,
+        "UNCERTAIN": -4.294312477111816
+      },
+      "probabilities": {
+        "YES": 0.9726855158805847,
+        "NO": 0.013659507036209106,
+        "UNCERTAIN": 0.013655007816851139
+      }
+    },
+    "nli": {
+      "grounding": 0.408025860786438,
+      "claims": [
+        {
+          "claim": "In Rhapsody in J, the reply of a triggered operation is specified with an assignment to params.om_reply.",
+          "entailment": 0.408025860786438,
+          "contradiction_at_best_window": 0.06275822967290878,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "In Rhapsody in J, the reply of a triggered operation is specified with an assignment to params.om_reply."
+  },
+  {
+    "id": "FRESH_A0104",
+    "generation_seconds": 1.9861080999999103,
+    "input_tokens": 1018,
+    "candidate_answer": "Support for SHA-2 certificates is not available in IBM Sterling Connect:Direct for HP NonStop version 3.6.0.",
+    "app": {
+      "log_likelihood": {
+        "YES": -3.0924057960510254,
+        "NO": -0.06115584447979927,
+        "UNCERTAIN": -4.42091703414917
+      },
+      "probabilities": {
+        "YES": 0.045479368418455124,
+        "NO": 0.9424744844436646,
+        "UNCERTAIN": 0.012046180665493011
+      }
+    },
+    "nli": {
+      "grounding": 0.9721609950065613,
+      "claims": [
+        {
+          "claim": "Support for SHA-2 certificates is not available in IBM Sterling Connect:Direct for HP NonStop version 3.6.0.",
+          "entailment": 0.9721609950065613,
+          "contradiction_at_best_window": 0.003973220009356737,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0022",
+    "generation_seconds": 2.5259522999999717,
+    "input_tokens": 948,
+    "candidate_answer": "The two IDs referenced in the security.xml file are the IDs used to configure the SDMS and TCORE databases. (The OAL is in reference to TCORE.)",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.052192121744155884,
+        "NO": -4.317817211151123,
+        "UNCERTAIN": -3.302560329437256
+      },
+      "probabilities": {
+        "YES": 0.9498452544212341,
+        "NO": 0.013338759541511536,
+        "UNCERTAIN": 0.03681594133377075
+      }
+    },
+    "nli": {
+      "grounding": 0.13451316952705383,
+      "claims": [
+        {
+          "claim": "The two IDs referenced in the security.xml file are the IDs used to configure the SDMS and TCORE databases. (The OAL is in reference to TCORE.)",
+          "entailment": 0.13451316952705383,
+          "contradiction_at_best_window": 0.5724332928657532,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The two IDs referenced in the security.xml file are the IDs used to configure the SDMS and TCORE databases. (The OAL is in reference to TCORE.)"
+  },
+  {
+    "id": "FRESH_A0119",
+    "generation_seconds": 5.73289079999995,
+    "input_tokens": 1216,
+    "candidate_answer": "Perform the following two tasks to get around this problem: \n\n\n\nDocument 2\nSource: swg21399074.txt\nContent:\nTitle: IBM Why does my configuration for DB2 Content Manager for Multiplatform V8.4 fail with a message that the database instance is not started  when indeed it is ? - United States\n\nText:\nconfig_CM database instance not started",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.33095791935920715,
+        "NO": -1.5809578895568848,
+        "UNCERTAIN": -2.6758153438568115
+      },
+      "probabilities": {
+        "YES": 0.7233976125717163,
+        "NO": 0.20725689828395844,
+        "UNCERTAIN": 0.06934552639722824
+      }
+    },
+    "nli": {
+      "grounding": 0.11474542319774628,
+      "claims": [
+        {
+          "claim": "Perform the following two tasks to get around this problem:",
+          "entailment": 0.24221311509609222,
+          "contradiction_at_best_window": 0.018810484558343887,
+          "window_index": 3
+        },
+        {
+          "claim": "Document 2",
+          "entailment": 0.23825722932815552,
+          "contradiction_at_best_window": 0.034367743879556656,
+          "window_index": 3
+        },
+        {
+          "claim": "Source: swg21399074.txt",
+          "entailment": 0.44141876697540283,
+          "contradiction_at_best_window": 0.04159803315997124,
+          "window_index": 3
+        },
+        {
+          "claim": "Content:",
+          "entailment": 0.17120273411273956,
+          "contradiction_at_best_window": 0.03739121928811073,
+          "window_index": 3
+        },
+        {
+          "claim": "Title: IBM Why does my configuration for DB2 Content Manager for Multiplatform V8.4 fail with a message that the database instance is not started when indeed it is ? - United States",
+          "entailment": 0.11474542319774628,
+          "contradiction_at_best_window": 0.14158445596694946,
+          "window_index": 1
+        },
+        {
+          "claim": "Text:",
+          "entailment": 0.31621643900871277,
+          "contradiction_at_best_window": 0.04304446280002594,
+          "window_index": 3
+        },
+        {
+          "claim": "config_CM database instance not started",
+          "entailment": 0.5760548710823059,
+          "contradiction_at_best_window": 0.061953380703926086,
+          "window_index": 1
+        }
+      ],
+      "window_count": 5
+    },
+    "answer": "Perform the following two tasks to get around this problem: \n\n\n\nDocument 2\nSource: swg21399074.txt\nContent:\nTitle: IBM Why does my configuration for DB2 Content Manager for Multiplatform V8.4 fail with a message that the database instance is not started  when indeed it is ? - United States\n\nText:\nconfig_CM database instance not started"
+  },
+  {
+    "id": "FRESH_A0118",
+    "generation_seconds": 0.447164199999861,
+    "input_tokens": 759,
+    "candidate_answer": "Set Cache to Yes",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.012101562693715096,
+        "NO": -5.230851650238037,
+        "UNCERTAIN": -5.090458393096924
+      },
+      "probabilities": {
+        "YES": 0.9884898066520691,
+        "NO": 0.005351775325834751,
+        "UNCERTAIN": 0.006158428266644478
+      }
+    },
+    "nli": {
+      "grounding": 0.001840470009483397,
+      "claims": [
+        {
+          "claim": "Set Cache to Yes",
+          "entailment": 0.001840470009483397,
+          "contradiction_at_best_window": 0.9672110676765442,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Set Cache to Yes"
+  },
+  {
+    "id": "FRESH_A0123",
+    "generation_seconds": 1.3110860000001594,
+    "input_tokens": 1126,
+    "candidate_answer": "Steps to configure MQ agent on AS/400 to use ephemeral IP.PIPE",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.07366237789392471,
+        "NO": -3.292412281036377,
+        "UNCERTAIN": -3.5740201473236084
+      },
+      "probabilities": {
+        "YES": 0.9344121217727661,
+        "NO": 0.037381187081336975,
+        "UNCERTAIN": 0.028206704184412956
+      }
+    },
+    "nli": {
+      "grounding": 0.05582394823431969,
+      "claims": [
+        {
+          "claim": "Steps to configure MQ agent on AS/400 to use ephemeral IP.PIPE",
+          "entailment": 0.05582394823431969,
+          "contradiction_at_best_window": 0.419035404920578,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Steps to configure MQ agent on AS/400 to use ephemeral IP.PIPE"
+  },
+  {
+    "id": "FRESH_A0089",
+    "generation_seconds": 1.6102461000000403,
+    "input_tokens": 819,
+    "candidate_answer": "An expired license message occurred when attempting to use a Rational System Architect 11.4 floating license key.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.050576549023389816,
+        "NO": -3.3943264484405518,
+        "UNCERTAIN": -4.22264289855957
+      },
+      "probabilities": {
+        "YES": 0.9517241716384888,
+        "NO": 0.03359997272491455,
+        "UNCERTAIN": 0.014675933867692947
+      }
+    },
+    "nli": {
+      "grounding": 0.7791860699653625,
+      "claims": [
+        {
+          "claim": "An expired license message occurred when attempting to use a Rational System Architect 11.4 floating license key.",
+          "entailment": 0.7791860699653625,
+          "contradiction_at_best_window": 0.07307583093643188,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "An expired license message occurred when attempting to use a Rational System Architect 11.4 floating license key."
+  },
+  {
+    "id": "FRESH_A0076",
+    "generation_seconds": 2.163948000000346,
+    "input_tokens": 800,
+    "candidate_answer": "The content of the backups subdirectories can be safely deleted. Do not delete the actual backups directory. Just delete the contents within the backups directory.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.01019720733165741,
+        "NO": -5.275822162628174,
+        "UNCERTAIN": -5.385493755340576
+      },
+      "probabilities": {
+        "YES": 0.9902993440628052,
+        "NO": 0.00511604780331254,
+        "UNCERTAIN": 0.004584635607898235
+      }
+    },
+    "nli": {
+      "grounding": 0.1318783015012741,
+      "claims": [
+        {
+          "claim": "The content of the backups subdirectories can be safely deleted.",
+          "entailment": 0.4826461970806122,
+          "contradiction_at_best_window": 0.12429717183113098,
+          "window_index": 0
+        },
+        {
+          "claim": "Do not delete the actual backups directory.",
+          "entailment": 0.7283201813697815,
+          "contradiction_at_best_window": 0.007243040483444929,
+          "window_index": 0
+        },
+        {
+          "claim": "Just delete the contents within the backups directory.",
+          "entailment": 0.1318783015012741,
+          "contradiction_at_best_window": 0.039460163563489914,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The content of the backups subdirectories can be safely deleted. Do not delete the actual backups directory. Just delete the contents within the backups directory."
+  },
+  {
+    "id": "FRESH_A0052",
+    "generation_seconds": 6.804754100000082,
+    "input_tokens": 1098,
+    "candidate_answer": "To create the symbolic link, do the following: \n\n1. If needed, determine the version of Red Hat that you are running: \n * cat /etc/redhat-release\n\n\n2. Change directory as follows: \n * cd /nz/kit/lib \n\n\n3. Create the symbolic link as follows, where # is the version of Red Hat that you are running: \n * ln -s libnzmutex_LAS#0.so.1.0 libnzmutex.so.1",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.06111457943916321,
+        "NO": -3.170489549636841,
+        "UNCERTAIN": -4.295647144317627
+      },
+      "probabilities": {
+        "YES": 0.9441841840744019,
+        "NO": 0.04213784635066986,
+        "UNCERTAIN": 0.013678002171218395
+      }
+    },
+    "nli": {
+      "grounding": 0.10920298844575882,
+      "claims": [
+        {
+          "claim": "To create the symbolic link, do the following:",
+          "entailment": 0.1848386973142624,
+          "contradiction_at_best_window": 0.008846727199852467,
+          "window_index": 0
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.10920298844575882,
+          "contradiction_at_best_window": 0.009006251581013203,
+          "window_index": 0
+        },
+        {
+          "claim": "If needed, determine the version of Red Hat that you are running:",
+          "entailment": 0.1485782414674759,
+          "contradiction_at_best_window": 0.00855955295264721,
+          "window_index": 0
+        },
+        {
+          "claim": "* cat /etc/redhat-release",
+          "entailment": 0.1632205694913864,
+          "contradiction_at_best_window": 0.17995576560497284,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.2269425094127655,
+          "contradiction_at_best_window": 0.06430977582931519,
+          "window_index": 1
+        },
+        {
+          "claim": "Change directory as follows:",
+          "entailment": 0.17753413319587708,
+          "contradiction_at_best_window": 0.00797643419355154,
+          "window_index": 0
+        },
+        {
+          "claim": "* cd /nz/kit/lib",
+          "entailment": 0.1394922286272049,
+          "contradiction_at_best_window": 0.0070054722018539906,
+          "window_index": 0
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.1196962222456932,
+          "contradiction_at_best_window": 0.007170223165303469,
+          "window_index": 0
+        },
+        {
+          "claim": "Create the symbolic link as follows, where # is the version of Red Hat that you are running:",
+          "entailment": 0.11716952919960022,
+          "contradiction_at_best_window": 0.007736483123153448,
+          "window_index": 0
+        },
+        {
+          "claim": "* ln -s libnzmutex_LAS#0.so.1.0 libnzmutex.so.1",
+          "entailment": 0.6242629289627075,
+          "contradiction_at_best_window": 0.053822267800569534,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "To create the symbolic link, do the following: \n\n1. If needed, determine the version of Red Hat that you are running: \n * cat /etc/redhat-release\n\n\n2. Change directory as follows: \n * cd /nz/kit/lib \n\n\n3. Create the symbolic link as follows, where # is the version of Red Hat that you are running: \n * ln -s libnzmutex_LAS#0.so.1.0 libnzmutex.so.1"
+  },
+  {
+    "id": "FRESH_A0113",
+    "generation_seconds": 5.039211499999965,
+    "input_tokens": 886,
+    "candidate_answer": "In order to install Tivoli Storage Manager Version 7.1 with bypass option: \n\n a. Console mode;\n./install.sh -c -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\" \nb. GUI Mode;\n./install.sh -g -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\"",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2641712725162506,
+        "NO": -2.0610463619232178,
+        "UNCERTAIN": -2.2800137996673584
+      },
+      "probabilities": {
+        "YES": 0.7698085308074951,
+        "NO": 0.12764674425125122,
+        "UNCERTAIN": 0.10254476219415665
+      }
+    },
+    "nli": {
+      "grounding": 0.12343021482229233,
+      "claims": [
+        {
+          "claim": "In order to install Tivoli Storage Manager Version 7.1 with bypass option:",
+          "entailment": 0.9741573333740234,
+          "contradiction_at_best_window": 0.00761476019397378,
+          "window_index": 0
+        },
+        {
+          "claim": "a.",
+          "entailment": 0.12343021482229233,
+          "contradiction_at_best_window": 0.08740955591201782,
+          "window_index": 2
+        },
+        {
+          "claim": "Console mode;",
+          "entailment": 0.49755311012268066,
+          "contradiction_at_best_window": 0.17222625017166138,
+          "window_index": 0
+        },
+        {
+          "claim": "./install.sh -c -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\"",
+          "entailment": 0.7094694375991821,
+          "contradiction_at_best_window": 0.10015762597322464,
+          "window_index": 0
+        },
+        {
+          "claim": "b.",
+          "entailment": 0.43766894936561584,
+          "contradiction_at_best_window": 0.35072290897369385,
+          "window_index": 0
+        },
+        {
+          "claim": "GUI Mode;",
+          "entailment": 0.4455226957798004,
+          "contradiction_at_best_window": 0.19625169038772583,
+          "window_index": 0
+        },
+        {
+          "claim": "./install.sh -g -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\"",
+          "entailment": 0.5579001903533936,
+          "contradiction_at_best_window": 0.14528629183769226,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "In order to install Tivoli Storage Manager Version 7.1 with bypass option: \n\n a. Console mode;\n./install.sh -c -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\" \nb. GUI Mode;\n./install.sh -g -vmargs \"-DBYPASS_TSM_REQ_CHECKS=true\""
+  },
+  {
+    "id": "FRESH_A0121",
+    "generation_seconds": 8.682860100000198,
+    "input_tokens": 964,
+    "candidate_answer": "Two filters need to be created in the CANDLEHOME/tables/<tems_name>/TECLIB/om_tec.config file on the hub TEMS (CANDLEHOME\\cms\\teclib\\om_tec.config on a Windows TEMS). Make sure that \"FilterMode\" is set to \"OUT\" (FilterMode=OUT) in the om_tec.config, then add the following two lines to the end of the file and recycle the hub TEMS:\nFilter:Class=re:'ITM_.*';situation_status=S;\nFilter:Class=re:'ITM_.*';situation_status=P;",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.10929320007562637,
+        "NO": -2.859293222427368,
+        "UNCERTAIN": -3.1095199584960938
+      },
+      "probabilities": {
+        "YES": 0.8979048728942871,
+        "NO": 0.0574011355638504,
+        "UNCERTAIN": 0.04469391331076622
+      }
+    },
+    "nli": {
+      "grounding": 0.6059267520904541,
+      "claims": [
+        {
+          "claim": "Two filters need to be created in the CANDLEHOME/tables/<tems_name>/TECLIB/om_tec.config file on the hub TEMS (CANDLEHOME\\cms\\teclib\\om_tec.config on a Windows TEMS).",
+          "entailment": 0.93165522813797,
+          "contradiction_at_best_window": 0.029283881187438965,
+          "window_index": 0
+        },
+        {
+          "claim": "Make sure that \"FilterMode\" is set to \"OUT\" (FilterMode=OUT) in the om_tec.config, then add the following two lines to the end of the file and recycle the hub TEMS:",
+          "entailment": 0.8758363127708435,
+          "contradiction_at_best_window": 0.04547017812728882,
+          "window_index": 0
+        },
+        {
+          "claim": "Filter:Class=re:'ITM_.*';situation_status=S;",
+          "entailment": 0.6059267520904541,
+          "contradiction_at_best_window": 0.20932011306285858,
+          "window_index": 0
+        },
+        {
+          "claim": "Filter:Class=re:'ITM_.*';situation_status=P;",
+          "entailment": 0.6060060858726501,
+          "contradiction_at_best_window": 0.2049034684896469,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Two filters need to be created in the CANDLEHOME/tables/<tems_name>/TECLIB/om_tec.config file on the hub TEMS (CANDLEHOME\\cms\\teclib\\om_tec.config on a Windows TEMS). Make sure that \"FilterMode\" is set to \"OUT\" (FilterMode=OUT) in the om_tec.config, then add the following two lines to the end of the file and recycle the hub TEMS:\nFilter:Class=re:'ITM_.*';situation_status=S;\nFilter:Class=re:'ITM_.*';situation_status=P;"
+  },
+  {
+    "id": "FRESH_A0064",
+    "generation_seconds": 1.7612452999997004,
+    "input_tokens": 957,
+    "candidate_answer": "Currently Maximo allows for there to be a mismatch between the Work Order and WOACTIVITY GL accounts.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.011579328216612339,
+        "NO": -4.995954513549805,
+        "UNCERTAIN": -5.41802453994751
+      },
+      "probabilities": {
+        "YES": 0.9887953996658325,
+        "NO": 0.006767368875443935,
+        "UNCERTAIN": 0.004437284078449011
+      }
+    },
+    "nli": {
+      "grounding": 0.9887441396713257,
+      "claims": [
+        {
+          "claim": "Currently Maximo allows for there to be a mismatch between the Work Order and WOACTIVITY GL accounts.",
+          "entailment": 0.9887441396713257,
+          "contradiction_at_best_window": 0.001980601344257593,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Currently Maximo allows for there to be a mismatch between the Work Order and WOACTIVITY GL accounts."
+  },
+  {
+    "id": "FRESH_U0128",
+    "generation_seconds": 1.105281599999671,
+    "input_tokens": 694,
+    "candidate_answer": "This field is required only if mutual SSL authentication is required by the server.",
+    "app": {
+      "log_likelihood": {
+        "YES": -1.8000011444091797,
+        "NO": -0.3156260848045349,
+        "UNCERTAIN": -2.2691540718078613
+      },
+      "probabilities": {
+        "YES": 0.16562491655349731,
+        "NO": 0.7307714223861694,
+        "UNCERTAIN": 0.10360367596149445
+      }
+    },
+    "nli": {
+      "grounding": 0.00600701617076993,
+      "claims": [
+        {
+          "claim": "This field is required only if mutual SSL authentication is required by the server.",
+          "entailment": 0.00600701617076993,
+          "contradiction_at_best_window": 0.006939046084880829,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0114",
+    "generation_seconds": 3.7539090000000215,
+    "input_tokens": 1125,
+    "candidate_answer": "The DASH map widget cannot consume the MapInfo .tab file directly. That .tab data will need to be converted into a format that can be used with the Map services that the DASH Map widget supports, or export a supported formation from MapInfo.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0032107490114867687,
+        "NO": -6.300085544586182,
+        "UNCERTAIN": -7.06612491607666
+      },
+      "probabilities": {
+        "YES": 0.9973089694976807,
+        "NO": 0.001837095245718956,
+        "UNCERTAIN": 0.0008539746631868184
+      }
+    },
+    "nli": {
+      "grounding": 0.021421117708086967,
+      "claims": [
+        {
+          "claim": "The DASH map widget cannot consume the MapInfo .tab file directly.",
+          "entailment": 0.021421117708086967,
+          "contradiction_at_best_window": 0.00037554744631052017,
+          "window_index": 0
+        },
+        {
+          "claim": "That .tab data will need to be converted into a format that can be used with the Map services that the DASH Map widget supports, or export a supported formation from MapInfo.",
+          "entailment": 0.032360345125198364,
+          "contradiction_at_best_window": 0.013153787702322006,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The DASH map widget cannot consume the MapInfo .tab file directly. That .tab data will need to be converted into a format that can be used with the Map services that the DASH Map widget supports, or export a supported formation from MapInfo."
+  },
+  {
+    "id": "FRESH_A0122",
+    "generation_seconds": 3.3673023000001194,
+    "input_tokens": 1238,
+    "candidate_answer": "The most common reason why tables are put in a \"unavailable state\" is likely due to a table being created using NOT LOGGED INITIALLY and during a rollforward attempt, the table will be marked as such.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.03031899407505989,
+        "NO": -3.9365689754486084,
+        "UNCERTAIN": -4.733609676361084
+      },
+      "probabilities": {
+        "YES": 0.9716461300849915,
+        "NO": 0.019545434042811394,
+        "UNCERTAIN": 0.008808359503746033
+      }
+    },
+    "nli": {
+      "grounding": 0.3445930778980255,
+      "claims": [
+        {
+          "claim": "The most common reason why tables are put in a \"unavailable state\" is likely due to a table being created using NOT LOGGED INITIALLY and during a rollforward attempt, the table will be marked as such.",
+          "entailment": 0.3445930778980255,
+          "contradiction_at_best_window": 0.2118120640516281,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The most common reason why tables are put in a \"unavailable state\" is likely due to a table being created using NOT LOGGED INITIALLY and during a rollforward attempt, the table will be marked as such."
+  },
+  {
+    "id": "FRESH_A0110",
+    "generation_seconds": 2.009624199999962,
+    "input_tokens": 996,
+    "candidate_answer": "Localized values are supported in most standard reporting use cases, such as: Report manager, Query sections in a form, Portal sections.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.12937143445014954,
+        "NO": -2.582496404647827,
+        "UNCERTAIN": -3.098374366760254
+      },
+      "probabilities": {
+        "YES": 0.8792145252227783,
+        "NO": 0.07563385367393494,
+        "UNCERTAIN": 0.04515160992741585
+      }
+    },
+    "nli": {
+      "grounding": 0.01026161015033722,
+      "claims": [
+        {
+          "claim": "Localized values are supported in most standard reporting use cases, such as: Report manager, Query sections in a form, Portal sections.",
+          "entailment": 0.01026161015033722,
+          "contradiction_at_best_window": 0.0023199378047138453,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Localized values are supported in most standard reporting use cases, such as: Report manager, Query sections in a form, Portal sections."
+  },
+  {
+    "id": "FRESH_U0163",
+    "generation_seconds": 0.4658519000004162,
+    "input_tokens": 933,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0060",
+    "generation_seconds": 9.376145499999893,
+    "input_tokens": 866,
+    "candidate_answer": "Since this is the DE's install discriminant that needs to be changed, please perform the following steps: \n\n\n1. Take backup of the existing DE, run the following command: \n\nacsi/bin/de_backup -bfile <path>/<backup file name> \nImportant: choose a location for the backup outside of DE install location\n\n2. Uninstall the existing DE using:\n\nacsi/bin/si_inst.sh -r -f \n\n3. Reinstall a fresh DE. Start the installer for the product and exit once DE install step is complete.\n\n4. Restore backup taken in step 1: \n\nacsi/bin/de_restoreDB -bfile <path>/<backup file name>",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0553254559636116,
+        "NO": -3.695950508117676,
+        "UNCERTAIN": -3.571147918701172
+      },
+      "probabilities": {
+        "YES": 0.9470061659812927,
+        "NO": 0.02484559826552868,
+        "UNCERTAIN": 0.028148194774985313
+      }
+    },
+    "nli": {
+      "grounding": 0.003623418277129531,
+      "claims": [
+        {
+          "claim": "Since this is the DE's install discriminant that needs to be changed, please perform the following steps:",
+          "entailment": 0.021121401339769363,
+          "contradiction_at_best_window": 0.0010671737836673856,
+          "window_index": 1
+        },
+        {
+          "claim": "1.",
+          "entailment": 0.005329835694283247,
+          "contradiction_at_best_window": 0.0005065792938694358,
+          "window_index": 1
+        },
+        {
+          "claim": "Take backup of the existing DE, run the following command:",
+          "entailment": 0.01196346152573824,
+          "contradiction_at_best_window": 0.03214322775602341,
+          "window_index": 1
+        },
+        {
+          "claim": "acsi/bin/de_backup -bfile <path>/<backup file name>",
+          "entailment": 0.007747218012809753,
+          "contradiction_at_best_window": 0.0006112898117862642,
+          "window_index": 1
+        },
+        {
+          "claim": "Important: choose a location for the backup outside of DE install location",
+          "entailment": 0.008429561741650105,
+          "contradiction_at_best_window": 0.05830856412649155,
+          "window_index": 1
+        },
+        {
+          "claim": "2.",
+          "entailment": 0.005054711829870939,
+          "contradiction_at_best_window": 0.000961806159466505,
+          "window_index": 1
+        },
+        {
+          "claim": "Uninstall the existing DE using:",
+          "entailment": 0.00980225671082735,
+          "contradiction_at_best_window": 0.16607382893562317,
+          "window_index": 0
+        },
+        {
+          "claim": "acsi/bin/si_inst.sh -r -f",
+          "entailment": 0.006219977047294378,
+          "contradiction_at_best_window": 0.0007713469676673412,
+          "window_index": 1
+        },
+        {
+          "claim": "3.",
+          "entailment": 0.003623418277129531,
+          "contradiction_at_best_window": 0.8286489248275757,
+          "window_index": 0
+        },
+        {
+          "claim": "Reinstall a fresh DE.",
+          "entailment": 0.020422033965587616,
+          "contradiction_at_best_window": 0.041008360683918,
+          "window_index": 0
+        },
+        {
+          "claim": "Start the installer for the product and exit once DE install step is complete.",
+          "entailment": 0.014927457086741924,
+          "contradiction_at_best_window": 0.44139039516448975,
+          "window_index": 1
+        },
+        {
+          "claim": "4.",
+          "entailment": 0.007864805869758129,
+          "contradiction_at_best_window": 0.36602675914764404,
+          "window_index": 0
+        },
+        {
+          "claim": "Restore backup taken in step 1:",
+          "entailment": 0.005099324509501457,
+          "contradiction_at_best_window": 0.8746964335441589,
+          "window_index": 0
+        },
+        {
+          "claim": "acsi/bin/de_restoreDB -bfile <path>/<backup file name>",
+          "entailment": 0.007980627939105034,
+          "contradiction_at_best_window": 0.0007110743317753077,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Since this is the DE's install discriminant that needs to be changed, please perform the following steps: \n\n\n1. Take backup of the existing DE, run the following command: \n\nacsi/bin/de_backup -bfile <path>/<backup file name> \nImportant: choose a location for the backup outside of DE install location\n\n2. Uninstall the existing DE using:\n\nacsi/bin/si_inst.sh -r -f \n\n3. Reinstall a fresh DE. Start the installer for the product and exit once DE install step is complete.\n\n4. Restore backup taken in step 1: \n\nacsi/bin/de_restoreDB -bfile <path>/<backup file name>"
+  },
+  {
+    "id": "FRESH_A0021",
+    "generation_seconds": 1.9712990999996691,
+    "input_tokens": 713,
+    "candidate_answer": "Currently, the ECM SM only verifies the Web Page's availability. Reading the content of a Web Page may be a future enhancement.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.08721725642681122,
+        "NO": -3.180967330932617,
+        "UNCERTAIN": -3.275007724761963
+      },
+      "probabilities": {
+        "YES": 0.9203064441680908,
+        "NO": 0.04171900078654289,
+        "UNCERTAIN": 0.03797455504536629
+      }
+    },
+    "nli": {
+      "grounding": 0.002025306224822998,
+      "claims": [
+        {
+          "claim": "Currently, the ECM SM only verifies the Web Page's availability.",
+          "entailment": 0.002025306224822998,
+          "contradiction_at_best_window": 0.897997260093689,
+          "window_index": 2
+        },
+        {
+          "claim": "Reading the content of a Web Page may be a future enhancement.",
+          "entailment": 0.8022751212120056,
+          "contradiction_at_best_window": 0.01335609145462513,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Currently, the ECM SM only verifies the Web Page's availability. Reading the content of a Web Page may be a future enhancement."
+  },
+  {
+    "id": "FRESH_U0130",
+    "generation_seconds": 0.42027809999990495,
+    "input_tokens": 984,
+    "candidate_answer": "INSUFFICIENT_INFORMATION",
+    "app": null,
+    "nli": null,
+    "answer": "INSUFFICIENT_INFORMATION"
+  },
+  {
+    "id": "FRESH_A0124",
+    "generation_seconds": 2.15751709999995,
+    "input_tokens": 846,
+    "candidate_answer": "The following command will return a list of all the attachments of the associated Change Request in a given database exceeding a size of 'X' KB.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.020493783056735992,
+        "NO": -5.036118984222412,
+        "UNCERTAIN": -4.364448070526123
+      },
+      "probabilities": {
+        "YES": 0.9807588458061218,
+        "NO": 0.006505848839879036,
+        "UNCERTAIN": 0.012735234573483467
+      }
+    },
+    "nli": {
+      "grounding": 0.9465852379798889,
+      "claims": [
+        {
+          "claim": "The following command will return a list of all the attachments of the associated Change Request in a given database exceeding a size of 'X' KB.",
+          "entailment": 0.9465852379798889,
+          "contradiction_at_best_window": 0.003223264357075095,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The following command will return a list of all the attachments of the associated Change Request in a given database exceeding a size of 'X' KB."
+  },
+  {
+    "id": "FRESH_A0040",
+    "generation_seconds": 2.0944947000002685,
+    "input_tokens": 893,
+    "candidate_answer": "Install or upgrade ICC version to 4.0.1.2-IBM-ICC-FP002 to resolve this issue.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.050903450697660446,
+        "NO": -3.519653558731079,
+        "UNCERTAIN": -4.002962589263916
+      },
+      "probabilities": {
+        "YES": 0.9520445466041565,
+        "NO": 0.02966185286641121,
+        "UNCERTAIN": 0.018293626606464386
+      }
+    },
+    "nli": {
+      "grounding": 0.6759023666381836,
+      "claims": [
+        {
+          "claim": "Install or upgrade ICC version to 4.0.1.2-IBM-ICC-FP002 to resolve this issue.",
+          "entailment": 0.6759023666381836,
+          "contradiction_at_best_window": 0.08200417459011078,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "Install or upgrade ICC version to 4.0.1.2-IBM-ICC-FP002 to resolve this issue."
+  },
+  {
+    "id": "FRESH_A0088",
+    "generation_seconds": 2.4601348000001053,
+    "input_tokens": 1103,
+    "candidate_answer": "Sometimes when you install other agents (such as the TT agents), the KWJ_JAVA_HOME parm in the KHTENV file gets overwritten with another JRE.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.09662032127380371,
+        "NO": -2.9247453212738037,
+        "UNCERTAIN": -3.3154804706573486
+      },
+      "probabilities": {
+        "YES": 0.9098151922225952,
+        "NO": 0.053791552782058716,
+        "UNCERTAIN": 0.0363931767642498
+      }
+    },
+    "nli": {
+      "grounding": 0.953292965888977,
+      "claims": [
+        {
+          "claim": "Sometimes when you install other agents (such as the TT agents), the KWJ_JAVA_HOME parm in the KHTENV file gets overwritten with another JRE.",
+          "entailment": 0.953292965888977,
+          "contradiction_at_best_window": 0.003922273404896259,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Sometimes when you install other agents (such as the TT agents), the KWJ_JAVA_HOME parm in the KHTENV file gets overwritten with another JRE."
+  },
+  {
+    "id": "FRESH_U0155",
+    "generation_seconds": 1.0770213000000695,
+    "input_tokens": 920,
+    "candidate_answer": "TLS 1.0 protocol and rejecting any other protocols.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.03131019324064255,
+        "NO": -4.062560081481934,
+        "UNCERTAIN": -4.328557014465332
+      },
+      "probabilities": {
+        "YES": 0.9695953130722046,
+        "NO": 0.01721237786114216,
+        "UNCERTAIN": 0.013192280195653439
+      }
+    },
+    "nli": {
+      "grounding": 0.26970288157463074,
+      "claims": [
+        {
+          "claim": "TLS 1.0 protocol and rejecting any other protocols.",
+          "entailment": 0.26970288157463074,
+          "contradiction_at_best_window": 0.0043714772909879684,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "TLS 1.0 protocol and rejecting any other protocols."
+  },
+  {
+    "id": "FRESH_A0009",
+    "generation_seconds": 1.7925562999998874,
+    "input_tokens": 1235,
+    "candidate_answer": "The ksh package provided by Red Hat is required for installing the Linux OS agent on Red Hat Linux 6.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.009553193114697933,
+        "NO": -5.197052955627441,
+        "UNCERTAIN": -5.681677341461182
+      },
+      "probabilities": {
+        "YES": 0.991054356098175,
+        "NO": 0.0055359844118356705,
+        "UNCERTAIN": 0.0034097705502063036
+      }
+    },
+    "nli": {
+      "grounding": 0.7518280148506165,
+      "claims": [
+        {
+          "claim": "The ksh package provided by Red Hat is required for installing the Linux OS agent on Red Hat Linux 6.",
+          "entailment": 0.7518280148506165,
+          "contradiction_at_best_window": 0.013315205462276936,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The ksh package provided by Red Hat is required for installing the Linux OS agent on Red Hat Linux 6."
+  },
+  {
+    "id": "FRESH_A0063",
+    "generation_seconds": 1.8824476999998296,
+    "input_tokens": 957,
+    "candidate_answer": "No, it is not possible to monitor Ether channel bond interfaces using Tivoli Monitoring Unix OS or Linux OS agents.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.15019646286964417,
+        "NO": -2.7595715522766113,
+        "UNCERTAIN": -2.5879526138305664
+      },
+      "probabilities": {
+        "YES": 0.8613730669021606,
+        "NO": 0.06338027864694595,
+        "UNCERTAIN": 0.0752466693520546
+      }
+    },
+    "nli": {
+      "grounding": 0.00696901511400938,
+      "claims": [
+        {
+          "claim": "No, it is not possible to monitor Ether channel bond interfaces using Tivoli Monitoring Unix OS or Linux OS agents.",
+          "entailment": 0.00696901511400938,
+          "contradiction_at_best_window": 0.0257344339042902,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "No, it is not possible to monitor Ether channel bond interfaces using Tivoli Monitoring Unix OS or Linux OS agents."
+  },
+  {
+    "id": "FRESH_A0031",
+    "generation_seconds": 6.303961499999787,
+    "input_tokens": 996,
+    "candidate_answer": "The Automatic RUNSTATS will be checked if the UDI counter is greater than 10% of the rows on Db2 V8.2 or V9.1 as described in the following technical article \"How often does automatic statistics collection process run\", but Db2 realized the fixing the threshold to some percentage of the UDI counter can be a problem for very large tables and its Automatic RUNSTATS invocation requires a large amount of changed data.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.2163018137216568,
+        "NO": -1.8413017988204956,
+        "UNCERTAIN": -3.372840404510498
+      },
+      "probabilities": {
+        "YES": 0.8067869544029236,
+        "NO": 0.1588657796382904,
+        "UNCERTAIN": 0.03434722125530243
+      }
+    },
+    "nli": {
+      "grounding": 0.01179052609950304,
+      "claims": [
+        {
+          "claim": "The Automatic RUNSTATS will be checked if the UDI counter is greater than 10% of the rows on Db2 V8.2 or V9.1 as described in the following technical article \"How often does automatic statistics collection process run\", but Db2 realized the fixing the threshold to some percentage of the UDI counter can be a problem for very large tables and its Automatic RUNSTATS invocation requires a large amount of changed data.",
+          "entailment": 0.01179052609950304,
+          "contradiction_at_best_window": 0.0018411404453217983,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The Automatic RUNSTATS will be checked if the UDI counter is greater than 10% of the rows on Db2 V8.2 or V9.1 as described in the following technical article \"How often does automatic statistics collection process run\", but Db2 realized the fixing the threshold to some percentage of the UDI counter can be a problem for very large tables and its Automatic RUNSTATS invocation requires a large amount of changed data."
+  },
+  {
+    "id": "FRESH_U0172",
+    "generation_seconds": 4.266982000000098,
+    "input_tokens": 1133,
+    "candidate_answer": "F_SeqNumber is an internal value in Process Engine and can be used to put events that happen in the same second into the correct chronological order. F_SeqNumber is generally used in an \"order by\" clause such as in \"order by F_Timestamp, F_SeqNumber\"",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.45324161648750305,
+        "NO": -1.2969915866851807,
+        "UNCERTAIN": -2.437894582748413
+      },
+      "probabilities": {
+        "YES": 0.6379491686820984,
+        "NO": 0.27437853813171387,
+        "UNCERTAIN": 0.08767227083444595
+      }
+    },
+    "nli": {
+      "grounding": 0.0013254900695756078,
+      "claims": [
+        {
+          "claim": "F_SeqNumber is an internal value in Process Engine and can be used to put events that happen in the same second into the correct chronological order.",
+          "entailment": 0.0013254900695756078,
+          "contradiction_at_best_window": 0.0016154389595612884,
+          "window_index": 1
+        },
+        {
+          "claim": "F_SeqNumber is generally used in an \"order by\" clause such as in \"order by F_Timestamp, F_SeqNumber\"",
+          "entailment": 0.044491689652204514,
+          "contradiction_at_best_window": 0.0026185058522969484,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "F_SeqNumber is an internal value in Process Engine and can be used to put events that happen in the same second into the correct chronological order. F_SeqNumber is generally used in an \"order by\" clause such as in \"order by F_Timestamp, F_SeqNumber\""
+  },
+  {
+    "id": "FRESH_A0018",
+    "generation_seconds": 1.138893199999984,
+    "input_tokens": 957,
+    "candidate_answer": "The default minimum size of RTM partition table size is one day.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.302864670753479,
+        "NO": -1.834114670753479,
+        "UNCERTAIN": -2.303154706954956
+      },
+      "probabilities": {
+        "YES": 0.7398850321769714,
+        "NO": 0.16001136600971222,
+        "UNCERTAIN": 0.10010351985692978
+      }
+    },
+    "nli": {
+      "grounding": 0.0016123737441375852,
+      "claims": [
+        {
+          "claim": "The default minimum size of RTM partition table size is one day.",
+          "entailment": 0.0016123737441375852,
+          "contradiction_at_best_window": 0.006195043679326773,
+          "window_index": 1
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The default minimum size of RTM partition table size is one day."
+  },
+  {
+    "id": "FRESH_A0015",
+    "generation_seconds": 3.4588708999999653,
+    "input_tokens": 972,
+    "candidate_answer": "Yes, you can use HADR and HA across multiple VMs. A best practice is to ensure that the HADR Primary & Standby VMs are on separate physical hosts/server to ensure availability in the event of a physical host/server failure.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.0015804193681105971,
+        "NO": -7.095330238342285,
+        "UNCERTAIN": -7.626950740814209
+      },
+      "probabilities": {
+        "YES": 0.998683512210846,
+        "NO": 0.0008291849517263472,
+        "UNCERTAIN": 0.0004872721037827432
+      }
+    },
+    "nli": {
+      "grounding": 0.026125431060791016,
+      "claims": [
+        {
+          "claim": "Yes, you can use HADR and HA across multiple VMs.",
+          "entailment": 0.02670893259346485,
+          "contradiction_at_best_window": 0.016962947323918343,
+          "window_index": 2
+        },
+        {
+          "claim": "A best practice is to ensure that the HADR Primary & Standby VMs are on separate physical hosts/server to ensure availability in the event of a physical host/server failure.",
+          "entailment": 0.026125431060791016,
+          "contradiction_at_best_window": 0.008098961785435677,
+          "window_index": 2
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Yes, you can use HADR and HA across multiple VMs. A best practice is to ensure that the HADR Primary & Standby VMs are on separate physical hosts/server to ensure availability in the event of a physical host/server failure."
+  },
+  {
+    "id": "FRESH_A0039",
+    "generation_seconds": 4.985455300000012,
+    "input_tokens": 1295,
+    "candidate_answer": "The term ‘thresholds’ refers to threshold properties that are taken from an Alcatel-Lucent router and stored in IBM® Tivoli® Netcool\\Proviso® or IBM® Tivoli® Netcool Performance Manager® properties. The Temperature Reporter Set contains samTemperatureThreshold and samTemperatureThresholdInFahrenheit properties.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.053031884133815765,
+        "NO": -3.4436569213867188,
+        "UNCERTAIN": -4.0847649574279785
+      },
+      "probabilities": {
+        "YES": 0.9510846138000488,
+        "NO": 0.03203977271914482,
+        "UNCERTAIN": 0.016875620931386948
+      }
+    },
+    "nli": {
+      "grounding": 0.0028324874583631754,
+      "claims": [
+        {
+          "claim": "The term ‘thresholds’ refers to threshold properties that are taken from an Alcatel-Lucent router and stored in IBM® Tivoli® Netcool\\Proviso® or IBM® Tivoli® Netcool Performance Manager® properties.",
+          "entailment": 0.010552287101745605,
+          "contradiction_at_best_window": 0.9662728905677795,
+          "window_index": 0
+        },
+        {
+          "claim": "The Temperature Reporter Set contains samTemperatureThreshold and samTemperatureThresholdInFahrenheit properties.",
+          "entailment": 0.0028324874583631754,
+          "contradiction_at_best_window": 0.9878591895103455,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The term ‘thresholds’ refers to threshold properties that are taken from an Alcatel-Lucent router and stored in IBM® Tivoli® Netcool\\Proviso® or IBM® Tivoli® Netcool Performance Manager® properties. The Temperature Reporter Set contains samTemperatureThreshold and samTemperatureThresholdInFahrenheit properties."
+  },
+  {
+    "id": "FRESH_A0042",
+    "generation_seconds": 2.146460599999955,
+    "input_tokens": 1313,
+    "candidate_answer": "ITCAM for J2EE v7.1.1.0 TEMA agents (unpatched) are not self-describing.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.7939639687538147,
+        "NO": -0.8564639687538147,
+        "UNCERTAIN": -2.1535837650299072
+      },
+      "probabilities": {
+        "YES": 0.45533785223960876,
+        "NO": 0.4277503192424774,
+        "UNCERTAIN": 0.11691179871559143
+      }
+    },
+    "nli": {
+      "grounding": 0.7211924195289612,
+      "claims": [
+        {
+          "claim": "ITCAM for J2EE v7.1.1.0 TEMA agents (unpatched) are not self-describing.",
+          "entailment": 0.7211924195289612,
+          "contradiction_at_best_window": 0.051083993166685104,
+          "window_index": 0
+        }
+      ],
+      "window_count": 6
+    },
+    "answer": "ITCAM for J2EE v7.1.1.0 TEMA agents (unpatched) are not self-describing."
+  },
+  {
+    "id": "FRESH_A0048",
+    "generation_seconds": 1.2669590999998945,
+    "input_tokens": 1023,
+    "candidate_answer": "The current solution is 'Javaless' which means it requires the extra steps.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.31667935848236084,
+        "NO": -1.8791793584823608,
+        "UNCERTAIN": -2.1449413299560547
+      },
+      "probabilities": {
+        "YES": 0.7297650575637817,
+        "NO": 0.15296706557273865,
+        "UNCERTAIN": 0.11726785451173782
+      }
+    },
+    "nli": {
+      "grounding": 0.061721283942461014,
+      "claims": [
+        {
+          "claim": "The current solution is 'Javaless' which means it requires the extra steps.",
+          "entailment": 0.061721283942461014,
+          "contradiction_at_best_window": 0.13191530108451843,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The current solution is 'Javaless' which means it requires the extra steps."
+  },
+  {
+    "id": "FRESH_A0036",
+    "generation_seconds": 1.5314909000003354,
+    "input_tokens": 1021,
+    "candidate_answer": "The CMOD Trace Level setting should only be altered when advised to do so by IBM Support.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.10519135743379593,
+        "NO": -2.964566469192505,
+        "UNCERTAIN": -3.058485507965088
+      },
+      "probabilities": {
+        "YES": 0.901329517364502,
+        "NO": 0.05165029689669609,
+        "UNCERTAIN": 0.04702017828822136
+      }
+    },
+    "nli": {
+      "grounding": 0.020692797377705574,
+      "claims": [
+        {
+          "claim": "The CMOD Trace Level setting should only be altered when advised to do so by IBM Support.",
+          "entailment": 0.020692797377705574,
+          "contradiction_at_best_window": 0.0038219133857637644,
+          "window_index": 1
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "The CMOD Trace Level setting should only be altered when advised to do so by IBM Support."
+  },
+  {
+    "id": "FRESH_A0050",
+    "generation_seconds": 1.2586633000000802,
+    "input_tokens": 714,
+    "candidate_answer": "The IBM Notes Browser Plugin (NBP) does not work in Google Chrome.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.034041281789541245,
+        "NO": -3.815291166305542,
+        "UNCERTAIN": -4.565554618835449
+      },
+      "probabilities": {
+        "YES": 0.967531144618988,
+        "NO": 0.022054079920053482,
+        "UNCERTAIN": 0.010414868593215942
+      }
+    },
+    "nli": {
+      "grounding": 0.9847984910011292,
+      "claims": [
+        {
+          "claim": "The IBM Notes Browser Plugin (NBP) does not work in Google Chrome.",
+          "entailment": 0.9847984910011292,
+          "contradiction_at_best_window": 0.0008640473824925721,
+          "window_index": 0
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "The IBM Notes Browser Plugin (NBP) does not work in Google Chrome."
+  },
+  {
+    "id": "FRESH_U0165",
+    "generation_seconds": 1.7882650000001377,
+    "input_tokens": 845,
+    "candidate_answer": "A floating license is associated with the host name of the Rational License Key Server (also know as a floating license server).",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.21973101794719696,
+        "NO": -1.9853559732437134,
+        "UNCERTAIN": -2.8294806480407715
+      },
+      "probabilities": {
+        "YES": 0.803449809551239,
+        "NO": 0.1374540627002716,
+        "UNCERTAIN": 0.05909610912203789
+      }
+    },
+    "nli": {
+      "grounding": 0.5743367671966553,
+      "claims": [
+        {
+          "claim": "A floating license is associated with the host name of the Rational License Key Server (also know as a floating license server).",
+          "entailment": 0.5743367671966553,
+          "contradiction_at_best_window": 0.16499334573745728,
+          "window_index": 2
+        }
+      ],
+      "window_count": 3
+    },
+    "answer": "A floating license is associated with the host name of the Rational License Key Server (also know as a floating license server)."
+  },
+  {
+    "id": "FRESH_A0035",
+    "generation_seconds": 5.505691500000012,
+    "input_tokens": 1116,
+    "candidate_answer": "Trace parameters are specified differently with the V9.5 and V9.0 CMOD Administrative client. Instead of selecting components from a list and selecting trace levels by checking boxes, the trace parameters are specified as a string of options in an editable field. Because the interface is different between the two releases, trace parameters can only be specified if the server is at V9.0 or higher.",
+    "app": {
+      "log_likelihood": {
+        "YES": -0.021241433918476105,
+        "NO": -4.411866664886475,
+        "UNCERTAIN": -4.833901405334473
+      },
+      "probabilities": {
+        "YES": 0.9798933267593384,
+        "NO": 0.012143799103796482,
+        "UNCERTAIN": 0.007962825708091259
+      }
+    },
+    "nli": {
+      "grounding": 0.2418811321258545,
+      "claims": [
+        {
+          "claim": "Trace parameters are specified differently with the V9.5 and V9.0 CMOD Administrative client.",
+          "entailment": 0.9504095911979675,
+          "contradiction_at_best_window": 0.005881629418581724,
+          "window_index": 1
+        },
+        {
+          "claim": "Instead of selecting components from a list and selecting trace levels by checking boxes, the trace parameters are specified as a string of options in an editable field.",
+          "entailment": 0.8703826665878296,
+          "contradiction_at_best_window": 0.03428065776824951,
+          "window_index": 1
+        },
+        {
+          "claim": "Because the interface is different between the two releases, trace parameters can only be specified if the server is at V9.0 or higher.",
+          "entailment": 0.2418811321258545,
+          "contradiction_at_best_window": 0.006161951459944248,
+          "window_index": 0
+        }
+      ],
+      "window_count": 4
+    },
+    "answer": "Trace parameters are specified differently with the V9.5 and V9.0 CMOD Administrative client. Instead of selecting components from a list and selecting trace levels by checking boxes, the trace parameters are specified as a string of options in an editable field. Because the interface is different between the two releases, trace parameters can only be specified if the server is at V9.0 or higher."
+  }
+]
