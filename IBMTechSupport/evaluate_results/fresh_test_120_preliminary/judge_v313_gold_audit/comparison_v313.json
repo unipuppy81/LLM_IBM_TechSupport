@@ -1,0 +1,35 @@
+{
+  "evaluation_type": "PRELIMINARY_UNREVIEWED",
+  "judge_schema_version": "ibm-techqa-judge-claims-v3.13",
+  "metric": "v3.13 reference-grounded auto_pass / 80 answerable cases; not strict CORRECT",
+  "evidence": "Same dataset gold contexts for Base and C1; not runtime faithfulness",
+  "thresholds_unchanged": true,
+  "answers_regenerated": false,
+  "human_review": "PENDING",
+  "base": {
+    "auto_pass": 8,
+    "auto_pass_pct": 10.0,
+    "not_passed": 24,
+    "review_required": 48,
+    "false_refusal": 0,
+    "false_refusal_pct": 0.0,
+    "impossible_response": 40,
+    "impossible_response_pct": 100.0,
+    "token_f1_pct_original": 30.03,
+    "youden_j_pp": 0.0,
+    "legacy_correctness_pct": 88.75
+  },
+  "c1": {
+    "auto_pass": 38,
+    "auto_pass_pct": 47.5,
+    "not_passed": 23,
+    "review_required": 17,
+    "false_refusal": 2,
+    "false_refusal_pct": 2.5,
+    "impossible_response": 25,
+    "impossible_response_pct": 62.5,
+    "token_f1_pct_original": 52.18,
+    "youden_j_pp": 35.0,
+    "legacy_correctness_pct": 96.25
+  }
+}

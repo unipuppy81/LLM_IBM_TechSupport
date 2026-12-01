@@ -1,0 +1,12 @@
+{
+  "dataset_sha256": "b8258ce0fede666ac1b7714c6c3b2c83a41950e29bc8ca7215bcd560bf76ab34",
+  "predictions_sha256": "f093168bbce27cc14e32c9e0fd78ca3c4b3a31b6cf988ca662fe8d39b2a03fde",
+  "comparison_sha256": "3b3de1b0509788abe6cd385bac263101d3e2ba83667b7b3e53c7a4eb337c315e",
+  "policy_sha256": "058cba061ed4dd278d0a75a788f4dbb61b162f9d40aec043649acb42afa17fc3",
+  "judge_sha256": "d59e850704f8dc0cbfc61d46d3ca835e68b8078e8895568dc4af32c4b65524a4",
+  "script_sha256": "efca0aa09fd94a063eded26f399b91efcb60c6fa63bbfd09ffe2f05abd77fd18",
+  "judge_schema_version": "ibm-techqa-judge-claims-v3.13",
+  "max_new_tokens": 320,
+  "max_attempts": 2,
+  "model_weight_sha256": "dd924a11b4c220f385b51ffa522daea7c9f3d850e31b162bb5661df483c6d3ee"
+}

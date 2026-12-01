@@ -1,0 +1,32 @@
+{
+  "evaluation_type": "PRELIMINARY_UNREVIEWED",
+  "human_review": "PENDING",
+  "semantic_review_flags": 1,
+  "dataset": "test_fresh_120.json",
+  "dataset_sha256": "b8258ce0fede666ac1b7714c6c3b2c83a41950e29bc8ca7215bcd560bf76ab34",
+  "threshold_origin": "historical test_clean development experiment; not validation-derived",
+  "nli_threshold": 0.0003734179772436619,
+  "app_threshold": 0.29709747433662415,
+  "base": {
+    "correct": 71,
+    "false_refusal": 0,
+    "impossible_response": 40,
+    "technical_correctness_pct": 88.75,
+    "false_refusal_pct": 0.0,
+    "impossible_response_pct": 100.0,
+    "token_f1_pct": 30.03,
+    "youden_j_pp": 0.0
+  },
+  "c1": {
+    "correct": 77,
+    "false_refusal": 2,
+    "impossible_response": 25,
+    "technical_correctness_pct": 96.25,
+    "false_refusal_pct": 2.5,
+    "impossible_response_pct": 62.5,
+    "token_f1_pct": 52.18,
+    "youden_j_pp": 35.0
+  },
+  "improvement_goal_met": false,
+  "note": "Preliminary only: independent human review is pending; negative labels represent hypothesized missing evidence, not proven corpus-wide absence. Automatic judge; historical thresholds unchanged. Do not tune on this dataset."
+}

@@ -1,0 +1,41 @@
+{
+  "dataset": "val_106.json",
+  "base": {
+    "correct": 40,
+    "false_refusal": 15,
+    "impossible_response": 20,
+    "token_f1_pct": 19.99
+  },
+  "nli_threshold_candidates": 105,
+  "app_threshold_candidates": 105,
+  "combinations": 11025,
+  "feasible_count": 307,
+  "best": {
+    "nli_threshold": 0.0,
+    "app_threshold": 0.6944825053215027,
+    "correct": 52,
+    "false_refusal": 9,
+    "impossible_response": 19
+  },
+  "c1_raw": {
+    "correct": 55,
+    "false_refusal": 2,
+    "impossible_response": 28,
+    "technical_correctness_pct": 71.43,
+    "false_refusal_pct": 2.6,
+    "impossible_response_pct": 96.55,
+    "token_f1_pct": 33.12,
+    "youden_j_pp": 0.85
+  },
+  "selected_metrics": {
+    "correct": 52,
+    "false_refusal": 9,
+    "impossible_response": 19,
+    "technical_correctness_pct": 67.53,
+    "false_refusal_pct": 11.69,
+    "impossible_response_pct": 65.52,
+    "token_f1_pct": 30.48,
+    "youden_j_pp": 22.79
+  },
+  "independent_test": false
+}

@@ -1,0 +1,33 @@
+{
+  "corpus_files": 28481,
+  "historical_unique_questions": 1070,
+  "historical_referenced_filenames": 513,
+  "eligible_faq_documents": 2043,
+  "drafts": 260,
+  "reviewable": {
+    "answerable": 160,
+    "unanswerable": 100
+  },
+  "seed": 20261201,
+  "duplicate_cosine_reject": 0.9,
+  "historical_hashes": {
+    "data\\raw\\train.json": "69d97231509482ed6bd5ec1c4bc0607acb82a88d11169eb8383592d0ca8b93c7",
+    "data\\processed\\qa_clean.json": "ed4eb8794c0f6fe9d5616aa078212a7885e242b595f07002fee2e2795439def6",
+    "data\\processed\\qa_dedup.json": "a1c07c72a7314e3a0ee4a7724364f7100c0025bf2f0898260878a04adb1948df",
+    "data\\processed\\train.json": "16c7b4b147df1277751e4ab795fa5fad9f3ccdb074b72c9150d82207cf152c97",
+    "data\\processed\\val.json": "6115de5ec91a9c9ede568ef04e2cc58635047449802059225582db90b4b0b9bb",
+    "data\\processed\\test.json": "26696cebb947858d084a83de2d8d11d9312adf00b670a0a9334410067cab83d2",
+    "data\\processed\\train_clean.json": "65710876d32a4ea47a62481c14e2fbe12a2d30d1f7a18dfd6771cd024fd97335",
+    "data\\processed\\train_clean_ver2.json": "e219212d32442ed13c0847b2c0712b19dcb3f360d1c38eb8c35e13178f792aba",
+    "data\\processed\\val_clean.json": "9d6c5fd79d1188fb29f7362d51a5b4953d7516f097cba2b37ed6182978a483e7",
+    "data\\processed\\val_106.json": "51740842406b7f8e6814dc5a57c57d09da4b72fc0c94e62b430e8cf8ccfb45ae",
+    "data\\processed\\test_clean.json": "40854124e7ca9a6fc953543034221317d6cc2010e1fb6823c300cf167a2213f4"
+  },
+  "corpus_sha256": "c06aa287dcc1abf8db6b49b8495df095db73342d729f6451ac330785245d10be",
+  "threshold_origin": "previous test_clean development experiment",
+  "thresholds": {
+    "nli": 0.0003734179772436619,
+    "app": 0.29709747433662415
+  },
+  "script_sha256": "bb8a76015b1fa54846bc589cd5b5a6ab02c608d728f6b66e5b42dcfad76fef5d"
+}
