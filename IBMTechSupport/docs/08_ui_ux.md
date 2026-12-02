@@ -2,7 +2,7 @@
 
 ## 목적 및 구조
 
-기존 카드형 UI에서 ChatGPT와 유사한 채팅 워크스페이스로 변경했다. 좌측은 새 대화/목록/복구/삭제, 중앙은 질문과 문서형 기술 답변 및 출처·진행 이벤트, 하단은 입력창과 V1/V2 선택. 기본 응답 흐름과 검증 계약은 유지한다. `versions.html`, `versions.css`, `versions.js`가 현재 UI 담당 파일이다. 기존 V1 전용 UI 및 백엔드와 구분한다.
+기존 카드형 UI에서 ChatGPT와 유사한 채팅 워크스페이스로 변경했다. 좌측은 새 대화/목록/복구/삭제, 중앙은 질문과 문서형 기술 답변 및 출처·진행 이벤트, 하단은 입력창과 V1/V2 선택. 기본 응답 흐름과 검증 계약은 유지한다. `chat_workspace.html`, `chat_workspace.css`, `chat_workspace.js`가 현재 UI 담당 파일이다. 기존 V1 전용 UI 및 백엔드와 구분한다.
 
 대화 목록은 브라우저 localStorage에 저장된다. 같은 scheme/host/port와 같은 브라우저 프로필에서 유지되며 사이트 데이터 삭제, 다른 포트/브라우저에서는 동일 내역이 보이지 않을 수 있다. UI의 대화 기록과 모델의 대화 문맥은 다르다. API는 현재 질문·버전만 전달하며 Multi-turn 문맥 주입은 구현하지 않았다. 실시간 과정은 실제 서버 SSE 이벤트만 표시하며 V2에서 제공되지 않는 중간 이벤트나 LLM 내부 추론을 임의로 생성하지 않는다.
 
@@ -36,8 +36,8 @@ IBM Plex Sans가 설치된 경우 우선 사용하며 번들 폰트는 없다. l
 ```powershell
 # 스크립트를 검토하고 신뢰하는 경우, 이 프로세스에 한해 실행 정책 적용
 powershell -NoProfile -ExecutionPolicy Bypass -File IBMTechSupport/docs/install_ui_dependencies.ps1
-node --check IBMTechSupport/scripts/agent/chat_ui/versions.js
-node IBMTechSupport/scripts/agent/test_chat_versions.cjs
+node --check IBMTechSupport/scripts/agent/chat_ui/chat_workspace.js
+node IBMTechSupport/scripts/agent/test_chat_workspace.cjs
 # 실행 중인 서버 검사
 npx impeccable@4.12.1 detect http://127.0.0.1:8000/chat
 $LASTEXITCODE
@@ -47,7 +47,7 @@ $LASTEXITCODE
 
 ## 공식 디자인 검사의 실제 결과
 
-1. HTML 파일 단독 검사에서 절대 `/chat-assets/versions.css` 경로 해석 실패, flat-type-hierarchy 1개(불완전 검사). CSS 단독은 regex 검사만 수행해 전체 검사가 아니다.
+1. HTML 파일 단독 검사에서 절대 `/chat-assets/chat_workspace.css` 경로 해석 실패, flat-type-hierarchy 1개(불완전 검사). CSS 단독은 regex 검사만 수행해 전체 검사가 아니다.
 2. 실제 로컬 URL 검사에서 `[tiny-text] 11px body text` 1개 검출.
 3. 10/11px font-size 설정을 14px로 변경 후 재검사: 경고 출력 없음.
 4. 최종 Docker URL 검사에서도 경고 출력 없음. 종료 코드가 별도로 제공되지는 않아 완전 무결점이나 모든 규칙 통과로 표현하지 않는다.

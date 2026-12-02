@@ -343,7 +343,7 @@ def answer_with_stage3_audited_guardrails(
     quote_fn = quote_fn or _stage3_verbatim_evidence
     verify_fn = verify_fn or verify_grounding
     if constraint_fn is None:
-        from stage2_retrieval import assess_constraints
+        from constraint_retrieval import assess_constraints
         constraint_fn = assess_constraints
     initial = strict_fn(
         question=question, retrieved_documents=retrieved_documents,

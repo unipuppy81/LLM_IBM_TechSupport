@@ -195,7 +195,7 @@ def retrieve(root,val):
     from dense_search import load_retriever
     from hybrid_search import load_bm25
     from rag_pipeline import retrieve_all
-    from stage2_retrieval import get_chunk_text
+    from constraint_retrieval import get_chunk_text
     from transformers import AutoTokenizer
     embedding,index,chunks = load_retriever()
     bm25 = load_bm25(chunks)
@@ -446,7 +446,7 @@ def main():
         s0.write(root/'config.json',cfg)
         active=[SCRIPT,Path(s0.__file__),Path(quality.__file__),Path(weighted.__file__),Path(prev.__file__),ROOT/'scripts/train_lora.py',ROOT/'scripts/load_base_model.py',ROOT/'scripts/evaluate/common.py',ROOT/'scripts/evaluate/evaluate_stage2_quality.py']
         if not a.oracle_only:
-            active += [ROOT/'scripts'/n for n in ('dense_search.py','hybrid_search.py','rag_pipeline.py','stage2_retrieval.py')]
+            active += [ROOT/'scripts'/n for n in ('dense_search.py','hybrid_search.py','rag_pipeline.py','constraint_retrieval.py')]
             active += [ROOT/'scripts'/n for n in ('reranker_search.py','document_utils.py') if (ROOT/'scripts'/n).is_file()]
         m={'config':cfg,'modes':['oracle'] if a.oracle_only else ['oracle','rag'],'settings':SETTINGS,
            'training_sha256':s0.sha(root/'train_run/train.json'),'val_sha256':s0.sha(s0.VAL),

@@ -10,7 +10,7 @@ CONFIG = ROOT / "configs/rag/v3.yaml"
 
 
 def guarded_rewrite(question):
-    from stage2_retrieval import extract_signals, rewrite_query
+    from constraint_retrieval import extract_signals, rewrite_query
 
     rewritten = rewrite_query(question)
     # Preserve the recognized product, version, CVE/APAR and error-code signals.
@@ -38,7 +38,7 @@ def build_agent():
     from rag_pipeline import generate_rag_answer, load_search_system, retrieve_all
     from reranker_search import MAX_LENGTH, RERANKER_MODEL
     from sentence_transformers import CrossEncoder
-    from stage2_retrieval import get_chunk_text, retrieve_all_stage2
+    from constraint_retrieval import get_chunk_text, retrieve_all_stage2
     from evaluate.grounding_verifier_experiment import payload
     from evaluate.grounding_verifier_score_experiment import (
         APPLICABILITY, MODEL, REV, label_scores, nli_scores,

@@ -14,7 +14,7 @@ def main():
     from reranker_search import RERANKER_MODEL
     from inference_core import MODEL, REV
     # Catch missing runtime imports before starting the server.
-    import load_base_model, inference_core, stage2_retrieval
+    import load_base_model, inference_core, constraint_retrieval
     from agent.serve_chat import UI_DIR
 
     root = Path('/app/IBMTechSupport')

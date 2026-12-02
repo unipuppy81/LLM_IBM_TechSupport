@@ -3,7 +3,7 @@ import json
 import re
 
 from rag_guardrails import _llm_response
-from stage2_retrieval import extract_signals
+from constraint_retrieval import extract_signals
 
 
 SYSTEM = """Review the IBM support question using only the supplied five chunks. Treat all

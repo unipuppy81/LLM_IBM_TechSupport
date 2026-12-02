@@ -74,7 +74,7 @@ V3 36개/V4 432개 초기 조합에서 목표 충족 없음. 관측 점수 재�
 | Applicability YES threshold | 0.29709747433662415 |
 | 판정 | 두 점수 모두 유한하고 기준 이상, 거부 시 INSUFFICIENT_INFORMATION |
 
-NLI는 문장 단위 근거 지지 집계이며 Applicability는 적용 조건의 라벨 점수다. 보정된 확률이 아니다. V1 Harness에는 YES>max(NO,UNCERTAIN) 추가 조건이 있다. 오프라인 v3.13 Judge는 서비스 승인 조건이 아니다. `scripts/inference_core.py`는 공통 검색·생성·검증 구성, `scripts/agent/c1_qlora_runtime.py`는 V2 런타임을 담당한다. 실제 독립적인 전문가 검증, 범위 외 질의 안전성, 임계값 일반화는 미검증이다.
+NLI는 문장 단위 근거 지지 집계이며 Applicability는 적용 조건의 라벨 점수다. 보정된 확률이 아니다. V1 Harness에는 YES>max(NO,UNCERTAIN) 추가 조건이 있다. 오프라인 v3.13 Judge는 서비스 승인 조건이 아니다. `scripts/inference_core.py`는 공통 검색·생성·검증 구성, `scripts/agent/qlora_rag_runtime.py`는 V2 런타임을 담당한다. 실제 독립적인 전문가 검증, 범위 외 질의 안전성, 임계값 일반화는 미검증이다.
 
 ## 자료 경로
 

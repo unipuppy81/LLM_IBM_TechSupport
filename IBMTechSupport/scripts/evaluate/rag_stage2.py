@@ -20,7 +20,7 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 from document_utils import chunk_filename, filename_key
-from stage2_retrieval import (
+from constraint_retrieval import (
     DEFAULT_SELECTED_CONFIG,
     apply_constraint_filter,
     merge_hybrid_results,
@@ -738,7 +738,7 @@ def final_test(args):
 def self_check(_args=None):
     # No model/data required.  This catches the failure modes that are easiest
     # to introduce while editing Stage2 retrieval.
-    from stage2_retrieval import assess_constraints, extract_signals, rewrite_query
+    from constraint_retrieval import assess_constraints, extract_signals, rewrite_query
 
     q = "IBM DataPower 10.0 reports CVE-2024-12345 and error ABC1234E. How do I fix it?"
     good = "DataPower version 10.0 security bulletin CVE-2024-12345 ABC1234E"

@@ -43,7 +43,7 @@ def retrieve_all(questions, method, top_k, search_system=None):
         search_system = load_search_system()
 
     if method in ("stage2", "stage3"):
-        from stage2_retrieval import retrieve_all_stage2
+        from constraint_retrieval import retrieve_all_stage2
         return retrieve_all_stage2(
             questions=questions,
             top_k=top_k,

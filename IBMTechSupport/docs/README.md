@@ -6,12 +6,12 @@
 
 | 항목 | 현재 상태 |
 |---|---|
-| 기본 서비스 | V2: RAG C1 + Context QLoRA |
-| 비교 서비스 | V1: LLM-driven Tool Calling Agent Harness |
-| 추론 | 단일 GPU Worker, 모델 지연 로딩, V1/V2 전환, FIFO |
-| 근거 | Stage3 Retrieval → Top3 원본 청크(최대 12,000자) → 생성 → NLI + Applicability |
+| 기본 서비스 | QLoRA RAG (API v2) |
+| 비교 서비스 | Tool Calling Agent (API v1) |
+| 추론 | 단일 GPU Worker, 모델 지연 로딩, Agent/RAG 전환, FIFO |
+| 근거 | Constraint-aware Hybrid Retrieval (Stage3) → Top3 원본 청크(최대 12,000자) → 생성 → NLI + Applicability |
 | 평가 | 신규 120문항, v3.13 자동 승인과 외부 LLM 기술 평가 구분 |
-| UI | Chat workspace, 로컬 대화 저장, V1/V2, 실제 SSE 실행 이벤트, Markdown-it |
+| UI | Chat workspace, 로컬 대화 저장, Agent/RAG 선택, 실제 SSE 실행 이벤트, Markdown-it |
 | 배포 | Windows / Docker Desktop WSL2 / CUDA, localhost:8000 |
 
 V2는 신규 평가에서 외부 LLM 기준 기술 정답 45/80(56.25%), 오거부 2/80(2.5%), 불가능 응답 18/40(45%), Youden's J 52.5%p로 선정했다. 이는 사람 검증 정확도나 V1 대비 우위의 증거가 아니다. V1은 별도의 도구 호출 구현이다. 자세한 지표·선정 근거는 [05_evaluation.md](05_evaluation.md)만을 최종 비교 기준으로 사용한다.
@@ -38,3 +38,7 @@ V2는 신규 평가에서 외부 LLM 기준 기술 정답 45/80(56.25%), 오거�
 - 문서 작성 시 최신 사용자 실행 로그를 추가 반영했다. 기존 실험의 설정 및 결과는 원본 문서에 근거하며, 이번 문서 작업에서 GPU 실험을 다시 실행하거나 결과 JSON 전체를 재채점하지 않았다.
 - 수치 충돌은 상세 평가 기록을 우선한다. 예: A의 기술 정답률은 요약의 62.23%가 아니라 51/77 = 66.23%. `test_clean`은 구조·임계값 선정에 사용되었으므로 독립 평가로 표현하지 않는다.
 - 실험·운영 성능은 데이터, Judge, 하드웨어, 실행 범위가 같은 경우에만 직접 비교한다. 원본 자료와 신규 보완 기록의 출처는 각 문서 끝에 표시했다.
+
+## 명명 규칙
+
+[현재 기능 명칭과 기존 버전 대응표](naming.md)를 참고한다.

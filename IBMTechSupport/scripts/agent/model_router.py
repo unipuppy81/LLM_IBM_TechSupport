@@ -19,17 +19,17 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 ABSTAIN = 'INSUFFICIENT_INFORMATION'
 DEFAULT_VERSION = 'v2'
 REGISTRY = MappingProxyType({
-    'v1': 'Existing Agent Harness (tool calling)',
-    'v2': 'RAG C1 + QLoRA (frozen evaluation configuration)',
+    'v1': 'Tool Calling Agent',
+    'v2': 'QLoRA RAG',
 })
 LOG = logging.getLogger(__name__)
 
 
-def _v2_worker(connection, fixture=False):
+def _qlora_rag_worker(connection, fixture=False):
     """Import CUDA-related code only in the spawned worker."""
     try:
         if not fixture:
-            from agent.c1_qlora_runtime import run_c1, ADAPTER
+            from agent.qlora_rag_runtime import run_qlora_rag, ADAPTER
             import torch
             if not torch.cuda.is_available():
                 raise RuntimeError('CUDA required')
@@ -46,7 +46,7 @@ def _v2_worker(connection, fixture=False):
                     result = dict(answer='fixture', reason='answered', normal_termination=True,
                                   sources=[], stats={})
                 else:
-                    result = run_c1(question)
+                    result = run_qlora_rag(question)
                 connection.send({'ok': True, 'result': result})
             except Exception as exc:
                 LOG.exception('V2 inference failed')
@@ -62,13 +62,13 @@ def _v2_worker(connection, fixture=False):
         connection.close()
 
 
-class V2Worker:
+class QLoRARAGWorker:
     """Process isolation enables actual cancellation, not just an HTTP timeout."""
     def __init__(self, startup_timeout=300., question_timeout=300., *, fixture=False):
         self.question_timeout = question_timeout
         ctx = mp.get_context('spawn')
         self.connection, child = ctx.Pipe()
-        self.process = ctx.Process(target=_v2_worker, args=(child, fixture))
+        self.process = ctx.Process(target=_qlora_rag_worker, args=(child, fixture))
         try:
             self.process.start()
         except BaseException:
@@ -115,7 +115,7 @@ class V2Worker:
         self.connection.close()
 
 
-class V1Worker:
+class ToolCallingWorker:
     """Keep the exact existing Harness and its original inference policy."""
     def __init__(self):
         from agent.agent_tool_calling import ModelProcess, Limits, Harness
@@ -139,7 +139,7 @@ class V1Worker:
 class ModelRouter:
     """Lazy switch, serialized calls, no silent fallback or answer replay."""
     def __init__(self, factories=None):
-        self.factories = dict(factories) if factories is not None else {'v1': V1Worker, 'v2': V2Worker}
+        self.factories = dict(factories) if factories is not None else {'v1': ToolCallingWorker, 'v2': QLoRARAGWorker}
         if set(self.factories) != set(REGISTRY):
             raise ValueError('Registry and worker factories differ')
         self._lock = threading.Lock()
@@ -302,7 +302,7 @@ def self_test():
             self.assertEqual(sum(w.is_alive() for w in self.workers),1)
 
         def test_spawn_worker_timeout(self):
-            w=V2Worker(startup_timeout=20,question_timeout=.2,fixture=True)
+            w=QLoRARAGWorker(startup_timeout=20,question_timeout=.2,fixture=True)
             try:
                 self.assertEqual(w.run('q')['answer'],'fixture')
                 with self.assertRaises(TimeoutError): w.run('sleep')

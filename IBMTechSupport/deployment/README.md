@@ -1,7 +1,5 @@
 # IBM TechSupport LLM — Local Deployment
 
-Stage 7 배포 및 운영 가이드 (Windows / PowerShell 5.1+). 외부 공개는 범위에서 제외한다.
-
 ## 1. 시스템 구성
 
 ```text
@@ -79,7 +77,7 @@ Invoke-RestMethod -Uri http://127.0.0.1:8000/ask -Method Post -ContentType 'appl
 - `/metrics`는 실행 세션별 누적 카운터와 최근 1000개 지연 표본을 제공한다. P50/P95는 nearest-rank이며 서버 재시작 시 초기화된다. 운영 평균 RPS는 대기/시작 시간도 포함한다.
 - `docker compose down -v`는 로그를 삭제할 수 있으므로 사용하지 않는다.
 
-## 5. Stage 7-6 최종 검증 절차
+## 5. 최종 검증 절차
 
 테스트 중 UI/다른 클라이언트의 요청을 중단하고 동일 PC의 로컬 Docker 컨텍스트만 사용한다. 스크립트는 Python 표준 라이브러리와 기존 `local_deploy.py`를 사용한다. 결과의 표준 저장 위치는 `IBMTechSupport/evaluate_results/stage7_6_<UTC>.json`으로 통일한다. 최초 두 실측 보고서는 기존 코드 기본값인 `IBMTechSupport/results/`에 저장되었다. `check_final_deployment.py`의 기본 경로가 아직 `results`이면 아래처럼 `evaluate_results`로 수정한다. 이번 문서 갱신에는 Python 코드 변경이 포함되지 않는다.
 
@@ -94,10 +92,9 @@ output = args.output or deploy.PROJECT / 'evaluate_results' / f'stage7_6_{stamp}
 저장소 루트에서:
 
 ```powershell
-$env:PYTHONPATH = (Resolve-Path .\IBMTechSupport\scripts).Path
-python -m unittest agent.test_serve_agent agent.test_chat_ui agent.test_serving_optimization agent.test_monitoring -v
-cd .\IBMTechSupport\deployment\docker
-python -m unittest test_prepare_docker test_local_deploy test_final_deployment -v
+python -m pip install -r requirements-test.txt
+python -m pytest -v IBMTechSupport/tests/agent/test_serve_agent.py IBMTechSupport/tests/agent/test_chat_ui.py IBMTechSupport/tests/agent/test_serving_optimization.py IBMTechSupport/tests/agent/test_monitoring.py
+python -m pytest -v IBMTechSupport/tests/deployment
 ```
 
 예상 각각 41개 / 31개(기존 5 + 13 + 신규 13). Stage 7-3 Windows 경로 구분자 수정(`as_posix()`)을 유지한다. Worker 복구 실패를 의도적으로 발생시키는 테스트 로그와 최종 unittest 결과를 구분한다.
@@ -146,7 +143,7 @@ http://127.0.0.1:8000/chat 에서 다음을 각각 입력해 화면과 답변을
 | 7-5 로컬 배포 | 13/13, 현재 PC의 start/stop/restart/status/logs 성공. 수동 재시작 초기화 18.897초 |
 | 7-6 최종 검증 | 회사 PC 단위/회귀 72/72, 기본 통합 11 PASS + 3 SKIP, 전체 통합 14/14 PASS (장애 주입 포함) |
 
-7-3~7-5 측정값은 별도의 실제 실행에서 얻은 결과이며 동일한 부하/환경 통제 하에 비교한 벤치마크가 아니다. 전체 기록은 `IBMTechSupport/docs/Depolyment.txt`, Stage 6은 `serving.txt` 참고. Stage 7은 회사 PC의 로컬 배포 및 정의된 통합 검증 범위에서 6/6 단계 완료(100%)로 판정한다. 집 PC 실행 및 전체 답변 품질은 별도 검증 대상이다.
+7-3~7-5 측정값은 별도의 실제 실행에서 얻은 결과이며 동일한 부하/환경 통제 하에 비교한 벤치마크가 아니다. 전체 기록은 `IBMTechSupport/docs/Depolyment.txt`, `serving.txt` 참고. 
 
 ### 6.1 최종 단위 및 회귀 테스트
 

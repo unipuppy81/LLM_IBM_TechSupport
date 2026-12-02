@@ -1,0 +1,10 @@
+# Use with compose.yaml and project name docker-v2. Never use the old project name docker.
+services:
+  agent:
+    image: ibm-techsupport-agent:v2
+    build:
+      dockerfile: Dockerfile.multi-model
+    restart: "on-failure:3"
+    healthcheck:
+      # A lazy router is healthy before its first model is loaded and during a switch.
+      test: ["CMD", "python", "-c", "import json,urllib.request; d=json.load(urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=3)); assert d['status']=='ready' and d['router_ready'] and d['default_version']=='v2' and d['lazy_loading'] and not d['optimize_reads']"]

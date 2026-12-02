@@ -17,7 +17,7 @@ try {
     if (-not (Test-Path -LiteralPath $source)) { throw 'Expected standalone browser bundle missing' }
     # Test actual UMD browser code in a separate VM before installing it.
     $env:IBM_UI_TEST_BUNDLE = $source
-    $env:IBM_UI_TEST_APP = Join-Path $ui 'versions.js'
+    $env:IBM_UI_TEST_APP = Join-Path $ui 'chat_workspace.js'
     @'
 const fs = require('node:fs');
 const vm = require('node:vm');

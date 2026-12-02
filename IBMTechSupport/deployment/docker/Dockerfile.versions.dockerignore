@@ -1,7 +1,0 @@
-**
-!Dockerfile.versions
-!requirements.lock.txt
-!preflight.py
-!preflight_versions.py
-!build_context/
-!build_context/**

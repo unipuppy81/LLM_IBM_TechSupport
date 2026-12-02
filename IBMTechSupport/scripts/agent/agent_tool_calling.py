@@ -422,7 +422,7 @@ class LocalModels:
 
     def search(self, data):
         from inference_core import retrieve_all
-        from stage2_retrieval import get_chunk_text, retrieve_all_stage2
+        from constraint_retrieval import get_chunk_text, retrieve_all_stage2
         if data["strategy"] == "stage3":
             groups, _ = retrieve_all_stage2(
                 [data["query"]], data["top_k"], search_system=self.search_system,

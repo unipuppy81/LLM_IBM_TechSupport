@@ -1,0 +1,7 @@
+**
+!Dockerfile.multi-model
+!requirements.lock.txt
+!preflight.py
+!preflight_multi_model.py
+!build_context/
+!build_context/**

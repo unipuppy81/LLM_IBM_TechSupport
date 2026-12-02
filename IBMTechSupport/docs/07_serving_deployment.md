@@ -17,10 +17,10 @@
 
 ### 주요 현재 파일
 
-- `scripts/agent/serve_chat_versions.py`, `serve_agent_versions.py`, `model_router.py`: UI 제공, HTTP API, Worker 전환.
-- `scripts/agent/agent_tool_calling.py`, `c1_qlora_runtime.py`, `scripts/inference_core.py`: V1/V2 및 공통 추론.
-- `scripts/agent/check_versioned_serving.py`: 버전 전환 및 프로토콜 통합 검사.
-- `deployment/docker/build_versions.py`, `prepare_docker.py`, `preflight.py`, `preflight_versions.py`, `Dockerfile.versions`: 이미지 빌드, 자산·CUDA·NF4·Adapter·컴파일러 사전 검증.
+- `scripts/agent/multi_model_chat.py`, `multi_model_api.py`, `model_router.py`: UI 제공, HTTP API, Worker 전환.
+- `scripts/agent/agent_tool_calling.py`, `qlora_rag_runtime.py`, `scripts/inference_core.py`: V1/V2 및 공통 추론.
+- `scripts/agent/check_multi_model_serving.py`: 버전 전환 및 프로토콜 통합 검사.
+- `deployment/docker/build_multi_model.py`, `prepare_docker.py`, `preflight.py`, `preflight_multi_model.py`, `Dockerfile.multi-model`: 이미지 빌드, 자산·CUDA·NF4·Adapter·컴파일러 사전 검증.
 
 ## 기존 Stage6/7 성능 및 실패 분석(11월 30일, V1)
 
@@ -83,16 +83,16 @@
 docker ps --filter "publish=8000"
 docker stop docker-agent-1 docker-v2-agent-1
 Get-NetTCPConnection -LocalPort 8000 -State Listen -ErrorAction SilentlyContinue
-python -m uvicorn agent.serve_chat_versions:app --app-dir IBMTechSupport/scripts --host 127.0.0.1 --port 8000 --workers 1
+python -m uvicorn agent.multi_model_chat:app --app-dir IBMTechSupport/scripts --host 127.0.0.1 --port 8000 --workers 1
 ```
 
 존재하지 않는 컨테이너는 중지 대상에서 제외한다. 포트가 계속 점유되면 소유 프로세스를 확인한다. Docker Desktop backend를 강제 종료하지 않는다. UI 확인 후 로컬 서버를 Ctrl+C로 종료한다. Docker 재빌드는 다른 GPU 서비스 및 동일 포트 서비스를 중지한 상태에서 실행:
 
 ```powershell
-python IBMTechSupport/deployment/docker/build_versions.py
+python IBMTechSupport/deployment/docker/build_multi_model.py
 # Build 및 Preflight 성공 이후에만 다음 실행
-python -c "import sys; sys.path.insert(0,'IBMTechSupport/deployment/docker'); from build_versions import compose,local_environment; compose('up','-d','--no-build','--wait','agent',env=local_environment())"
-python IBMTechSupport/scripts/agent/check_versioned_serving.py
+python -c "import sys; sys.path.insert(0,'IBMTechSupport/deployment/docker'); from build_multi_model import compose,local_environment; compose('up','-d','--no-build','--wait','agent',env=local_environment())"
+python IBMTechSupport/scripts/agent/check_multi_model_serving.py
 docker ps
 Invoke-RestMethod http://127.0.0.1:8000/health
 Invoke-RestMethod http://127.0.0.1:8000/metrics | ConvertTo-Json -Depth 10

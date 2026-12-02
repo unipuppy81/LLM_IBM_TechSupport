@@ -1,0 +1,4 @@
+# Install into the existing project virtual environment.
+pytest>=8,<10
+fastapi==0.165.0
+httpx==0.28.1

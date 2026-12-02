@@ -215,7 +215,7 @@ def retrieve(questions):
     from huggingface_hub import snapshot_download
     import reranker_search
     from rag_pipeline import load_search_system, retrieve_all
-    from stage2_retrieval import get_chunk_text
+    from constraint_retrieval import get_chunk_text
     reranker_search.RERANKER_MODEL = snapshot_download(reranker_search.RERANKER_MODEL, local_files_only=True)
     system = load_search_system()
     groups, seconds = retrieve_all(questions, 'stage3', 10, search_system=system)
@@ -320,7 +320,7 @@ def freeze():
     from evaluate import evaluate_stage2_quality as q
     from evaluate import grounding_verifier_experiment as g
     from rag_pipeline import __file__ as rp
-    from stage2_retrieval import __file__ as sr
+    from constraint_retrieval import __file__ as sr
     code=[Path(__file__),Path(v.__file__),Path(q.__file__),Path(g.__file__),Path(rp),Path(sr)]
     # Lock retrieval configs and verifier/judge code before any evaluation.
     code += [ROOT/'configs/rag/retrieval.yaml',ROOT/'configs/rag/retrieval_stage2_selected.yaml']
