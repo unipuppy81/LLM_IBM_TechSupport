@@ -1,0 +1,34 @@
+{
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "dataset": "openai/openai_humaneval",
+  "revision": "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+  "split": "test",
+  "dataset_fingerprint": "2e5aa734ef24e324",
+  "sample_sha256": "6db6a89bff088253d539cef62ac103dde7f29e90ea550224a2c1739ae5d42e4e",
+  "task_ids": [
+    "HumanEval/163",
+    "HumanEval/28",
+    "HumanEval/6"
+  ],
+  "sampling_seed": 42,
+  "settings": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 512,
+    "keep_alive": "10m"
+  },
+  "protocol": "zero-shot full-function or body completion; Docker check v1",
+  "image": {
+    "tag": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "repo_digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ]
+  },
+  "timeout_seconds": 5,
+  "generations_per_question": 1,
+  "model_digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+  "model_digest_source": "Ollama /api/tags before and after benchmark",
+  "integrated_run": "20261203T152443_693891Z_qwen2.5_7b-instruct-q4_K_M"
+}

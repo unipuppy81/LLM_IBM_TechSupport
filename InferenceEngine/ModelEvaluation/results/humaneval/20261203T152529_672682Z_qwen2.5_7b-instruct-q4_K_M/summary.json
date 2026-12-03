@@ -1,0 +1,12 @@
+{
+  "total": 3,
+  "planned_total": 3,
+  "passed": 2,
+  "pass@1": 0.6666666666666666,
+  "failed": 1,
+  "timeout": 0,
+  "unparsed": 0,
+  "api_errors": 0,
+  "runner_errors": 0,
+  "complete": true
+}

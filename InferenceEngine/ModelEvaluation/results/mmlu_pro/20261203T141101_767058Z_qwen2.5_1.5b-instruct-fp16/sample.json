@@ -1,0 +1,65 @@
+[
+  {
+    "question_id": 3463,
+    "question": "The checkered pattern of pigeons is controlled by a dominant gene C; plain color is determined by the recessive allele c. Red color is controlled by a dominant gene B, and brown color by the recessive allele b. Complete aPunnett square for adihybridcross involving a homozygous checkered red bird and a plain brown bird. For this cross, show the expected phenotypes, genotypes, genotypic frequencies and phenotypic ratios for the F_2 generation. P: CCBB × ccbb Gametes: (CB) (cb) F_1 × F_1 CcBb × CcBb Gametes (CB) (Cb) (cB) (cb) (CB) CCBB CCBb CcBB CcBb (Cb) CCBb CCbb CcBb Ccbb (cB) CcBB CcBb ccBB ccBb (cb) CcBb Ccbb ccBb Ccbb",
+    "options": [
+      "Phenotypic ratio: checkered red 6, checkered brown 2, plain red 6, plain brown 2",
+      "Phenotypic ratio: checkered red 8, checkered brown 4, plain red 0, plain brown 4",
+      "Phenotypic ratio: checkered red 9, checkered brown 3, plain red 3, plain brown 1",
+      "Phenotypic ratio: checkered red 1, checkered brown 3, plain red 9, plain brown 3",
+      "Phenotypic ratio: checkered red 3, checkered brown 9, plain red 1, plain brown 3",
+      "Phenotypic ratio: checkered red 4, checkered brown 4, plain red 4, plain brown 4",
+      "Phenotypic ratio: checkered red 12, checkered brown 2, plain red 2, plain brown 0",
+      "Phenotypic ratio: checkered red 5, checkered brown 3, plain red 2, plain brown 6",
+      "Phenotypic ratio: checkered red 7, checkered brown 5, plain red 1, plain brown 3",
+      "Phenotypic ratio: checkered red 2, checkered brown 6, plain red 3, plain brown 1"
+    ],
+    "answer": "C",
+    "answer_index": 2,
+    "cot_content": "",
+    "category": "biology",
+    "src": "stemez-Genetics"
+  },
+  {
+    "question_id": 300,
+    "question": "Describe a procedure that can be used to determine inventory turnover rate.",
+    "options": [
+      "Inventory turnover rate is calculated by dividing total sales by ending inventory.",
+      "Inventory turnover rate is calculated by dividing total sales by average inventory.",
+      "Inventory turnover rate is calculated by subtracting the cost of goods sold from the average inventory.",
+      "Inventory turnover rate is determined by adding the cost of goods sold to the ending inventory.",
+      "Inventory turnover rate is found by dividing average inventory by the cost of goods sold.",
+      "Inventory turnover rate is calculated by dividing the beginning inventory by the cost of goods sold.",
+      "Inventory turnover rate is calculated by dividing the sum of the beginning and ending inventory by the cost of goods sold.",
+      "The inventory turnover rate can be calculated by dividing the cost of goods sold by the average inventory.",
+      "Inventory turnover rate is calculated by multiplying the cost of goods sold by the average inventory.",
+      "The inventory turnover rate is found by subtracting the average inventory from the total sales."
+    ],
+    "answer": "H",
+    "answer_index": 7,
+    "cot_content": "",
+    "category": "business",
+    "src": "stemez-Business"
+  },
+  {
+    "question_id": 4653,
+    "question": ".0324 Faradays (F) liberated .651g of Calcium. What is the atomic weight of Calcium?",
+    "options": [
+      "35.7",
+      "40.2",
+      "24.6",
+      "50.5",
+      "45.8",
+      "80.4",
+      "20.1",
+      "70.9",
+      "60.3",
+      "32.1"
+    ],
+    "answer": "B",
+    "answer_index": 1,
+    "cot_content": "",
+    "category": "chemistry",
+    "src": "stemez-Chemistry"
+  }
+]

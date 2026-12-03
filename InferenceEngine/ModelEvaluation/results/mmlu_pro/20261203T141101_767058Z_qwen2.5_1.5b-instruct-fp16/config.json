@@ -1,0 +1,23 @@
+{
+  "model": "qwen2.5:1.5b-instruct-fp16",
+  "dataset": "TIGER-Lab/MMLU-Pro",
+  "revision": "3373e0b32277875b8db2aa555a333b78a08477ea",
+  "split": "test",
+  "dataset_fingerprint": "1c10d83bb61391fe",
+  "sample_sha256": "1097ca8137bcd2863c78b56a6f31909b0bf3a742dec3ab98419fb7fd780aee8f",
+  "per_category": 5,
+  "limit": 3,
+  "question_ids": [
+    3463,
+    300,
+    4653
+  ],
+  "settings": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 32,
+    "keep_alive": "10m"
+  },
+  "protocol": "zero-shot direct answer; strict letter parsing"
+}

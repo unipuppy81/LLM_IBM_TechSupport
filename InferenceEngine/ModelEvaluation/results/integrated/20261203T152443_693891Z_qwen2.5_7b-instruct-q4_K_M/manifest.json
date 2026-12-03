@@ -1,0 +1,426 @@
+{
+  "model": "qwen2.5:7b-instruct-q4_K_M",
+  "status": "passed",
+  "started_at_utc": "2026-12-03T15:24:43.694890+00:00",
+  "limit": 3,
+  "benchmarks": [
+    "mmlu_pro",
+    "humaneval"
+  ],
+  "runs": [
+    {
+      "benchmark": "mmlu_pro",
+      "status": "passed",
+      "before": {
+        "timestamp_utc": "2026-12-03T15:24:50.280810+00:00",
+        "model": {
+          "name": "qwen2.5:7b-instruct-q4_K_M",
+          "model": "qwen2.5:7b-instruct-q4_K_M",
+          "modified_at": "2026-12-03T23:31:06.6108858+09:00",
+          "size": 4683087332,
+          "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "7.6B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 3584,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3060 Ti, 8192 MiB, 1779 MiB, 28 %, 36.44, 621.01",
+          "stderr": ""
+        }
+      },
+      "command": [
+        "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\.venv\\Scripts\\python.exe",
+        "-u",
+        "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\scripts\\evaluate_mmlu_pro.py",
+        "--model",
+        "qwen2.5:7b-instruct-q4_K_M",
+        "--revision",
+        "3373e0b32277875b8db2aa555a333b78a08477ea",
+        "--seed",
+        "42",
+        "--per-category",
+        "5",
+        "--limit",
+        "3"
+      ],
+      "returncode": 0,
+      "result_path": "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\results\\mmlu_pro\\20261203T152500_763958Z_qwen2.5_7b-instruct-q4_K_M",
+      "wall_seconds": 16.61,
+      "after": {
+        "timestamp_utc": "2026-12-03T15:25:13.119878+00:00",
+        "model": {
+          "name": "qwen2.5:7b-instruct-q4_K_M",
+          "model": "qwen2.5:7b-instruct-q4_K_M",
+          "modified_at": "2026-12-03T23:31:06.6108858+09:00",
+          "size": 4683087332,
+          "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "7.6B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 3584,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:7b-instruct-q4_K_M",
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "size": 4755397016,
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-04T00:35:12.8953745+09:00",
+            "size_vram": 4755397016,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3060 Ti, 8192 MiB, 6475 MiB, 30 %, 38.25, 621.01",
+          "stderr": ""
+        }
+      },
+      "warnings": [],
+      "summary": {
+        "total": 3,
+        "correct": 3,
+        "accuracy": 1.0,
+        "api_errors": 0,
+        "unparsed": 0,
+        "format_violations": 0,
+        "by_category": {
+          "biology": {
+            "total": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 0
+          },
+          "business": {
+            "total": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 0
+          },
+          "chemistry": {
+            "total": 1,
+            "correct": 1,
+            "accuracy": 1.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 0
+          }
+        },
+        "complete": true,
+        "planned_total": 3
+      },
+      "baseline_checks": {
+        "dataset": true,
+        "revision": true,
+        "split": true,
+        "settings": true,
+        "protocol": true,
+        "per_category": true,
+        "sample_prefix": true
+      }
+    },
+    {
+      "benchmark": "humaneval",
+      "status": "passed",
+      "before": {
+        "timestamp_utc": "2026-12-03T15:25:19.391442+00:00",
+        "model": {
+          "name": "qwen2.5:7b-instruct-q4_K_M",
+          "model": "qwen2.5:7b-instruct-q4_K_M",
+          "modified_at": "2026-12-03T23:31:06.6108858+09:00",
+          "size": 4683087332,
+          "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "7.6B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 3584,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:7b-instruct-q4_K_M",
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "size": 4755397016,
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-04T00:35:12.8953745+09:00",
+            "size_vram": 4755397016,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3060 Ti, 8192 MiB, 6449 MiB, 17 %, 37.56, 621.01",
+          "stderr": ""
+        }
+      },
+      "command": [
+        "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\.venv\\Scripts\\python.exe",
+        "-u",
+        "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\scripts\\evaluate_humaneval.py",
+        "--model",
+        "qwen2.5:7b-instruct-q4_K_M",
+        "--revision",
+        "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+        "--seed",
+        "42",
+        "--samples",
+        "20",
+        "--image",
+        "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+        "--timeout",
+        "5",
+        "--limit",
+        "3"
+      ],
+      "returncode": 0,
+      "result_path": "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\results\\humaneval\\20261203T152529_672682Z_qwen2.5_7b-instruct-q4_K_M",
+      "wall_seconds": 17.86,
+      "after": {
+        "timestamp_utc": "2026-12-03T15:25:43.536162+00:00",
+        "model": {
+          "name": "qwen2.5:7b-instruct-q4_K_M",
+          "model": "qwen2.5:7b-instruct-q4_K_M",
+          "modified_at": "2026-12-03T23:31:06.6108858+09:00",
+          "size": 4683087332,
+          "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "7.6B",
+            "quantization_level": "Q4_K_M",
+            "context_length": 32768,
+            "embedding_length": 3584,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:7b-instruct-q4_K_M",
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "size": 4755397016,
+            "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "7.6B",
+              "quantization_level": "Q4_K_M"
+            },
+            "expires_at": "2026-12-04T00:35:42.7406671+09:00",
+            "size_vram": 4755397016,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:7b-instruct-q4_K_M    845dbda0ea48    4.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3060 Ti, 8192 MiB, 6418 MiB, 28 %, 41.19, 621.01",
+          "stderr": ""
+        }
+      },
+      "warnings": [],
+      "summary": {
+        "total": 3,
+        "planned_total": 3,
+        "passed": 2,
+        "pass@1": 0.6666666666666666,
+        "failed": 1,
+        "timeout": 0,
+        "unparsed": 0,
+        "api_errors": 0,
+        "runner_errors": 0,
+        "complete": true
+      },
+      "baseline_checks": {
+        "dataset": true,
+        "revision": true,
+        "split": true,
+        "settings": true,
+        "protocol": true,
+        "sampling_seed": true,
+        "timeout_seconds": true,
+        "generations_per_question": true,
+        "sample_prefix": true,
+        "docker_image_id": true,
+        "docker_repo_digests": true
+      }
+    }
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "git_head": {
+    "returncode": 0,
+    "stdout": "7306369a48270958b394a755edca5aeed6b976ae",
+    "stderr": ""
+  },
+  "git_status": {
+    "returncode": 0,
+    "stdout": "D InferenceEngine/scripts/test\n?? .venv_backup/\n?? InferenceEngine/ModelEvaluation/\n?? requirements-backup.txt",
+    "stderr": ""
+  },
+  "script_sha256": {
+    "evaluate.py": "d72e00195748f960b702f6a2dd95be14ad915f26ea981b967671f6721ef0de25",
+    "evaluate_mmlu_pro.py": "97b8a6057102939c498ad0158f3ab97fd1d05691cd4b0328989d7ee6c27e4a39",
+    "evaluate_humaneval.py": "94deed273607100bc1757f4b6c31351f9e1aeed1df808d3b31138c9e8eb824b9",
+    "compare_results.py": "ee51ce808de7025b1a1eddc607fe98e2c7935236c8ef7b513fe6203be89f1c8b",
+    "ollama_client.py": "8b9ab80191c39c2cae951adcc34dba3455dc073c170f52693cad6a1bfdc68cb7"
+  },
+  "baseline_paths": {
+    "mmlu_pro": "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\results\\mmlu_pro\\20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16",
+    "humaneval": "C:\\Users\\unipu\\Documents\\GitHub\\LLM_Projects\\InferenceEngine\\ModelEvaluation\\results\\humaneval\\20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16"
+  },
+  "initial_snapshot": {
+    "timestamp_utc": "2026-12-03T15:24:43.902306+00:00",
+    "model": {
+      "name": "qwen2.5:7b-instruct-q4_K_M",
+      "model": "qwen2.5:7b-instruct-q4_K_M",
+      "modified_at": "2026-12-03T23:31:06.6108858+09:00",
+      "size": 4683087332,
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "7.6B",
+        "quantization_level": "Q4_K_M",
+        "context_length": 32768,
+        "embedding_length": 3584,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "running": [],
+    "errors": [],
+    "ollama_version": "0.40.19",
+    "ollama_ps": {
+      "returncode": 0,
+      "stdout": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL",
+      "stderr": ""
+    },
+    "nvidia_smi": {
+      "returncode": 0,
+      "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3060 Ti, 8192 MiB, 1813 MiB, 23 %, 36.53, 621.01",
+      "stderr": ""
+    }
+  },
+  "docker_image": {
+    "tag": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "repo_digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ]
+  },
+  "finished_at_utc": "2026-12-03T15:25:49.788613+00:00"
+}

@@ -1,0 +1,36 @@
+{
+  "total": 3,
+  "correct": 0,
+  "accuracy": 0.0,
+  "api_errors": 0,
+  "unparsed": 0,
+  "format_violations": 1,
+  "by_category": {
+    "biology": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 0
+    },
+    "business": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 0
+    },
+    "chemistry": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 1
+    }
+  },
+  "complete": true,
+  "planned_total": 3
+}
