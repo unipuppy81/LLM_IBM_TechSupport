@@ -20,16 +20,29 @@ ABSTAIN = 'INSUFFICIENT_INFORMATION'
 DEFAULT_VERSION = 'v2'
 REGISTRY = MappingProxyType({
     'v1': 'Tool Calling Agent',
+    'v1-lang': 'Tool Calling Agent (Lang)',
     'v2': 'QLoRA RAG',
+    'v2-lang': 'QLoRA RAG (Lang)',
 })
 LOG = logging.getLogger(__name__)
 
 
-def _qlora_rag_worker(connection, fixture=False):
+def _qlora_rag_worker(connection, fixture=False, backend='native'):
     """Import CUDA-related code only in the spawned worker."""
     try:
         if not fixture:
-            from agent.qlora_rag_runtime import run_qlora_rag, ADAPTER
+            if backend == 'native':
+                from agent.qlora_rag_runtime import run_qlora_rag, ADAPTER
+                run_rag = run_qlora_rag
+            elif backend == 'langchain':
+                if str(ROOT.parent) not in sys.path:
+                    sys.path.insert(0, str(ROOT.parent))
+                from IBMTechSupport.integrations.langchain.model import load_runtime
+                from IBMTechSupport.integrations.langchain.pipeline import run_langchain_rag
+                ADAPTER = load_runtime().ADAPTER
+                run_rag = run_langchain_rag
+            else:
+                raise ValueError(f'Unknown RAG backend: {backend}')
             import torch
             if not torch.cuda.is_available():
                 raise RuntimeError('CUDA required')
@@ -46,7 +59,7 @@ def _qlora_rag_worker(connection, fixture=False):
                     result = dict(answer='fixture', reason='answered', normal_termination=True,
                                   sources=[], stats={})
                 else:
-                    result = run_qlora_rag(question)
+                    result = run_rag(question)
                 connection.send({'ok': True, 'result': result})
             except Exception as exc:
                 LOG.exception('V2 inference failed')
@@ -64,11 +77,16 @@ def _qlora_rag_worker(connection, fixture=False):
 
 class QLoRARAGWorker:
     """Process isolation enables actual cancellation, not just an HTTP timeout."""
-    def __init__(self, startup_timeout=300., question_timeout=300., *, fixture=False):
+    def __init__(self, startup_timeout=300., question_timeout=300., *,
+                 fixture=False, backend='native'):
+        if backend not in ('native', 'langchain'):
+            raise ValueError(f'Unknown RAG backend: {backend}')
         self.question_timeout = question_timeout
         ctx = mp.get_context('spawn')
         self.connection, child = ctx.Pipe()
-        self.process = ctx.Process(target=_qlora_rag_worker, args=(child, fixture))
+        self.process = ctx.Process(
+            target=_qlora_rag_worker, args=(child, fixture, backend)
+        )
         try:
             self.process.start()
         except BaseException:
@@ -115,6 +133,15 @@ class QLoRARAGWorker:
         self.connection.close()
 
 
+class LangChainRAGWorker(QLoRARAGWorker):
+    """기존 V2 프로세스 관리 기능으로 LangChain을 실행한다."""
+
+    def __init__(self, startup_timeout=300., question_timeout=300., *, fixture=False):
+        super().__init__(
+            startup_timeout, question_timeout, fixture=fixture, backend='langchain'
+        )
+
+
 class ToolCallingWorker:
     """Keep the exact existing Harness and its original inference policy."""
     def __init__(self):
@@ -136,10 +163,36 @@ class ToolCallingWorker:
             raise RuntimeError('V1 worker did not stop')
 
 
+
+
+class LangGraphAgentWorker(ToolCallingWorker):
+    """기존 모델 프로세스를 재사용하고 StateGraph로 Agent를 실행한다."""
+
+    def __init__(self):
+        if str(ROOT.parent) not in sys.path:
+            sys.path.insert(0, str(ROOT.parent))
+        from agent.agent_tool_calling import ModelProcess, Limits
+        from IBMTechSupport.integrations.langgraph.graph_pipeline import run_agent
+
+        self.limits = Limits()
+        self.limits.validate()
+        self.run_agent = run_agent
+        self.worker = ModelProcess(ROOT, False, self.limits.startup_timeout)
+
+    def run(self, question, on_progress=None):
+        """그래프에 모델 프로세스와 공개 진행 이벤트 콜백을 전달한다."""
+        return self.run_agent(question, self.worker, self.limits, on_progress=on_progress)
+
+
 class ModelRouter:
     """Lazy switch, serialized calls, no silent fallback or answer replay."""
     def __init__(self, factories=None):
-        self.factories = dict(factories) if factories is not None else {'v1': ToolCallingWorker, 'v2': QLoRARAGWorker}
+        self.factories = dict(factories) if factories is not None else {
+            'v1': ToolCallingWorker,
+            'v1-lang': LangGraphAgentWorker,
+            'v2': QLoRARAGWorker,
+            'v2-lang': LangChainRAGWorker,
+        }
         if set(self.factories) != set(REGISTRY):
             raise ValueError('Registry and worker factories differ')
         self._lock = threading.Lock()
@@ -170,7 +223,7 @@ class ModelRouter:
 
     def run(self, question, version=DEFAULT_VERSION, on_progress=None):
         if not isinstance(version, str) or version not in REGISTRY:
-            raise ValueError('Unknown model version; expected v1 or v2')
+            raise ValueError(f'Unknown model version; expected one of {tuple(REGISTRY)}')
         if not isinstance(question, str) or not question.strip() or len(question) > 6000:
             raise ValueError('Expected a nonempty question of at most 6000 characters')
         with self._lock:
@@ -254,6 +307,49 @@ def self_test():
                 self.assertEqual(self.router.run('q',v)['answer'],v)
             self.assertEqual(self.events, ['start:v1','close:v1','start:v2','close:v2','start:v1'])
 
+        def test_langgraph_agent_switch(self):
+            versions = ('v1', 'v1-lang', 'v2',
+                        'v2-lang', 'v1-lang', 'v1')
+            for version in versions:
+                result = self.router.run('q', version)
+                self.assertEqual(result['version'], version)
+                self.assertEqual(result['answer'], version)
+                self.assertEqual(sum(w.is_alive() for w in self.workers), 1)
+            expected = ['start:' + versions[0]]
+            for previous, current in zip(versions, versions[1:]):
+                expected.extend(['close:' + previous, 'start:' + current])
+            self.assertEqual(self.events, expected)
+
+        def test_langgraph_agent_worker_delegation(self):
+            worker = LangGraphAgentWorker.__new__(LangGraphAgentWorker)
+            worker.worker = Mock()
+            worker.limits = Mock()
+            worker.run_agent = Mock(return_value={'answer': 'fixture'})
+            progress = Mock()
+            self.assertEqual(worker.run('q', progress), {'answer': 'fixture'})
+            worker.run_agent.assert_called_once_with(
+                'q', worker.worker, worker.limits, on_progress=progress
+            )
+
+
+
+        def test_langchain_switch(self):
+            for version in ('v2', 'v2-lang', 'v2'):
+                result = self.router.run('q', version)
+                self.assertEqual(result['version'], version)
+                self.assertEqual(result['answer'], version)
+            self.assertEqual(self.events, [
+                'start:v2', 'close:v2', 'start:v2-lang',
+                'close:v2-lang', 'start:v2',
+            ])
+
+        def test_langchain_worker_fixture(self):
+            worker = LangChainRAGWorker(startup_timeout=20, fixture=True)
+            try:
+                self.assertEqual(worker.run('q')['answer'], 'fixture')
+            finally:
+                worker.close()
+
         def test_invalid(self):
             for v,q in [('v3','q'),('v1',' '),('v2','x'*6001)]:
                 with self.assertRaises(ValueError): self.router.run(q,v)
@@ -320,7 +416,7 @@ def main():
     mode.add_argument('--list',action='store_true')
     mode.add_argument('--question')
     parser.add_argument('--version',choices=tuple(REGISTRY),default=DEFAULT_VERSION)
-    parser.add_argument('--compare',action='store_true',help='Run V1 then V2 sequentially on the same question')
+    parser.add_argument('--compare',action='store_true',help='Run all registered services sequentially on the same question')
     args=parser.parse_args()
     if args.self_test: return self_test()
     if args.list:

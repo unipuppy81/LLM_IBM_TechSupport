@@ -36,7 +36,7 @@ QUEUE_TIMEOUT = 120.0
 
 class AskRequest(BaseModel):
     question: StrictStr = Field(min_length=1, max_length=6000)
-    version: Literal['v1', 'v2'] = DEFAULT_VERSION
+    version: Literal['v1', 'v2', 'v2-lang', 'v1-lang'] = DEFAULT_VERSION
 
 
 @dataclass(eq=False)
@@ -155,7 +155,7 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
             loop = asyncio.get_running_loop()
 
             def publish(item, current=job):
-                # Only progress from the original V1 Harness, not candidate text.
+                # Agent 진행 메타데이터만 전달하며 후보 답변은 노출하지 않는다.
                 if current.events is not None and isinstance(item, dict):
                     loop.call_soon_threadsafe(current.events.put_nowait, item)
 
@@ -390,6 +390,46 @@ def self_test():
                     r=c.post('/ask',json=body); self.assertEqual(r.status_code,200); self.assertEqual(r.json()['version'],want);self.assertEqual(r.json()['answer'],want)
                     self.assertNotIn('text',r.json()['sources'][0])
                 self.assertEqual([v for _,v in self.router.calls],['v2','v1','v2'])
+
+        def test_langgraph_agent_api(self):
+            with self.client() as client:
+                models = client.get('/models').json()
+                self.assertEqual(models['default'], 'v2')
+                self.assertEqual(set(models['models']), {
+                    'v1', 'v1-lang', 'v2', 'v2-lang'
+                })
+                body = {'question': 'q', 'version': 'v1-lang'}
+                result = client.post('/ask', json=body)
+                self.assertEqual(result.status_code, 200)
+                self.assertEqual(result.json()['version'], 'v1-lang')
+                self.assertEqual(result.json()['answer'], 'v1-lang')
+                self.assertNotIn('text', result.json()['sources'][0])
+                stream = client.post('/ask/stream', json=body)
+                self.assertEqual(stream.status_code, 200)
+                self.assertIn('event: planning', stream.text)
+                self.assertIn('event: final', stream.text)
+                events = [json.loads(line[6:]) for line in stream.text.splitlines()
+                          if line.startswith('data: ')]
+                self.assertTrue(all(e['version'] == 'v1-lang' for e in events))
+                self.assertEqual(events[-1]['answer'], 'v1-lang')
+                self.assertEqual([e['seq'] for e in events], list(range(1, len(events) + 1)))
+                self.assertEqual(len({e['request_id'] for e in events}), 1)
+
+
+        def test_langchain_api(self):
+            with self.client() as client:
+                self.assertIn('v2-lang', client.get('/models').json()['models'])
+                body = {'question': 'q', 'version': 'v2-lang'}
+                result = client.post('/ask', json=body)
+                self.assertEqual(result.status_code, 200)
+                self.assertEqual(result.json()['version'], 'v2-lang')
+                self.assertEqual(result.json()['answer'], 'v2-lang')
+                stream = client.post('/ask/stream', json=body)
+                self.assertIn('event: final', stream.text)
+                events = [json.loads(line[6:]) for line in stream.text.splitlines()
+                          if line.startswith('data: ')]
+                self.assertEqual(events[-1]['version'], 'v2-lang')
+                self.assertEqual(events[-1]['answer'], 'v2-lang')
 
         def test_validation(self):
             with self.client() as c:

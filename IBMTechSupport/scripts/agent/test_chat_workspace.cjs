@@ -12,3 +12,192 @@ test('refusal both versions',()=>{for(const v of ['v1','v2']){const s=new Stream
 test('bad final rejected',()=>{for(const x of [{sources:[]},{answer:ABSTAIN},{normal_termination:false},{reason:'model_refused'}])assert.throws(()=>new StreamState('v2').accept('final',final('v2',1,x)));});
 test('terminal error and trailing events',()=>{const s=new StreamState('v2');s.accept('error',e('v2',1,{http_status:504}));assert.throws(()=>s.accept('started',e('v2',2)));});
 test('partial event rejected at EOF',()=>{const p=new SSEParser(()=>{});p.feed('data: {"seq":1}\n');assert.throws(()=>p.finish());});
+
+// LangChain RAG regression tests
+test('LangChain final scores without V1 progress', () => {
+    const s = new StreamState('v2-lang');
+    s.accept('queued', e('v2-lang', 1));
+    s.accept('started', e('v2-lang', 2));
+    s.accept('final', final('v2-lang', 3));
+    assert.equal(s.terminal, true);
+});
+
+test('LangChain invalid verifier scores rejected', () => {
+    for (const stats of [
+        {},
+        {grounding: 0, applicability_yes: 1},
+        {grounding: 1, applicability_yes: 0},
+        {grounding: 1, applicability_yes: 2}
+    ]) {
+        assert.throws(() => new StreamState('v2-lang').accept(
+            'final', final('v2-lang', 1, {stats})
+        ));
+    }
+});
+
+test('LangChain refusal accepted', () => {
+    const s = new StreamState('v2-lang');
+    s.accept('final', final('v2-lang', 1, {
+        answer: ABSTAIN, reason: 'model_refused', sources: []
+    }));
+    assert.equal(s.terminal, true);
+});
+
+test('Native and LangChain SSE versions are isolated', () => {
+    for (const [expected, received] of [
+        ['v2', 'v2-lang'], ['v2-lang', 'v2']
+    ]) {
+        const s = new StreamState(expected);
+        assert.throws(() => s.accept('final', final(received, 1)));
+    }
+});
+
+test('LangChain conversation history is restored', () => {
+    const {restoreHistory: restoreLangChainHistory} = require('./chat_ui/chat_workspace.js');
+    const raw = JSON.stringify({
+        schema: 1,
+        active: 'chat-1',
+        chats: [{
+            id: 'chat-1',
+            title: 'Example',
+            turns: [{
+                question: 'Question?', version: 'v2-lang',
+                phase: 'answered', answer: 'Answer.', sources: ['doc.txt']
+            }]
+        }]
+    });
+    const data = restoreLangChainHistory(raw);
+    assert.equal(data.active, 'chat-1');
+    assert.equal(data.chats[0].turns[0].version, 'v2-lang');
+    assert.equal(data.chats[0].turns[0].answer, 'Answer.');
+});
+
+// LangGraph Agent regression tests
+test('LangGraph Agent verified final without RAG scores', () => {
+    const s = new StreamState('v1-lang');
+    s.accept('queued', e('v1-lang', 1));
+    s.accept('started', e('v1-lang', 2));
+    s.accept('planning', e('v1-lang', 3));
+    s.accept('search_started', e('v1-lang', 4));
+    s.accept('search_completed', e('v1-lang', 5));
+    s.accept('document_read_started', e('v1-lang', 6));
+    s.accept('document_read_completed', e('v1-lang', 7));
+    s.accept('verification_started', e('v1-lang', 8));
+    s.accept('verification_completed', e('v1-lang', 9, {passed: true}));
+    s.accept('final', final('v1-lang', 10, {stats: {}, sources: [
+        {filename: 'a.txt', chunk_id: 'a', evidence_id: 'e1'}
+    ]}));
+    assert.equal(s.terminal, true);
+});
+
+test('LangGraph Agent requires verification event even with RAG scores', () => {
+    const s = new StreamState('v1-lang');
+    assert.throws(() => s.accept('final', final('v1-lang', 1)));
+});
+
+test('LangGraph Agent rejected or reset verification blocks final', () => {
+    for (const kind of ['verification_started', 'verification_completed']) {
+        const s = new StreamState('v1-lang');
+        s.accept('verification_completed', e('v1-lang', 1, {passed: true}));
+        s.accept(kind, e('v1-lang', 2, {passed: false}));
+        assert.throws(() => s.accept('final', final('v1-lang', 3)));
+    }
+});
+
+test('LangGraph Agent verification retry can succeed', () => {
+    const s = new StreamState('v1-lang');
+    s.accept('verification_completed', e('v1-lang', 1, {passed: false}));
+    s.accept('verification_started', e('v1-lang', 2));
+    s.accept('verification_completed', e('v1-lang', 3, {passed: true}));
+    s.accept('final', final('v1-lang', 4, {stats: {}}));
+    assert.equal(s.terminal, true);
+});
+
+test('LangGraph Agent refusal without verification', () => {
+    const s = new StreamState('v1-lang');
+    s.accept('final', final('v1-lang', 1, {
+        answer: ABSTAIN, reason: 'model_refused', sources: [], stats: {}
+    }));
+    assert.equal(s.terminal, true);
+});
+
+test('LangGraph Agent SSE version isolation', () => {
+    for (const other of ['v1', 'v2', 'v2-lang']) {
+        for (const [expected, received] of [[other, 'v1-lang'], ['v1-lang', other]]) {
+            const s = new StreamState(expected);
+            assert.throws(() => s.accept('queued', e(received, 1)));
+        }
+    }
+});
+
+test('All four service versions survive history restoration', () => {
+    const {restoreHistory} = require('./chat_ui/chat_workspace.js');
+    const versions = ['v1', 'v1-lang', 'v2', 'v2-lang'];
+    const raw = JSON.stringify({schema: 1, active: 'chat-1', chats: [{
+        id: 'chat-1', title: 'Example', turns: versions.map(version => ({
+            question: 'Question?', version, phase: 'answered', answer: 'Answer.', sources: ['doc.txt']
+        }))
+    }]});
+    const restored = restoreHistory(raw);
+    assert.equal(restored.active, 'chat-1');
+    assert.deepEqual(restored.chats[0].turns.map(t => t.version), versions);
+    assert.ok(restored.chats[0].turns.every(t => t.answer === 'Answer.'));
+});
+
+// Unified Lang service regression tests
+test('Retired service IDs are not selectable but history is preserved', () => {
+    const {restoreHistory} = require('./chat_ui/chat_workspace.js');
+    const versions = ['v1-langchain', 'v1-langgraph', 'v2-langchain'];
+    for (const version of versions) assert.throws(() => new StreamState(version));
+    const raw = JSON.stringify({schema: 1, active: 'old', chats: [{
+        id: 'old', title: 'Old', turns: versions.map(version => ({
+            question: 'Question?', version, phase: 'answered', answer: 'Answer.', sources: ['a.txt']
+        }))
+    }]});
+    assert.deepEqual(restoreHistory(raw).chats[0].turns.map(t => t.version), versions);
+});
+
+// Chat navigation and progress numbering regression tests
+{
+    const {progressLabel, selectConversation, deleteConversation, restoreHistory} =
+        require('./chat_ui/chat_workspace.js');
+    test('new conversation preserves existing conversations', () => {
+        const store = {active: 'a', chats: [{id: 'a', turns: ['old']}]};
+        assert.equal(selectConversation(store), true);
+        assert.equal(store.active, null);
+        assert.deepEqual(store.chats, [{id: 'a', turns: ['old']}]);
+        assert.equal(selectConversation(store, 'a'), true);
+        assert.equal(store.active, 'a');
+    });
+    test('opening unknown conversation does not change active conversation', () => {
+        const store = {active: 'a', chats: [{id: 'a'}]};
+        assert.equal(selectConversation(store, 'missing'), false);
+        assert.equal(store.active, 'a');
+    });
+    test('deleting another conversation preserves active conversation', () => {
+        const store = {active: 'a', chats: [{id: 'a'}, {id: 'b'}]};
+        assert.equal(deleteConversation(store, 'b'), true);
+        assert.equal(store.active, 'a');
+        assert.deepEqual(store.chats, [{id: 'a'}]);
+    });
+    test('deleting active conversation opens blank chat and removes history', () => {
+        const store = {active: 'a', chats: [{id: 'a'}, {id: 'b'}]};
+        assert.equal(deleteConversation(store, 'a'), true);
+        assert.equal(store.active, null);
+        assert.equal(selectConversation(store, 'a'), false);
+        assert.equal(deleteConversation(store, 'a'), false);
+        assert.deepEqual(store.chats, [{id: 'b'}]);
+    });
+    test('progress labels contain no duplicated numeric prefix', () => {
+        assert.equal(progressLabel('7. 근거 문서 조회 중'), '근거 문서 조회 중');
+        assert.equal(progressLabel('7. 7. 근거 문서 조회 중'), '근거 문서 조회 중');
+        assert.equal(progressLabel('검증 완료 · 통과'), '검증 완료 · 통과');
+    });
+    test('stored history normalizes old numbered progress labels', () => {
+        const raw = JSON.stringify({schema: 1, active: 'a', chats: [{
+            id: 'a', title: 'Old', turns: [{question: 'Q', version: 'v1',
+                phase: 'answered', answer: 'A', logs: ['1. 대기열 등록', '2. 2. 추론 시작'] }]
+        }]});
+        assert.deepEqual(restoreHistory(raw).chats[0].turns[0].logs, ['대기열 등록', '추론 시작']);
+    });
+}
