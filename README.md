@@ -14,4 +14,4 @@ LLM의 기본 모델 구조를 직접 구현하는 단계와, 기존 언어 모�
 데이터 정리부터 검색·RAG·Fine-tuning·Agent/Harness·Serving/Deployment 까지 개발 실험과 현재 서비스를 기록했다.
 
 프로젝트별 실행 순서, 평가 기준, 결과와 한계는 각 README에 정리했다.  
-IBMTechSupport의 상세 문서 5개는 `IBMTechSupport/docs/readme/`에 둔다.
+IBMTechSupport의 상세 문서 5개는 `IBMTechSupport/docs/`에 둔다.
