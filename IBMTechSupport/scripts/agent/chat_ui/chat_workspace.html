@@ -24,19 +24,19 @@
         <div id="health" role="status">서버 확인 중</div>
       </header>
       <div id="scroll-area" tabindex="0" aria-label="대화 내용">
-        <section id="welcome"><h1>기술지원 질문</h1><p>제품명, 버전, 오류 코드와 실행 환경을 함께 입력하세요.</p></section>
+        <section id="welcome"><h1>무엇을 도와드릴까요?</h1><p>일반 대화와 IBM 기술지원 질문을 자동으로 구분합니다. 기술지원 질문에는 제품명, 버전, 오류 코드를 입력하세요.</p></section>
         <section id="conversation" aria-label="대화" aria-live="polite"></section>
       </div>
       <div class="composer-area">
         <form id="ask-form">
-          <label class="sr-only" for="question">기술지원 질문</label>
-          <textarea id="question" rows="2" maxlength="6000" required placeholder="기술지원 질문을 입력하세요" aria-describedby="hint"></textarea>
+          <label class="sr-only" for="question">질문</label>
+          <textarea id="question" rows="2" maxlength="6000" required placeholder="질문을 입력하세요" aria-describedby="hint"></textarea>
           <div class="composer-toolbar">
-            <div class="model-control"><label class="sr-only" for="version">모델 버전</label><select id="version" required disabled><option value="">모델 확인 중</option></select></div>
+            <div class="model-control"><label class="sr-only" for="version">기술지원 모델</label><select id="version" required disabled><option value="">모델 확인 중</option></select></div>
             <button id="send" type="submit" disabled aria-label="질문 보내기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg></button>
           </div>
         </form>
-        <p id="hint">각 질문은 독립적으로 처리됩니다. 대화 내역은 모델에 전달되지 않습니다.</p>
+        <p id="hint">일반 대화는 원본 Qwen, IBM 기술지원은 선택한 모델로 처리합니다. 현재 대화의 최근 기록을 사용합니다.</p>
       </div>
     </main>
   </div>

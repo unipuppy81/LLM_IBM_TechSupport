@@ -1,7 +1,7 @@
 const {test}=require('node:test');const assert=require('node:assert/strict');
 const {SSEParser,StreamState,NLI_THRESHOLD,APP_THRESHOLD,ABSTAIN}=require('./chat_ui/chat_workspace.js');
 const e=(v,seq,extra={})=>({version:v,seq,request_id:'r1',...extra});
-const final=(v,seq,extra={})=>e(v,seq,{http_status:200,normal_termination:true,reason:'answered',answer:'TLS 1.2',sources:[{filename:'a.txt',chunk_id:'a'}],stats:{grounding:NLI_THRESHOLD,applicability_yes:APP_THRESHOLD},...extra});
+const final=(v,seq,extra={})=>e(v,seq,{http_status:200,normal_termination:true,reason:'answered',route:'ibm_support',classification:{general_score:.01,ibm_score:.99},technical_question:'Does StoredIQ support TLS 1.2?',answer:'TLS 1.2',sources:[{filename:'a.txt',chunk_id:'a'}],stats:{grounding:NLI_THRESHOLD,applicability_yes:APP_THRESHOLD},...extra});
 test('fragmented SSE and heartbeat',()=>{const seen=[];const p=new SSEParser((k,d)=>seen.push([k,d]));const wire=': heartbeat\r\n\r\nevent: queued\r\ndata: {"version":"v2",\r\ndata: "request_id":"r1","seq":1}\r\n\r\n';for(const c of wire)p.feed(c);p.finish();assert.deepEqual(seen,[['queued',e('v2',1)]]);});
 test('v1 verified final',()=>{const s=new StreamState('v1');s.accept('verification_completed',e('v1',1,{passed:true}));s.accept('final',final('v1',2));assert(s.terminal);});
 test('v1 unverified or reset rejected',()=>{const s=new StreamState('v1');assert.throws(()=>s.accept('final',final('v1',1)));const t=new StreamState('v1');t.accept('verification_completed',e('v1',1,{passed:true}));t.accept('verification_started',e('v1',2));assert.throws(()=>t.accept('final',final('v1',3)));});
@@ -199,5 +199,65 @@ test('Retired service IDs are not selectable but history is preserved', () => {
                 phase: 'answered', answer: 'A', logs: ['1. 대기열 등록', '2. 2. 추론 시작'] }]
         }]});
         assert.deepEqual(restoreHistory(raw).chats[0].turns[0].logs, ['대기열 등록', '추론 시작']);
+    });
+}
+
+// Automatic routing and conversation memory regression tests
+{
+    const {buildRequestHistory,routeName,restoreHistory} = require('./chat_ui/chat_workspace.js');
+    const scores={general_score:.99,ibm_score:.01};
+    const general=(v,seq,extra={})=>final(v,seq,{route:'general',classification:scores,technical_question:null,answer:'Hello',sources:[],stats:{},...extra});
+    function routed(v){const s=new StreamState(v);s.accept('route_selected',e(v,1,{route:'general',...scores}));return s;}
+    test('general answers are accepted for all four selected services',()=>{
+        for(const v of ['v1','v1-lang','v2','v2-lang']){const s=routed(v);s.accept('final',general(v,2));assert.equal(s.route,'general');assert.equal(s.terminal,true);}
+    });
+    test('general final requires explicit selected route',()=>{
+        assert.throws(()=>new StreamState('v1').accept('final',general('v1',1)));
+    });
+    test('general response rejects technical metadata or invalid content',()=>{
+        for(const extra of [{sources:[{filename:'a',chunk_id:'c'}]},{stats:{grounding:1}},{stats:null},{stats:[]},{answer:ABSTAIN},{answer:' '},{reason:'model_refused'},{technical_question:'IBM'},{classification:{general_score:1,ibm_score:1}}])assert.throws(()=>routed('v2').accept('final',general('v2',2,extra)));
+    });
+    test('route changes and duplicate selection are rejected',()=>{
+        assert.throws(()=>routed('v2').accept('final',final('v2',2)));
+        assert.throws(()=>routed('v2').accept('route_selected',e('v2',2,{route:'general',...scores})));
+        const s=new StreamState('v2');s.accept('route_selected',e('v2',1,{route:'ibm_support',general_score:.01,ibm_score:.99}));assert.throws(()=>s.accept('final',general('v2',2)));
+    });
+    test('general route rejects technical progress',()=>{
+        assert.throws(()=>routed('v1').accept('verification_completed',e('v1',2,{passed:true})));
+        const s=new StreamState('v1');s.accept('verification_completed',e('v1',1,{passed:true}));assert.throws(()=>s.accept('route_selected',e('v1',2,{route:'general',...scores})));
+    });
+    test('technical route still requires source and verification',()=>{
+        const s=new StreamState('v1');s.accept('route_selected',e('v1',1,{route:'ibm_support',general_score:.01,ibm_score:.99}));assert.throws(()=>s.accept('final',final('v1',2)));
+        const t=new StreamState('v2');t.accept('route_selected',e('v2',1,{route:'ibm_support',general_score:.01,ibm_score:.99}));assert.throws(()=>t.accept('final',final('v2',2,{sources:[]})));
+    });
+    test('unresolved technical context remains a refusal',()=>{
+        const s=new StreamState('v2');s.accept('route_selected',e('v2',1,{route:'ibm_support',general_score:.01,ibm_score:.99}));s.accept('context_unresolved',e('v2',2));s.accept('final',final('v2',3,{technical_question:null,answer:ABSTAIN,reason:'model_refused',sources:[],stats:{context_unresolved:true}}));assert.equal(s.terminal,true);
+    });
+    test('unknown route or invalid classification is rejected',()=>{
+        assert.throws(()=>new StreamState('v2').accept('route_selected',e('v2',1,{route:'unknown',...scores})));
+        assert.throws(()=>new StreamState('v2').accept('final',final('v2',1,{route:undefined})));
+        assert.throws(()=>new StreamState('v2').accept('route_selected',e('v2',1,{route:'general',general_score:.9,ibm_score:.9})));
+    });
+    test('history uses resolved technical question and actual refusal',()=>{
+        const chat={turns:[{question:'그럼 1.9는?',technicalQuestion:'Does StoredIQ support TLS 1.9?',route:'ibm_support',phase:'refused',answer:'답변 보류'},{question:'안녕',route:'general',phase:'answered',answer:'안녕하세요'}]};
+        assert.deepEqual(buildRequestHistory(chat),[{role:'user',content:'Does StoredIQ support TLS 1.9?'},{role:'assistant',content:ABSTAIN},{role:'user',content:'안녕'},{role:'assistant',content:'안녕하세요'}]);
+    });
+    test('history excludes pending, failed and unresolved turns',()=>{
+        assert.deepEqual(buildRequestHistory({turns:[{question:'a',phase:'pending',answer:'x'},{question:'b',phase:'error',answer:'x'},{question:'c',phase:'refused',route:'ibm_support',technicalQuestion:null,answer:'x'}]}),[]);
+    });
+    test('history is limited to latest four complete pairs and character budget',()=>{
+        const turns=Array.from({length:6},(_,i)=>({question:'q'+i,answer:'a'+i,phase:'answered',route:'general'}));
+        const history=buildRequestHistory({turns});assert.equal(history.length,8);assert.equal(history[0].content,'q2');
+        const long={question:'q'.repeat(6000),answer:'a'.repeat(6000),phase:'answered',route:'general'};
+        assert.equal(buildRequestHistory({turns:[...turns,long]}).length,2);
+        assert.deepEqual(buildRequestHistory({turns:[{...long,answer:'a'.repeat(6001)}]}),[]);
+    });
+    test('new and other conversation histories are isolated',()=>{
+        const a={turns:[{question:'A',answer:'first',phase:'answered',route:'general'}]},b={turns:[{question:'B',answer:'second',phase:'answered',route:'general'}]};
+        assert.equal(buildRequestHistory(a)[0].content,'A');assert.equal(buildRequestHistory(b)[0].content,'B');assert.deepEqual(buildRequestHistory(null),[]);
+    });
+    test('saved route and resolved question survive restoration with legacy records',()=>{
+        const raw=JSON.stringify({schema:1,active:'a',chats:[{id:'a',title:'A',turns:[{version:'v2',question:'old',answer:'old answer',phase:'answered'},{version:'v1-lang',question:'hi',answer:'hello',phase:'answered',route:'general',technicalQuestion:null},{version:'v2-lang',question:'1.9?',answer:'refused',phase:'refused',route:'ibm_support',technicalQuestion:'Does StoredIQ support TLS 1.9?'},{version:'v2',question:'what?',phase:'refused',route:'ibm_support',technicalQuestion:null}]}]});
+        const c=restoreHistory(raw).chats[0];assert.equal(c.turns[0].technicalQuestion,'old');assert.equal(c.turns[1].route,'general');assert.match(routeName(c.turns[1]),/Qwen2\.5/);assert.equal(c.turns[2].technicalQuestion,'Does StoredIQ support TLS 1.9?');assert.equal(c.turns[3].technicalQuestion,null);assert.equal(buildRequestHistory(c).length,6);
     });
 }

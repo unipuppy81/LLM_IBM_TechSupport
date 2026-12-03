@@ -1,7 +1,10 @@
-"""Step 9-4: version-aware FastAPI, single bounded FIFO, SSE and monitoring.
-Install in IBMTechSupport/scripts/agent; use one Uvicorn worker, no reload.
-The original serve_agent.py remains unchanged. GPU workers are lazy-loaded by
-ModelRouter. HTTP readiness means the router accepts requests, not GPU warmup.
+"""6단계: 일반 대화 자동 분기 API, FIFO 대기열 및 SSE 연동.
+
+저장 경로: IBMTechSupport/scripts/agent/multi_model_api.py
+기존 네 가지 기술지원 서비스 ID와 HTTP/SSE 계약을 유지한다.
+일반 대화는 CPU 원본 모델, 기술지원은 선택된 GPU Worker로 처리한다.
+대화 기록은 요청별로 전달받으며 서버에 공유 대화 상태를 저장하지 않는다.
+Uvicorn Worker는 하나만 사용하고 reload를 사용하지 않는다.
 """
 from __future__ import annotations
 
@@ -21,22 +24,46 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.responses import JSONResponse, StreamingResponse
-from pydantic import BaseModel, Field, StrictStr
+from pydantic import BaseModel, Field, StrictStr, field_validator
 from starlette.concurrency import run_in_threadpool
 
 if __package__:
-    from .model_router import ModelRouter, REGISTRY, DEFAULT_VERSION, ABSTAIN
+    from .model_router import REGISTRY, DEFAULT_VERSION, ABSTAIN
+    from .automatic_router import AutomaticRouter
+    from .general_chat import GENERAL, IBM_SUPPORT, MAX_HISTORY_MESSAGES, MAX_HISTORY_CHARS
 else:
-    from model_router import ModelRouter, REGISTRY, DEFAULT_VERSION, ABSTAIN
+    from model_router import REGISTRY, DEFAULT_VERSION, ABSTAIN
+    from automatic_router import AutomaticRouter
+    from general_chat import GENERAL, IBM_SUPPORT, MAX_HISTORY_MESSAGES, MAX_HISTORY_CHARS
 
 LOG = logging.getLogger(__name__)
 MAX_WAITING = 8
 QUEUE_TIMEOUT = 120.0
 
 
+class HistoryMessage(BaseModel):
+    """사용자와 어시스턴트의 텍스트 기록만 수신한다."""
+    role: Literal['user', 'assistant']
+    content: StrictStr = Field(min_length=1, max_length=MAX_HISTORY_CHARS)
+
+
 class AskRequest(BaseModel):
     question: StrictStr = Field(min_length=1, max_length=6000)
     version: Literal['v1', 'v2', 'v2-lang', 'v1-lang'] = DEFAULT_VERSION
+    history: list[HistoryMessage] = Field(default_factory=list, max_length=MAX_HISTORY_MESSAGES)
+
+    @field_validator('history')
+    @classmethod
+    def validate_history(cls, messages):
+        """완전한 대화 쌍과 전체 문자 한도를 검사한다."""
+        if len(messages) % 2 or any(
+            message.role != ('user' if i % 2 == 0 else 'assistant') or not message.content.strip()
+            for i, message in enumerate(messages)
+        ):
+            raise ValueError('Expected complete user/assistant history pairs')
+        if sum(len(message.content) for message in messages) > MAX_HISTORY_CHARS:
+            raise ValueError('History character limit exceeded')
+        return messages
 
 
 @dataclass(eq=False)
@@ -49,19 +76,46 @@ class Job:
     future: asyncio.Future
     events: asyncio.Queue | None = None
     timer: asyncio.TimerHandle | None = None
+    history: list[dict] | None = None
 
 
 def failure(reason):
-    return dict(answer=None, reason=reason, normal_termination=False, sources=[], stats={})
+    return dict(answer=None, reason=reason, normal_termination=False, sources=[], stats={},
+                route=None, classification={}, technical_question=None)
+
+
+def route_metadata(result):
+    """경로와 분류 점수를 검사하고 재작성 질문만 공개한다."""
+    route = result.get('route')
+    if route not in (None, GENERAL, IBM_SUPPORT):
+        raise ValueError('Unknown execution route')
+    scores = result.get('classification', {})
+    if not isinstance(scores, dict):
+        raise ValueError('Invalid classification')
+    if route is None:
+        if scores:
+            raise ValueError('Classification without route')
+    elif (set(scores) != {'general_score', 'ibm_score'} or
+          any(type(v) not in (float, int) or not math.isfinite(v) or not 0 <= v <= 1
+              for v in scores.values()) or
+          not math.isclose(sum(scores.values()), 1., abs_tol=1e-5)):
+        raise ValueError('Invalid classification scores')
+    question = result.get('technical_question')
+    if question is not None and (route != IBM_SUPPORT or not isinstance(question, str)
+                                 or not question.strip() or len(question) > 6000):
+        raise ValueError('Invalid resolved technical question')
+    return dict(route=route, classification=dict(scores), technical_question=question)
 
 
 def execute(router, job, progress=None):
-    """Never expose candidate answers or silently fall back to another version."""
+    """일반 답변과 기술지원 답변의 계약을 구분하며 다른 경로로 우회하지 않는다."""
     try:
-        result = router.run(job.question, version=job.version, on_progress=progress)
+        result = router.run(job.question, version=job.version, on_progress=progress,
+                            history=job.history or [])
         if result['version'] != job.version:
             raise ValueError('Router returned wrong version')
         reason = result['reason']
+        metadata = route_metadata(result)
         if reason == 'timeout':
             status = 504
         elif reason == 'backend_error':
@@ -72,13 +126,32 @@ def execute(router, job, progress=None):
             if (not isinstance(answer, str) or not answer.strip()
                     or (answer == ABSTAIN) != (reason == 'model_refused')):
                 raise ValueError('Inconsistent final answer')
-            sources = [{k: d[k] for k in ('evidence_id', 'chunk_id', 'filename') if k in d}
-                       for d in result.get('sources', [])] if reason == 'answered' else []
+            route = metadata['route']
+            raw_sources = result.get('sources', [])
+            if not isinstance(raw_sources, list):
+                raise ValueError('Invalid sources')
+            if route == GENERAL:
+                if reason != 'answered' or raw_sources or result.get('stats', {}):
+                    raise ValueError('General response must not contain technical verification data')
+                sources = []
+            elif route == IBM_SUPPORT:
+                if reason == 'answered':
+                    if not metadata['technical_question'] or not raw_sources or not all(
+                        isinstance(d, dict) and isinstance(d.get('chunk_id'), str) and d['chunk_id']
+                        and isinstance(d.get('filename'), str) and d['filename'] for d in raw_sources
+                    ):
+                        raise ValueError('Technical answer missing question or sources')
+                    sources = [{k: d[k] for k in ('evidence_id', 'chunk_id', 'filename') if k in d}
+                               for d in raw_sources]
+                else:
+                    sources = []
+            else:
+                raise ValueError('Successful response missing route')
             return 200, dict(answer=answer, reason=reason, normal_termination=True,
-                             sources=sources, stats=result.get('stats', {}))
+                             sources=sources, stats=result.get('stats', {}), **metadata)
         else:
             status = 502
-        return status, {**failure(reason), 'stats': result.get('stats', {})}
+        return status, {**failure(reason), **metadata, 'stats': result.get('stats', {})}
     except TimeoutError:
         return 504, failure('timeout')
     except Exception:
@@ -86,8 +159,9 @@ def execute(router, job, progress=None):
         return 500, failure('internal_error')
 
 
-def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
+def create_app(router_factory=AutomaticRouter, max_waiting=MAX_WAITING,
                queue_timeout=QUEUE_TIMEOUT, monitor=None):
+    """기존 단일 소비자 FIFO와 Worker 생명주기를 유지한다."""
     if type(max_waiting) is not int or max_waiting < 1:
         raise ValueError('max_waiting must be a positive integer')
     if not math.isfinite(queue_timeout) or queue_timeout <= 0:
@@ -98,7 +172,6 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
             try:
                 getattr(monitor, method)(*args, **kwargs)
             except Exception:
-                # Monitoring failure must not strand an accepted request.
                 LOG.exception('Monitoring operation failed: %s', method)
 
     def response(code, payload, request_id, version, submitted, queue=0., execution=0.):
@@ -136,7 +209,6 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
         complete(job, 504, failure('queue_timeout'), time.monotonic()-job.submitted)
 
     async def consume(state):
-        # Only this consumer enters ModelRouter. Each request keeps its own version.
         while state.accepting or state.queue:
             if not state.queue:
                 state.wake.clear()
@@ -155,9 +227,9 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
             loop = asyncio.get_running_loop()
 
             def publish(item, current=job):
-                # Agent 진행 메타데이터만 전달하며 후보 답변은 노출하지 않는다.
+                # 후보 답변은 진행 이벤트로 전달하지 않는다. 기존 Router의 공개 이벤트만 사용한다.
                 if current.events is not None and isinstance(item, dict):
-                    loop.call_soon_threadsafe(current.events.put_nowait, item)
+                    loop.call_soon_threadsafe(current.events.put_nowait, dict(item))
 
             if job.events is not None:
                 job.events.put_nowait(dict(event='started', queue_seconds=queued))
@@ -219,11 +291,17 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
                         report('event', 'server_stopped' if consumer is not None else 'startup_failed')
                         monitor.close()
 
-    app = FastAPI(title='IBM TechSupport Versioned Agent', version='0.6.0', lifespan=lifespan)
+    app = FastAPI(title='IBM TechSupport Versioned Agent', version='0.7.0', lifespan=lifespan)
 
     @app.get('/models')
     async def models():
         return dict(default=DEFAULT_VERSION, models=dict(REGISTRY))
+
+    def worker_alive(worker):
+        try:
+            return worker is not None and worker.is_alive()
+        except (OSError, ValueError, AssertionError):
+            return False
 
     @app.get('/health')
     async def health():
@@ -231,17 +309,14 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
         router = getattr(state, 'router', None)
         accepting = getattr(state, 'accepting', False) and router is not None
         active = getattr(router, 'active_version', None)
-        # Read-only snapshot, no router lock or GPU initialization in health checks.
-        worker = getattr(router, '_worker', None)
-        alive = False
-        try:
-            alive = worker is not None and worker.is_alive()
-        except (OSError, ValueError, AssertionError):
-            pass  # a simultaneous version switch may have just closed the worker
+        # GPU Worker와 CPU Worker의 상태를 구분한다. 상태 조회는 모델을 로딩하지 않는다.
+        alive = worker_alive(getattr(router, '_worker', None))
+        general_alive = worker_alive(getattr(router, '_general', None))
         return JSONResponse(status_code=200 if accepting else 503, content=dict(
             status='ready' if accepting else 'unavailable', router_ready=accepting,
             default_version=DEFAULT_VERSION, active_version=active if alive else None,
-            worker_alive=alive, lazy_loading=True, requested_version=getattr(state, 'requested_version', None),
+            worker_alive=alive, general_worker_alive=general_alive,
+            lazy_loading=True, requested_version=getattr(state, 'requested_version', None),
             busy=getattr(state, 'active_request_id', None) is not None,
             startup_seconds=getattr(state, 'startup_seconds', None), queue_depth=len(getattr(state, 'queue', ())),
             queue_capacity=max_waiting, queue_timeout_seconds=queue_timeout,
@@ -271,8 +346,10 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
         if len(state.queue) >= max_waiting:
             return response(503, failure('queue_full'), request_id, body.version, submitted)
         loop = asyncio.get_running_loop()
+        # 각 요청의 기록을 별도 복사한다. 다른 대화와 공유하지 않는다.
         job = Job(request_id, question, body.version, submitted, submitted+queue_timeout,
-                  loop.create_future(), asyncio.Queue() if stream else None)
+                  loop.create_future(), asyncio.Queue() if stream else None,
+                  history=[message.model_dump() for message in body.history])
         state.queue.append(job)
         job.timer = loop.call_later(queue_timeout, expire, state, job)
         if job.events is not None:
@@ -317,8 +394,6 @@ def create_app(router_factory=ModelRouter, max_waiting=MAX_WAITING,
 
 def app_from_env():
     from agent.monitoring import monitor_from_env
-    # 9-3 Router currently owns fixed model deadlines. Reject non-default overrides
-    # rather than claiming an environment override changed actual worker behavior.
     for key, default in [('AGENT_CALL_TIMEOUT',90.), ('AGENT_QUESTION_TIMEOUT',300.),
                          ('AGENT_STARTUP_TIMEOUT',300.)]:
         if float(os.getenv(key, str(default))) != default:
@@ -331,25 +406,29 @@ def app_from_env():
 
 
 def self_test():
+    """GPU 없이 기존 API 계약과 새 자동 분기/기록 계약을 검증한다."""
     import threading
     import unittest
     from concurrent.futures import ThreadPoolExecutor
+    from unittest.mock import Mock
     from fastapi.testclient import TestClient
 
     class FakeRouter:
         def __init__(self):
             self.calls = []
+            self.histories = []
             self.active_version = None
             self.closed = False
             self._worker = None
+            self._general = None
             self.entered = threading.Event()
             self.release = threading.Event()
             self.running = 0
             self.max_running = 0
 
-        def run(self, question, version, on_progress=None):
+        def run(self, question, version, on_progress=None, *, history=None):
             self.calls.append((question, version))
-            self.active_version = version
+            self.histories.append(history)
             self.running += 1
             self.max_running = max(self.max_running, self.running)
             try:
@@ -358,17 +437,40 @@ def self_test():
                     if not self.release.wait(4):
                         raise RuntimeError('test gate timed out')
                 if on_progress:
-                    on_progress(dict(event='planning', step=1))
-                reason = {'refuse':'model_refused','timeout':'timeout','fail':'backend_error'}.get(question,'answered')
+                    on_progress(dict(event='classification_started'))
+                general = question.startswith('general')
+                route = GENERAL if general else IBM_SUPPORT
+                scores = dict(general_score=.99 if general else .01,
+                              ibm_score=.01 if general else .99)
+                if on_progress:
+                    on_progress(dict(event='route_selected', route=route, **scores))
+                if not general:
+                    self.active_version = version
+                    if on_progress:
+                        on_progress(dict(event='planning', step=1))
+                reason = {'refuse':'model_refused','timeout':'timeout','fail':'backend_error',
+                          'unresolved':'model_refused'}.get(question,'answered')
                 normal = reason in ('answered','model_refused')
+                resolved = None if general or question == 'unresolved' else (
+                    'Does StoredIQ support TLS 1.9?' if question == 'followup' else question)
+                if question == 'followup' and on_progress:
+                    on_progress(dict(event='question_rewritten'))
+                if question == 'unresolved' and on_progress:
+                    on_progress(dict(event='context_unresolved'))
                 return dict(version='v1' if question=='wrong_version' else version,
-                    answer=version if reason=='answered' else ABSTAIN if reason=='model_refused' else None,
-                    reason=reason, normal_termination=normal, sources=[dict(chunk_id='c',filename='a.txt',text='private')], stats={})
+                    answer=('general answer' if general else version) if reason=='answered' else ABSTAIN if reason=='model_refused' else None,
+                    reason=reason, normal_termination=normal,
+                    route=route, classification=scores, technical_question=resolved,
+                    sources=[dict(chunk_id='c',filename='a.txt',text='private')]
+                            if not general and reason=='answered' else [], stats={})
             finally:
                 self.running -= 1
 
         def close(self):
             self.closed = True
+
+    def decode_events(response):
+        return [json.loads(line[6:]) for line in response.text.splitlines() if line.startswith('data: ')]
 
     class Tests(unittest.TestCase):
         def setUp(self):
@@ -380,56 +482,49 @@ def self_test():
         def test_models_and_lazy_health(self):
             with self.client() as c:
                 self.assertEqual(c.get('/models').json(),dict(default='v2',models=dict(REGISTRY)))
-                h=c.get('/health').json(); self.assertTrue(h['router_ready']); self.assertFalse(h['worker_alive'])
+                self.assertEqual(set(REGISTRY), {'v1','v1-lang','v2','v2-lang'})
+                h=c.get('/health').json()
+                self.assertTrue(h['router_ready']); self.assertFalse(h['worker_alive'])
+                self.assertFalse(h['general_worker_alive'])
                 self.assertEqual(self.router.calls,[])
             self.assertTrue(self.router.closed)
 
         def test_default_and_switch(self):
             with self.client() as c:
                 for body,want in [({'question':'a'},'v2'),({'question':'a','version':'v1'},'v1'),({'question':'a','version':'v2'},'v2')]:
-                    r=c.post('/ask',json=body); self.assertEqual(r.status_code,200); self.assertEqual(r.json()['version'],want);self.assertEqual(r.json()['answer'],want)
+                    r=c.post('/ask',json=body); self.assertEqual(r.status_code,200)
+                    self.assertEqual(r.json()['version'],want); self.assertEqual(r.json()['answer'],want)
+                    self.assertEqual(r.json()['route'],IBM_SUPPORT)
                     self.assertNotIn('text',r.json()['sources'][0])
                 self.assertEqual([v for _,v in self.router.calls],['v2','v1','v2'])
+                self.assertEqual(self.router.histories,[[],[],[]])
 
         def test_langgraph_agent_api(self):
-            with self.client() as client:
-                models = client.get('/models').json()
-                self.assertEqual(models['default'], 'v2')
-                self.assertEqual(set(models['models']), {
-                    'v1', 'v1-lang', 'v2', 'v2-lang'
-                })
-                body = {'question': 'q', 'version': 'v1-lang'}
-                result = client.post('/ask', json=body)
-                self.assertEqual(result.status_code, 200)
-                self.assertEqual(result.json()['version'], 'v1-lang')
-                self.assertEqual(result.json()['answer'], 'v1-lang')
-                self.assertNotIn('text', result.json()['sources'][0])
-                stream = client.post('/ask/stream', json=body)
-                self.assertEqual(stream.status_code, 200)
-                self.assertIn('event: planning', stream.text)
-                self.assertIn('event: final', stream.text)
-                events = [json.loads(line[6:]) for line in stream.text.splitlines()
-                          if line.startswith('data: ')]
-                self.assertTrue(all(e['version'] == 'v1-lang' for e in events))
-                self.assertEqual(events[-1]['answer'], 'v1-lang')
-                self.assertEqual([e['seq'] for e in events], list(range(1, len(events) + 1)))
-                self.assertEqual(len({e['request_id'] for e in events}), 1)
-
+            with self.client() as c:
+                body = {'question':'q','version':'v1-lang'}
+                result=c.post('/ask',json=body)
+                self.assertEqual(result.status_code,200); self.assertEqual(result.json()['version'],'v1-lang')
+                self.assertEqual(result.json()['answer'],'v1-lang'); self.assertNotIn('text',result.json()['sources'][0])
+                stream=c.post('/ask/stream',json=body)
+                self.assertEqual(stream.status_code,200); self.assertIn('event: planning',stream.text)
+                self.assertIn('event: final',stream.text)
+                events=decode_events(stream)
+                self.assertTrue(all(e['version']=='v1-lang' for e in events))
+                self.assertEqual(events[-1]['answer'],'v1-lang')
+                self.assertEqual([e['seq'] for e in events],list(range(1,len(events)+1)))
+                self.assertEqual(len({e['request_id'] for e in events}),1)
 
         def test_langchain_api(self):
-            with self.client() as client:
-                self.assertIn('v2-lang', client.get('/models').json()['models'])
-                body = {'question': 'q', 'version': 'v2-lang'}
-                result = client.post('/ask', json=body)
-                self.assertEqual(result.status_code, 200)
-                self.assertEqual(result.json()['version'], 'v2-lang')
-                self.assertEqual(result.json()['answer'], 'v2-lang')
-                stream = client.post('/ask/stream', json=body)
-                self.assertIn('event: final', stream.text)
-                events = [json.loads(line[6:]) for line in stream.text.splitlines()
-                          if line.startswith('data: ')]
-                self.assertEqual(events[-1]['version'], 'v2-lang')
-                self.assertEqual(events[-1]['answer'], 'v2-lang')
+            with self.client() as c:
+                self.assertIn('v2-lang',c.get('/models').json()['models'])
+                body={'question':'q','version':'v2-lang'}
+                result=c.post('/ask',json=body)
+                self.assertEqual(result.status_code,200); self.assertEqual(result.json()['version'],'v2-lang')
+                self.assertEqual(result.json()['answer'],'v2-lang')
+                stream=c.post('/ask/stream',json=body)
+                self.assertEqual(stream.status_code,200); self.assertIn('event: final',stream.text)
+                events=decode_events(stream)
+                self.assertEqual(events[-1]['version'],'v2-lang'); self.assertEqual(events[-1]['answer'],'v2-lang')
 
         def test_validation(self):
             with self.client() as c:
@@ -439,21 +534,27 @@ def self_test():
 
         def test_refusal(self):
             with self.client() as c:
-                r=c.post('/ask',json={'question':'refuse','version':'v1'});self.assertEqual(r.status_code,200);self.assertEqual(r.json()['answer'],ABSTAIN);self.assertEqual(r.json()['sources'],[])
+                r=c.post('/ask',json={'question':'refuse','version':'v1'})
+                self.assertEqual(r.status_code,200); self.assertEqual(r.json()['answer'],ABSTAIN)
+                self.assertEqual(r.json()['sources'],[])
 
         def test_errors_no_fallback(self):
             with self.client() as c:
                 for q,code in [('timeout',504),('fail',503),('wrong_version',500)]:
-                    r=c.post('/ask',json={'question':q,'version':'v2'});self.assertEqual(r.status_code,code);self.assertIsNone(r.json()['answer']);self.assertEqual(r.json()['version'],'v2')
+                    r=c.post('/ask',json={'question':q,'version':'v2'})
+                    self.assertEqual(r.status_code,code); self.assertIsNone(r.json()['answer'])
+                    self.assertEqual(r.json()['version'],'v2')
                 self.assertEqual(len(self.router.calls),3)
                 self.assertEqual(c.post('/ask',json={'question':'ok'}).status_code,200)
 
         def test_sse(self):
             with self.client() as c:
-                r=c.post('/ask/stream',json={'question':'a','version':'v1'});self.assertEqual(r.status_code,200)
-                events=[json.loads(l[6:]) for l in r.text.splitlines() if l.startswith('data: ')]
-                self.assertIn('event: final',r.text);self.assertEqual(events[-1]['answer'],'v1');self.assertEqual({x['version'] for x in events},{'v1'});self.assertEqual([x['seq'] for x in events],list(range(1,len(events)+1)))
-                r=c.post('/ask/stream',json={'question':'fail'});self.assertIn('event: error',r.text)
+                r=c.post('/ask/stream',json={'question':'a','version':'v1'})
+                self.assertEqual(r.status_code,200); events=decode_events(r)
+                self.assertIn('event: final',r.text); self.assertEqual(events[-1]['answer'],'v1')
+                self.assertEqual({x['version'] for x in events},{'v1'})
+                self.assertEqual([x['seq'] for x in events],list(range(1,len(events)+1)))
+                r=c.post('/ask/stream',json={'question':'fail'}); self.assertIn('event: error',r.text)
 
         def test_fifo_serialization(self):
             with self.client() as c, ThreadPoolExecutor(3) as pool:
@@ -471,7 +572,8 @@ def self_test():
                 finally:
                     self.router.release.set()
                 for f in (first,second,third): self.assertEqual(f.result().status_code,200)
-                self.assertEqual(self.router.max_running,1);self.assertEqual(self.router.calls,[('hold','v1'),('second','v2'),('third','v1')])
+                self.assertEqual(self.router.max_running,1)
+                self.assertEqual(self.router.calls,[('hold','v1'),('second','v2'),('third','v1')])
 
         def test_queue_full_and_timeout(self):
             with self.client(max_waiting=1,queue_timeout=.6) as c, ThreadPoolExecutor(2) as pool:
@@ -482,10 +584,112 @@ def self_test():
                     deadline=time.monotonic()+.4
                     while c.get('/health').json()['queue_depth']!=1 and time.monotonic()<deadline: time.sleep(.005)
                     self.assertEqual(c.get('/health').json()['queue_depth'],1)
-                    full=c.post('/ask',json={'question':'full'});self.assertEqual(full.status_code,503);self.assertEqual(full.json()['reason'],'queue_full')
-                    expired=second.result(timeout=2);self.assertEqual(expired.status_code,504);self.assertEqual(expired.json()['version'],'v1');self.assertEqual(expired.json()['reason'],'queue_timeout')
-                finally: self.router.release.set()
-                self.assertEqual(first.result().status_code,200);self.assertEqual(self.router.calls,[('hold','v2')])
+                    full=c.post('/ask',json={'question':'full'}); self.assertEqual(full.status_code,503)
+                    self.assertEqual(full.json()['reason'],'queue_full')
+                    expired=second.result(timeout=2); self.assertEqual(expired.status_code,504)
+                    self.assertEqual(expired.json()['version'],'v1'); self.assertEqual(expired.json()['reason'],'queue_timeout')
+                finally:
+                    self.router.release.set()
+                self.assertEqual(first.result().status_code,200)
+                self.assertEqual(self.router.calls,[('hold','v2')])
+
+        def test_general_all_versions(self):
+            with self.client() as c:
+                for version in REGISTRY:
+                    r=c.post('/ask',json={'question':'general hello','version':version})
+                    self.assertEqual(r.status_code,200)
+                    d=r.json(); self.assertEqual((d['version'],d['route']), (version,GENERAL))
+                    self.assertEqual(d['answer'],'general answer'); self.assertEqual(d['sources'],[])
+                    self.assertEqual(d['stats'],{}); self.assertIsNone(d['technical_question'])
+                self.assertIsNone(self.router.active_version)
+
+        def test_general_sse(self):
+            with self.client() as c:
+                r=c.post('/ask/stream',json={'question':'general hello','version':'v1-lang'})
+                kinds=[line[7:] for line in r.text.splitlines() if line.startswith('event: ')]
+                self.assertEqual(kinds,['queued','started','classification_started','route_selected','final'])
+                events=decode_events(r)
+                self.assertEqual(events[-2]['route'],GENERAL); self.assertEqual(events[-1]['route'],GENERAL)
+                self.assertEqual(events[-1]['sources'],[])
+                self.assertEqual({e['version'] for e in events},{'v1-lang'})
+                self.assertEqual(len({e['request_id'] for e in events}),1)
+                self.assertEqual([e['seq'] for e in events],list(range(1,len(events)+1)))
+
+        def test_history_isolation(self):
+            h=[{'role':'user','content':'previous'},{'role':'assistant','content':'reply'}]
+            with self.client() as c:
+                self.assertEqual(c.post('/ask',json={'question':'general followup','history':h}).status_code,200)
+                self.assertEqual(c.post('/ask/stream',json={'question':'general other'}).status_code,200)
+                self.assertEqual(self.router.histories,[h,[]])
+
+        def test_history_validation(self):
+            valid=[{'role':'user','content':'a'},{'role':'assistant','content':'b'}]
+            invalid=[None,valid[:1],list(reversed(valid)),valid*5,
+                     [{'role':'system','content':'x'},valid[1]],
+                     [valid[0],{'role':'assistant','content':' '}],
+                     [{'role':'user','content':'x'*6001},{'role':'assistant','content':'y'*6000}]]
+            with self.client() as c:
+                for history in invalid:
+                    self.assertEqual(c.post('/ask',json={'question':'general hello','history':history}).status_code,422)
+                self.assertEqual(self.router.calls,[])
+
+        def test_rewrite_and_unresolved(self):
+            with self.client() as c:
+                r=c.post('/ask/stream',json={'question':'followup'})
+                self.assertIn('event: question_rewritten',r.text)
+                self.assertEqual(decode_events(r)[-1]['technical_question'],'Does StoredIQ support TLS 1.9?')
+                r=c.post('/ask/stream',json={'question':'unresolved'})
+                self.assertIn('event: context_unresolved',r.text)
+                final=decode_events(r)[-1]
+                self.assertEqual(final['reason'],'model_refused'); self.assertIsNone(final['technical_question'])
+                self.assertEqual(final['sources'],[])
+
+        def test_bad_route_contract(self):
+            base=dict(version='v2',answer='answer',reason='answered',normal_termination=True,
+                      route=GENERAL,classification={'general_score':.9,'ibm_score':.1},
+                      sources=[],stats={})
+            bad=[dict(route=None,classification={}),dict(route='unknown'),
+                 dict(classification={'general_score':.9,'ibm_score':.9}),
+                 dict(sources=[{'filename':'a','chunk_id':'c'}]),dict(stats={'grounding':.9}),
+                 dict(route=IBM_SUPPORT,technical_question='IBM question')]
+            with self.client() as c:
+                self.router.run=Mock()
+                for changes in bad:
+                    self.router.run.return_value={**base,**changes}
+                    with self.assertLogs(LOG,level='ERROR'):
+                        r=c.post('/ask',json={'question':'q'})
+                    self.assertEqual(r.status_code,500); self.assertIsNone(r.json()['answer'])
+
+        def test_general_worker_health_independent(self):
+            self.router._general=Mock(); self.router._general.is_alive.return_value=True
+            with self.client() as c:
+                h=c.get('/health').json()
+                self.assertTrue(h['general_worker_alive']); self.assertFalse(h['worker_alive'])
+                self.assertIsNone(h['active_version'])
+
+        def test_actual_automatic_router_integration_fixture(self):
+            """실제 AutomaticRouter와 API를 연결하되 모델 추론만 모의 처리한다."""
+            general=Mock(); general.is_alive.return_value=True
+            general.close.side_effect=lambda: setattr(general.is_alive,'return_value',False)
+            def infer(question, history):
+                technical=question.startswith('IBM')
+                return dict(route=IBM_SUPPORT if technical else GENERAL,
+                    general_score=.01 if technical else .99, ibm_score=.99 if technical else .01,
+                    answer=None if technical else 'hello',technical_question=question if technical else None)
+            general.run.side_effect=infer
+            tech=Mock(); tech.active_version=None; tech._worker=None
+            tech.run.side_effect=lambda question,version,on_progress=None: dict(
+                version=version,answer='IBM answer',reason='answered',normal_termination=True,
+                sources=[{'chunk_id':'c','filename':'a.txt'}],stats={})
+            router=AutomaticRouter(tech,lambda:general)
+            with TestClient(create_app(lambda:router)) as c:
+                self.assertEqual(c.post('/ask',json={'question':'hello'}).json()['route'],GENERAL)
+                tech.run.assert_not_called()
+                r=c.post('/ask',json={'question':'IBM question','version':'v1-lang'})
+                self.assertEqual(r.status_code,200); self.assertEqual(r.json()['route'],IBM_SUPPORT)
+                tech.run.assert_called_once_with('IBM question',version='v1-lang',on_progress=None)
+                self.assertTrue(c.get('/health').json()['general_worker_alive'])
+            general.close.assert_called_once(); tech.close.assert_called_once()
 
     return unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Tests)).wasSuccessful()
 
