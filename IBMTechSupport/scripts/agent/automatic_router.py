@@ -24,7 +24,7 @@ else:
 LOG = logging.getLogger(__name__)
 ABSTAIN = 'INSUFFICIENT_INFORMATION'
 DEFAULT_VERSION = 'v2'
-VERSIONS = ('v1', 'v1-lang', 'v2', 'v2-lang')
+VERSIONS = ('v1', 'v1-lang', 'v1-mcp', 'v2', 'v2-lang')
 
 
 _PROTOCOL_VERSION = re.compile(r'\b(TLS|SSL)\s*(?:v(?:ersion)?\s*)?([0-9]+(?:\.[0-9]+)+)(?![0-9A-Za-z]|\.[0-9])', re.IGNORECASE)

@@ -130,9 +130,9 @@ test('LangGraph Agent SSE version isolation', () => {
     }
 });
 
-test('All four service versions survive history restoration', () => {
+test('All five service versions survive history restoration', () => {
     const {restoreHistory} = require('./chat_ui/chat_workspace.js');
-    const versions = ['v1', 'v1-lang', 'v2', 'v2-lang'];
+    const versions = ['v1', 'v1-lang', 'v1-mcp', 'v2', 'v2-lang'];
     const raw = JSON.stringify({schema: 1, active: 'chat-1', chats: [{
         id: 'chat-1', title: 'Example', turns: versions.map(version => ({
             question: 'Question?', version, phase: 'answered', answer: 'Answer.', sources: ['doc.txt']
@@ -208,8 +208,8 @@ test('Retired service IDs are not selectable but history is preserved', () => {
     const scores={general_score:.99,ibm_score:.01};
     const general=(v,seq,extra={})=>final(v,seq,{route:'general',classification:scores,technical_question:null,answer:'Hello',sources:[],stats:{},...extra});
     function routed(v){const s=new StreamState(v);s.accept('route_selected',e(v,1,{route:'general',...scores}));return s;}
-    test('general answers are accepted for all four selected services',()=>{
-        for(const v of ['v1','v1-lang','v2','v2-lang']){const s=routed(v);s.accept('final',general(v,2));assert.equal(s.route,'general');assert.equal(s.terminal,true);}
+    test('general answers are accepted for all five selected services',()=>{
+        for(const v of ['v1','v1-lang','v1-mcp','v2','v2-lang']){const s=routed(v);s.accept('final',general(v,2));assert.equal(s.route,'general');assert.equal(s.terminal,true);}
     });
     test('general final requires explicit selected route',()=>{
         assert.throws(()=>new StreamState('v1').accept('final',general('v1',1)));
@@ -261,3 +261,25 @@ test('Retired service IDs are not selectable but history is preserved', () => {
         const c=restoreHistory(raw).chats[0];assert.equal(c.turns[0].technicalQuestion,'old');assert.equal(c.turns[1].route,'general');assert.match(routeName(c.turns[1]),/Qwen2\.5/);assert.equal(c.turns[2].technicalQuestion,'Does StoredIQ support TLS 1.9?');assert.equal(c.turns[3].technicalQuestion,null);assert.equal(buildRequestHistory(c).length,6);
     });
 }
+
+// MCP Agent regression tests
+test('MCP final requires verified event, not RAG scores', () => {
+    const s = new StreamState('v1-mcp');
+    assert.throws(() => s.accept('final', final('v1-mcp', 1)));
+    const t = new StreamState('v1-mcp');
+    t.accept('verification_completed', e('v1-mcp', 1, {passed: true}));
+    t.accept('final', final('v1-mcp', 2, {stats: {}}));
+    assert.equal(t.terminal, true);
+});
+test('MCP rejects reset verification and isolates version', () => {
+    const s = new StreamState('v1-mcp');
+    s.accept('verification_completed', e('v1-mcp', 1, {passed: true}));
+    s.accept('verification_started', e('v1-mcp', 2));
+    assert.throws(() => s.accept('final', final('v1-mcp', 3)));
+    assert.throws(() => new StreamState('v1-mcp').accept('queued', e('v1-lang', 1)));
+});
+test('MCP refusal remains a valid terminal response', () => {
+    const s = new StreamState('v1-mcp');
+    s.accept('final', final('v1-mcp', 1, {answer: ABSTAIN, reason: 'model_refused', sources: []}));
+    assert.equal(s.terminal, true);
+});

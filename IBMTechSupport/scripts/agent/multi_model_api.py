@@ -49,7 +49,7 @@ class HistoryMessage(BaseModel):
 
 class AskRequest(BaseModel):
     question: StrictStr = Field(min_length=1, max_length=6000)
-    version: Literal['v1', 'v2', 'v2-lang', 'v1-lang'] = DEFAULT_VERSION
+    version: Literal['v1', 'v2', 'v2-lang', 'v1-lang', 'v1-mcp'] = DEFAULT_VERSION
     history: list[HistoryMessage] = Field(default_factory=list, max_length=MAX_HISTORY_MESSAGES)
 
     @field_validator('history')
@@ -451,6 +451,8 @@ def self_test():
                 reason = {'refuse':'model_refused','timeout':'timeout','fail':'backend_error',
                           'unresolved':'model_refused'}.get(question,'answered')
                 normal = reason in ('answered','model_refused')
+                if on_progress and not general and version == 'v1-mcp' and reason == 'answered':
+                    on_progress(dict(event='verification_completed', passed=True, step=2))
                 resolved = None if general or question == 'unresolved' else (
                     'Does StoredIQ support TLS 1.9?' if question == 'followup' else question)
                 if question == 'followup' and on_progress:
@@ -482,7 +484,7 @@ def self_test():
         def test_models_and_lazy_health(self):
             with self.client() as c:
                 self.assertEqual(c.get('/models').json(),dict(default='v2',models=dict(REGISTRY)))
-                self.assertEqual(set(REGISTRY), {'v1','v1-lang','v2','v2-lang'})
+                self.assertEqual(set(REGISTRY), {'v1','v1-lang','v1-mcp','v2','v2-lang'})
                 h=c.get('/health').json()
                 self.assertTrue(h['router_ready']); self.assertFalse(h['worker_alive'])
                 self.assertFalse(h['general_worker_alive'])
@@ -513,6 +515,26 @@ def self_test():
                 self.assertEqual(events[-1]['answer'],'v1-lang')
                 self.assertEqual([e['seq'] for e in events],list(range(1,len(events)+1)))
                 self.assertEqual(len({e['request_id'] for e in events}),1)
+
+        def test_mcp_api(self):
+            with self.client() as c:
+                self.assertIn('v1-mcp', c.get('/models').json()['models'])
+                body = {'question': 'q', 'version': 'v1-mcp'}
+                response = c.post('/ask', json=body)
+                self.assertEqual(response.status_code, 200)
+                self.assertEqual(response.json()['version'], 'v1-mcp')
+                self.assertNotIn('text', response.json()['sources'][0])
+                stream = c.post('/ask/stream', json=body)
+                self.assertEqual(stream.status_code, 200)
+                self.assertIn('event: verification_completed', stream.text)
+                events = decode_events(stream)
+                self.assertEqual({e['version'] for e in events}, {'v1-mcp'})
+                self.assertEqual(events[-1]['answer'], 'v1-mcp')
+                self.assertEqual([e['seq'] for e in events], list(range(1, len(events)+1)))
+                general = c.post('/ask', json={'question': 'general hello', 'version': 'v1-mcp'})
+                self.assertEqual(general.status_code, 200)
+                self.assertEqual(general.json()['route'], GENERAL)
+                self.assertEqual(general.json()['sources'], [])
 
         def test_langchain_api(self):
             with self.client() as c:

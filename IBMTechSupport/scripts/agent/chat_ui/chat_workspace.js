@@ -1,7 +1,7 @@
 "use strict";
 const NLI_THRESHOLD=0.0003734179772436619, APP_THRESHOLD=0.29709747433662415;
 const ABSTAIN="INSUFFICIENT_INFORMATION";
-const versionNames={v1:"Tool Calling Agent",v2:"QLoRA RAG","v1-lang":"Tool Calling Agent (Lang)","v2-lang":"QLoRA RAG (Lang)"};
+const versionNames={v1:"Tool Calling Agent",v2:"QLoRA RAG","v1-lang":"Tool Calling Agent (Lang)","v1-mcp":"Tool Calling Agent (MCP)","v2-lang":"QLoRA RAG (Lang)"};
 const historyNames={...versionNames,"v1-langchain":"Tool Calling Agent (LangChain)","v1-langgraph":"Tool Calling Agent (LangGraph)","v2-langchain":"QLoRA RAG (LangChain)"};
 class SSEParser {
   constructor(onEvent) { this.onEvent=onEvent; this.buffer=""; this.kind="message"; this.data=[]; }
@@ -83,7 +83,7 @@ class StreamState {
         // 기술지원 답변에 대한 기존 근거 검증을 우회할 수 없다.
         if(this.route!==GENERAL||this.technicalProgress||d.reason!=="answered"||typeof d.answer!=="string"||!d.answer.trim()||d.answer.trim()===ABSTAIN||!Array.isArray(d.sources)||d.sources.length||!d.stats||typeof d.stats!=="object"||Array.isArray(d.stats)||Object.keys(d.stats).length||d.technical_question!==null)throw new Error("잘못된 일반 대화 응답입니다.");
       }else if(d.reason==="answered"){
-        const verified=(this.version==="v1"||this.version==="v1-lang")?this.verified:validScore(d.stats?.grounding,NLI_THRESHOLD)&&validScore(d.stats?.applicability_yes,APP_THRESHOLD);
+        const verified=(this.version==="v1"||this.version==="v1-lang"||this.version==="v1-mcp")?this.verified:validScore(d.stats?.grounding,NLI_THRESHOLD)&&validScore(d.stats?.applicability_yes,APP_THRESHOLD);
         if(!verified||typeof d.answer!=="string"||!d.answer.trim()||d.answer.trim()===ABSTAIN||typeof d.technical_question!=="string"||!d.technical_question.trim()||d.technical_question.length>6000||!Array.isArray(d.sources)||!d.sources.length||!d.sources.every(s=>s&&typeof s.filename==="string"&&s.filename&&typeof s.chunk_id==="string"&&s.chunk_id))throw new Error("검증 완료 또는 출처가 확인되지 않은 답변입니다.");
       }else if(d.reason!=="model_refused"||d.answer!==ABSTAIN||!Array.isArray(d.sources)||d.sources.length||(d.technical_question!==null&&(typeof d.technical_question!=="string"||!d.technical_question.trim()||d.technical_question.length>6000)))throw new Error("잘못된 거부 응답입니다.");
       this.route=d.route;this.terminal=true;

@@ -5,6 +5,7 @@ The router owns at most one model worker. No API/UI or Docker changes yet.
 from __future__ import annotations
 
 import argparse
+import asyncio
 import json
 import logging
 import multiprocessing as mp
@@ -21,6 +22,7 @@ DEFAULT_VERSION = 'v2'
 REGISTRY = MappingProxyType({
     'v1': 'Tool Calling Agent',
     'v1-lang': 'Tool Calling Agent (Lang)',
+    'v1-mcp': 'Tool Calling Agent (MCP)',
     'v2': 'QLoRA RAG',
     'v2-lang': 'QLoRA RAG (Lang)',
 })
@@ -184,12 +186,59 @@ class LangGraphAgentWorker(ToolCallingWorker):
         return self.run_agent(question, self.worker, self.limits, on_progress=on_progress)
 
 
+class MCPAgentWorker:
+    """Reuse Qwen/NLI worker; create and close one MCP session per request."""
+
+    def __init__(self):
+        if str(ROOT.parent) not in sys.path:
+            sys.path.insert(0, str(ROOT.parent))
+        from IBMTechSupport.integrations.mcp.mcp_pipeline import ModelWorker, run_agent
+        self.worker = ModelWorker()
+        self.run_agent = run_agent
+        self.process = None
+        try:
+            asyncio.run(self.worker.start())
+            self.process = self.worker.process
+        except BaseException:
+            self.close()
+            raise
+
+    def is_alive(self):
+        return self.process is not None and self.process.is_alive()
+
+    def run(self, question, on_progress=None):
+        if not self.is_alive():
+            raise RuntimeError('MCP model worker unavailable')
+        # ModelWorker uses multiprocessing pipes, not loop-bound async resources.
+        # run_agent owns all MCP session and LangGraph tasks inside this loop.
+        return asyncio.run(self.run_agent(question, self.worker, on_progress=on_progress))
+
+    def close(self):
+        process = self.process if self.process is not None else self.worker.process
+        try:
+            self.worker.close()
+        finally:
+            # Retain the handle to verify actual termination even if close clears it.
+            if process is not None and process.pid is not None:
+                self.process = process
+                if process.is_alive():
+                    process.terminate()
+                    process.join(3)
+                if process.is_alive():
+                    process.kill()
+                    process.join(3)
+                if process.is_alive():
+                    raise RuntimeError('MCP model worker did not stop; switch blocked')
+            self.process = None
+
+
 class ModelRouter:
     """Lazy switch, serialized calls, no silent fallback or answer replay."""
     def __init__(self, factories=None):
         self.factories = dict(factories) if factories is not None else {
             'v1': ToolCallingWorker,
             'v1-lang': LangGraphAgentWorker,
+            'v1-mcp': MCPAgentWorker,
             'v2': QLoRARAGWorker,
             'v2-lang': LangChainRAGWorker,
         }
@@ -332,6 +381,30 @@ def self_test():
             )
 
 
+
+        def test_mcp_switch_and_reuse(self):
+            versions = ('v1', 'v1-mcp', 'v1-mcp', 'v1-lang', 'v2', 'v1-mcp')
+            for version in versions:
+                result = self.router.run('q', version)
+                self.assertEqual(result['version'], version)
+                self.assertEqual(result['answer'], version)
+                self.assertEqual(sum(w.is_alive() for w in self.workers), 1)
+                self.assertNotIn('text', result['sources'][0])
+            self.assertEqual(self.events, [
+                'start:v1', 'close:v1', 'start:v1-mcp', 'close:v1-mcp',
+                'start:v1-lang', 'close:v1-lang', 'start:v2', 'close:v2', 'start:v1-mcp',
+            ])
+
+        def test_mcp_worker_delegation(self):
+            from unittest.mock import AsyncMock
+            worker = MCPAgentWorker.__new__(MCPAgentWorker)
+            worker.worker = Mock()
+            worker.process = Mock()
+            worker.process.is_alive.return_value = True
+            worker.run_agent = AsyncMock(return_value={'answer': 'fixture'})
+            progress = Mock()
+            self.assertEqual(worker.run('q', progress), {'answer': 'fixture'})
+            worker.run_agent.assert_awaited_once_with('q', worker.worker, on_progress=progress)
 
         def test_langchain_switch(self):
             for version in ('v2', 'v2-lang', 'v2'):
