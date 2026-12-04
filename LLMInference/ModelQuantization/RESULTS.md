@@ -4,7 +4,6 @@
 
 - 대상: Qwen2.5-1.5B-Instruct FP16 / Q8_0 / Q4_K_M
 - 엔진: Ollama
-- 실험 환경: RTX 3080 Ti, 12 GiB, Power Limit 200 W
 - 비교 범위: RTX 3060 Ti의 8 GiB 한도를 참고한 1.5B 구성. 이전 [Model Evaluation](../ModelEvaluation/RESULTS.md)의 다른 장비 측정값은 본 비교에 포함하지 않는다.
 - 평가 및 환경: [README.md](./README.md), [ENVIRONMENT.md](./ENVIRONMENT.md)
 
