@@ -1,0 +1,151 @@
+{
+  "complete": true,
+  "machine": "COM2",
+  "results": {
+    "fp16": {
+      "runs": 1,
+      "cold_load_ms_median": 2311.2813,
+      "observed_peak_vram_all_phases_mib": 4969.0,
+      "done_reasons": {
+        "length": 1
+      },
+      "prefill_tps": {
+        "n": 1,
+        "median": 15607.37119217751,
+        "mean": 15607.37119217751,
+        "min": 15607.37119217751,
+        "max": 15607.37119217751,
+        "stdev": null
+      },
+      "decode_tps": {
+        "n": 1,
+        "median": 133.26475751019788,
+        "mean": 133.26475751019788,
+        "min": 133.26475751019788,
+        "max": 133.26475751019788,
+        "stdev": null
+      },
+      "ttft_ms": {
+        "n": 1,
+        "median": 77.99999999997453,
+        "mean": 77.99999999997453,
+        "min": 77.99999999997453,
+        "max": 77.99999999997453,
+        "stdev": null
+      },
+      "tpot_proxy_ms": {
+        "n": 1,
+        "median": 7.600000000000399,
+        "mean": 7.600000000000399,
+        "min": 7.600000000000399,
+        "max": 7.600000000000399,
+        "stdev": null
+      },
+      "wall_ms": {
+        "n": 1,
+        "median": 2016.0000000000764,
+        "mean": 2016.0000000000764,
+        "min": 2016.0000000000764,
+        "max": 2016.0000000000764,
+        "stdev": null
+      },
+      "load_ms": {
+        "n": 1,
+        "median": 11.2522,
+        "mean": 11.2522,
+        "min": 11.2522,
+        "max": 11.2522,
+        "stdev": null
+      },
+      "peak_vram_mib": {
+        "n": 1,
+        "median": 4968.0,
+        "mean": 4968.0,
+        "min": 4968.0,
+        "max": 4968.0,
+        "stdev": null
+      },
+      "delta_peak_vram_mib": {
+        "n": 1,
+        "median": 3406.0,
+        "mean": 3406.0,
+        "min": 3406.0,
+        "max": 3406.0,
+        "stdev": null
+      },
+      "idle_peak_vram_mib": {
+        "n": 1,
+        "median": 1562.0,
+        "mean": 1562.0,
+        "min": 1562.0,
+        "max": 1562.0,
+        "stdev": null
+      },
+      "mean_power_w": {
+        "n": 1,
+        "median": 197.1052653769843,
+        "mean": 197.1052653769843,
+        "min": 197.1052653769843,
+        "max": 197.1052653769843,
+        "stdev": null
+      },
+      "peak_power_w": {
+        "n": 1,
+        "median": 200.25,
+        "mean": 200.25,
+        "min": 200.25,
+        "max": 200.25,
+        "stdev": null
+      },
+      "energy_j": {
+        "n": 1,
+        "median": 397.3642150000154,
+        "mean": 397.3642150000154,
+        "min": 397.3642150000154,
+        "max": 397.3642150000154,
+        "stdev": null
+      },
+      "tokens_per_j": {
+        "n": 1,
+        "median": 0.6442452297824304,
+        "mean": 0.6442452297824304,
+        "min": 0.6442452297824304,
+        "max": 0.6442452297824304,
+        "stdev": null
+      },
+      "eval_count": {
+        "n": 1,
+        "median": 256,
+        "mean": 256,
+        "min": 256,
+        "max": 256,
+        "stdev": null
+      },
+      "prompt_eval_count": {
+        "n": 1,
+        "median": 664,
+        "mean": 664,
+        "min": 664,
+        "max": 664,
+        "stdev": null
+      },
+      "relative_to_fp16_pct": {
+        "prefill_tps": 0.0,
+        "decode_tps": 0.0,
+        "ttft_ms": 0.0,
+        "tpot_proxy_ms": 0.0,
+        "wall_ms": 0.0,
+        "load_ms": 0.0,
+        "peak_vram_mib": 0.0,
+        "delta_peak_vram_mib": 0.0,
+        "idle_peak_vram_mib": 0.0,
+        "mean_power_w": 0.0,
+        "peak_power_w": 0.0,
+        "energy_j": 0.0,
+        "tokens_per_j": 0.0,
+        "eval_count": 0.0,
+        "prompt_eval_count": 0.0
+      }
+    }
+  }
+}

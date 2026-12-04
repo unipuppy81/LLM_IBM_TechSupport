@@ -1,0 +1,2 @@
+precision,runs,cold_load_ms_median,peak_vram_mib_max,observed_peak_vram_all_phases_mib,peak_power_w_max,prefill_tps_median,decode_tps_median,ttft_ms_median,tpot_proxy_ms_median,wall_ms_median,load_ms_median,idle_peak_vram_mib_median,delta_peak_vram_mib_median,mean_power_w_median,energy_j_median,tokens_per_j_median,eval_count_median,prompt_eval_count_median
+fp16,1,2311.2813,4968.0,4969.0,200.25,15607.3712,133.2648,78.0,7.6,2016.0,11.2522,1562.0,3406.0,197.1053,397.3642,0.6442,256,664

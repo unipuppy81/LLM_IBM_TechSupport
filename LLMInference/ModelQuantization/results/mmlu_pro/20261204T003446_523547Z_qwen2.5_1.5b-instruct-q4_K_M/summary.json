@@ -1,0 +1,124 @@
+{
+  "total": 70,
+  "correct": 11,
+  "accuracy": 0.15714285714285714,
+  "api_errors": 0,
+  "unparsed": 4,
+  "format_violations": 66,
+  "by_category": {
+    "biology": {
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "business": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "chemistry": {
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 4
+    },
+    "computer science": {
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "api_errors": 0,
+      "unparsed": 2,
+      "format_violations": 3
+    },
+    "economics": {
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "engineering": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "health": {
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "api_errors": 0,
+      "unparsed": 1,
+      "format_violations": 5
+    },
+    "history": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "law": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 1,
+      "format_violations": 4
+    },
+    "math": {
+      "total": 5,
+      "correct": 1,
+      "accuracy": 0.2,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "other": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "philosophy": {
+      "total": 5,
+      "correct": 2,
+      "accuracy": 0.4,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "physics": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    },
+    "psychology": {
+      "total": 5,
+      "correct": 0,
+      "accuracy": 0.0,
+      "api_errors": 0,
+      "unparsed": 0,
+      "format_violations": 5
+    }
+  },
+  "complete": true,
+  "planned_total": 70
+}

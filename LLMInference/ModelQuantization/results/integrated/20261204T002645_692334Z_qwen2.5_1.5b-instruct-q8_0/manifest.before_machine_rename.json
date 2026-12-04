@@ -1,0 +1,527 @@
+{
+  "model": "qwen2.5:1.5b-instruct-q8_0",
+  "status": "passed",
+  "started_at_utc": "2026-12-04T00:26:45.692334+00:00",
+  "limit": null,
+  "benchmarks": [
+    "mmlu_pro",
+    "humaneval"
+  ],
+  "runs": [
+    {
+      "benchmark": "mmlu_pro",
+      "status": "passed",
+      "before": {
+        "timestamp_utc": "2026-12-04T00:26:52.536094+00:00",
+        "model": {
+          "name": "qwen2.5:1.5b-instruct-q8_0",
+          "model": "qwen2.5:1.5b-instruct-q8_0",
+          "modified_at": "2026-12-04T09:12:43.1723018+09:00",
+          "size": 1646586434,
+          "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q8_0",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3080 Ti, 12288 MiB, 1365 MiB, 0 %, 52, 610.88",
+          "stderr": ""
+        }
+      },
+      "command": [
+        "C:\\Projects\\LLM_Projects\\.venv\\Scripts\\python.exe",
+        "-u",
+        "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\scripts\\evaluate_mmlu_pro.py",
+        "--model",
+        "qwen2.5:1.5b-instruct-q8_0",
+        "--revision",
+        "3373e0b32277875b8db2aa555a333b78a08477ea",
+        "--seed",
+        "42",
+        "--per-category",
+        "5"
+      ],
+      "returncode": 0,
+      "result_path": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelQuantization\\results\\COM2\\mmlu_pro\\20261204T002703_358971Z_qwen2.5_1.5b-instruct-q8_0",
+      "wall_seconds": 169.437,
+      "after": {
+        "timestamp_utc": "2026-12-04T00:29:48.297934+00:00",
+        "model": {
+          "name": "qwen2.5:1.5b-instruct-q8_0",
+          "model": "qwen2.5:1.5b-instruct-q8_0",
+          "modified_at": "2026-12-04T09:12:43.1723018+09:00",
+          "size": 1646586434,
+          "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q8_0",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:1.5b-instruct-q8_0",
+            "model": "qwen2.5:1.5b-instruct-q8_0",
+            "size": 1829911919,
+            "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "1.5B",
+              "quantization_level": "Q8_0"
+            },
+            "expires_at": "2026-12-04T09:39:48.202102+09:00",
+            "size_vram": 1829911919,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:1.5b-instruct-q8_0    b19683a34698    1.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3080 Ti, 12288 MiB, 3396 MiB, 0 %, 55, 610.88",
+          "stderr": ""
+        }
+      },
+      "warnings": [],
+      "summary": {
+        "total": 70,
+        "correct": 16,
+        "accuracy": 0.22857142857142856,
+        "api_errors": 0,
+        "unparsed": 2,
+        "format_violations": 47,
+        "by_category": {
+          "biology": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 2
+          },
+          "business": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 4
+          },
+          "chemistry": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 4
+          },
+          "computer science": {
+            "total": 5,
+            "correct": 3,
+            "accuracy": 0.6,
+            "api_errors": 0,
+            "unparsed": 1,
+            "format_violations": 1
+          },
+          "economics": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 4
+          },
+          "engineering": {
+            "total": 5,
+            "correct": 2,
+            "accuracy": 0.4,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 5
+          },
+          "health": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 1,
+            "format_violations": 4
+          },
+          "history": {
+            "total": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 2
+          },
+          "law": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 3
+          },
+          "math": {
+            "total": 5,
+            "correct": 1,
+            "accuracy": 0.2,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 2
+          },
+          "other": {
+            "total": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 5
+          },
+          "philosophy": {
+            "total": 5,
+            "correct": 2,
+            "accuracy": 0.4,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 2
+          },
+          "physics": {
+            "total": 5,
+            "correct": 2,
+            "accuracy": 0.4,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 5
+          },
+          "psychology": {
+            "total": 5,
+            "correct": 0,
+            "accuracy": 0.0,
+            "api_errors": 0,
+            "unparsed": 0,
+            "format_violations": 4
+          }
+        },
+        "complete": true,
+        "planned_total": 70
+      },
+      "baseline_checks": {
+        "dataset": true,
+        "revision": true,
+        "split": true,
+        "settings": true,
+        "protocol": true,
+        "sample_sha256": true,
+        "per_category": true,
+        "limit": true,
+        "question_ids": true,
+        "sample_file_hash": true,
+        "saved_prompts": true
+      },
+      "original_result_path": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\results\\mmlu_pro\\20261204T002703_358971Z_qwen2.5_1.5b-instruct-q8_0"
+    },
+    {
+      "benchmark": "humaneval",
+      "status": "passed",
+      "before": {
+        "timestamp_utc": "2026-12-04T00:29:55.529448+00:00",
+        "model": {
+          "name": "qwen2.5:1.5b-instruct-q8_0",
+          "model": "qwen2.5:1.5b-instruct-q8_0",
+          "modified_at": "2026-12-04T09:12:43.1723018+09:00",
+          "size": 1646586434,
+          "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q8_0",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:1.5b-instruct-q8_0",
+            "model": "qwen2.5:1.5b-instruct-q8_0",
+            "size": 1829911919,
+            "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "1.5B",
+              "quantization_level": "Q8_0"
+            },
+            "expires_at": "2026-12-04T09:39:48.202102+09:00",
+            "size_vram": 1829911919,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:1.5b-instruct-q8_0    b19683a34698    1.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3080 Ti, 12288 MiB, 3423 MiB, 0 %, 55, 610.88",
+          "stderr": ""
+        }
+      },
+      "command": [
+        "C:\\Projects\\LLM_Projects\\.venv\\Scripts\\python.exe",
+        "-u",
+        "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\scripts\\evaluate_humaneval.py",
+        "--model",
+        "qwen2.5:1.5b-instruct-q8_0",
+        "--revision",
+        "7dce6050a7d6d172f3cc5c32aa97f52fa1a2e544",
+        "--seed",
+        "42",
+        "--samples",
+        "20",
+        "--image",
+        "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+        "--timeout",
+        "5"
+      ],
+      "returncode": 0,
+      "result_path": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelQuantization\\results\\COM2\\humaneval\\20261204T003005_465174Z_qwen2.5_1.5b-instruct-q8_0",
+      "wall_seconds": 67.828,
+      "after": {
+        "timestamp_utc": "2026-12-04T00:31:09.665749+00:00",
+        "model": {
+          "name": "qwen2.5:1.5b-instruct-q8_0",
+          "model": "qwen2.5:1.5b-instruct-q8_0",
+          "modified_at": "2026-12-04T09:12:43.1723018+09:00",
+          "size": 1646586434,
+          "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+          "details": {
+            "parent_model": "",
+            "format": "gguf",
+            "family": "qwen2",
+            "families": [
+              "qwen2"
+            ],
+            "parameter_size": "1.5B",
+            "quantization_level": "Q8_0",
+            "context_length": 32768,
+            "embedding_length": 1536,
+            "runner": "ggml"
+          },
+          "capabilities": [
+            "completion",
+            "tools"
+          ]
+        },
+        "running": [
+          {
+            "name": "qwen2.5:1.5b-instruct-q8_0",
+            "model": "qwen2.5:1.5b-instruct-q8_0",
+            "size": 1829911919,
+            "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+            "details": {
+              "parent_model": "",
+              "format": "gguf",
+              "family": "qwen2",
+              "families": [
+                "qwen2"
+              ],
+              "parameter_size": "1.5B",
+              "quantization_level": "Q8_0"
+            },
+            "expires_at": "2026-12-04T09:41:08.4975903+09:00",
+            "size_vram": 1829911919,
+            "context_length": 4096,
+            "runner": "llamacpp"
+          }
+        ],
+        "errors": [],
+        "ollama_version": "0.40.19",
+        "ollama_ps": {
+          "returncode": 0,
+          "stdout": "NAME                          ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \nqwen2.5:1.5b-instruct-q8_0    b19683a34698    1.8 GB    100% GPU     4096       llamacpp    9 minutes from now",
+          "stderr": ""
+        },
+        "nvidia_smi": {
+          "returncode": 0,
+          "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3080 Ti, 12288 MiB, 3395 MiB, 7 %, 55, 610.88",
+          "stderr": ""
+        }
+      },
+      "warnings": [],
+      "summary": {
+        "total": 20,
+        "planned_total": 20,
+        "passed": 10,
+        "pass@1": 0.5,
+        "failed": 10,
+        "timeout": 0,
+        "unparsed": 0,
+        "api_errors": 0,
+        "runner_errors": 0,
+        "complete": true
+      },
+      "baseline_checks": {
+        "dataset": true,
+        "revision": true,
+        "split": true,
+        "settings": true,
+        "protocol": true,
+        "sample_sha256": true,
+        "task_ids": true,
+        "sampling_seed": true,
+        "timeout_seconds": true,
+        "generations_per_question": true,
+        "sample_file_hash": true,
+        "saved_prompts": true,
+        "docker_image_id": true,
+        "docker_repo_digests": true
+      },
+      "original_result_path": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\results\\humaneval\\20261204T003005_465174Z_qwen2.5_1.5b-instruct-q8_0"
+    }
+  ],
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git_head": {
+    "returncode": 0,
+    "stdout": "2dbe04192100f0c9c0ba78695546385cf200add2",
+    "stderr": ""
+  },
+  "git_status": {
+    "returncode": 0,
+    "stdout": "D InferenceEngine/ModelEvaluation/ENVIRONMENT.md\n D InferenceEngine/ModelEvaluation/ENVIRONMENT_6.4.md\n D InferenceEngine/ModelEvaluation/README.md\n D InferenceEngine/ModelEvaluation/RESULTS.md\n D InferenceEngine/ModelEvaluation/figures/benchmark_scores.png\n D InferenceEngine/ModelEvaluation/figures/cpu_gpu_offloading.png\n D InferenceEngine/ModelEvaluation/figures/gpu_memory.png\n D InferenceEngine/ModelEvaluation/figures/humaneval_failure_types.png\n D InferenceEngine/ModelEvaluation/figures/instruction_following.png\n D InferenceEngine/ModelEvaluation/figures/model_size_comparison.png\n D InferenceEngine/ModelEvaluation/figures/parser_sensitivity.png\n D InferenceEngine/ModelEvaluation/results/comparison/20261203T151553_442998Z/VERIFICATION.md\n D InferenceEngine/ModelEvaluation/results/comparison/20261203T151553_442998Z/comparison.json\n D InferenceEngine/ModelEvaluation/results/comparison/20261203T151553_442998Z/failure_cases.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142637_322819Z_qwen2.5_1.5b-instruct-fp16/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142637_322819Z_qwen2.5_1.5b-instruct-fp16/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142637_322819Z_qwen2.5_1.5b-instruct-fp16/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142637_322819Z_qwen2.5_1.5b-instruct-fp16/summary.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16/summary.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T144545_599623Z_qwen2.5_1.5b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T144545_599623Z_qwen2.5_1.5b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T144545_599623Z_qwen2.5_1.5b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T144545_599623Z_qwen2.5_1.5b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145118_568843Z_qwen2.5_7b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145118_568843Z_qwen2.5_7b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145118_568843Z_qwen2.5_7b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145118_568843Z_qwen2.5_7b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145625_159031Z_qwen2.5_14b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145625_159031Z_qwen2.5_14b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145625_159031Z_qwen2.5_14b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T145625_159031Z_qwen2.5_14b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T152529_672682Z_qwen2.5_7b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T152529_672682Z_qwen2.5_7b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T152529_672682Z_qwen2.5_7b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/humaneval/20261203T152529_672682Z_qwen2.5_7b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/integrated/20261203T152443_693891Z_qwen2.5_7b-instruct-q4_K_M/INTEGRATED_RESULTS.md\n D InferenceEngine/ModelEvaluation/results/integrated/20261203T152443_693891Z_qwen2.5_7b-instruct-q4_K_M/manifest.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141101_767058Z_qwen2.5_1.5b-instruct-fp16/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141101_767058Z_qwen2.5_1.5b-instruct-fp16/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141101_767058Z_qwen2.5_1.5b-instruct-fp16/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141101_767058Z_qwen2.5_1.5b-instruct-fp16/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141758_386424Z_qwen2.5_1.5b-instruct-fp16/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141758_386424Z_qwen2.5_1.5b-instruct-fp16/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141758_386424Z_qwen2.5_1.5b-instruct-fp16/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141758_386424Z_qwen2.5_1.5b-instruct-fp16/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144221_830102Z_qwen2.5_1.5b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144221_830102Z_qwen2.5_1.5b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144221_830102Z_qwen2.5_1.5b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144221_830102Z_qwen2.5_1.5b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144828_765004Z_qwen2.5_7b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144828_765004Z_qwen2.5_7b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144828_765004Z_qwen2.5_7b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T144828_765004Z_qwen2.5_7b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T145249_966143Z_qwen2.5_14b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T145249_966143Z_qwen2.5_14b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T145249_966143Z_qwen2.5_14b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T145249_966143Z_qwen2.5_14b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T152500_763958Z_qwen2.5_7b-instruct-q4_K_M/config.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T152500_763958Z_qwen2.5_7b-instruct-q4_K_M/predictions.jsonl\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T152500_763958Z_qwen2.5_7b-instruct-q4_K_M/sample.json\n D InferenceEngine/ModelEvaluation/results/mmlu_pro/20261203T152500_763958Z_qwen2.5_7b-instruct-q4_K_M/summary.json\n D InferenceEngine/ModelEvaluation/scripts/compare_results.py\n D InferenceEngine/ModelEvaluation/scripts/evaluate.py\n D InferenceEngine/ModelEvaluation/scripts/evaluate_humaneval.py\n D InferenceEngine/ModelEvaluation/scripts/evaluate_mmlu_pro.py\n D InferenceEngine/ModelEvaluation/scripts/ollama_client.py\n?? LLMInference/",
+    "stderr": ""
+  },
+  "script_sha256": {
+    "evaluate.py": "b721b5f9c76a6d9c72ee87d7b00c167b8dcdbfc24dc1e9bb233cb15260e120b0",
+    "evaluate_mmlu_pro.py": "bf5ac3e6b0fb3d32517dc950c50047bcba3c76d8d0d6976db31829ca4c9cf311",
+    "evaluate_humaneval.py": "17965f5de80d65d75770d4809548649ddc89a35239855d6724e754c3a5a43519",
+    "compare_results.py": "c9e2e1ef2146691f4d52feb6ede9af37a2b7464c3b48ba0a40bd7420038cae85",
+    "ollama_client.py": "44dee3446c4680c538b393b21c7c7d13e288b1bbc9b7b7b30d43349abb60f89f"
+  },
+  "baseline_paths": {
+    "mmlu_pro": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\results\\mmlu_pro\\20261203T141828_945250Z_qwen2.5_1.5b-instruct-fp16",
+    "humaneval": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\results\\humaneval\\20261203T142656_140781Z_qwen2.5_1.5b-instruct-fp16"
+  },
+  "initial_snapshot": {
+    "timestamp_utc": "2026-12-04T00:26:46.072787+00:00",
+    "model": {
+      "name": "qwen2.5:1.5b-instruct-q8_0",
+      "model": "qwen2.5:1.5b-instruct-q8_0",
+      "modified_at": "2026-12-04T09:12:43.1723018+09:00",
+      "size": 1646586434,
+      "digest": "b19683a34698365318287452c1711a7dd94253eba73c1f834e09a09c2b8d9415",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "Q8_0",
+        "context_length": 32768,
+        "embedding_length": 1536,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    },
+    "running": [],
+    "errors": [],
+    "ollama_version": "0.40.19",
+    "ollama_ps": {
+      "returncode": 0,
+      "stdout": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL",
+      "stderr": ""
+    },
+    "nvidia_smi": {
+      "returncode": 0,
+      "stdout": "name, memory.total [MiB], memory.used [MiB], utilization.gpu [%], temperature.gpu, driver_version\nNVIDIA GeForce RTX 3080 Ti, 12288 MiB, 1366 MiB, 4 %, 52, 610.88",
+      "stderr": ""
+    }
+  },
+  "docker_image": {
+    "tag": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "id": "sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016",
+    "repo_digests": [
+      "python@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016"
+    ]
+  },
+  "finished_at_utc": "2026-12-04T00:31:15.992237+00:00",
+  "migration": {
+    "source": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelEvaluation\\results\\integrated\\20261204T002645_692334Z_qwen2.5_1.5b-instruct-q8_0",
+    "copied_at_utc": "2026-12-04T00:33:35.371181+00:00",
+    "original_manifest": "manifest.original.json",
+    "machine_evidence": "original initial_snapshot.nvidia_smi"
+  },
+  "machine": "COM2",
+  "output_root": "C:\\Projects\\LLM_Projects\\LLMInference\\ModelQuantization\\results\\COM2"
+}

@@ -1,0 +1,51 @@
+{
+  "machine": "COM2",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 3080 Ti",
+    "uuid": "GPU-f40c718a-79ff-63a0-f354-2a8e397ae382",
+    "driver": "610.88",
+    "total_mib": 12288.0,
+    "power_limit_w": 200.0
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "ollama": {
+    "version": "0.40.19"
+  },
+  "models": {
+    "fp16": {
+      "name": "qwen2.5:1.5b-instruct-fp16",
+      "model": "qwen2.5:1.5b-instruct-fp16",
+      "modified_at": "2026-12-04T09:11:47.8685783+09:00",
+      "size": 3093682753,
+      "digest": "d8035f049126b916d6dd500c31d123e369f9e32867b05001c09c1da56fef739f",
+      "details": {
+        "parent_model": "/Users/ollama/.ollama/models/blobs/sha256-2b9e80eacde5690a3a3cf6afcf44a3d53cdab6e0b777552fb64f055efc658956",
+        "format": "gguf",
+        "family": "qwen2",
+        "families": [
+          "qwen2"
+        ],
+        "parameter_size": "1.5B",
+        "quantization_level": "F16",
+        "context_length": 32768,
+        "embedding_length": 1536,
+        "runner": "ggml"
+      },
+      "capabilities": [
+        "completion",
+        "tools"
+      ]
+    }
+  },
+  "settings": {
+    "machine": "COM2",
+    "precision": "fp16",
+    "repeats": 1,
+    "interval_ms": 100,
+    "gpu": 0
+  },
+  "script_sha256": "84702eb256a97348c9b89af033c02e685b747ccbcbdb5df5cebef9ee27f9c1d5",
+  "protocol": "라운드별 순서 교차, 모델별 언로드 후 2회 워밍업(64토큰), 측정 1회(256토큰), 동일 라운드 동일 프롬프트, num_ctx=4096, temp=0, seed=42",
+  "limits": "장치 전체 관측값, 샘플링 간격은 요청값, TTFT 첫 텍스트 청크, TPOT 근사, power.draw 센서 평균화 가능, 8GiB 관측 한도는 COM1 적재 보장 아님"
+}

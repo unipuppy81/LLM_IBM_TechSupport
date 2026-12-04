@@ -105,6 +105,8 @@ def main():
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--revision", default=REVISION)
     parser.add_argument("--inspect", action="store_true", help="추론 없이 첫 문항과 데이터 구조 확인")
+    parser.add_argument("--output-root", type=Path, default=ROOT / "results",
+                        help="평가 결과의 상위 저장 경로")
     args = parser.parse_args()
     if args.per_category < 1 or (args.limit is not None and args.limit < 1):
         parser.error("문항 수는 1 이상이어야 합니다.")
@@ -122,7 +124,7 @@ def main():
     # 같은 이름의 실험을 덮어쓰지 않도록 실행마다 별도 폴더를 생성한다.
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
     model_name = re.sub(r"[^a-zA-Z0-9_.-]", "_", args.model)
-    out = ROOT / "results" / "mmlu_pro" / f"{stamp}_{model_name}"
+    out = args.output_root.resolve() / "mmlu_pro" / f"{stamp}_{model_name}"
     out.mkdir(parents=True, exist_ok=False)
     settings = {"temperature": 0.0, "seed": args.seed, "num_ctx": 4096, "num_predict": 32, "keep_alive": "10m"}
     # 실제 문항과 정답을 보존해 같은 표본 및 프롬프트를 검산할 수 있도록 한다.

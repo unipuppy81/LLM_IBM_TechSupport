@@ -190,6 +190,8 @@ def main():
     parser.add_argument("--timeout", type=int, default=5, help="컨테이너 내부 코드 실행 제한 시간(초)")
     parser.add_argument("--self-test", action="store_true", help="HumanEval/0의 채점기 검산만 실행")
     parser.add_argument("--inspect", action="store_true", help="데이터셋 구조와 표본만 출력")
+    parser.add_argument("--output-root", type=Path, default=ROOT / "results",
+                        help="평가 결과의 상위 저장 경로")
     args = parser.parse_args()
     if args.samples < 1 or args.timeout < 1 or (args.limit is not None and args.limit < 1):
         parser.error("문항 수와 제한 시간은 1 이상이어야 합니다.")
@@ -214,7 +216,7 @@ def main():
     settings = {"temperature": 0.0, "seed": args.seed, "num_ctx": 4096, "num_predict": 512, "keep_alive": "10m"}
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
     model_name = re.sub(r"[^a-zA-Z0-9_.-]", "_", args.model)
-    out = ROOT / "results" / "humaneval" / f"{stamp}_{model_name}"
+    out = args.output_root.resolve() / "humaneval" / f"{stamp}_{model_name}"
     out.mkdir(parents=True, exist_ok=False)
     write_json(out / "sample.json", rows)
     write_json(out / "config.json", {"model": args.model, "dataset": DATASET, "revision": revision,

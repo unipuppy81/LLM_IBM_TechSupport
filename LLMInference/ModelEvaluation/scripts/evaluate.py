@@ -87,7 +87,7 @@ def baseline(kind):
     return path, checked["config"]
 
 
-def build_command(kind, model, config, limit):
+def build_command(kind, model, config, limit, output_root=None):
     """기존 실행의 리비전, 표본 수, 시드와 Docker 조건을 재사용한다."""
     args = [sys.executable, "-u", str(SCRIPTS / f"evaluate_{kind}.py"),
             "--model", model, "--revision", config["revision"],
@@ -97,6 +97,8 @@ def build_command(kind, model, config, limit):
     else:
         args += ["--samples", str(len(config["task_ids"])), "--image", config["image"]["id"],
                  "--timeout", str(config["timeout_seconds"])]
+    if output_root is not None:
+        args += ["--output-root", str(output_root)]
     if limit is not None:
         args += ["--limit", str(limit)]
     return args
@@ -153,6 +155,8 @@ def report(path, data):
     """실행 상태와 점수를 읽기 쉬운 Markdown 표로 저장한다."""
     lines = ["# Integrated Evaluation", "", f"- Model: `{data['model']}`", f"- Status: **{data['status']}**", "",
              "| Benchmark | Score | Samples | Status | Wall time (s) |", "|---|---:|---:|---|---:|"]
+    if data.get("machine"):
+        lines.insert(3, f"- Machine: `{data['machine']}`")
     for step in data["runs"]:
         summary = step.get("summary", {})
         score = summary.get("accuracy", summary.get("pass@1"))
@@ -172,14 +176,18 @@ def main():
     parser.add_argument("--model", default=DEFAULT_MODEL, help="설치된 정확한 모델 태그")
     parser.add_argument("--benchmark", choices=["both", *KINDS], default="both")
     parser.add_argument("--limit", type=int, help="벤치마크별 검산 문항 수")
+    parser.add_argument("--output-root", type=Path, default=ROOT / "results",
+                        help="통합 및 개별 평가 결과의 상위 저장 경로")
+    parser.add_argument("--machine", choices=["COM1", "COM2"], help="실제 실험 장비 식별자")
     args = parser.parse_args()
+    output_root = args.output_root.resolve()
     if args.limit is not None and args.limit < 1:
         parser.error("문항 수는 1 이상이어야 합니다.")
     if ":" not in args.model:
         parser.error("모델 태그를 명시하세요. 예: qwen2.5:7b-instruct-q4_K_M")
     kinds = KINDS if args.benchmark == "both" else (args.benchmark,)
     stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S_%fZ")
-    out = ROOT / "results" / "integrated" / (stamp + "_" + re.sub(r"[^a-zA-Z0-9_.-]", "_", args.model))
+    out = output_root / "integrated" / (stamp + "_" + re.sub(r"[^a-zA-Z0-9_.-]", "_", args.model))
     out.mkdir(parents=True, exist_ok=False)
     data = {"model": args.model, "status": "running", "started_at_utc": now(), "limit": args.limit,
             "benchmarks": list(kinds), "runs": [], "python": sys.version, "platform": platform.platform(),
@@ -187,6 +195,9 @@ def main():
             "git_status": command(["git", "status", "--porcelain"]),
             "script_sha256": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in
                               (SCRIPTS / name for name in ("evaluate.py", "evaluate_mmlu_pro.py", "evaluate_humaneval.py", "compare_results.py", "ollama_client.py"))}}
+    if args.machine is not None:
+        data["machine"] = args.machine
+    data["output_root"] = str(output_root)
     def persist():
         """현재 상태를 디스크에 보존한다."""
         save(out / "manifest.json", data)
@@ -208,7 +219,7 @@ def main():
         for kind in kinds:
             base_path, config = bases[kind]
             step = {"benchmark": kind, "status": "running", "before": snapshot(args.model),
-                    "command": build_command(kind, args.model, config, args.limit)}
+                    "command": build_command(kind, args.model, config, args.limit, output_root)}
             data["runs"].append(step)
             persist()
             if digest(step["before"]) != expected_digest:
@@ -223,7 +234,7 @@ def main():
                 persist()
             if code != 0 or path is None:
                 raise RuntimeError(f"{kind} 실행 실패: exit={code}, 로그 확인 필요")
-            if path.parent != (ROOT / "results" / kind).resolve():
+            if path.parent != (output_root / kind).resolve():
                 raise RuntimeError("하위 평가 결과 경로가 예상 디렉터리와 다릅니다.")
             run_config = verification.read_json(path / "config.json")
             if run_config.get("model") != args.model:
@@ -242,6 +253,8 @@ def main():
             run_config["model_digest"] = expected_digest
             run_config["model_digest_source"] = "Ollama /api/tags before and after benchmark"
             run_config["integrated_run"] = out.name
+            if args.machine is not None:
+                run_config["machine"] = args.machine
             save(path / "config.json", run_config)
             step["status"] = "passed"
             persist()

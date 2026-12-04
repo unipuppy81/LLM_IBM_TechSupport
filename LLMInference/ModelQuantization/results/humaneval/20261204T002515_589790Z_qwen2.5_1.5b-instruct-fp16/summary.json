@@ -1,0 +1,12 @@
+{
+  "total": 20,
+  "planned_total": 20,
+  "passed": 10,
+  "pass@1": 0.5,
+  "failed": 10,
+  "timeout": 0,
+  "unparsed": 0,
+  "api_errors": 0,
+  "runner_errors": 0,
+  "complete": true
+}
