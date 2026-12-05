@@ -1,0 +1,1412 @@
+{
+  "settings": {
+    "char_trigram_cosine_threshold": 0.85,
+    "word_jaccard_threshold": 0.8,
+    "near_match_rule": "cosine OR jaccard; normalized duplicates excluded"
+  },
+  "dataset_counts": {
+    "train": 582,
+    "val": 106,
+    "train_random_triplets": 1047
+  },
+  "cross_split": {
+    "query_id": [],
+    "exact_question": [],
+    "normalized_question": [],
+    "reference_filename": [],
+    "reference_document_id": [],
+    "approved_evidence_chunk": [],
+    "single_positive_chunk": []
+  },
+  "within_split": {
+    "train": {
+      "exact_question": [],
+      "normalized_question": []
+    },
+    "val": {
+      "exact_question": [],
+      "normalized_question": []
+    }
+  },
+  "near_questions": [
+    {
+      "train_query_id": "TRAIN_Q312",
+      "val_query_id": "TRAIN_Q553",
+      "char_trigram_cosine": 0.939677,
+      "word_jaccard": 0.852941,
+      "train_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593).\" Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457) .\" Where can I find this information?",
+      "train_status": "multi",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q386",
+      "val_query_id": "TRAIN_Q553",
+      "char_trigram_cosine": 0.924128,
+      "word_jaccard": 0.823529,
+      "train_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593).\" Where can I find  information regarding CVE-2014-6593?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457) .\" Where can I find this information?",
+      "train_status": "single",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "DEV_Q059",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.9084,
+      "word_jaccard": 0.805556,
+      "train_question": "Help with vulnerability have been identified in WebSphere Application Server shipped with WSRR\n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1583). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q469",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.908076,
+      "word_jaccard": 0.828571,
+      "train_question": "Help with Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR \n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository ( CVE-2011-4343). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "single",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q049",
+      "val_query_id": "TRAIN_Q343",
+      "char_trigram_cosine": 0.900686,
+      "word_jaccard": 0.622222,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WSRR (CVE-2017-1731)\n\nI need to understand details regarding Security Bulletin: Vulnerability identified in IBM WebSphere Application Server shipped with IBM WebSphere Service Registry and Repository (CVE-2017-1741). We are running WAS traditional V8.5.  What is the recommended fix?",
+      "val_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681). Is WAS Liberty affected?",
+      "train_status": "single",
+      "val_status": "single"
+    },
+    {
+      "train_query_id": "TRAIN_Q407",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.871789,
+      "word_jaccard": 0.585366,
+      "train_question": "Help with Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR \n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1583, CVE-2011-4343). What products are affected?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q191",
+      "val_query_id": "TRAIN_Q343",
+      "char_trigram_cosine": 0.869814,
+      "word_jaccard": 0.538462,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681). Is WAS Liberty affected?",
+      "train_status": "unanswerable",
+      "val_status": "single"
+    },
+    {
+      "train_query_id": "TRAIN_Q191",
+      "val_query_id": "TRAIN_Q171",
+      "char_trigram_cosine": 0.856824,
+      "word_jaccard": 0.705882,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\n\nI need to understand details regarding Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "single"
+    }
+  ],
+  "train_negative_val_evidence_overlap": [],
+  "summary": {
+    "query_id": 0,
+    "exact_question": 0,
+    "normalized_question": 0,
+    "reference_filename": 0,
+    "reference_document_id": 0,
+    "approved_evidence_chunk": 0,
+    "single_positive_chunk": 0,
+    "near_question_pairs": 8,
+    "train_negative_val_evidence_chunks": 0,
+    "within_train_exact_question": 0,
+    "within_val_exact_question": 0,
+    "within_train_normalized_question": 0,
+    "within_val_normalized_question": 0
+  },
+  "cleaning": {
+    "original_train_questions": 632,
+    "removed_queries": {
+      "TRAIN_Q199": "shared_validation_reference",
+      "TRAIN_Q555": "shared_validation_reference",
+      "TRAIN_Q154": "shared_validation_reference",
+      "TRAIN_Q097": "shared_validation_reference",
+      "TRAIN_Q450": "shared_validation_reference",
+      "TRAIN_Q390": "shared_validation_reference",
+      "TRAIN_Q186": "shared_validation_reference",
+      "DEV_Q080": "shared_validation_reference",
+      "DEV_Q165": "duplicate_label_conflict",
+      "TRAIN_Q160": "duplicate_label_conflict",
+      "TRAIN_Q333": "duplicate_label_conflict",
+      "DEV_Q228": "duplicate_label_conflict",
+      "TRAIN_Q189": "duplicate_label_conflict",
+      "DEV_Q290": "duplicate_label_conflict",
+      "DEV_Q189": "duplicate_label_conflict",
+      "TRAIN_Q210": "duplicate_label_conflict",
+      "DEV_Q155": "duplicate_label_conflict",
+      "TRAIN_Q056": "duplicate_label_conflict",
+      "TRAIN_Q402": "duplicate_label_conflict",
+      "TRAIN_Q551": "duplicate_label_conflict",
+      "TRAIN_Q107": "duplicate_label_conflict",
+      "DEV_Q160": "duplicate_label_conflict",
+      "TRAIN_Q507": "duplicate_label_conflict",
+      "DEV_Q303": "duplicate_label_conflict",
+      "TRAIN_Q228": "duplicate_label_conflict",
+      "DEV_Q300": "duplicate_label_conflict",
+      "TRAIN_Q042": "duplicate_label_conflict",
+      "DEV_Q225": "duplicate_label_conflict",
+      "TRAIN_Q593": "duplicate_label_conflict",
+      "TRAIN_Q455": "duplicate_label_conflict",
+      "DEV_Q195": "duplicate_label_conflict",
+      "TRAIN_Q156": "duplicate_label_conflict",
+      "DEV_Q156": "duplicate_label_conflict",
+      "TRAIN_Q047": "duplicate_label_conflict",
+      "TRAIN_Q238": "duplicate_label_conflict",
+      "DEV_Q082": "duplicate_label_conflict",
+      "DEV_Q129": "duplicate_label_conflict",
+      "TRAIN_Q206": "duplicate_label_conflict",
+      "TRAIN_Q340": "duplicate_label_conflict",
+      "TRAIN_Q022": "duplicate_label_conflict",
+      "TRAIN_Q138": "duplicate_label_conflict",
+      "DEV_Q298": "duplicate_label_conflict",
+      "TRAIN_Q248": "duplicate_label_conflict",
+      "DEV_Q276": "duplicate_label_conflict",
+      "DEV_Q038": "duplicate_label_conflict",
+      "TRAIN_Q067": "duplicate_label_conflict",
+      "DEV_Q180": "duplicate_label_conflict",
+      "TRAIN_Q559": "duplicate_label_conflict",
+      "TRAIN_Q489": "duplicate_label_conflict",
+      "DEV_Q029": "duplicate_label_conflict"
+    },
+    "shared_reference_query_ids": [
+      "DEV_Q080",
+      "TRAIN_Q097",
+      "TRAIN_Q154",
+      "TRAIN_Q186",
+      "TRAIN_Q199",
+      "TRAIN_Q390",
+      "TRAIN_Q450",
+      "TRAIN_Q555"
+    ],
+    "duplicate_groups": [],
+    "conflicting_duplicate_groups": [
+      {
+        "query_ids": [
+          "DEV_Q165",
+          "TRAIN_Q160"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q165",
+            "question": "DSNT408I SQLCODE -401 creating stored procedure CIUSNTSR after upgrading to DB2 11\n\nWhy would CIUSNTSR stored procedure creation fail with message DSNT408I and SQLCODE=-401? I am running CICS Interdependency Analyzer for z/OS (CICS IA) CIUDBCQ JCL when the failure occurs. This happened after I upgraded z/OS DB2 to V11. \nHere are the messages I receive:\n DSNT408I SQLCODE = -401, ERROR:  THE OPERANDS OF AN ARITHMETIC OR COMPARISON OPERATION ARE\n NOT COMPARABLE\n DSNT418I SQLSTATE  = 42818 SQLSTATE RETURN CODE\n DSNT415I SQLERRP   = DSNXOBFC SQL PROCEDURE DETECTING ERROR\n DSNT416I SQLERRD   = 930 0  1  -1  0  0 SQL DIAGNOSTIC INFORMATION\n DSNT416I SQLERRD   = X'000003A2' X'00000000' X'00000001' X'FFFFFFFF' X'00000000' X'00000000'\n SQL DIAGNOSTIC INFORMATION",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q160",
+            "question": "DSNT408I SQLCODE -401 creating stored procedure CIUSNTSR after upgrading to DB2 11\n\n\n\nWhy would CIUSNTSR stored procedure creation fail with message DSNT408I and SQLCODE=-401? I am running CICS Interdependency Analyzer for z/OS (CICS IA) CIUDBCQ JCL when the failure occurs. This happened after I upgraded z/OS DB2 to V11.\n\nHere are the messages I receive:\n\n     DSNT408I SQLCODE = -401, ERROR:  THE OPERANDS OF AN ARITHMETIC OR COMPARISON OPERATION ARE\n     NOT COMPARABLE\n     DSNT418I SQLSTATE  = 42818 SQLSTATE RETURN CODE\n     DSNT415I SQLERRP   = DSNXOBFC SQL PROCEDURE DETECTING ERROR\n     DSNT416I SQLERRD   = 930 0  1  -1  0  0 SQL DIAGNOSTIC INFORMATION\n     DSNT416I SQLERRD   = X'000003A2' X'00000000' X'00000001' X'FFFFFFFF' X'00000000' X'00000000'\n     SQL DIAGNOSTIC INFORMATION",
+            "answer": "DB2 has been modified correctly to process SQL variables in the\n   IN-LIST predicate to avoid the problem.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg1pi19804.txt"
+            ],
+            "reference_document_ids": [
+              "doc_06656"
+            ],
+            "positive_chunk_ids": [
+              "doc_06656_chunk_0003"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_06656_chunk_0003"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q333",
+          "DEV_Q228"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q333",
+            "question": "javax.xml.bind.UnmarshalException org.xml.sax.SAXParseException: The reference to entity must end with the ; delimiter.\n\n\n\nAfter an upgrade from JRules to ODM we are receiving errors because of an ampersand in our data. This used to work before.\n\nCaused by: javax.xml.bind.UnmarshalException\n- with linked exception: [org.xml.sax.SAXParseException: The reference to entity \"NIGHT\" must end with the ; delimiter.",
+            "answer": "The value of the parameter is the XML data corresponding to your input parameter XSD, either passed in a CDATA section or by escaping the XML special characters (replacing <, >, \", ' and & with &lt;, &gt;, &quot;, &apos; and &amp;).",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21498780.txt"
+            ],
+            "reference_document_ids": [
+              "doc_14927"
+            ],
+            "positive_chunk_ids": [
+              "doc_14927_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_14927_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q228",
+            "question": "javax.xml.bind.UnmarshalException org.xml.sax.SAXParseException: The reference to entity must end with the ; delimiter.\n\n\n\nAfter an upgrade from JRules to ODM we are receiving errors because of an ampersand in our data. This used to work before.\n\nCaused by: javax.xml.bind.UnmarshalException\n- with linked exception: [org.xml.sax.SAXParseException: The reference to entity \"NIGHT\" must end with the ; delimiter.",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q189",
+          "DEV_Q290"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q189",
+            "question": "Is using a monitored JBoss server with ITCAM supported in a Windows Service?\n\nIs using a monitored JBoss server with ITCAM supported in a Windows Service?",
+            "answer": "The JBoss service is not available to run as a Windows service when configured with the ITCAM for J2EE agent/DC",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21967756.txt"
+            ],
+            "reference_document_ids": [
+              "doc_22211"
+            ],
+            "positive_chunk_ids": [
+              "doc_22211_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_22211_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q290",
+            "question": "Is using a monitored JBoss server with ITCAM supported in a Windows Service?\n\nIs using a monitored JBoss server with ITCAM supported in a Windows Service?",
+            "answer": "The JBoss service is not available to run as a Windows service when configured with the ITCAM for J2EE agent/DC because this involves changes to the JBoss native connector files and this is currently not supported.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21967756.txt"
+            ],
+            "reference_document_ids": [
+              "doc_22211"
+            ],
+            "positive_chunk_ids": [
+              "doc_22211_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_22211_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q189",
+          "TRAIN_Q210"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q189",
+            "question": "How to wrap table column text in list tab for a specific table?\n\nI would like to wrap the text of table column into new a line.",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q210",
+            "question": "How to wrap table column text in list tab for a specific table?\n\nI would like to wrap the text of table column into new a line.",
+            "answer": "You can wrap table column text according to number of characters by using property wraplength in the tablecol tag",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg22007765.txt"
+            ],
+            "reference_document_ids": [
+              "doc_25457"
+            ],
+            "positive_chunk_ids": [
+              "doc_25457_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_25457_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q155",
+          "TRAIN_Q056"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q155",
+            "question": "What exactly is \"wpcollector\" in WebSphere Portal Server?\n\nI've been told to get wpcollector output? What exactly is this?",
+            "answer": "Wpcollector is a command line tool that automates the collection of portal logs and configuration files.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21445430.txt"
+            ],
+            "reference_document_ids": [
+              "doc_13859"
+            ],
+            "positive_chunk_ids": [
+              "doc_13859_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_13859_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q056",
+            "question": "What exactly is \"wpcollector\" in WebSphere Portal Server?\n\nI've been told to get wpcollector output? What exactly is this?",
+            "answer": "Wpcollector is a command line tool that automates the collection of portal logs and configuration files. Using automated log collection early in the Case life cycle can greatly reduce the number of doc requests that are made by Support.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21445430.txt"
+            ],
+            "reference_document_ids": [
+              "doc_13859"
+            ],
+            "positive_chunk_ids": [
+              "doc_13859_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_13859_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q402",
+          "TRAIN_Q551"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q402",
+            "question": "Why am I getting StaleConnectionException on WebSphere side while Oracle is throwing 'OALL8 is in an inconsistent state'?\n\n\n\nIn the WebSphere Application Server SystemOut.log file we see this message:\n\n     ConnectionEve A   J2CA0056I: TheConnection Manager received a fatal connection error from the Resource Adapter for resource jdbc/<data source name>.  The exception which was received is com.ibm.websphere.ce.cm.StaleConnectionException: OALL8 is in an inconsistent state:java.sql.SQLException: OALL8 is in an inconsistent state.\n\nHow can this be resolved?",
+            "answer": "In WebSphere Application Server, the StaleConnectionException is issued when the database vendor issues an exception indicating that a connection currently in the connection pool is no longer valid.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21063645.txt"
+            ],
+            "reference_document_ids": [
+              "doc_10483"
+            ],
+            "positive_chunk_ids": [
+              "doc_10483_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_10483_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q551",
+            "question": "Why am I getting StaleConnectionException on WebSphere side while Oracle is throwing 'OALL8 is in an inconsistent state'?\n\nIn the WebSphere Application Server SystemOut.log file we see this message:\n\nConnectionEve A J2CA0056I: TheConnection Manager received a fatal connection error from the Resource Adapter for resource jdbc/<data source name>. The exception which was received is com.ibm.websphere.ce.cm.StaleConnectionException: OALL8 is in an inconsistent state:java.sql.SQLException: OALL8 is in an inconsistent state.\nHow can this be resolved?",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q107",
+          "DEV_Q160"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q107",
+            "question": "How to increase the HTTP Session time-out value for Workplace application on WebSphere Application Server?\n\nWe would like to increase the HTTP Session time-out value for our Workplace application. Where are all the locations that this value is set and what are their precedence?",
+            "answer": "The HTTP Session time-out can be set in the following places: \n\n * From the Administrative Console at the server, Enterprise application, and Web application levels \n * At the time when the application is packaged \n * In the application code",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21163875.txt"
+            ],
+            "reference_document_ids": [
+              "doc_10766"
+            ],
+            "positive_chunk_ids": [
+              "doc_10766_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_10766_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q160",
+            "question": "How to increase the HTTP Session time-out value for Workplace application on WebSphere Application Server?\n\nWe would like to increase the HTTP Session time-out value for our Workplace application. Where are all the locations that this value is set and what are their precedence?",
+            "answer": "The HTTP Session time-out can be set in the following places:\n\n    From the Administrative Console at the server, Enterprise application, and Web application levels\n    At the time when the application is packaged\n    In the application code",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21163875.txt"
+            ],
+            "reference_document_ids": [
+              "doc_10766"
+            ],
+            "positive_chunk_ids": [
+              "doc_10766_chunk_0003"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [
+              "doc_10766_chunk_0000",
+              "doc_10766_chunk_0001",
+              "doc_10766_chunk_0002"
+            ],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_10766_chunk_0003"
+                ],
+                "match_type": "semantic_single"
+              }
+            ],
+            "review_note": "청크 3의 우선순위 요약에 다섯 설정 위치와 우선순위가 모두 있다. 청크 0은 정답의 설정 위치 목록을 직접 지지하지만 질문의 우선순위는 설명하지 않는다."
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q507",
+          "DEV_Q303"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q507",
+            "question": "Why are the users unable to login to Web GUI 8.1 after I modify timeout to 2147483647 in security.xml file ?\n\n\n\nI followed the Web GUI 8.1 reference guide here to switching off the session timeout\n\nhttp://www-01.ibm.com/support/knowledgecenter/SSSHTQ_8.1.0/com.ibm.netcool_OMNIbus.doc_8.1.0/webtop/wip/task/web_adm_settimeout.html\n\nAfter I edited /config/cells/JazzSMNode01Cell/security.xml file, modified timeout setting to 2147483647, users are not able to login anymore.",
+            "answer": "1. On DASH server, navigate to <JazzSM Home>/profile/config/cells/JazzSMNode01Cell/applications/isc.ear/deployments/isc/isclite.war/WEB-INF \n\n \n2. Take a backup of consoleProperties.xml \n\n \n3. Open consoleProperties.xml in edit-mode. \n\n \n4. Search for \"LTPAFIX\" and change the value from \"true\" to \"false\". \n\n\nExample: \n\nBefore \n===== \n<consoleproperties:console-property id=\"LTPAFIX\" value=\"true\"/> \n</consoleproperties:ibm-portal-consoleproperties> \n\nAfter \n==== \n<consoleproperties:console-property id=\"LTPAFIX\" value=\"false\"/> \n</consoleproperties:ibm-portal-consoleproperties> \n\n5. Save the file. \n\n \n6. Restart DASH server.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21690658.txt"
+            ],
+            "reference_document_ids": [
+              "doc_20402"
+            ],
+            "positive_chunk_ids": [
+              "doc_20402_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_20402_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q303",
+            "question": "Why are the users unable to login to Web GUI 8.1 after I modify timeout to 2147483647 in security.xml file ?\n\n\n\nI followed the Web GUI 8.1 reference guide here to switching off the session timeout\n\nhttp://www-01.ibm.com/support/knowledgecenter/SSSHTQ_8.1.0/com.ibm.netcool_OMNIbus.doc_8.1.0/webtop/wip/task/web_adm_settimeout.html\n\nAfter I edited /config/cells/JazzSMNode01Cell/security.xml file, modified timeout setting to 2147483647, users are not able to login anymore.",
+            "answer": "1. On DASH server, navigate to <JazzSM Home>/profile/config/cells/JazzSMNode01Cell/applications/isc.ear/deployments/isc/isclite.war/WEB-INF\n\n\n2. Take a backup of consoleProperties.xml\n\n\n3. Open consoleProperties.xml in edit-mode.\n\n\n4. Search for \"LTPAFIX\" and change the value from \"true\" to \"false\".",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21690658.txt"
+            ],
+            "reference_document_ids": [
+              "doc_20402"
+            ],
+            "positive_chunk_ids": [
+              "doc_20402_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_20402_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q228",
+          "DEV_Q300"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q228",
+            "question": "DB2 Non Reclaimable Storage .\n\nWe have tablespaces defined under DB2 9.5 that apparently are not able\nto reclaim storage back to the OS, but does that mean DB2 cannot reuse\nthis space as well?",
+            "answer": "To use the reclaimable storage feature, make sure to create the DMS or automatic storage tablespaces in DB2 Version 9.7 or later.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21438047.txt"
+            ],
+            "reference_document_ids": [
+              "doc_13669"
+            ],
+            "positive_chunk_ids": [
+              "doc_13669_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_13669_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q300",
+            "question": "DB2 Non Reclaimable Storage .\n\nWe have tablespaces defined under DB2 9.5 that apparently are not able\nto reclaim storage back to the OS, but does that mean DB2 cannot reuse\nthis space as well?",
+            "answer": "to use the reclaimable storage feature, make sure to create the dms or automatic storage tablespaces in db2 version 9.7 or later  example testcase on syscatspace dms tablespace which has reclaimable storage enabled",
+            "is_impossible": false,
+            "status": "partial",
+            "reference_filenames": [
+              "swg21438047.txt"
+            ],
+            "reference_document_ids": [
+              "doc_13669"
+            ],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [
+              "doc_13669_chunk_0000",
+              "doc_13669_chunk_0001",
+              "doc_13669_chunk_0002"
+            ],
+            "evidence_groups": [],
+            "review_note": "청크 1은 제공된 정답의 DB2 9.7 이상 생성 요건과 SYSCATSPACE 예시를 지지한다. 그러나 질문의 핵심인 DB2 내부 공간 재사용 가능 여부를 명시하지 않는다. 반환 기능과 내부 재사용을 구분해야 하므로 완전한 근거로 승인하지 않는다."
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q042",
+          "DEV_Q225"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q042",
+            "question": "Non-admin users cannot access webDAV filestore. What is the likely reason?\n\nA non-admin user trying to access the webDAV filestore is unable to do so and they see the below exception in the portal logs:\nCaused by: com.ibm.icm.da.DBAccessException: User id can not be null at com.ibm.icm.da.portable.connection.Logon.logon(Logon.java:159) at com.ibm.icm.da.portable.connection.ConnectionManager.logon(ConnectionManager.java:45)",
+            "answer": "Create/update the store.puma_default.user.fbadefault.filter custom property for the WP PumaStoreService Resource Environment Provider via the Integrated Solutions Console to an attribute that exists for all Portal users in the backend user registry (for example, \"cn\").",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21664629.txt"
+            ],
+            "reference_document_ids": [
+              "doc_18986"
+            ],
+            "positive_chunk_ids": [
+              "doc_18986_chunk_0002"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_18986_chunk_0002"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q225",
+            "question": "Non-admin users cannot access webDAV filestore. What is the likely reason?\n\n\n\nA non-admin user trying to access the webDAV filestore is unable to do so and they see the below exception in the portal logs:\n\nCaused by: com.ibm.icm.da.DBAccessException: User id can not be null at com.ibm.icm.da.portable.connection.Logon.logon(Logon.java:159) at com.ibm.icm.da.portable.connection.ConnectionManager.logon(ConnectionManager.java:45)",
+            "answer": "Authenticated user does not have the attribute defined in the backend user registry which matches the attribute defined in the store.puma_default.user.fbadefault.filter property in WP PumaStoreService Resource Environment Provider.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21664629.txt"
+            ],
+            "reference_document_ids": [
+              "doc_18986"
+            ],
+            "positive_chunk_ids": [
+              "doc_18986_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_18986_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q593",
+          "TRAIN_Q455"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q593",
+            "question": "How can I query the Derby database in Portal via SQL statements?\n\n\n\nI have a Portal system I just installed. I have not yet run database-transfer to copy the data from the Derby database to a DB2, Oracle, or SQL Server database. I don't wish to transfer to an external database and I have a need to run a SQL query against a table or two in the Derby database to troubleshoot an issue.\n\nHow can I perform this action?",
+            "answer": "The ij utility is a command line SQL processor. It can be used to run DDL for creating database, tables, indexes, and so on. In a WebSphere Portal environment, it would typically be used for exporting data or making simple changes",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21381009.txt"
+            ],
+            "reference_document_ids": [
+              "doc_12602"
+            ],
+            "positive_chunk_ids": [
+              "doc_12602_chunk_0002"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_12602_chunk_0002"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q455",
+            "question": "How can I query the Derby database in Portal via SQL statements?\n\nI have a Portal system I just installed. I have not yet run database-transfer to copy the data from the Derby database to a DB2, Oracle, or SQL Server database. I don't wish to transfer to an external database and I have a need to run a SQL query against a table or two in the Derby database to troubleshoot an issue. \nHow can I perform this action?",
+            "answer": "In order to obtain the data and structure of the WebSphere Portal database, dblook and ij utilities can be used to accomplish such goals.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21381009.txt"
+            ],
+            "reference_document_ids": [
+              "doc_12602"
+            ],
+            "positive_chunk_ids": [
+              "doc_12602_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_12602_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q195",
+          "TRAIN_Q156"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q195",
+            "question": "TLS protocol with ITCAM for Datapower\n\nWe have a DataPower appliance with TLS security protocol enabled. Can we configure ITCAM for DataPower appliance v7.1 to specifically use the TLS protocol v1.2 (not v1.0)?",
+            "answer": "TLSv1.2 is supported by using the same fix.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21959224.txt"
+            ],
+            "reference_document_ids": [
+              "doc_21612"
+            ],
+            "positive_chunk_ids": [
+              "doc_21612_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_21612_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q156",
+            "question": "TLS protocol with ITCAM for Datapower\n\nWe have a DataPower appliance with TLS security protocol enabled. Can we configure ITCAM for DataPower appliance v7.1 to specifically use the TLS protocol v1.2 (not v1.0)?",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q156",
+          "TRAIN_Q047"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q156",
+            "question": "Help with Security Bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693\n\nWhere can I find information for Security bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693?",
+            "answer": "CVEID: CVE-2016-9693\nDESCRIPTION: IBM Business Process Manager has a file download capability that is vulnerable to a set of attacks. Ultimately, an attacker can cause an unauthenticated victim to download a malicious payload. An existing file type restriction can be bypassed so that the payload might be considered executable and cause damage on the victim's machine.\nCVSS Base Score: 7.1\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/119517 for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L)",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21998655.txt"
+            ],
+            "reference_document_ids": [
+              "doc_24616"
+            ],
+            "positive_chunk_ids": [
+              "doc_24616_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_24616_chunk_0000"
+                ],
+                "match_type": "semantic_single"
+              }
+            ],
+            "review_note": "CVE ID, 설명, CVSS 점수와 벡터 및 링크가 일치한다. 원문 링크 중복과 공백 차이만 있다."
+          },
+          {
+            "query_id": "TRAIN_Q047",
+            "question": "Help with Security Bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693\n\nWhere can I find information for Security bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693?",
+            "answer": "CVEID:CVE-2016-9693 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-9693]\nDESCRIPTION:IBM Business Process Manager has a file download capability that is vulnerable to a set of attacks. Ultimately, an attacker can cause an unauthenticated victim to download a malicious payload. An existing file type restriction can be bypassed so that the payload might be considered executable and cause damage on the victim's machine.\nCVSS Base Score: 7.1\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/119517 [https://exchange.xforce.ibmcloud.com/vulnerabilities/119517]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:L)",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21998655.txt"
+            ],
+            "reference_document_ids": [
+              "doc_24616"
+            ],
+            "positive_chunk_ids": [
+              "doc_24616_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_24616_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q238",
+          "DEV_Q082"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q238",
+            "question": "Help with Security Bulletin: IIB is affected by Web UI security vulnerability (CVE-2017-1694)\n\nI need to understand details regarding Security Bulletin: IBM Integration Bus is affected by Web UI security vulnerability (CVE-2017-1694). Where can I find this information?",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q082",
+            "question": "Help with Security Bulletin: IIB is affected by Web UI security vulnerability (CVE-2017-1694)\n\nI need to understand details regarding Security Bulletin: IBM Integration Bus is affected by Web UI security vulnerability (CVE-2017-1694). Where can I find this information?",
+            "answer": "CVEID: CVE-2017-1694 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1694]\nDESCRIPTION: IBM Integration Bus transmits user credentials in plain in clear text which can be read by an attacker using man in the middle techniques.\nCVSS Base Score: 5.9\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/134165 [https://exchange.xforce.ibmcloud.com/vulnerabilities/134165] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:N)",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg22011695.txt"
+            ],
+            "reference_document_ids": [
+              "doc_25812"
+            ],
+            "positive_chunk_ids": [
+              "doc_25812_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_25812_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q129",
+          "TRAIN_Q206"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q129",
+            "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\" Where can I find this information?",
+            "answer": "CVEID: CVE-2015-0410\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)\n\nCVEID: CVE-2014-6593\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)",
+            "is_impossible": false,
+            "status": "multi",
+            "reference_filenames": [
+              "swg21962588.txt"
+            ],
+            "reference_document_ids": [
+              "doc_21902"
+            ],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [
+              "doc_21902_chunk_0000",
+              "doc_21902_chunk_0001"
+            ],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_21902_chunk_0000",
+                  "doc_21902_chunk_0001"
+                ],
+                "match_type": "semantic_multi"
+              }
+            ],
+            "review_note": "두 CVE의 상세 설명 및 CVSS 정보가 각각 다른 청크에 있다. 링크 중복을 제외하면 정답과 일치한다."
+          },
+          {
+            "query_id": "TRAIN_Q206",
+            "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\" Where can I find this information?",
+            "answer": "CVEID: CVE-2015-0410 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0410]\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2014-6593 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6593]\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100153] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)",
+            "is_impossible": false,
+            "status": "multi",
+            "reference_filenames": [
+              "swg21962588.txt"
+            ],
+            "reference_document_ids": [
+              "doc_21902"
+            ],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [
+              "doc_21902_chunk_0000",
+              "doc_21902_chunk_0001"
+            ],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_21902_chunk_0000",
+                  "doc_21902_chunk_0001"
+                ],
+                "match_type": "normalized_exact_multi_chunk",
+                "answer_start_char": 471,
+                "answer_end_char": 1470
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q340",
+          "TRAIN_Q022"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q340",
+            "question": "Why is an error seen while running run-svrssl-config?\n\n\n\nFollowing error is seen while running run-svrssl-config ConfigEngine task:\n\n     action-run-pdjrte-config-zos-wp.ac.impl: \n     [validateHost] Validating hostname(s) in the following argument: tam001:7136:1,tam002:7136:2\n          [echo] Command to run is: java com.tivoli.pd.jcfg.SvrSslCfg -action config -admin_id sec_master -admin_pwd ****** -appsvr_id myAppSvr -port 7223 -mode remote -policysvr\n     tam001:7135:1,tam002:7135:2 -authzsvr tam001:7136:1,tam002:7136:2 -cfg_file /opt/WebSphere/AppServer/tivoli/tam/PdPerm.properties -key_file /opt/WebSphere/AppServer/tivoli/tam/pdperm.ks\n          [java] Executing java with empty input string\n          [java] Exception in thread \"main\"\n          [java] [\n          [java] HPDMG0759W The user name already exists in the registry.\n          [java] ]\n          [java] at com.tivoli.pd.jutil.ob.a(ob.java:40)\n          [java] at com.tivoli.pd.jutil.ob.a(ob.java:66)",
+            "answer": "To avoid the error, do one of the following steps before executing the run-svrssl-config task:\n\na) Use a unique value for wp.ac.impl.PDServerName\n\nor\n\nb) Run the following command manually from a command prompt on the portal server to remove the appsvr_id value from Tivoli Access Manager's repository: \n\njava com.tivoli.pd.jcfg.SvrSslCfg -action unconfig-admin_id sec_master -admin_pwd ****** -appsvr_id myserverid -port 7223 -mode remote -policysvr <hostname>:7135:1 -authzsvr <hostname>:7136:1 -cfg_file C:\\IBM\\WebSphere\\AppServer\\java\\jre/PdPerm.properties -key_file",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21319595.txt"
+            ],
+            "reference_document_ids": [
+              "doc_12035"
+            ],
+            "positive_chunk_ids": [
+              "doc_12035_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_12035_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q022",
+            "question": "Why is an error seen while running run-svrssl-config?\n\nFollowing error is seen while running run-svrssl-config ConfigEngine task:\n action-run-pdjrte-config-zos-wp.ac.impl: \n [validateHost] Validating hostname(s) in the following argument: tam001:7136:1,tam002:7136:2\n      [echo] Command to run is: java com.tivoli.pd.jcfg.SvrSslCfg -action config -admin_id sec_master -admin_pwd ****** -appsvr_id myAppSvr -port 7223 -mode remote -policysvr\n tam001:7135:1,tam002:7135:2 -authzsvr tam001:7136:1,tam002:7136:2 -cfg_file /opt/WebSphere/AppServer/tivoli/tam/PdPerm.properties -key_file /opt/WebSphere/AppServer/tivoli/tam/pdperm.ks\n      [java] Executing java with empty input string\n      [java] Exception in thread \"main\"\n      [java] [\n      [java] HPDMG0759W The user name already exists in the registry.\n      [java] ]\n      [java] at com.tivoli.pd.jutil.ob.a(ob.java:40)\n      [java] at com.tivoli.pd.jutil.ob.a(ob.java:66)",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q138",
+          "DEV_Q298"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q138",
+            "question": "can Datacap support to Arabic language?\n\ncan Datacap support to Arabic language?",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q298",
+            "question": "can Datacap support to Arabic language?\n\ncan Datacap support to Arabic language?",
+            "answer": "Support for Arabic requires that customers license NovoDynamics NovoVarus separately and install it on the Rulerunner machine where the Datacap Studio actions for Arabic (Datacap.Libraries.NovoDynamics) will be running.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg27035841.txt"
+            ],
+            "reference_document_ids": [
+              "doc_27721"
+            ],
+            "positive_chunk_ids": [
+              "doc_27721_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_27721_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q248",
+          "DEV_Q276"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q248",
+            "question": "MessageSet Project cannot be referenced in multiple Applications\n\n\n\nThe same MessageSet Project cannot be referenced in multiple Applications or Libraries in WMB V8.\n\nIs there any specific reason for having this restriction ?\n\nThanks.",
+            "answer": "If a customer has more than one application or library in their workspace which requires a Java, PHP, or Message Set projects having the same name, an error message similar to the following will appear:\n   The project < Project Name > can not be a member of multiple applications or libraries....",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg27023600.txt"
+            ],
+            "reference_document_ids": [
+              "doc_27629"
+            ],
+            "positive_chunk_ids": [
+              "doc_27629_chunk_0022"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_27629_chunk_0022"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q276",
+            "question": "MessageSet Project cannot be referenced in multiple Applications\n\n\n\nThe same MessageSet Project cannot be referenced in multiple Applications or Libraries in WMB V8.\n\nIs there any specific reason for having this restriction ?\n\nThanks.",
+            "answer": "-",
+            "is_impossible": true,
+            "status": "unanswerable",
+            "reference_filenames": [],
+            "reference_document_ids": [],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q038",
+          "TRAIN_Q067"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q038",
+            "question": "ODM 8.7 TeamServer users active authoring rules and they get kicked out - transaction timeout or session timeout?\n\nSome of my users are being kicked out of TeamServer while actively authoring rules. What value would be controlling this behavior? Session timeout is at it's default 30 minutes. Does transaction timeout come in to play here or is there a different setting that might be causing this. Thanks.",
+            "answer": "If you perform time consuming operations in large repositories, you can increase the timeout value in the web.xml file of the RTS/DC EAR file (jrules-teamserver-<appserver>.ear\\teamserver.war\\WEB-INF) by changing the value of the property ilog.rules.teamserver.transaction.timeout.\n\nYou will find the property in the file web.xml defined as below:\n...\n<context-param>\n<description>Modify the timeout value that is associated with transactions (in seconds)</description>\n<param-name>ilog.rules.teamserver.transaction.timeout</param-name>\n<param-value>600</param-value>\n</context-param>",
+            "is_impossible": false,
+            "status": "multi",
+            "reference_filenames": [
+              "swg21451229.txt"
+            ],
+            "reference_document_ids": [
+              "doc_14016"
+            ],
+            "positive_chunk_ids": [],
+            "multi_chunk_ids": [
+              "doc_14016_chunk_0001",
+              "doc_14016_chunk_0002"
+            ],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_14016_chunk_0001",
+                  "doc_14016_chunk_0002"
+                ],
+                "match_type": "normalized_exact_multi_chunk",
+                "answer_start_char": 1937,
+                "answer_end_char": 2523
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "TRAIN_Q067",
+            "question": "ODM 8.7 TeamServer users active authoring rules and they get kicked out - transaction timeout or session timeout?\n\nSome of my users are being kicked out of TeamServer while actively authoring rules. What value would be controlling this behavior? Session timeout is at it's default 30 minutes. Does transaction timeout come in to play here or is there a different setting that might be causing this. Thanks.",
+            "answer": "If you perform time consuming operations in large repositories, you can increase the timeout value in the web.xml file of the RTS/DC EAR file (jrules-teamserver-<appserver>.ear\\teamserver.war\\WEB-INF) by changing the value of the property ilog.rules.teamserver.transaction.timeout.",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21451229.txt"
+            ],
+            "reference_document_ids": [
+              "doc_14016"
+            ],
+            "positive_chunk_ids": [
+              "doc_14016_chunk_0001"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_14016_chunk_0001"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "DEV_Q180",
+          "TRAIN_Q559"
+        ],
+        "records": [
+          {
+            "query_id": "DEV_Q180",
+            "question": "Help with Security Bulletin: Security Vulnerability in IBM PureApplication System. (CVE-2015-1920)\n\nI need to understand details regarding \"Security Bulletin: Security Vulnerability in IBM PureApplication System (CVE-2015-1920)\". Where can I find this information?",
+            "answer": "CVEID: CVE-2015-1920\nDESCRIPTION: WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\nCVSS Base Score: 9.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/102404 for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:C/I:C/A:C)",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21964873.txt"
+            ],
+            "reference_document_ids": [
+              "doc_22033"
+            ],
+            "positive_chunk_ids": [
+              "doc_22033_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_22033_chunk_0000"
+                ],
+                "match_type": "semantic_single"
+              }
+            ],
+            "review_note": "CVE ID, 취약점 설명, CVSS 정보가 모두 있다. 중복 링크 때문에 문자열 매핑에 실패했다."
+          },
+          {
+            "query_id": "TRAIN_Q559",
+            "question": "Help with Security Bulletin: Security Vulnerability in IBM PureApplication System. (CVE-2015-1920)\n\nI need to understand details regarding \"Security Bulletin: Security Vulnerability in IBM PureApplication System (CVE-2015-1920)\". Where can I find this information?",
+            "answer": "CVEID: CVE-2015-1920 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-1920]\nDESCRIPTION: WebSphere Application Server could allow a remote attacker to execute arbitrary code by connecting to a management port and executing a specific sequence of instructions.\nCVSS Base Score: 9.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/102404 [https://exchange.xforce.ibmcloud.com/vulnerabilities/102404] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:C/I:C/A:C)",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21964873.txt"
+            ],
+            "reference_document_ids": [
+              "doc_22033"
+            ],
+            "positive_chunk_ids": [
+              "doc_22033_chunk_0000"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_22033_chunk_0000"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          }
+        ]
+      },
+      {
+        "query_ids": [
+          "TRAIN_Q489",
+          "DEV_Q029"
+        ],
+        "records": [
+          {
+            "query_id": "TRAIN_Q489",
+            "question": "Recurrent RES StaleConnectionException\n\nHow to prevent rule execution failing because of recurrent StaleConnectionException on ODM 8.8 Rule Execution Server?",
+            "answer": "Configure the WebSphere Application Server data source connection pool [http://publib.boulder.ibm.com/infocenter/wasinfo/v7r0/index.jsp?topic=/com.ibm.websphere.nd.multiplatform.doc/info/ae/ae/udat_conpoolset.html] so as to eliminate occurrences of StaleConnectionException : \n\n * Set the Minimum connections to 0 to avoid situations where a connection is kept in the pool to meet the minimum requirement, even though it may have been idle for longer than Unused timeout \n * Set the values for Unused timeout and Reap timeout so that the sum does not exceed any network level idle connection timeout",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21496354.txt"
+            ],
+            "reference_document_ids": [
+              "doc_14852"
+            ],
+            "positive_chunk_ids": [
+              "doc_14852_chunk_0002"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_14852_chunk_0002"
+                ],
+                "match_type": "normalized_exact_answer"
+              }
+            ],
+            "review_note": ""
+          },
+          {
+            "query_id": "DEV_Q029",
+            "question": "Recurrent RES StaleConnectionException\n\nHow to prevent rule execution failing because of recurrent StaleConnectionException on ODM 8.8 Rule Execution Server?",
+            "answer": "Configure the WebSphere Application Server data source connection pool so as to eliminate occurrences of StaleConnectionException :\n\n    Set the Minimum connections to 0 to avoid situations where a connection is kept in the pool to meet the minimum requirement, even though it may have been idle for longer than Unused timeout\n    Set the values for Unused timeout and Reap timeout so that the sum does not exceed any network level idle connection timeout",
+            "is_impossible": false,
+            "status": "single",
+            "reference_filenames": [
+              "swg21496354.txt"
+            ],
+            "reference_document_ids": [
+              "doc_14852"
+            ],
+            "positive_chunk_ids": [
+              "doc_14852_chunk_0002"
+            ],
+            "multi_chunk_ids": [],
+            "partial_chunk_ids": [
+              "doc_14852_chunk_0000",
+              "doc_14852_chunk_0001"
+            ],
+            "evidence_groups": [
+              {
+                "chunk_ids": [
+                  "doc_14852_chunk_0002"
+                ],
+                "match_type": "semantic_single"
+              }
+            ],
+            "review_note": "최소 연결 수 0 및 Unused timeout과 Reap timeout 합계 제한이 명시되어 있다. 링크와 목록 기호의 차이가 있다."
+          }
+        ]
+      }
+    ],
+    "resampled_query_ids": [
+      "TRAIN_Q024",
+      "TRAIN_Q046",
+      "TRAIN_Q049",
+      "TRAIN_Q073",
+      "TRAIN_Q259",
+      "TRAIN_Q357",
+      "TRAIN_Q401",
+      "TRAIN_Q403",
+      "TRAIN_Q428",
+      "TRAIN_Q544",
+      "TRAIN_Q554",
+      "TRAIN_Q560"
+    ],
+    "resampled_triplets": 39,
+    "sampling_rejections": {},
+    "train_positive_pairs": 349,
+    "validation_unchanged": true
+  }
+}

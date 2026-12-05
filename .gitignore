@@ -152,7 +152,9 @@ activemq-data/
 # Environments
 .env
 .envrc
-.venv
+.venv/
+.venvmac/
+.venv_backup/
 env/
 venv/
 ENV/
@@ -251,3 +253,17 @@ MiniGPT/export/minigpt/*.pt
 
 # Exclude all processed data
 /IBMTechSupport/data/processed/
+
+# SearchRanking generated data
+/IBMTechSupport/SearchRanking/datasets/corpus_chunks.jsonl
+# macOS
+.DS_Store
+
+# SearchRanking generated indexes
+IBMTechSupport/SearchRanking/datasets/bm25_index/
+IBMTechSupport/SearchRanking/datasets/*.index
+IBMTechSupport/SearchRanking/datasets/corpus_chunks.jsonl
+
+# Smoke test outputs
+IBMTechSupport/SearchRanking/datasets/smoke/
+IBMTechSupport/SearchRanking/results/*_smoke.json

@@ -1,0 +1,561 @@
+{
+  "settings": {
+    "char_trigram_cosine_threshold": 0.85,
+    "word_jaccard_threshold": 0.8,
+    "near_match_rule": "cosine OR jaccard; normalized duplicates excluded"
+  },
+  "dataset_counts": {
+    "train": 632,
+    "val": 106,
+    "train_random_triplets": 1158
+  },
+  "cross_split": {
+    "query_id": [],
+    "exact_question": [],
+    "normalized_question": [],
+    "reference_filename": [
+      {
+        "value": "swg21067352.txt",
+        "train_query_ids": [
+          "TRAIN_Q097"
+        ],
+        "val_query_ids": [
+          "DEV_Q210"
+        ]
+      },
+      {
+        "value": "swg21397335.txt",
+        "train_query_ids": [
+          "TRAIN_Q199"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q234"
+        ]
+      },
+      {
+        "value": "swg21507587.txt",
+        "train_query_ids": [
+          "TRAIN_Q154",
+          "TRAIN_Q186",
+          "TRAIN_Q555"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q236"
+        ]
+      },
+      {
+        "value": "swg21598417.txt",
+        "train_query_ids": [
+          "TRAIN_Q390"
+        ],
+        "val_query_ids": [
+          "DEV_Q154"
+        ]
+      },
+      {
+        "value": "swg21662193.txt",
+        "train_query_ids": [
+          "TRAIN_Q450"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q272"
+        ]
+      },
+      {
+        "value": "swg21960062.txt",
+        "train_query_ids": [
+          "DEV_Q080"
+        ],
+        "val_query_ids": [
+          "DEV_Q158"
+        ]
+      }
+    ],
+    "reference_document_id": [
+      {
+        "value": "doc_10491",
+        "train_query_ids": [
+          "TRAIN_Q097"
+        ],
+        "val_query_ids": [
+          "DEV_Q210"
+        ]
+      },
+      {
+        "value": "doc_12889",
+        "train_query_ids": [
+          "TRAIN_Q199"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q234"
+        ]
+      },
+      {
+        "value": "doc_15244",
+        "train_query_ids": [
+          "TRAIN_Q154",
+          "TRAIN_Q186",
+          "TRAIN_Q555"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q236"
+        ]
+      },
+      {
+        "value": "doc_16683",
+        "train_query_ids": [
+          "TRAIN_Q390"
+        ],
+        "val_query_ids": [
+          "DEV_Q154"
+        ]
+      },
+      {
+        "value": "doc_18879",
+        "train_query_ids": [
+          "TRAIN_Q450"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q272"
+        ]
+      },
+      {
+        "value": "doc_21710",
+        "train_query_ids": [
+          "DEV_Q080"
+        ],
+        "val_query_ids": [
+          "DEV_Q158"
+        ]
+      }
+    ],
+    "approved_evidence_chunk": [
+      {
+        "value": "doc_12889_chunk_0001",
+        "train_query_ids": [
+          "TRAIN_Q199"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q234"
+        ]
+      },
+      {
+        "value": "doc_16683_chunk_0000",
+        "train_query_ids": [
+          "TRAIN_Q390"
+        ],
+        "val_query_ids": [
+          "DEV_Q154"
+        ]
+      },
+      {
+        "value": "doc_18879_chunk_0001",
+        "train_query_ids": [
+          "TRAIN_Q450"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q272"
+        ]
+      }
+    ],
+    "single_positive_chunk": [
+      {
+        "value": "doc_12889_chunk_0001",
+        "train_query_ids": [
+          "TRAIN_Q199"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q234"
+        ]
+      },
+      {
+        "value": "doc_18879_chunk_0001",
+        "train_query_ids": [
+          "TRAIN_Q450"
+        ],
+        "val_query_ids": [
+          "TRAIN_Q272"
+        ]
+      }
+    ]
+  },
+  "within_split": {
+    "train": {
+      "exact_question": [
+        {
+          "value": "DB2 Non Reclaimable Storage .\n\nWe have tablespaces defined under DB2 9.5 that apparently are not able\nto reclaim storage back to the OS, but does that mean DB2 cannot reuse\nthis space as well?",
+          "query_ids": [
+            "DEV_Q300",
+            "TRAIN_Q228"
+          ]
+        },
+        {
+          "value": "Help with Security Bulletin: IIB is affected by Web UI security vulnerability (CVE-2017-1694)\n\nI need to understand details regarding Security Bulletin: IBM Integration Bus is affected by Web UI security vulnerability (CVE-2017-1694). Where can I find this information?",
+          "query_ids": [
+            "DEV_Q082",
+            "TRAIN_Q238"
+          ]
+        },
+        {
+          "value": "Help with Security Bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693\n\nWhere can I find information for Security bulletin: Malicious File Download vulnerability in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) - CVE-2016-9693?",
+          "query_ids": [
+            "DEV_Q156",
+            "TRAIN_Q047"
+          ]
+        },
+        {
+          "value": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\" Where can I find this information?",
+          "query_ids": [
+            "DEV_Q129",
+            "TRAIN_Q206"
+          ]
+        },
+        {
+          "value": "Help with Security Bulletin: Security Vulnerability in IBM PureApplication System. (CVE-2015-1920)\n\nI need to understand details regarding \"Security Bulletin: Security Vulnerability in IBM PureApplication System (CVE-2015-1920)\". Where can I find this information?",
+          "query_ids": [
+            "DEV_Q180",
+            "TRAIN_Q559"
+          ]
+        },
+        {
+          "value": "How to increase the HTTP Session time-out value for Workplace application on WebSphere Application Server?\n\nWe would like to increase the HTTP Session time-out value for our Workplace application. Where are all the locations that this value is set and what are their precedence?",
+          "query_ids": [
+            "DEV_Q160",
+            "TRAIN_Q107"
+          ]
+        },
+        {
+          "value": "How to wrap table column text in list tab for a specific table?\n\nI would like to wrap the text of table column into new a line.",
+          "query_ids": [
+            "DEV_Q189",
+            "TRAIN_Q210"
+          ]
+        },
+        {
+          "value": "Is using a monitored JBoss server with ITCAM supported in a Windows Service?\n\nIs using a monitored JBoss server with ITCAM supported in a Windows Service?",
+          "query_ids": [
+            "DEV_Q290",
+            "TRAIN_Q189"
+          ]
+        },
+        {
+          "value": "MessageSet Project cannot be referenced in multiple Applications\n\n\n\nThe same MessageSet Project cannot be referenced in multiple Applications or Libraries in WMB V8.\n\nIs there any specific reason for having this restriction ?\n\nThanks.",
+          "query_ids": [
+            "DEV_Q276",
+            "TRAIN_Q248"
+          ]
+        },
+        {
+          "value": "ODM 8.7 TeamServer users active authoring rules and they get kicked out - transaction timeout or session timeout?\n\nSome of my users are being kicked out of TeamServer while actively authoring rules. What value would be controlling this behavior? Session timeout is at it's default 30 minutes. Does transaction timeout come in to play here or is there a different setting that might be causing this. Thanks.",
+          "query_ids": [
+            "DEV_Q038",
+            "TRAIN_Q067"
+          ]
+        },
+        {
+          "value": "Recurrent RES StaleConnectionException\n\nHow to prevent rule execution failing because of recurrent StaleConnectionException on ODM 8.8 Rule Execution Server?",
+          "query_ids": [
+            "DEV_Q029",
+            "TRAIN_Q489"
+          ]
+        },
+        {
+          "value": "TLS protocol with ITCAM for Datapower\n\nWe have a DataPower appliance with TLS security protocol enabled. Can we configure ITCAM for DataPower appliance v7.1 to specifically use the TLS protocol v1.2 (not v1.0)?",
+          "query_ids": [
+            "DEV_Q195",
+            "TRAIN_Q156"
+          ]
+        },
+        {
+          "value": "What exactly is \"wpcollector\" in WebSphere Portal Server?\n\nI've been told to get wpcollector output? What exactly is this?",
+          "query_ids": [
+            "DEV_Q155",
+            "TRAIN_Q056"
+          ]
+        },
+        {
+          "value": "Why are the users unable to login to Web GUI 8.1 after I modify timeout to 2147483647 in security.xml file ?\n\n\n\nI followed the Web GUI 8.1 reference guide here to switching off the session timeout\n\nhttp://www-01.ibm.com/support/knowledgecenter/SSSHTQ_8.1.0/com.ibm.netcool_OMNIbus.doc_8.1.0/webtop/wip/task/web_adm_settimeout.html\n\nAfter I edited /config/cells/JazzSMNode01Cell/security.xml file, modified timeout setting to 2147483647, users are not able to login anymore.",
+          "query_ids": [
+            "DEV_Q303",
+            "TRAIN_Q507"
+          ]
+        },
+        {
+          "value": "can Datacap support to Arabic language?\n\ncan Datacap support to Arabic language?",
+          "query_ids": [
+            "DEV_Q298",
+            "TRAIN_Q138"
+          ]
+        },
+        {
+          "value": "javax.xml.bind.UnmarshalException org.xml.sax.SAXParseException: The reference to entity must end with the ; delimiter.\n\n\n\nAfter an upgrade from JRules to ODM we are receiving errors because of an ampersand in our data. This used to work before.\n\nCaused by: javax.xml.bind.UnmarshalException\n- with linked exception: [org.xml.sax.SAXParseException: The reference to entity \"NIGHT\" must end with the ; delimiter.",
+          "query_ids": [
+            "DEV_Q228",
+            "TRAIN_Q333"
+          ]
+        }
+      ],
+      "normalized_question": [
+        {
+          "value": "can datacap support to arabic language? can datacap support to arabic language?",
+          "query_ids": [
+            "DEV_Q298",
+            "TRAIN_Q138"
+          ]
+        },
+        {
+          "value": "db2 non reclaimable storage . we have tablespaces defined under db2 9.5 that apparently are not able to reclaim storage back to the os, but does that mean db2 cannot reuse this space as well?",
+          "query_ids": [
+            "DEV_Q300",
+            "TRAIN_Q228"
+          ]
+        },
+        {
+          "value": "dsnt408i sqlcode -401 creating stored procedure ciusntsr after upgrading to db2 11 why would ciusntsr stored procedure creation fail with message dsnt408i and sqlcode=-401? i am running cics interdependency analyzer for z/os (cics ia) ciudbcq jcl when the failure occurs. this happened after i upgraded z/os db2 to v11. here are the messages i receive: dsnt408i sqlcode = -401, error: the operands of an arithmetic or comparison operation are not comparable dsnt418i sqlstate = 42818 sqlstate return code dsnt415i sqlerrp = dsnxobfc sql procedure detecting error dsnt416i sqlerrd = 930 0 1 -1 0 0 sql diagnostic information dsnt416i sqlerrd = x'000003a2' x'00000000' x'00000001' x'ffffffff' x'00000000' x'00000000' sql diagnostic information",
+          "query_ids": [
+            "DEV_Q165",
+            "TRAIN_Q160"
+          ]
+        },
+        {
+          "value": "help with security bulletin: iib is affected by web ui security vulnerability (cve-2017-1694) i need to understand details regarding security bulletin: ibm integration bus is affected by web ui security vulnerability (cve-2017-1694). where can i find this information?",
+          "query_ids": [
+            "DEV_Q082",
+            "TRAIN_Q238"
+          ]
+        },
+        {
+          "value": "help with security bulletin: malicious file download vulnerability in ibm business process manager (bpm) and websphere lombardi edition (wle) - cve-2016-9693 where can i find information for security bulletin: malicious file download vulnerability in ibm business process manager (bpm) and websphere lombardi edition (wle) - cve-2016-9693?",
+          "query_ids": [
+            "DEV_Q156",
+            "TRAIN_Q047"
+          ]
+        },
+        {
+          "value": "help with security bulletin: multiple vulnerabilities in ibm java sdk affect ibm os images for red hat linux systems and aix (cve-2015-0410 and cve-2014-6593) i need to understand details regarding \"security bulletin: multiple vulnerabilities in ibm java sdk affect ibm os images for red hat linux systems and aix (cve-2015-0410 and cve-2014-6593)\" where can i find this information?",
+          "query_ids": [
+            "DEV_Q129",
+            "TRAIN_Q206"
+          ]
+        },
+        {
+          "value": "help with security bulletin: security vulnerability in ibm pureapplication system. (cve-2015-1920) i need to understand details regarding \"security bulletin: security vulnerability in ibm pureapplication system (cve-2015-1920)\". where can i find this information?",
+          "query_ids": [
+            "DEV_Q180",
+            "TRAIN_Q559"
+          ]
+        },
+        {
+          "value": "how can i query the derby database in portal via sql statements? i have a portal system i just installed. i have not yet run database-transfer to copy the data from the derby database to a db2, oracle, or sql server database. i don't wish to transfer to an external database and i have a need to run a sql query against a table or two in the derby database to troubleshoot an issue. how can i perform this action?",
+          "query_ids": [
+            "TRAIN_Q455",
+            "TRAIN_Q593"
+          ]
+        },
+        {
+          "value": "how to increase the http session time-out value for workplace application on websphere application server? we would like to increase the http session time-out value for our workplace application. where are all the locations that this value is set and what are their precedence?",
+          "query_ids": [
+            "DEV_Q160",
+            "TRAIN_Q107"
+          ]
+        },
+        {
+          "value": "how to wrap table column text in list tab for a specific table? i would like to wrap the text of table column into new a line.",
+          "query_ids": [
+            "DEV_Q189",
+            "TRAIN_Q210"
+          ]
+        },
+        {
+          "value": "is using a monitored jboss server with itcam supported in a windows service? is using a monitored jboss server with itcam supported in a windows service?",
+          "query_ids": [
+            "DEV_Q290",
+            "TRAIN_Q189"
+          ]
+        },
+        {
+          "value": "javax.xml.bind.unmarshalexception org.xml.sax.saxparseexception: the reference to entity must end with the ; delimiter. after an upgrade from jrules to odm we are receiving errors because of an ampersand in our data. this used to work before. caused by: javax.xml.bind.unmarshalexception - with linked exception: [org.xml.sax.saxparseexception: the reference to entity \"night\" must end with the ; delimiter.",
+          "query_ids": [
+            "DEV_Q228",
+            "TRAIN_Q333"
+          ]
+        },
+        {
+          "value": "messageset project cannot be referenced in multiple applications the same messageset project cannot be referenced in multiple applications or libraries in wmb v8. is there any specific reason for having this restriction ? thanks.",
+          "query_ids": [
+            "DEV_Q276",
+            "TRAIN_Q248"
+          ]
+        },
+        {
+          "value": "non-admin users cannot access webdav filestore. what is the likely reason? a non-admin user trying to access the webdav filestore is unable to do so and they see the below exception in the portal logs: caused by: com.ibm.icm.da.dbaccessexception: user id can not be null at com.ibm.icm.da.portable.connection.logon.logon(logon.java:159) at com.ibm.icm.da.portable.connection.connectionmanager.logon(connectionmanager.java:45)",
+          "query_ids": [
+            "DEV_Q225",
+            "TRAIN_Q042"
+          ]
+        },
+        {
+          "value": "odm 8.7 teamserver users active authoring rules and they get kicked out - transaction timeout or session timeout? some of my users are being kicked out of teamserver while actively authoring rules. what value would be controlling this behavior? session timeout is at it's default 30 minutes. does transaction timeout come in to play here or is there a different setting that might be causing this. thanks.",
+          "query_ids": [
+            "DEV_Q038",
+            "TRAIN_Q067"
+          ]
+        },
+        {
+          "value": "recurrent res staleconnectionexception how to prevent rule execution failing because of recurrent staleconnectionexception on odm 8.8 rule execution server?",
+          "query_ids": [
+            "DEV_Q029",
+            "TRAIN_Q489"
+          ]
+        },
+        {
+          "value": "tls protocol with itcam for datapower we have a datapower appliance with tls security protocol enabled. can we configure itcam for datapower appliance v7.1 to specifically use the tls protocol v1.2 (not v1.0)?",
+          "query_ids": [
+            "DEV_Q195",
+            "TRAIN_Q156"
+          ]
+        },
+        {
+          "value": "what exactly is \"wpcollector\" in websphere portal server? i've been told to get wpcollector output? what exactly is this?",
+          "query_ids": [
+            "DEV_Q155",
+            "TRAIN_Q056"
+          ]
+        },
+        {
+          "value": "why am i getting staleconnectionexception on websphere side while oracle is throwing 'oall8 is in an inconsistent state'? in the websphere application server systemout.log file we see this message: connectioneve a j2ca0056i: theconnection manager received a fatal connection error from the resource adapter for resource jdbc/<data source name>. the exception which was received is com.ibm.websphere.ce.cm.staleconnectionexception: oall8 is in an inconsistent state:java.sql.sqlexception: oall8 is in an inconsistent state. how can this be resolved?",
+          "query_ids": [
+            "TRAIN_Q402",
+            "TRAIN_Q551"
+          ]
+        },
+        {
+          "value": "why are the users unable to login to web gui 8.1 after i modify timeout to 2147483647 in security.xml file ? i followed the web gui 8.1 reference guide here to switching off the session timeout http://www-01.ibm.com/support/knowledgecenter/ssshtq_8.1.0/com.ibm.netcool_omnibus.doc_8.1.0/webtop/wip/task/web_adm_settimeout.html after i edited /config/cells/jazzsmnode01cell/security.xml file, modified timeout setting to 2147483647, users are not able to login anymore.",
+          "query_ids": [
+            "DEV_Q303",
+            "TRAIN_Q507"
+          ]
+        },
+        {
+          "value": "why is an error seen while running run-svrssl-config? following error is seen while running run-svrssl-config configengine task: action-run-pdjrte-config-zos-wp.ac.impl: [validatehost] validating hostname(s) in the following argument: tam001:7136:1,tam002:7136:2 [echo] command to run is: java com.tivoli.pd.jcfg.svrsslcfg -action config -admin_id sec_master -admin_pwd ****** -appsvr_id myappsvr -port 7223 -mode remote -policysvr tam001:7135:1,tam002:7135:2 -authzsvr tam001:7136:1,tam002:7136:2 -cfg_file /opt/websphere/appserver/tivoli/tam/pdperm.properties -key_file /opt/websphere/appserver/tivoli/tam/pdperm.ks [java] executing java with empty input string [java] exception in thread \"main\" [java] [ [java] hpdmg0759w the user name already exists in the registry. [java] ] [java] at com.tivoli.pd.jutil.ob.a(ob.java:40) [java] at com.tivoli.pd.jutil.ob.a(ob.java:66)",
+          "query_ids": [
+            "TRAIN_Q022",
+            "TRAIN_Q340"
+          ]
+        }
+      ]
+    },
+    "val": {
+      "exact_question": [],
+      "normalized_question": []
+    }
+  },
+  "near_questions": [
+    {
+      "train_query_id": "TRAIN_Q312",
+      "val_query_id": "TRAIN_Q553",
+      "char_trigram_cosine": 0.939677,
+      "word_jaccard": 0.852941,
+      "train_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593).\" Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457) .\" Where can I find this information?",
+      "train_status": "multi",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q386",
+      "val_query_id": "TRAIN_Q553",
+      "char_trigram_cosine": 0.924128,
+      "word_jaccard": 0.823529,
+      "train_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593).\" Where can I find  information regarding CVE-2014-6593?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2014-3566 and CVE-2014-6457) .\" Where can I find this information?",
+      "train_status": "single",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "DEV_Q059",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.9084,
+      "word_jaccard": 0.805556,
+      "train_question": "Help with vulnerability have been identified in WebSphere Application Server shipped with WSRR\n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1583). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q469",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.908076,
+      "word_jaccard": 0.828571,
+      "train_question": "Help with Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR \n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository ( CVE-2011-4343). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "single",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q049",
+      "val_query_id": "TRAIN_Q343",
+      "char_trigram_cosine": 0.900686,
+      "word_jaccard": 0.622222,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WSRR (CVE-2017-1731)\n\nI need to understand details regarding Security Bulletin: Vulnerability identified in IBM WebSphere Application Server shipped with IBM WebSphere Service Registry and Repository (CVE-2017-1741). We are running WAS traditional V8.5.  What is the recommended fix?",
+      "val_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681). Is WAS Liberty affected?",
+      "train_status": "single",
+      "val_status": "single"
+    },
+    {
+      "train_query_id": "TRAIN_Q407",
+      "val_query_id": "DEV_Q028",
+      "char_trigram_cosine": 0.871789,
+      "word_jaccard": 0.585366,
+      "train_question": "Help with Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR \n\nI need to understand details regarding Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1583, CVE-2011-4343). What products are affected?",
+      "val_question": "Help with Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WSRR (CVE-2015-4911)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities have been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2015-4911). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "multi"
+    },
+    {
+      "train_query_id": "TRAIN_Q191",
+      "val_query_id": "TRAIN_Q343",
+      "char_trigram_cosine": 0.869814,
+      "word_jaccard": 0.538462,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Service Registry and Repository (CVE-2017-1681). Is WAS Liberty affected?",
+      "train_status": "unanswerable",
+      "val_status": "single"
+    },
+    {
+      "train_query_id": "TRAIN_Q191",
+      "val_query_id": "TRAIN_Q171",
+      "char_trigram_cosine": 0.856824,
+      "word_jaccard": 0.705882,
+      "train_question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with WebSphere Remote Server (CVE-2014-8917). Where can I find this information?",
+      "val_question": "Help with Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730)\n\nI need to understand details regarding Security Bulletin: Security vulnerabilities have been identified in IBM DB2 shipped with WebSphere Remote Server (CVE-2014-8730). Where can I find this information?",
+      "train_status": "unanswerable",
+      "val_status": "single"
+    }
+  ],
+  "train_negative_val_evidence_overlap": [
+    {
+      "value": "doc_02998_chunk_0000",
+      "train_query_ids": [
+        "TRAIN_Q073"
+      ],
+      "val_query_ids": [
+        "TRAIN_Q594"
+      ]
+    }
+  ],
+  "summary": {
+    "query_id": 0,
+    "exact_question": 0,
+    "normalized_question": 0,
+    "reference_filename": 6,
+    "reference_document_id": 6,
+    "approved_evidence_chunk": 3,
+    "single_positive_chunk": 2,
+    "near_question_pairs": 8,
+    "train_negative_val_evidence_chunks": 1,
+    "within_train_exact_question": 16,
+    "within_val_exact_question": 0,
+    "within_train_normalized_question": 21,
+    "within_val_normalized_question": 0
+  }
+}

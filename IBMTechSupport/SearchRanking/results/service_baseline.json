@@ -1,0 +1,3444 @@
+{
+  "scope": "Stage3 search only; document relevance at chunk ranks",
+  "top_k": 5,
+  "questions_evaluated": 77,
+  "limit": null,
+  "baseline_sha256": "09e392f391d78b594cb1f162ea63fae50c49d4f42a1a97a71eceb7530dbbed4c",
+  "selected_config_sha256": "b3ff6ec3fa8f212024e2dffe12263ad18cdf78d8bf54217afd0367f6f525bbb0",
+  "dense_device": "cpu",
+  "reranker_device": "mps",
+  "metrics": {
+    "Hit@1": 0.5844155844155844,
+    "Hit@5": 0.8831168831168831,
+    "Recall@5": 0.8701298701298701,
+    "MRR@5": 0.691991341991342,
+    "NDCG@5": 0.7317164265258467
+  },
+  "comparison_same_questions": {
+    "bm25": {
+      "Hit@1": 0.6233766233766234,
+      "Hit@5": 0.7272727272727273,
+      "Recall@5": 0.7207792207792207,
+      "MRR@5": 0.6677489177489178,
+      "NDCG@5": 0.6779022405025472
+    },
+    "dense": {
+      "Hit@1": 0.5064935064935064,
+      "Hit@5": 0.7402597402597403,
+      "Recall@5": 0.7272727272727273,
+      "MRR@5": 0.5956709956709957,
+      "NDCG@5": 0.6245734041274218
+    },
+    "hybrid": {
+      "Hit@1": 0.5714285714285714,
+      "Hit@5": 0.7792207792207793,
+      "Recall@5": 0.7662337662337663,
+      "MRR@5": 0.6508658008658008,
+      "NDCG@5": 0.6755209291636768
+    },
+    "reranker": {
+      "Hit@1": 0.5324675324675324,
+      "Hit@5": 0.8441558441558441,
+      "Recall@5": 0.8311688311688312,
+      "MRR@5": 0.6532467532467533,
+      "NDCG@5": 0.6935018464557224
+    }
+  },
+  "latency": {
+    "p50_ms": 361.29587499999616,
+    "p95_ms": 492.9756669997916
+  },
+  "per_question": [
+    {
+      "id": "TRAIN_Q270",
+      "relevant_filenames": [
+        "swg27046675.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_28144_chunk_0000",
+          "filename": "swg27046675.txt",
+          "score": 2.0359277968471234
+        },
+        {
+          "chunk_id": "doc_01336_chunk_0000",
+          "filename": "swg1HE12432.txt",
+          "score": 1.5603686380727801
+        },
+        {
+          "chunk_id": "doc_06259_chunk_0001",
+          "filename": "swg1LO77915.txt",
+          "score": -0.4708083487091477
+        },
+        {
+          "chunk_id": "doc_05149_chunk_0002",
+          "filename": "swg1IZ82780.txt",
+          "score": -0.7295317502564604
+        },
+        {
+          "chunk_id": "doc_24565_chunk_0000",
+          "filename": "swg21997777.txt",
+          "score": -0.7576401426610901
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 300.6998329997259
+    },
+    {
+      "id": "TRAIN_Q113",
+      "relevant_filenames": [
+        "swg21981881.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23347_chunk_0000",
+          "filename": "swg21981881.txt",
+          "score": 1.9887533432151243
+        },
+        {
+          "chunk_id": "doc_01363_chunk_0000",
+          "filename": "swg1HE12524.txt",
+          "score": 1.0077910637045864
+        },
+        {
+          "chunk_id": "doc_23201_chunk_0000",
+          "filename": "swg21980203.txt",
+          "score": 0.673501867670855
+        },
+        {
+          "chunk_id": "doc_18635_chunk_0002",
+          "filename": "swg21654976.txt",
+          "score": 0.23576994110288343
+        },
+        {
+          "chunk_id": "doc_01386_chunk_0000",
+          "filename": "swg1HE12659.txt",
+          "score": 0.03484174439278104
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 302.6191670001026
+    },
+    {
+      "id": "TRAIN_Q037",
+      "relevant_filenames": [
+        "swg21576245.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_17560_chunk_0000",
+          "filename": "swg21624858.txt",
+          "score": 1.0668579197354218
+        },
+        {
+          "chunk_id": "doc_21070_chunk_0000",
+          "filename": "swg21699908.txt",
+          "score": 0.9543186848277961
+        },
+        {
+          "chunk_id": "doc_12007_chunk_0001",
+          "filename": "swg21316928.txt",
+          "score": 0.4417483039169736
+        },
+        {
+          "chunk_id": "doc_16490_chunk_0001",
+          "filename": "swg21592038.txt",
+          "score": 0.11987588388898039
+        },
+        {
+          "chunk_id": "doc_16072_chunk_0000",
+          "filename": "swg21576245.txt",
+          "score": 0.07280698133339615
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 361.29587499999616
+    },
+    {
+      "id": "TRAIN_Q549",
+      "relevant_filenames": [
+        "swg21985630.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23668_chunk_0000",
+          "filename": "swg21985630.txt",
+          "score": 1.1072635184550608
+        },
+        {
+          "chunk_id": "doc_16690_chunk_0000",
+          "filename": "swg21598626.txt",
+          "score": 0.2172538740547003
+        },
+        {
+          "chunk_id": "doc_17928_chunk_0000",
+          "filename": "swg21636377.txt",
+          "score": -0.032447013002366465
+        },
+        {
+          "chunk_id": "doc_27728_chunk_0002",
+          "filename": "swg27036126.txt",
+          "score": -0.0455836700480389
+        },
+        {
+          "chunk_id": "doc_17344_chunk_0001",
+          "filename": "swg21619205.txt",
+          "score": -0.22641932708780516
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 312.4312499999178
+    },
+    {
+      "id": "TRAIN_Q006",
+      "relevant_filenames": [
+        "swg22008493.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25054_chunk_0000",
+          "filename": "swg22003397.txt",
+          "score": 1.714362458282289
+        },
+        {
+          "chunk_id": "doc_25516_chunk_0000",
+          "filename": "swg22008493.txt",
+          "score": 1.6847582574380242
+        },
+        {
+          "chunk_id": "doc_25844_chunk_0000",
+          "filename": "swg22011984.txt",
+          "score": 1.5573335494058704
+        },
+        {
+          "chunk_id": "doc_26197_chunk_0000",
+          "filename": "swg22015467.txt",
+          "score": -0.20318294513733992
+        },
+        {
+          "chunk_id": "doc_26035_chunk_0000",
+          "filename": "swg22014078.txt",
+          "score": -0.36373932191850655
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 396.94325000027675
+    },
+    {
+      "id": "TRAIN_Q535",
+      "relevant_filenames": [
+        "swg21690184.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_20374_chunk_0000",
+          "filename": "swg21690184.txt",
+          "score": 2.78482568005803
+        },
+        {
+          "chunk_id": "doc_13089_chunk_0000",
+          "filename": "swg21408665.txt",
+          "score": 1.7664642809240632
+        },
+        {
+          "chunk_id": "doc_24005_chunk_0000",
+          "filename": "swg21990051.txt",
+          "score": 1.2628939592589619
+        },
+        {
+          "chunk_id": "doc_09746_chunk_0000",
+          "filename": "swg1PM72755.txt",
+          "score": 1.2375853439759348
+        },
+        {
+          "chunk_id": "doc_09850_chunk_0000",
+          "filename": "swg1PM83029.txt",
+          "score": 1.1833670156235379
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 345.025749999877
+    },
+    {
+      "id": "DEV_Q035",
+      "relevant_filenames": [
+        "swg22013168.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25953_chunk_0000",
+          "filename": "swg22013168.txt",
+          "score": 2.424522074443554
+        },
+        {
+          "chunk_id": "doc_00762_chunk_0000",
+          "filename": "nas8N1022348.txt",
+          "score": 1.6113179066833856
+        },
+        {
+          "chunk_id": "doc_25640_chunk_0000",
+          "filename": "swg22009851.txt",
+          "score": 1.5681806277946486
+        },
+        {
+          "chunk_id": "doc_25799_chunk_0000",
+          "filename": "swg22011533.txt",
+          "score": 1.4831353492651604
+        },
+        {
+          "chunk_id": "doc_25720_chunk_0000",
+          "filename": "swg22010601.txt",
+          "score": 1.0543043099022231
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 461.81758299962894
+    },
+    {
+      "id": "TRAIN_Q316",
+      "relevant_filenames": [
+        "swg21498634.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_17800_chunk_0000",
+          "filename": "swg21633306.txt",
+          "score": 1.4533428047313355
+        },
+        {
+          "chunk_id": "doc_16062_chunk_0000",
+          "filename": "swg21576087.txt",
+          "score": 1.2217496963515364
+        },
+        {
+          "chunk_id": "doc_15294_chunk_0000",
+          "filename": "swg21509220.txt",
+          "score": 1.1104345711811827
+        },
+        {
+          "chunk_id": "doc_16093_chunk_0000",
+          "filename": "swg21577098.txt",
+          "score": 1.0716725753887784
+        },
+        {
+          "chunk_id": "doc_14918_chunk_0000",
+          "filename": "swg21498634.txt",
+          "score": 0.7811100712222989
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 387.8576250003789
+    },
+    {
+      "id": "TRAIN_Q282",
+      "relevant_filenames": [
+        "swg22006580.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25341_chunk_0000",
+          "filename": "swg22006580.txt",
+          "score": 3.0015114265002714
+        },
+        {
+          "chunk_id": "doc_25359_chunk_0000",
+          "filename": "swg22006790.txt",
+          "score": 2.3273169046126525
+        },
+        {
+          "chunk_id": "doc_23595_chunk_0000",
+          "filename": "swg21984565.txt",
+          "score": 0.1951713533177537
+        },
+        {
+          "chunk_id": "doc_24873_chunk_0000",
+          "filename": "swg22001468.txt",
+          "score": 0.17273292957386555
+        },
+        {
+          "chunk_id": "doc_24615_chunk_0000",
+          "filename": "swg21998648.txt",
+          "score": 0.04278841220709739
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 481.9081669998013
+    },
+    {
+      "id": "DEV_Q167",
+      "relevant_filenames": [
+        "swg21580830.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_16213_chunk_0000",
+          "filename": "swg21580830.txt",
+          "score": 2.204380028636864
+        },
+        {
+          "chunk_id": "doc_17418_chunk_0000",
+          "filename": "swg21621554.txt",
+          "score": 1.2204345578240068
+        },
+        {
+          "chunk_id": "doc_12984_chunk_0000",
+          "filename": "swg21403468.txt",
+          "score": 1.022218645568019
+        },
+        {
+          "chunk_id": "doc_16216_chunk_0000",
+          "filename": "swg21580859.txt",
+          "score": 0.6863286267585524
+        },
+        {
+          "chunk_id": "doc_16266_chunk_0002",
+          "filename": "swg21585104.txt",
+          "score": 0.675771519218937
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 333.28708299995924
+    },
+    {
+      "id": "DEV_Q028",
+      "relevant_filenames": [
+        "swg21975747.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_22818_chunk_0000",
+          "filename": "swg21975747.txt",
+          "score": 2.707773023784232
+        },
+        {
+          "chunk_id": "doc_19641_chunk_0000",
+          "filename": "swg21676772.txt",
+          "score": 1.5411417854544542
+        },
+        {
+          "chunk_id": "doc_22097_chunk_0000",
+          "filename": "swg21965861.txt",
+          "score": 1.480694689824662
+        },
+        {
+          "chunk_id": "doc_21917_chunk_0000",
+          "filename": "swg21962901.txt",
+          "score": 1.3206339438472419
+        },
+        {
+          "chunk_id": "doc_22269_chunk_0000",
+          "filename": "swg21968674.txt",
+          "score": 0.6068425551106531
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 372.31095800007097
+    },
+    {
+      "id": "TRAIN_Q172",
+      "relevant_filenames": [
+        "swg21998312.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_24594_chunk_0000",
+          "filename": "swg21998312.txt",
+          "score": 2.5686267398032765
+        },
+        {
+          "chunk_id": "doc_18625_chunk_0000",
+          "filename": "swg21654825.txt",
+          "score": 0.9432356258730418
+        },
+        {
+          "chunk_id": "doc_24061_chunk_0000",
+          "filename": "swg21990652.txt",
+          "score": 0.84884664741189
+        },
+        {
+          "chunk_id": "doc_23538_chunk_0000",
+          "filename": "swg21983916.txt",
+          "score": 0.47236740360006135
+        },
+        {
+          "chunk_id": "doc_28166_chunk_0000",
+          "filename": "swg27047211.txt",
+          "score": 0.28486510024316053
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 414.8831249999603
+    },
+    {
+      "id": "TRAIN_Q236",
+      "relevant_filenames": [
+        "swg21507587.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_15335_chunk_0000",
+          "filename": "swg21512068.txt",
+          "score": 0.7708924657216101
+        },
+        {
+          "chunk_id": "doc_26632_chunk_0003",
+          "filename": "swg24029689.txt",
+          "score": 0.6203075769825742
+        },
+        {
+          "chunk_id": "doc_14477_chunk_0000",
+          "filename": "swg21476243.txt",
+          "score": 0.5527339718221078
+        },
+        {
+          "chunk_id": "doc_14458_chunk_0001",
+          "filename": "swg21475390.txt",
+          "score": 0.5404766482245809
+        },
+        {
+          "chunk_id": "doc_15244_chunk_0001",
+          "filename": "swg21507587.txt",
+          "score": 0.5250978174500056
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 692.3272500002895
+    },
+    {
+      "id": "TRAIN_Q307",
+      "relevant_filenames": [
+        "swg21967589.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_22199_chunk_0000",
+          "filename": "swg21967589.txt",
+          "score": 1.5476564258496563
+        },
+        {
+          "chunk_id": "doc_19539_chunk_0000",
+          "filename": "swg21675140.txt",
+          "score": 0.8277590336535168
+        },
+        {
+          "chunk_id": "doc_19551_chunk_0000",
+          "filename": "swg21675252.txt",
+          "score": 0.763548324984941
+        },
+        {
+          "chunk_id": "doc_01749_chunk_0000",
+          "filename": "swg1IC77162.txt",
+          "score": 0.7558220633186519
+        },
+        {
+          "chunk_id": "doc_18688_chunk_0000",
+          "filename": "swg21656215.txt",
+          "score": 0.6372099022064113
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 716.9487090000075
+    },
+    {
+      "id": "TRAIN_Q581",
+      "relevant_filenames": [
+        "swg21959444.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_22599_chunk_0000",
+          "filename": "swg21973298.txt",
+          "score": -0.9941339100503097
+        },
+        {
+          "chunk_id": "doc_23542_chunk_0000",
+          "filename": "swg21983990.txt",
+          "score": -1.0027685469283
+        },
+        {
+          "chunk_id": "doc_20074_chunk_0000",
+          "filename": "swg21685525.txt",
+          "score": -1.2404165655005865
+        },
+        {
+          "chunk_id": "doc_18124_chunk_0001",
+          "filename": "swg21641548.txt",
+          "score": -1.522924887730781
+        },
+        {
+          "chunk_id": "doc_21647_chunk_0000",
+          "filename": "swg21959444.txt",
+          "score": -2.0599555312539852
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 439.5758330001627
+    },
+    {
+      "id": "TRAIN_Q295",
+      "relevant_filenames": [
+        "swg21653261.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_18569_chunk_0000",
+          "filename": "swg21653261.txt",
+          "score": 1.2176410337177226
+        },
+        {
+          "chunk_id": "doc_02065_chunk_0001",
+          "filename": "swg1IC99693.txt",
+          "score": 1.0215885089264964
+        },
+        {
+          "chunk_id": "doc_19049_chunk_0001",
+          "filename": "swg21666104.txt",
+          "score": 0.9752409542873116
+        },
+        {
+          "chunk_id": "doc_03580_chunk_0005",
+          "filename": "swg1IV51054.txt",
+          "score": 0.8357463279582025
+        },
+        {
+          "chunk_id": "doc_19379_chunk_0003",
+          "filename": "swg21672355.txt",
+          "score": 0.7770206142001947
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 390.9180830000878
+    },
+    {
+      "id": "TRAIN_Q431",
+      "relevant_filenames": [
+        "swg21961222.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21815_chunk_0000",
+          "filename": "swg21961222.txt",
+          "score": 1.058003827556801
+        },
+        {
+          "chunk_id": "doc_03390_chunk_0001",
+          "filename": "swg1IV32710.txt",
+          "score": 0.9031728370091593
+        },
+        {
+          "chunk_id": "doc_12138_chunk_0001",
+          "filename": "swg21326172.txt",
+          "score": 0.693959779459358
+        },
+        {
+          "chunk_id": "doc_11731_chunk_0004",
+          "filename": "swg21292441.txt",
+          "score": 0.6575739196865164
+        },
+        {
+          "chunk_id": "doc_14296_chunk_0000",
+          "filename": "swg21462187.txt",
+          "score": 0.4633373740246721
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 288.0393750001531
+    },
+    {
+      "id": "TRAIN_Q336",
+      "relevant_filenames": [
+        "swg21882989.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21337_chunk_0001",
+          "filename": "swg21882989.txt",
+          "score": 1.0957772120788494
+        },
+        {
+          "chunk_id": "doc_02547_chunk_0004",
+          "filename": "swg1IT07768.txt",
+          "score": 0.7806828993873561
+        },
+        {
+          "chunk_id": "doc_03684_chunk_0000",
+          "filename": "swg1IV59978.txt",
+          "score": 0.5246996007194028
+        },
+        {
+          "chunk_id": "doc_05070_chunk_0002",
+          "filename": "swg1IZ73700.txt",
+          "score": 0.47886627957382666
+        },
+        {
+          "chunk_id": "doc_11809_chunk_0000",
+          "filename": "swg21299170.txt",
+          "score": 0.38393282800622586
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 343.2185000001482
+    },
+    {
+      "id": "DEV_Q220",
+      "relevant_filenames": [
+        "swg21960375.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21740_chunk_0000",
+          "filename": "swg21960375.txt",
+          "score": 2.7898237348632
+        },
+        {
+          "chunk_id": "doc_20635_chunk_0000",
+          "filename": "swg21694133.txt",
+          "score": 2.2742934145085707
+        },
+        {
+          "chunk_id": "doc_20575_chunk_0000",
+          "filename": "swg21693255.txt",
+          "score": 2.1236366483588944
+        },
+        {
+          "chunk_id": "doc_20618_chunk_0000",
+          "filename": "swg21693877.txt",
+          "score": 2.071690242152012
+        },
+        {
+          "chunk_id": "doc_20574_chunk_0000",
+          "filename": "swg21693254.txt",
+          "score": 2.0394643411015863
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 296.59399999991365
+    },
+    {
+      "id": "TRAIN_Q231",
+      "relevant_filenames": [
+        "swg21675858.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19587_chunk_0000",
+          "filename": "swg21675858.txt",
+          "score": 1.4688708960955843
+        },
+        {
+          "chunk_id": "doc_04897_chunk_0001",
+          "filename": "swg1IZ54766.txt",
+          "score": 1.3951852206610158
+        },
+        {
+          "chunk_id": "doc_05072_chunk_0000",
+          "filename": "swg1IZ73857.txt",
+          "score": 1.0992814001169815
+        },
+        {
+          "chunk_id": "doc_17538_chunk_0000",
+          "filename": "swg21624345.txt",
+          "score": 1.0531784431056739
+        },
+        {
+          "chunk_id": "doc_15767_chunk_0000",
+          "filename": "swg21566480.txt",
+          "score": 0.9354578459253762
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 317.13741700014
+    },
+    {
+      "id": "TRAIN_Q526",
+      "relevant_filenames": [
+        "swg27038779.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_09647_chunk_0001",
+          "filename": "swg1PM65082.txt",
+          "score": 0.06632047477480196
+        },
+        {
+          "chunk_id": "doc_09293_chunk_0000",
+          "filename": "swg1PM36366.txt",
+          "score": -0.2721187585672593
+        },
+        {
+          "chunk_id": "doc_12894_chunk_0001",
+          "filename": "swg21397517.txt",
+          "score": -0.33623324107103836
+        },
+        {
+          "chunk_id": "doc_14010_chunk_0000",
+          "filename": "swg21451104.txt",
+          "score": -0.41413950349078205
+        },
+        {
+          "chunk_id": "doc_09489_chunk_0001",
+          "filename": "swg1PM53454.txt",
+          "score": -0.46801114483943895
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 376.2082080002074
+    },
+    {
+      "id": "TRAIN_Q343",
+      "relevant_filenames": [
+        "swg22010419.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25958_chunk_0000",
+          "filename": "swg22013233.txt",
+          "score": 2.8067565783036463
+        },
+        {
+          "chunk_id": "doc_25952_chunk_0000",
+          "filename": "swg22013167.txt",
+          "score": 2.523157468443724
+        },
+        {
+          "chunk_id": "doc_25945_chunk_0000",
+          "filename": "swg22013104.txt",
+          "score": 2.2703876092332465
+        },
+        {
+          "chunk_id": "doc_25948_chunk_0000",
+          "filename": "swg22013139.txt",
+          "score": 2.1839552828404454
+        },
+        {
+          "chunk_id": "doc_25940_chunk_0000",
+          "filename": "swg22013085.txt",
+          "score": 2.1815834407382653
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 331.74525000003996
+    },
+    {
+      "id": "DEV_Q122",
+      "relevant_filenames": [
+        "swg21969653.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_22354_chunk_0000",
+          "filename": "swg21969653.txt",
+          "score": 1.5044458773772318
+        },
+        {
+          "chunk_id": "doc_04047_chunk_0001",
+          "filename": "swg1IV83104.txt",
+          "score": 1.3134721927133084
+        },
+        {
+          "chunk_id": "doc_05204_chunk_0001",
+          "filename": "swg1IZ89276.txt",
+          "score": 1.2975481890063798
+        },
+        {
+          "chunk_id": "doc_05069_chunk_0007",
+          "filename": "swg1IZ73561.txt",
+          "score": 0.5284006161417113
+        },
+        {
+          "chunk_id": "doc_17634_chunk_0000",
+          "filename": "swg21626666.txt",
+          "score": 0.518325570735602
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 360.482083000079
+    },
+    {
+      "id": "TRAIN_Q222",
+      "relevant_filenames": [
+        "swg21599258.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19991_chunk_0000",
+          "filename": "swg21683906.txt",
+          "score": 1.591918121731224
+        },
+        {
+          "chunk_id": "doc_24607_chunk_0000",
+          "filename": "swg21998510.txt",
+          "score": 1.3460503220812137
+        },
+        {
+          "chunk_id": "doc_14917_chunk_0000",
+          "filename": "swg21498526.txt",
+          "score": 0.8152446716327383
+        },
+        {
+          "chunk_id": "doc_20764_chunk_0000",
+          "filename": "swg21695922.txt",
+          "score": 0.6302024974018089
+        },
+        {
+          "chunk_id": "doc_07924_chunk_0000",
+          "filename": "swg1PJ40828.txt",
+          "score": 0.6107170260776682
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 425.15079099985087
+    },
+    {
+      "id": "DEV_Q154",
+      "relevant_filenames": [
+        "swg21598417.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_16400_chunk_0000",
+          "filename": "swg21588811.txt",
+          "score": 0.6614468944685454
+        },
+        {
+          "chunk_id": "doc_05145_chunk_0000",
+          "filename": "swg1IZ81446.txt",
+          "score": 0.5761440710996001
+        },
+        {
+          "chunk_id": "doc_16683_chunk_0000",
+          "filename": "swg21598417.txt",
+          "score": 0.4301506184374291
+        },
+        {
+          "chunk_id": "doc_27008_chunk_0045",
+          "filename": "swg24039742.txt",
+          "score": 0.18382612987486024
+        },
+        {
+          "chunk_id": "doc_04519_chunk_0000",
+          "filename": "swg1IY99622.txt",
+          "score": -0.1149254724311002
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.3333333333333333,
+        "NDCG@5": 0.5
+      },
+      "latency_ms": 550.2386660000411
+    },
+    {
+      "id": "DEV_Q158",
+      "relevant_filenames": [
+        "swg21960062.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_08190_chunk_0001",
+          "filename": "swg1PK27613.txt",
+          "score": 0.40490356957529644
+        },
+        {
+          "chunk_id": "doc_21710_chunk_0018",
+          "filename": "swg21960062.txt",
+          "score": -0.41127604303135723
+        },
+        {
+          "chunk_id": "doc_10079_chunk_0001",
+          "filename": "swg1PN59611.txt",
+          "score": -0.7321610375454451
+        },
+        {
+          "chunk_id": "doc_08522_chunk_0001",
+          "filename": "swg1PK68226.txt",
+          "score": -0.9289444449192805
+        },
+        {
+          "chunk_id": "doc_08520_chunk_0001",
+          "filename": "swg1PK67819.txt",
+          "score": -1.0275678399596042
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 337.00895900028627
+    },
+    {
+      "id": "TRAIN_Q456",
+      "relevant_filenames": [
+        "swg21626683.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_17635_chunk_0000",
+          "filename": "swg21626683.txt",
+          "score": 0.5089804967291761
+        },
+        {
+          "chunk_id": "doc_03937_chunk_0000",
+          "filename": "swg1IV76071.txt",
+          "score": -0.3555771383422134
+        },
+        {
+          "chunk_id": "doc_09880_chunk_0003",
+          "filename": "swg1PM85345.txt",
+          "score": -0.3769605116412437
+        },
+        {
+          "chunk_id": "doc_23958_chunk_0005",
+          "filename": "swg21989440.txt",
+          "score": -0.5615513721685206
+        },
+        {
+          "chunk_id": "doc_04982_chunk_0004",
+          "filename": "swg1IZ66275.txt",
+          "score": -0.6439729924463109
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 454.1297079999822
+    },
+    {
+      "id": "TRAIN_Q157",
+      "relevant_filenames": [
+        "swg21962479.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21897_chunk_0000",
+          "filename": "swg21962479.txt",
+          "score": 2.8663070346263604
+        },
+        {
+          "chunk_id": "doc_22100_chunk_0000",
+          "filename": "swg21965887.txt",
+          "score": 1.9606979087877252
+        },
+        {
+          "chunk_id": "doc_20781_chunk_0000",
+          "filename": "swg21696120.txt",
+          "score": 0.5778980058303578
+        },
+        {
+          "chunk_id": "doc_21208_chunk_0000",
+          "filename": "swg21701490.txt",
+          "score": 0.07737999919692296
+        },
+        {
+          "chunk_id": "doc_21213_chunk_0000",
+          "filename": "swg21701525.txt",
+          "score": -0.22456934628850422
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 431.2393330001214
+    },
+    {
+      "id": "TRAIN_Q380",
+      "relevant_filenames": [
+        "swg21981880.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23346_chunk_0000",
+          "filename": "swg21981880.txt",
+          "score": 2.0510060896243316
+        },
+        {
+          "chunk_id": "doc_28051_chunk_0001",
+          "filename": "swg27044173.txt",
+          "score": 1.6363413087968377
+        },
+        {
+          "chunk_id": "doc_01247_chunk_0001",
+          "filename": "swg1HE11993.txt",
+          "score": 1.205357251166341
+        },
+        {
+          "chunk_id": "doc_18041_chunk_0000",
+          "filename": "swg21639241.txt",
+          "score": 0.6758646112415604
+        },
+        {
+          "chunk_id": "doc_23993_chunk_0000",
+          "filename": "swg21989919.txt",
+          "score": 0.5522993060504058
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 391.4112079996812
+    },
+    {
+      "id": "TRAIN_Q171",
+      "relevant_filenames": [
+        "swg21700633.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21131_chunk_0000",
+          "filename": "swg21700633.txt",
+          "score": 2.5126685481304407
+        },
+        {
+          "chunk_id": "doc_21228_chunk_0000",
+          "filename": "swg21701696.txt",
+          "score": 0.8406576050361423
+        },
+        {
+          "chunk_id": "doc_19615_chunk_0000",
+          "filename": "swg21676326.txt",
+          "score": 0.7949824072894034
+        },
+        {
+          "chunk_id": "doc_19524_chunk_0000",
+          "filename": "swg21674944.txt",
+          "score": 0.7540447782494104
+        },
+        {
+          "chunk_id": "doc_19498_chunk_0000",
+          "filename": "swg21674593.txt",
+          "score": 0.4295945346266705
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 335.0976670003547
+    },
+    {
+      "id": "TRAIN_Q003",
+      "relevant_filenames": [
+        "swg21670474.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19277_chunk_0000",
+          "filename": "swg21670474.txt",
+          "score": 1.1124116674650506
+        },
+        {
+          "chunk_id": "doc_00642_chunk_0000",
+          "filename": "nas8N1020262.txt",
+          "score": 1.0525910025866616
+        },
+        {
+          "chunk_id": "doc_07667_chunk_0003",
+          "filename": "swg1PI86605.txt",
+          "score": 0.9542433045619491
+        },
+        {
+          "chunk_id": "doc_10852_chunk_0000",
+          "filename": "swg21179559.txt",
+          "score": 0.8987190368607374
+        },
+        {
+          "chunk_id": "doc_27438_chunk_0000",
+          "filename": "swg27016948.txt",
+          "score": 0.8393979648801557
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 366.88079199984713
+    },
+    {
+      "id": "TRAIN_Q594",
+      "relevant_filenames": [
+        "swg1it12825.txt",
+        "swg1it23329.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_17912_chunk_0002",
+          "filename": "swg21636093.txt",
+          "score": 1.7769760379221988
+        },
+        {
+          "chunk_id": "doc_03685_chunk_0000",
+          "filename": "swg1IV60006.txt",
+          "score": 1.6164195197980624
+        },
+        {
+          "chunk_id": "doc_02998_chunk_0001",
+          "filename": "swg1IT23329.txt",
+          "score": 1.593739834903357
+        },
+        {
+          "chunk_id": "doc_10350_chunk_0002",
+          "filename": "swg1SE67479.txt",
+          "score": 0.235780993017781
+        },
+        {
+          "chunk_id": "doc_02813_chunk_0003",
+          "filename": "swg1IT16587.txt",
+          "score": -0.24294379576583958
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 0.5,
+        "MRR@5": 0.3333333333333333,
+        "NDCG@5": 0.3065735963827292
+      },
+      "latency_ms": 369.45799999966766
+    },
+    {
+      "id": "TRAIN_Q070",
+      "relevant_filenames": [
+        "swg21982451.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23398_chunk_0000",
+          "filename": "swg21982451.txt",
+          "score": 2.0977248598335443
+        },
+        {
+          "chunk_id": "doc_10530_chunk_0001",
+          "filename": "swg21100436.txt",
+          "score": 0.8899142095055047
+        },
+        {
+          "chunk_id": "doc_10534_chunk_0000",
+          "filename": "swg21102586.txt",
+          "score": 0.8242792534469392
+        },
+        {
+          "chunk_id": "doc_11274_chunk_0001",
+          "filename": "swg21246286.txt",
+          "score": 0.6922703485463433
+        },
+        {
+          "chunk_id": "doc_21068_chunk_0002",
+          "filename": "swg21699896.txt",
+          "score": -0.0582464209805362
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 317.8583339999932
+    },
+    {
+      "id": "TRAIN_Q592",
+      "relevant_filenames": [
+        "swg21685666.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_20086_chunk_0000",
+          "filename": "swg21685604.txt",
+          "score": 1.0478053292658716
+        },
+        {
+          "chunk_id": "doc_20091_chunk_0000",
+          "filename": "swg21685666.txt",
+          "score": 0.9931686892590489
+        },
+        {
+          "chunk_id": "doc_20093_chunk_0000",
+          "filename": "swg21685673.txt",
+          "score": 0.5453599811994367
+        },
+        {
+          "chunk_id": "doc_20077_chunk_0000",
+          "filename": "swg21685541.txt",
+          "score": 0.05764838364572805
+        },
+        {
+          "chunk_id": "doc_20141_chunk_0000",
+          "filename": "swg21686131.txt",
+          "score": 0.043869668754574
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 331.2386669999796
+    },
+    {
+      "id": "TRAIN_Q463",
+      "relevant_filenames": [
+        "swg21227799.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_11096_chunk_0000",
+          "filename": "swg21227799.txt",
+          "score": 1.353458777651873
+        },
+        {
+          "chunk_id": "doc_11074_chunk_0001",
+          "filename": "swg21224029.txt",
+          "score": 0.9893698021487795
+        },
+        {
+          "chunk_id": "doc_11345_chunk_0001",
+          "filename": "swg21253578.txt",
+          "score": 0.6283611084529247
+        },
+        {
+          "chunk_id": "doc_15154_chunk_0001",
+          "filename": "swg21505013.txt",
+          "score": 0.5363964287935675
+        },
+        {
+          "chunk_id": "doc_11777_chunk_0001",
+          "filename": "swg21296083.txt",
+          "score": 0.3682982218421248
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 279.6325839999554
+    },
+    {
+      "id": "TRAIN_Q221",
+      "relevant_filenames": [
+        "swg22004617.txt",
+        "swg22012121.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25854_chunk_0000",
+          "filename": "swg22012121.txt",
+          "score": 0.4923710858212671
+        },
+        {
+          "chunk_id": "doc_23975_chunk_0001",
+          "filename": "swg21989683.txt",
+          "score": -0.2835153875720664
+        },
+        {
+          "chunk_id": "doc_21380_chunk_0000",
+          "filename": "swg21883490.txt",
+          "score": -0.5684406970565803
+        },
+        {
+          "chunk_id": "doc_25625_chunk_0000",
+          "filename": "swg22009650.txt",
+          "score": -0.6994929668561718
+        },
+        {
+          "chunk_id": "doc_08027_chunk_0000",
+          "filename": "swg1PJ44871.txt",
+          "score": -0.7086042095729538
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 0.5,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 0.5,
+        "MRR@5": 1.0,
+        "NDCG@5": 0.6131471927654584
+      },
+      "latency_ms": 395.1379589998396
+    },
+    {
+      "id": "TRAIN_Q360",
+      "relevant_filenames": [
+        "swg24042283.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19961_chunk_0001",
+          "filename": "swg21683210.txt",
+          "score": 1.2433457125246485
+        },
+        {
+          "chunk_id": "doc_16666_chunk_0000",
+          "filename": "swg21597868.txt",
+          "score": 0.8243820648572123
+        },
+        {
+          "chunk_id": "doc_16761_chunk_0000",
+          "filename": "swg21600322.txt",
+          "score": 0.7149143807835353
+        },
+        {
+          "chunk_id": "doc_04974_chunk_0001",
+          "filename": "swg1IZ65316.txt",
+          "score": 0.6217624682154764
+        },
+        {
+          "chunk_id": "doc_16984_chunk_0000",
+          "filename": "swg21609678.txt",
+          "score": 0.5914514698709957
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 422.5076249999802
+    },
+    {
+      "id": "TRAIN_Q272",
+      "relevant_filenames": [
+        "swg21662193.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_18879_chunk_0001",
+          "filename": "swg21662193.txt",
+          "score": 0.3268733191177453
+        },
+        {
+          "chunk_id": "doc_17912_chunk_0000",
+          "filename": "swg21636093.txt",
+          "score": 0.10607780113694965
+        },
+        {
+          "chunk_id": "doc_10686_chunk_0000",
+          "filename": "swg21138961.txt",
+          "score": -0.07989469159406781
+        },
+        {
+          "chunk_id": "doc_13328_chunk_0000",
+          "filename": "swg21420469.txt",
+          "score": -0.19233928359434094
+        },
+        {
+          "chunk_id": "doc_17993_chunk_0001",
+          "filename": "swg21638168.txt",
+          "score": -0.326593526277078
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 297.26658299978226
+    },
+    {
+      "id": "TRAIN_Q422",
+      "relevant_filenames": [
+        "swg21689914.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_20360_chunk_0000",
+          "filename": "swg21689914.txt",
+          "score": 1.9386773738898735
+        },
+        {
+          "chunk_id": "doc_20208_chunk_0002",
+          "filename": "swg21687405.txt",
+          "score": 1.8438667094063597
+        },
+        {
+          "chunk_id": "doc_20343_chunk_0000",
+          "filename": "swg21689730.txt",
+          "score": 1.6449407500629465
+        },
+        {
+          "chunk_id": "doc_20624_chunk_0000",
+          "filename": "swg21693977.txt",
+          "score": 1.5063351280996384
+        },
+        {
+          "chunk_id": "doc_20313_chunk_0000",
+          "filename": "swg21689152.txt",
+          "score": 1.3061853492004891
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 393.07600000029197
+    },
+    {
+      "id": "TRAIN_Q165",
+      "relevant_filenames": [
+        "swg21994741.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_27199_chunk_0000",
+          "filename": "swg24043474.txt",
+          "score": 2.1222962665483176
+        },
+        {
+          "chunk_id": "doc_07480_chunk_0000",
+          "filename": "swg1PI73197.txt",
+          "score": 2.0530731625917915
+        },
+        {
+          "chunk_id": "doc_24370_chunk_0003",
+          "filename": "swg21994742.txt",
+          "score": 1.7053407958281235
+        },
+        {
+          "chunk_id": "doc_07182_chunk_0001",
+          "filename": "swg1PI53589.txt",
+          "score": 1.5445591106860959
+        },
+        {
+          "chunk_id": "doc_24369_chunk_0001",
+          "filename": "swg21994741.txt",
+          "score": 0.9634762365493145
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 401.7766669999219
+    },
+    {
+      "id": "TRAIN_Q233",
+      "relevant_filenames": [
+        "swg22013054.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25934_chunk_0000",
+          "filename": "swg22013054.txt",
+          "score": 2.515778843315907
+        },
+        {
+          "chunk_id": "doc_25935_chunk_0000",
+          "filename": "swg22013058.txt",
+          "score": 0.38017094807856466
+        },
+        {
+          "chunk_id": "doc_25501_chunk_0000",
+          "filename": "swg22008372.txt",
+          "score": 0.03679745035203941
+        },
+        {
+          "chunk_id": "doc_25872_chunk_0000",
+          "filename": "swg22012409.txt",
+          "score": -0.6130828415910046
+        },
+        {
+          "chunk_id": "doc_25141_chunk_0000",
+          "filename": "swg22004461.txt",
+          "score": -0.6405424999725042
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 437.3596670002371
+    },
+    {
+      "id": "TRAIN_Q419",
+      "relevant_filenames": [
+        "swg21137319.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_10675_chunk_0000",
+          "filename": "swg21137319.txt",
+          "score": 0.9643788863668099
+        },
+        {
+          "chunk_id": "doc_10498_chunk_0000",
+          "filename": "swg21082803.txt",
+          "score": 0.4842109998027783
+        },
+        {
+          "chunk_id": "doc_10850_chunk_0000",
+          "filename": "swg21179407.txt",
+          "score": 0.11406849347086873
+        },
+        {
+          "chunk_id": "doc_24164_chunk_0000",
+          "filename": "swg21991922.txt",
+          "score": 0.10016882806388885
+        },
+        {
+          "chunk_id": "doc_10565_chunk_0000",
+          "filename": "swg21109736.txt",
+          "score": -0.16305336440028856
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 299.88333299979786
+    },
+    {
+      "id": "TRAIN_Q071",
+      "relevant_filenames": [
+        "swg21962862.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25761_chunk_0002",
+          "filename": "swg22011128.txt",
+          "score": 1.005747966943792
+        },
+        {
+          "chunk_id": "doc_04120_chunk_0001",
+          "filename": "swg1IV88883.txt",
+          "score": 0.6403454746455223
+        },
+        {
+          "chunk_id": "doc_21914_chunk_0000",
+          "filename": "swg21962862.txt",
+          "score": 0.3657331273109994
+        },
+        {
+          "chunk_id": "doc_25769_chunk_0001",
+          "filename": "swg22011230.txt",
+          "score": 0.33391500459254186
+        },
+        {
+          "chunk_id": "doc_24098_chunk_0001",
+          "filename": "swg21991056.txt",
+          "score": 0.3253410341383843
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.3333333333333333,
+        "NDCG@5": 0.5
+      },
+      "latency_ms": 329.0860420001991
+    },
+    {
+      "id": "TRAIN_Q553",
+      "relevant_filenames": [
+        "swg21903249.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21516_chunk_0000",
+          "filename": "swg21903249.txt",
+          "score": 2.2606184722515157
+        },
+        {
+          "chunk_id": "doc_20531_chunk_0000",
+          "filename": "swg21692787.txt",
+          "score": 1.666984997508353
+        },
+        {
+          "chunk_id": "doc_20704_chunk_0000",
+          "filename": "swg21695062.txt",
+          "score": 1.6534866609547612
+        },
+        {
+          "chunk_id": "doc_21120_chunk_0000",
+          "filename": "swg21700476.txt",
+          "score": 1.6193686037886414
+        },
+        {
+          "chunk_id": "doc_21119_chunk_0000",
+          "filename": "swg21700473.txt",
+          "score": 1.58844502509421
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 392.9113750000397
+    },
+    {
+      "id": "TRAIN_Q498",
+      "relevant_filenames": [
+        "isg3t1024513.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_04122_chunk_0001",
+          "filename": "swg1IV88941.txt",
+          "score": -0.6308422185398963
+        },
+        {
+          "chunk_id": "doc_05637_chunk_0001",
+          "filename": "swg1JR48321.txt",
+          "score": -0.757119378534753
+        },
+        {
+          "chunk_id": "doc_23899_chunk_0001",
+          "filename": "swg21988632.txt",
+          "score": -1.1247248534674934
+        },
+        {
+          "chunk_id": "doc_00264_chunk_0004",
+          "filename": "isg3T1024513.txt",
+          "score": -1.2861158155845682
+        },
+        {
+          "chunk_id": "doc_23874_chunk_0001",
+          "filename": "swg21988378.txt",
+          "score": -1.3091962446441257
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.25,
+        "NDCG@5": 0.43067655807339306
+      },
+      "latency_ms": 537.2456669997518
+    },
+    {
+      "id": "DEV_Q147",
+      "relevant_filenames": [
+        "swg21672459.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19385_chunk_0000",
+          "filename": "swg21672459.txt",
+          "score": 0.8795674503029123
+        },
+        {
+          "chunk_id": "doc_17486_chunk_0000",
+          "filename": "swg21623007.txt",
+          "score": 0.6314034151049083
+        },
+        {
+          "chunk_id": "doc_12790_chunk_0000",
+          "filename": "swg21391733.txt",
+          "score": 0.4771895436901119
+        },
+        {
+          "chunk_id": "doc_17599_chunk_0002",
+          "filename": "swg21625840.txt",
+          "score": 0.2789439124268387
+        },
+        {
+          "chunk_id": "doc_03210_chunk_0001",
+          "filename": "swg1IV12834.txt",
+          "score": 0.27557207090333286
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 338.12270799990074
+    },
+    {
+      "id": "TRAIN_Q234",
+      "relevant_filenames": [
+        "swg21397335.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_10931_chunk_0001",
+          "filename": "swg21201697.txt",
+          "score": 1.6126929554939076
+        },
+        {
+          "chunk_id": "doc_12459_chunk_0001",
+          "filename": "swg21368020.txt",
+          "score": 1.2649368271241321
+        },
+        {
+          "chunk_id": "doc_10894_chunk_0003",
+          "filename": "swg21195440.txt",
+          "score": 1.0364681281444272
+        },
+        {
+          "chunk_id": "doc_12889_chunk_0001",
+          "filename": "swg21397335.txt",
+          "score": 1.0297000688363074
+        },
+        {
+          "chunk_id": "doc_20745_chunk_0001",
+          "filename": "swg21695608.txt",
+          "score": 0.8747306289101024
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.25,
+        "NDCG@5": 0.43067655807339306
+      },
+      "latency_ms": 273.95979099992473
+    },
+    {
+      "id": "TRAIN_Q599",
+      "relevant_filenames": [
+        "swg21991690.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_24142_chunk_0000",
+          "filename": "swg21991690.txt",
+          "score": 0.800657181849846
+        },
+        {
+          "chunk_id": "doc_23690_chunk_0000",
+          "filename": "swg21985877.txt",
+          "score": 0.6366317573082109
+        },
+        {
+          "chunk_id": "doc_22681_chunk_0000",
+          "filename": "swg21974382.txt",
+          "score": -0.25864984404952474
+        },
+        {
+          "chunk_id": "doc_16221_chunk_0000",
+          "filename": "swg21581427.txt",
+          "score": -0.4690199993638182
+        },
+        {
+          "chunk_id": "doc_16880_chunk_0000",
+          "filename": "swg21607104.txt",
+          "score": -0.7198270018722936
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 373.808082999858
+    },
+    {
+      "id": "TRAIN_Q075",
+      "relevant_filenames": [
+        "swg24044440.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_27256_chunk_0000",
+          "filename": "swg24044440.txt",
+          "score": 1.9631358943591712
+        },
+        {
+          "chunk_id": "doc_04219_chunk_0000",
+          "filename": "swg1IV95149.txt",
+          "score": 1.5004200104472236
+        },
+        {
+          "chunk_id": "doc_25325_chunk_0001",
+          "filename": "swg22006414.txt",
+          "score": 0.05972340586480129
+        },
+        {
+          "chunk_id": "doc_15313_chunk_0000",
+          "filename": "swg21509646.txt",
+          "score": -0.09275762730114179
+        },
+        {
+          "chunk_id": "doc_26824_chunk_0002",
+          "filename": "swg24035402.txt",
+          "score": -0.441848821294641
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 414.25487500009694
+    },
+    {
+      "id": "DEV_Q252",
+      "relevant_filenames": [
+        "swg21207584.txt",
+        "swg21634959.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_18102_chunk_0001",
+          "filename": "swg21641109.txt",
+          "score": 0.7711701156871519
+        },
+        {
+          "chunk_id": "doc_11106_chunk_0000",
+          "filename": "swg21229693.txt",
+          "score": 0.2112360533972924
+        },
+        {
+          "chunk_id": "doc_24525_chunk_0001",
+          "filename": "swg21997171.txt",
+          "score": -0.09127724766753453
+        },
+        {
+          "chunk_id": "doc_15913_chunk_0001",
+          "filename": "swg21570753.txt",
+          "score": -0.252660309425786
+        },
+        {
+          "chunk_id": "doc_15696_chunk_0000",
+          "filename": "swg21556758.txt",
+          "score": -0.2670475460680988
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 336.88633400015533
+    },
+    {
+      "id": "TRAIN_Q111",
+      "relevant_filenames": [
+        "swg21983129.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23470_chunk_0000",
+          "filename": "swg21983129.txt",
+          "score": 2.392508412879018
+        },
+        {
+          "chunk_id": "doc_24878_chunk_0000",
+          "filename": "swg22001505.txt",
+          "score": 1.2310508873412838
+        },
+        {
+          "chunk_id": "doc_21225_chunk_0002",
+          "filename": "swg21701602.txt",
+          "score": 1.2162239722109751
+        },
+        {
+          "chunk_id": "doc_19047_chunk_0000",
+          "filename": "swg21666034.txt",
+          "score": 1.1857161460341215
+        },
+        {
+          "chunk_id": "doc_12071_chunk_0003",
+          "filename": "swg21322155.txt",
+          "score": 0.9061977159339486
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 374.51383300003727
+    },
+    {
+      "id": "TRAIN_Q504",
+      "relevant_filenames": [
+        "swg21468340.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_14315_chunk_0000",
+          "filename": "swg21468340.txt",
+          "score": 1.4032687952863956
+        },
+        {
+          "chunk_id": "doc_15032_chunk_0000",
+          "filename": "swg21501604.txt",
+          "score": 1.0990072591217683
+        },
+        {
+          "chunk_id": "doc_17559_chunk_0000",
+          "filename": "swg21624836.txt",
+          "score": 0.9698178896909587
+        },
+        {
+          "chunk_id": "doc_21355_chunk_0000",
+          "filename": "swg21883201.txt",
+          "score": 0.6492776766342395
+        },
+        {
+          "chunk_id": "doc_16904_chunk_0000",
+          "filename": "swg21607690.txt",
+          "score": 0.6406858279366523
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 296.70508300023357
+    },
+    {
+      "id": "TRAIN_Q256",
+      "relevant_filenames": [
+        "swg24035571.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_13691_chunk_0002",
+          "filename": "swg21438832.txt",
+          "score": 1.3313828901029017
+        },
+        {
+          "chunk_id": "doc_26837_chunk_0039",
+          "filename": "swg24035571.txt",
+          "score": 0.9030243186738509
+        },
+        {
+          "chunk_id": "doc_17278_chunk_0001",
+          "filename": "swg21617073.txt",
+          "score": 0.5745500918387934
+        },
+        {
+          "chunk_id": "doc_15703_chunk_0001",
+          "filename": "swg21557351.txt",
+          "score": 0.4946119204823559
+        },
+        {
+          "chunk_id": "doc_11465_chunk_0004",
+          "filename": "swg21263950.txt",
+          "score": 0.4326994768528897
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 462.63041700012764
+    },
+    {
+      "id": "DEV_Q266",
+      "relevant_filenames": [
+        "swg24037641.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_26914_chunk_0004",
+          "filename": "swg24037641.txt",
+          "score": 1.7195061108674838
+        },
+        {
+          "chunk_id": "doc_27615_chunk_0001",
+          "filename": "swg27023080.txt",
+          "score": 1.2920365095648652
+        },
+        {
+          "chunk_id": "doc_20269_chunk_0000",
+          "filename": "swg21688209.txt",
+          "score": 1.1700380628709115
+        },
+        {
+          "chunk_id": "doc_16415_chunk_0000",
+          "filename": "swg21589303.txt",
+          "score": 1.0937123348633577
+        },
+        {
+          "chunk_id": "doc_26447_chunk_0001",
+          "filename": "swg24019074.txt",
+          "score": 1.0067084604174836
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 268.9482920000046
+    },
+    {
+      "id": "DEV_Q210",
+      "relevant_filenames": [
+        "swg21067352.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_23252_chunk_0000",
+          "filename": "swg21980823.txt",
+          "score": -0.31361666628849294
+        },
+        {
+          "chunk_id": "doc_20956_chunk_0000",
+          "filename": "swg21698405.txt",
+          "score": -0.33871374448373415
+        },
+        {
+          "chunk_id": "doc_17125_chunk_0000",
+          "filename": "swg21613091.txt",
+          "score": -0.5451306283232819
+        },
+        {
+          "chunk_id": "doc_10071_chunk_0002",
+          "filename": "swg1PM99046.txt",
+          "score": -0.673323394798292
+        },
+        {
+          "chunk_id": "doc_08165_chunk_0002",
+          "filename": "swg1PK23985.txt",
+          "score": -0.7659469206253178
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 333.6551249999502
+    },
+    {
+      "id": "DEV_Q076",
+      "relevant_filenames": [
+        "swg1iv64051.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19362_chunk_0000",
+          "filename": "swg21671988.txt",
+          "score": 1.0712428023060745
+        },
+        {
+          "chunk_id": "doc_03741_chunk_0001",
+          "filename": "swg1IV64051.txt",
+          "score": 0.911761780412629
+        },
+        {
+          "chunk_id": "doc_14120_chunk_0000",
+          "filename": "swg21455093.txt",
+          "score": 0.6432078118981154
+        },
+        {
+          "chunk_id": "doc_19879_chunk_0000",
+          "filename": "swg21681555.txt",
+          "score": 0.4329849436818895
+        },
+        {
+          "chunk_id": "doc_03773_chunk_0001",
+          "filename": "swg1IV66538.txt",
+          "score": 0.4160896346054105
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 293.6051659999066
+    },
+    {
+      "id": "DEV_Q184",
+      "relevant_filenames": [
+        "swg21584783.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_16258_chunk_0000",
+          "filename": "swg21584783.txt",
+          "score": 1.5797724009801812
+        },
+        {
+          "chunk_id": "doc_13039_chunk_0000",
+          "filename": "swg21405864.txt",
+          "score": 1.1699394442131217
+        },
+        {
+          "chunk_id": "doc_01521_chunk_0001",
+          "filename": "swg1IC59660.txt",
+          "score": 0.7359397664397532
+        },
+        {
+          "chunk_id": "doc_01634_chunk_0002",
+          "filename": "swg1IC67220.txt",
+          "score": 0.4186706768258757
+        },
+        {
+          "chunk_id": "doc_01459_chunk_0000",
+          "filename": "swg1IC52511.txt",
+          "score": 0.22819191140224626
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 435.01912500005346
+    },
+    {
+      "id": "DEV_Q021",
+      "relevant_filenames": [
+        "swg21298897.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_12209_chunk_0000",
+          "filename": "swg21330218.txt",
+          "score": 1.3823518490928266
+        },
+        {
+          "chunk_id": "doc_11808_chunk_0000",
+          "filename": "swg21298897.txt",
+          "score": 1.3652596130670536
+        },
+        {
+          "chunk_id": "doc_12675_chunk_0001",
+          "filename": "swg21384937.txt",
+          "score": 1.1039584148147092
+        },
+        {
+          "chunk_id": "doc_16009_chunk_0000",
+          "filename": "swg21574515.txt",
+          "score": 1.0046744085808137
+        },
+        {
+          "chunk_id": "doc_01857_chunk_0000",
+          "filename": "swg1IC87187.txt",
+          "score": 1.0004204285183833
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 334.8632079996605
+    },
+    {
+      "id": "TRAIN_Q436",
+      "relevant_filenames": [
+        "swg1jr47686.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_05861_chunk_0000",
+          "filename": "swg1JR54367.txt",
+          "score": 0.8599647291596789
+        },
+        {
+          "chunk_id": "doc_05545_chunk_0000",
+          "filename": "swg1JR45163.txt",
+          "score": 0.8597569438990598
+        },
+        {
+          "chunk_id": "doc_05638_chunk_0000",
+          "filename": "swg1JR48411.txt",
+          "score": 0.8476684423463797
+        },
+        {
+          "chunk_id": "doc_13240_chunk_0000",
+          "filename": "swg21416015.txt",
+          "score": 0.18314724959736733
+        },
+        {
+          "chunk_id": "doc_05613_chunk_0002",
+          "filename": "swg1JR47686.txt",
+          "score": 0.16302595821560667
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.2,
+        "NDCG@5": 0.38685280723454163
+      },
+      "latency_ms": 313.46670799985077
+    },
+    {
+      "id": "DEV_Q224",
+      "relevant_filenames": [
+        "swg21696267.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_20795_chunk_0000",
+          "filename": "swg21696267.txt",
+          "score": 1.8508170273449784
+        },
+        {
+          "chunk_id": "doc_27992_chunk_0000",
+          "filename": "swg27042922.txt",
+          "score": 1.4257422289117343
+        },
+        {
+          "chunk_id": "doc_13383_chunk_0000",
+          "filename": "swg21422185.txt",
+          "score": 1.2479333285383185
+        },
+        {
+          "chunk_id": "doc_01274_chunk_0000",
+          "filename": "swg1HE12127.txt",
+          "score": 0.8723260849343621
+        },
+        {
+          "chunk_id": "doc_22197_chunk_0000",
+          "filename": "swg21967575.txt",
+          "score": 0.4350172509356425
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 336.5040830003636
+    },
+    {
+      "id": "DEV_Q186",
+      "relevant_filenames": [
+        "swg21608744.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_04850_chunk_0000",
+          "filename": "swg1IZ50762.txt",
+          "score": 0.6822789202568019
+        },
+        {
+          "chunk_id": "doc_11583_chunk_0004",
+          "filename": "swg21273734.txt",
+          "score": 0.5796614855595819
+        },
+        {
+          "chunk_id": "doc_13608_chunk_0000",
+          "filename": "swg21432483.txt",
+          "score": 0.09803821414347771
+        },
+        {
+          "chunk_id": "doc_27008_chunk_0099",
+          "filename": "swg24039742.txt",
+          "score": -0.005829975216309189
+        },
+        {
+          "chunk_id": "doc_13758_chunk_0000",
+          "filename": "swg21441139.txt",
+          "score": -0.031434764676484594
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 411.7135000001326
+    },
+    {
+      "id": "TRAIN_Q415",
+      "relevant_filenames": [
+        "swg21501900.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_15038_chunk_0000",
+          "filename": "swg21501900.txt",
+          "score": 1.1499387277121556
+        },
+        {
+          "chunk_id": "doc_13898_chunk_0000",
+          "filename": "swg21446945.txt",
+          "score": 0.9465190660437199
+        },
+        {
+          "chunk_id": "doc_15824_chunk_0000",
+          "filename": "swg21568109.txt",
+          "score": 0.8334671984934227
+        },
+        {
+          "chunk_id": "doc_14425_chunk_0000",
+          "filename": "swg21473961.txt",
+          "score": 0.685153692147141
+        },
+        {
+          "chunk_id": "doc_14877_chunk_0000",
+          "filename": "swg21497362.txt",
+          "score": 0.5004814378385689
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 355.3114999999707
+    },
+    {
+      "id": "TRAIN_Q482",
+      "relevant_filenames": [
+        "swg21698950.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25636_chunk_0000",
+          "filename": "swg22009834.txt",
+          "score": 2.1888670891759903
+        },
+        {
+          "chunk_id": "doc_21000_chunk_0000",
+          "filename": "swg21698950.txt",
+          "score": 2.121558797811864
+        },
+        {
+          "chunk_id": "doc_24038_chunk_0004",
+          "filename": "swg21990369.txt",
+          "score": 0.15802739547686928
+        },
+        {
+          "chunk_id": "doc_12309_chunk_0000",
+          "filename": "swg21341684.txt",
+          "score": 0.15048290467818964
+        },
+        {
+          "chunk_id": "doc_02654_chunk_0001",
+          "filename": "swg1IT11555.txt",
+          "score": 0.14543515895731496
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 303.0802080002104
+    },
+    {
+      "id": "DEV_Q109",
+      "relevant_filenames": [
+        "swg21995079.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_24398_chunk_0000",
+          "filename": "swg21995079.txt",
+          "score": 2.9221872661079296
+        },
+        {
+          "chunk_id": "doc_22361_chunk_0000",
+          "filename": "swg21969672.txt",
+          "score": -0.2690019252066733
+        },
+        {
+          "chunk_id": "doc_21839_chunk_0000",
+          "filename": "swg21961734.txt",
+          "score": -0.3196879762883127
+        },
+        {
+          "chunk_id": "doc_25812_chunk_0000",
+          "filename": "swg22011695.txt",
+          "score": -0.4853318535128076
+        },
+        {
+          "chunk_id": "doc_25589_chunk_0000",
+          "filename": "swg22009250.txt",
+          "score": -0.64612196404532
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 335.9891670002071
+    },
+    {
+      "id": "TRAIN_Q493",
+      "relevant_filenames": [
+        "swg22012342.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_26209_chunk_0000",
+          "filename": "swg22015618.txt",
+          "score": 2.589432751755091
+        },
+        {
+          "chunk_id": "doc_24077_chunk_0000",
+          "filename": "swg21990816.txt",
+          "score": 2.1165141069561173
+        },
+        {
+          "chunk_id": "doc_26290_chunk_0000",
+          "filename": "swg22016162.txt",
+          "score": 1.9366685850708336
+        },
+        {
+          "chunk_id": "doc_24826_chunk_0000",
+          "filename": "swg22000852.txt",
+          "score": 1.5050224278785833
+        },
+        {
+          "chunk_id": "doc_00027_chunk_0000",
+          "filename": "ibm10717345.txt",
+          "score": 0.5436199915117468
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 390.03295800011983
+    },
+    {
+      "id": "DEV_Q074",
+      "relevant_filenames": [
+        "swg21959169.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21607_chunk_0000",
+          "filename": "swg21959169.txt",
+          "score": 2.6267717809816133
+        },
+        {
+          "chunk_id": "doc_21626_chunk_0000",
+          "filename": "swg21959305.txt",
+          "score": 2.4520305091689734
+        },
+        {
+          "chunk_id": "doc_21531_chunk_0000",
+          "filename": "swg21903439.txt",
+          "score": 1.8430478152122083
+        },
+        {
+          "chunk_id": "doc_21569_chunk_0000",
+          "filename": "swg21957802.txt",
+          "score": 1.8065179780034106
+        },
+        {
+          "chunk_id": "doc_21514_chunk_0000",
+          "filename": "swg21903245.txt",
+          "score": 1.758548177624091
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 343.29662500022096
+    },
+    {
+      "id": "TRAIN_Q583",
+      "relevant_filenames": [
+        "swg21985630.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_14355_chunk_0000",
+          "filename": "swg21469762.txt",
+          "score": 0.3365897247718498
+        },
+        {
+          "chunk_id": "doc_23668_chunk_0000",
+          "filename": "swg21985630.txt",
+          "score": 0.24405097384772967
+        },
+        {
+          "chunk_id": "doc_22534_chunk_0000",
+          "filename": "swg21972260.txt",
+          "score": 0.020582815754393233
+        },
+        {
+          "chunk_id": "doc_17121_chunk_0000",
+          "filename": "swg21613030.txt",
+          "score": -0.1766766389347772
+        },
+        {
+          "chunk_id": "doc_14017_chunk_0000",
+          "filename": "swg21451253.txt",
+          "score": -0.18721165444363325
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 417.02083300015147
+    },
+    {
+      "id": "TRAIN_Q081",
+      "relevant_filenames": [
+        "swg24042387.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_01368_chunk_0001",
+          "filename": "swg1HE12537.txt",
+          "score": 1.384301587789492
+        },
+        {
+          "chunk_id": "doc_23274_chunk_0000",
+          "filename": "swg21980994.txt",
+          "score": 1.1250216459672973
+        },
+        {
+          "chunk_id": "doc_27141_chunk_0002",
+          "filename": "swg24042387.txt",
+          "score": 0.787089867020939
+        },
+        {
+          "chunk_id": "doc_22466_chunk_0000",
+          "filename": "swg21971485.txt",
+          "score": 0.7776592236420439
+        },
+        {
+          "chunk_id": "doc_15344_chunk_0000",
+          "filename": "swg21512288.txt",
+          "score": 0.5379391664532023
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.3333333333333333,
+        "NDCG@5": 0.5
+      },
+      "latency_ms": 285.39120899995396
+    },
+    {
+      "id": "DEV_Q194",
+      "relevant_filenames": [
+        "swg21448581.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_13945_chunk_0000",
+          "filename": "swg21448581.txt",
+          "score": 2.377459812650417
+        },
+        {
+          "chunk_id": "doc_19290_chunk_0001",
+          "filename": "swg21670780.txt",
+          "score": 1.3174537886310485
+        },
+        {
+          "chunk_id": "doc_13941_chunk_0002",
+          "filename": "swg21448485.txt",
+          "score": 1.0749346306229832
+        },
+        {
+          "chunk_id": "doc_06577_chunk_0003",
+          "filename": "swg1PI13428.txt",
+          "score": 0.9730828163972307
+        },
+        {
+          "chunk_id": "doc_09816_chunk_0002",
+          "filename": "swg1PM80277.txt",
+          "score": 0.6640283779392375
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 349.2919999998776
+    },
+    {
+      "id": "DEV_Q101",
+      "relevant_filenames": [
+        "swg21957998.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_21580_chunk_0000",
+          "filename": "swg21957998.txt",
+          "score": 2.2910471758211277
+        },
+        {
+          "chunk_id": "doc_17226_chunk_0000",
+          "filename": "swg21615685.txt",
+          "score": 1.515024470410715
+        },
+        {
+          "chunk_id": "doc_21694_chunk_0000",
+          "filename": "swg21959898.txt",
+          "score": 1.3765413961244553
+        },
+        {
+          "chunk_id": "doc_25210_chunk_0000",
+          "filename": "swg22005345.txt",
+          "score": 0.7209435410495748
+        },
+        {
+          "chunk_id": "doc_11847_chunk_0000",
+          "filename": "swg21299804.txt",
+          "score": 0.7143214484331724
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 418.310209000083
+    },
+    {
+      "id": "TRAIN_Q299",
+      "relevant_filenames": [
+        "swg21138332.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_27487_chunk_0003",
+          "filename": "swg27019072.txt",
+          "score": 0.7692439534925001
+        },
+        {
+          "chunk_id": "doc_18514_chunk_0001",
+          "filename": "swg21651637.txt",
+          "score": 0.6891988375074665
+        },
+        {
+          "chunk_id": "doc_15852_chunk_0004",
+          "filename": "swg21568772.txt",
+          "score": 0.5950645099500619
+        },
+        {
+          "chunk_id": "doc_10681_chunk_0001",
+          "filename": "swg21138332.txt",
+          "score": 0.4116800817309577
+        },
+        {
+          "chunk_id": "doc_10947_chunk_0000",
+          "filename": "swg21206592.txt",
+          "score": 0.376526212926903
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.25,
+        "NDCG@5": 0.43067655807339306
+      },
+      "latency_ms": 369.49570900014805
+    },
+    {
+      "id": "TRAIN_Q541",
+      "relevant_filenames": [
+        "swg21593254.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_17300_chunk_0000",
+          "filename": "swg21617712.txt",
+          "score": 1.1850766578320582
+        },
+        {
+          "chunk_id": "doc_16544_chunk_0000",
+          "filename": "swg21593254.txt",
+          "score": 1.1511319072411976
+        },
+        {
+          "chunk_id": "doc_23571_chunk_0000",
+          "filename": "swg21984315.txt",
+          "score": 0.8483905549698282
+        },
+        {
+          "chunk_id": "doc_22189_chunk_0000",
+          "filename": "swg21967345.txt",
+          "score": 0.7377776728162823
+        },
+        {
+          "chunk_id": "doc_14910_chunk_0001",
+          "filename": "swg21498402.txt",
+          "score": 0.7324461716860982
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 273.6389159999817
+    },
+    {
+      "id": "TRAIN_Q487",
+      "relevant_filenames": [
+        "swg22008902.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_25495_chunk_0000",
+          "filename": "swg22008323.txt",
+          "score": 2.3814941431314303
+        },
+        {
+          "chunk_id": "doc_25557_chunk_0000",
+          "filename": "swg22008902.txt",
+          "score": 2.2741745906353383
+        },
+        {
+          "chunk_id": "doc_26159_chunk_0000",
+          "filename": "swg22015105.txt",
+          "score": 0.238118553679028
+        },
+        {
+          "chunk_id": "doc_26233_chunk_0000",
+          "filename": "swg22015829.txt",
+          "score": -0.03604005607633831
+        },
+        {
+          "chunk_id": "doc_00000_chunk_0000",
+          "filename": "ibm10713449.txt",
+          "score": -0.159469368465609
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 0.5,
+        "NDCG@5": 0.6309297535714575
+      },
+      "latency_ms": 318.62154200007353
+    },
+    {
+      "id": "TRAIN_Q208",
+      "relevant_filenames": [
+        "swg21568844.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_15855_chunk_0000",
+          "filename": "swg21568844.txt",
+          "score": 1.210587355905827
+        },
+        {
+          "chunk_id": "doc_23871_chunk_0000",
+          "filename": "swg21988314.txt",
+          "score": 0.8227623725107551
+        },
+        {
+          "chunk_id": "doc_09924_chunk_0000",
+          "filename": "swg1PM88407.txt",
+          "score": 0.7384875201769363
+        },
+        {
+          "chunk_id": "doc_06595_chunk_0000",
+          "filename": "swg1PI14834.txt",
+          "score": 0.6707608962547231
+        },
+        {
+          "chunk_id": "doc_07639_chunk_0000",
+          "filename": "swg1PI84660.txt",
+          "score": 0.529943410052319
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 439.65220800009774
+    },
+    {
+      "id": "TRAIN_Q414",
+      "relevant_filenames": [
+        "swg21674407.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_19486_chunk_0001",
+          "filename": "swg21674407.txt",
+          "score": 1.9678111390346285
+        },
+        {
+          "chunk_id": "doc_13468_chunk_0000",
+          "filename": "swg21426198.txt",
+          "score": 1.309187272979827
+        },
+        {
+          "chunk_id": "doc_04911_chunk_0004",
+          "filename": "swg1IZ57965.txt",
+          "score": 0.9631622488364217
+        },
+        {
+          "chunk_id": "doc_26536_chunk_0001",
+          "filename": "swg24025448.txt",
+          "score": 0.7605585229911359
+        },
+        {
+          "chunk_id": "doc_26399_chunk_0002",
+          "filename": "swg24012457.txt",
+          "score": 0.4907696685695009
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 359.9259160000656
+    },
+    {
+      "id": "TRAIN_Q063",
+      "relevant_filenames": [
+        "swg24039235.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_27045_chunk_0003",
+          "filename": "swg24040633.txt",
+          "score": 0.8149584879904738
+        },
+        {
+          "chunk_id": "doc_27063_chunk_0003",
+          "filename": "swg24041321.txt",
+          "score": 0.5423843177279313
+        },
+        {
+          "chunk_id": "doc_26856_chunk_0002",
+          "filename": "swg24036507.txt",
+          "score": 0.4343222866256691
+        },
+        {
+          "chunk_id": "doc_15272_chunk_0000",
+          "filename": "swg21508553.txt",
+          "score": 0.3444565340689678
+        },
+        {
+          "chunk_id": "doc_26886_chunk_0003",
+          "filename": "swg24037227.txt",
+          "score": 0.20967876094398685
+        }
+      ],
+      "metrics": {
+        "Hit@1": 0.0,
+        "Recall@1": 0.0,
+        "MRR@1": 0.0,
+        "NDCG@1": 0.0,
+        "Hit@5": 0.0,
+        "Recall@5": 0.0,
+        "MRR@5": 0.0,
+        "NDCG@5": 0.0
+      },
+      "latency_ms": 387.5514999999723
+    },
+    {
+      "id": "TRAIN_Q537",
+      "relevant_filenames": [
+        "swg21967958.txt"
+      ],
+      "rankings": [
+        {
+          "chunk_id": "doc_22221_chunk_0000",
+          "filename": "swg21967958.txt",
+          "score": 1.3122439179109935
+        },
+        {
+          "chunk_id": "doc_25106_chunk_0000",
+          "filename": "swg22004059.txt",
+          "score": 0.9364020695624624
+        },
+        {
+          "chunk_id": "doc_27008_chunk_0057",
+          "filename": "swg24039742.txt",
+          "score": 0.7816942671503333
+        },
+        {
+          "chunk_id": "doc_03456_chunk_0005",
+          "filename": "swg1IV38616.txt",
+          "score": 0.6288921294130148
+        },
+        {
+          "chunk_id": "doc_23615_chunk_0003",
+          "filename": "swg21984825.txt",
+          "score": 0.2828848705670571
+        }
+      ],
+      "metrics": {
+        "Hit@1": 1.0,
+        "Recall@1": 1.0,
+        "MRR@1": 1.0,
+        "NDCG@1": 1.0,
+        "Hit@5": 1.0,
+        "Recall@5": 1.0,
+        "MRR@5": 1.0,
+        "NDCG@5": 1.0
+      },
+      "latency_ms": 440.3902500002914
+    }
+  ]
+}

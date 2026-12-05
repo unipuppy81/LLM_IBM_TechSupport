@@ -1,0 +1,1094 @@
+[
+  {
+    "query_id": "TRAIN_Q324",
+    "question": "Help with Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with IBM Business Monitor (CVE-2015-0138)\n\nI need to understand details regarding Security Bulletin: A security vulnerability has been identified in WebSphere Application Server shipped with IBM Business Monitor (CVE-2015-0138). Where can I find this information?",
+    "answer": "CVEID: CVE-2015-0138 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0138]\n\nDESCRIPTION: A vulnerability in various IBM SSL/TLS implementations could allow a remote attacker to downgrade the security of certain SSL/TLS connections. An IBM SSL/TLS client implementation could accept the use of an RSA temporary key in a non-export RSA key exchange ciphersuite. This could allow a remote attacker using man-in-the-middle techniques to facilitate brute-force decryption of TLS/SSL traffic between vulnerable clients and servers. \nThis vulnerability is also known as the FREAK attack.\n\nCVSS Base Score: 4.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/#/vulnerabilities/100691 [https://exchange.xforce.ibmcloud.com/#/vulnerabilities/100691] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:N/I:P/A:N)",
+    "document_id": "doc_21151",
+    "filename": "swg21700865.txt",
+    "chunk_ids": [
+      "doc_21151_chunk_0000",
+      "doc_21151_chunk_0001"
+    ],
+    "answer_start_char": 438,
+    "answer_end_char": 1300,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_21151_chunk_0000",
+        "row_id": 80354,
+        "evidence_text": "CVEID: CVE-2015-0138 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0138]\n\nDESCRIPTION: A vulnerability in various IBM SSL/TLS implementations could allow a remote attacker to downgrade the security of certain SSL/TLS connections. An IBM SSL/TLS client implementation could accept the use of an RSA temporary key in a non-export RSA key exchange ciphersuite. This could allow a remote attacker using man-in-the-middle techniques to facilitate brute-force decryption of TLS/SSL traffic between vulnerable clients and servers. \nThis vulnerability is also known as the FREAK attack.\n\n"
+      },
+      {
+        "chunk_id": "doc_21151_chunk_0001",
+        "row_id": 80355,
+        "evidence_text": " facilitate brute-force decryption of TLS/SSL traffic between vulnerable clients and servers. \nThis vulnerability is also known as the FREAK attack.\n\nCVSS Base Score: 4.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/#/vulnerabilities/100691 [https://exchange.xforce.ibmcloud.com/#/vulnerabilities/100691] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:N/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q406",
+    "question": "Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect API Connect\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect API Connect ( CVE-2016-5548). Where can I find this information?",
+    "answer": "CVEID: CVE-2016-5548 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-5548]\nDESCRIPTION: An unspecified vulnerability related to the Libraries component could allow a remote attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 6.5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/120864 [https://exchange.xforce.ibmcloud.com/vulnerabilities/120864] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N)",
+    "document_id": "doc_25283",
+    "filename": "swg22006126.txt",
+    "chunk_ids": [
+      "doc_25283_chunk_0000",
+      "doc_25283_chunk_0001"
+    ],
+    "answer_start_char": 894,
+    "answer_end_char": 1475,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_25283_chunk_0000",
+        "row_id": 94932,
+        "evidence_text": "CVEID: CVE-2016-5548 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-5548]\nDESCRIPTION: An unspecified vulnerability related to the Libraries component could allow a remote attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 6.5\n"
+      },
+      {
+        "chunk_id": "doc_25283_chunk_0001",
+        "row_id": 94933,
+        "evidence_text": "allow a remote attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 6.5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/120864 [https://exchange.xforce.ibmcloud.com/vulnerabilities/120864] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:N/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q066",
+    "question": "Help with Action required for IIIB V9 and WMB V8 Hypervisor Editions for security vulnerabilities in Red Hat Linux\n\nI need to understand details regarding Action required for IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 for security vulnerabilities in Red Hat Linux. Where can I find this information?",
+    "answer": "IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 ship with versions of Red Hat Enterprise Linux (RHEL) Server that are vulnerable to CVE-2016-8677, CVE-2016-8678 CVE-2016-9298, CVE-2014-9915, CVE-2016-10046, CVE-2016-10047, CVE-2016-10048, CVE-2016-10049, CVE-2016-10050, CVE-2016-10051, CVE-2016-10052, CVE-2016-10053, CVE-2016-10054, CVE-2016-10055, CVE-2016-10056, CVE-2016-10057, CVE-2016-10058, CVE-2016-10059, CVE-2016-10060, CVE-2016-10061, CVE-2016-10062, CVE-2016-10063, CVE-2016-10064, CVE-2016-10065, CVE-2016-10066, CVE-2016-10067, CVE-2016-10068, CVE-2016-10069, CVE-2016-10070, CVE-2016-10071, CVE-2016-10144, CVE-2016-10145, CVE-2016-10146, CVE-2017-5506, CVE-2017-5507, CVE-2017-5508, CVE-2017-5511, CVE-2017-6498, CVE-2017-6499, CVE-2017-6500, CVE-2017-6501, CVE-2017-6502, CVE-2016-10252 and CVE-2017-6497 \n\nIBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 ship with Red Hat Enterprise Linux (RHEL) Server 6.2.",
+    "document_id": "doc_24835",
+    "filename": "swg22000947.txt",
+    "chunk_ids": [
+      "doc_24835_chunk_0000",
+      "doc_24835_chunk_0001"
+    ],
+    "answer_start_char": 401,
+    "answer_end_char": 1425,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_24835_chunk_0000",
+        "row_id": 93145,
+        "evidence_text": "IBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 ship with versions of Red Hat Enterprise Linux (RHEL) Server that are vulnerable to CVE-2016-8677, CVE-2016-8678 CVE-2016-9298, CVE-2014-9915, CVE-2016-10046, CVE-2016-10047, CVE-2016-10048, CVE-2016-10049, CVE-2016-10050, CVE-2016-10051, CVE-2016-10052, CVE-2016-10053, CVE-2016-10054, CVE-2016-10055, CVE-2016-10056, CVE-2016-10057, CVE-2016-10058, CVE-2016-10059, CVE-2016-10060, CVE-2016-10061, CVE-2016-10062, CVE-2016-10063, CVE-2016-10064, CVE-2016-10065, CVE-2016-10066, CVE-2016-10067, CVE-2016-10068, CVE-2016-10069, CVE-2016-10070, CVE-2016-10071, CVE-2016-10144, CVE-2016-10145, CVE-2016-10146, CVE-2017-5506, CVE-2017-5507, CVE-2017-5508, CVE-2017-5511, CVE-2017-6498, CVE-2017-6499, CVE-2017-6500, CVE-2017-6501, CVE-2017-6502, "
+      },
+      {
+        "chunk_id": "doc_24835_chunk_0001",
+        "row_id": 93146,
+        "evidence_text": "VE-2016-10146, CVE-2017-5506, CVE-2017-5507, CVE-2017-5508, CVE-2017-5511, CVE-2017-6498, CVE-2017-6499, CVE-2017-6500, CVE-2017-6501, CVE-2017-6502, CVE-2016-10252 and CVE-2017-6497 \n\nIBM Integration Bus Hypervisor Edition V9.0 and WebSphere Message Broker Hypervisor Edition V8.0 ship with Red Hat Enterprise Linux (RHEL) Server 6.2."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q348",
+    "question": "Why does DSM error log have errors for SQLCODE=-206 errors reported for ISAS core warehouse database?\n\nDSM error log have errors for SQLCODE=-206 errors reported for ISAS core warehouse database. How do Isolve the problem?",
+    "answer": "Run the db2updvnn command according to the db2level of your monitored database: \n\n- For DB2 V9.7 run db2updv97 [https://www.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V10.1 run db2updv10 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V10.5 run db2updv105 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V11.1 run db2updv111 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command",
+    "document_id": "doc_23522",
+    "filename": "swg21983739.txt",
+    "chunk_ids": [
+      "doc_23522_chunk_0001",
+      "doc_23522_chunk_0002"
+    ],
+    "answer_start_char": 1654,
+    "answer_end_char": 2319,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_23522_chunk_0001",
+        "row_id": 88644,
+        "evidence_text": "Run the db2updvnn command according to the db2level of your monitored database: \n\n- For DB2 V9.7 run db2updv97 [https://www.ibm.com/support/knowledgecenter/SSEPGG_9.7.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V10.1 run db2updv10 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V10.5 run db2updv105 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n"
+      },
+      {
+        "chunk_id": "doc_23522_chunk_0002",
+        "row_id": 88645,
+        "evidence_text": "nd\n- For DB2 V10.5 run db2updv105 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command\n- For DB2 V11.1 run db2updv111 [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.admin.cmd.doc/doc/r0054449.html] command"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q590",
+    "question": "Why is RPT script for secure application failing during RRT agent playback with URL Unavailable ?\n\n\n\nIn the ITCAM for Transactions, Robotic Response Time agent (t6) - the Rational Performance Tester (RPT) scripts playback is failing for specific secure applications (ones that use https). The scripts which invoke the http URLs work fine.\n\nThe TEP workspace Robotic Response Time -> Playback Status->Robotic Script Verification Point Failures shows following Event Types for the RPT Script when it fails:\n\n         Script Type                                    Event Type\n         \n         Rational Performance Tester    HTTP Return Code\n         Rational Performance Tester    Content Failure\n         Rational Performance Tester    URL Unavailable Failure\n\nWhat could be causing the https URLs to fail, and how to resolve this?",
+    "answer": "SSL (Secure Sockets Layer) and TLS (Transport Layer Security) are transport layer protocols. Ciphers implement security by providing the encryption mechanism. \n\nTLS is the new protocol. SSL protocol got up to version 3.0. In effect, TLS 1.0 is SSL 3.1. Currently, TLS versions include TLS 1.1 and 1.2. Each new version adds new features and modifies internal details. \n\nWhether the RRT agent supports TLS1.1/1.2 depends on whether the underlying JRE supports TLS 1.1/1.2. The JRE that supports the RRT agent and the JRE that supports RPT workbench must both support the same version of TLS and the same ciphers.",
+    "document_id": "doc_21717",
+    "filename": "swg21960133.txt",
+    "chunk_ids": [
+      "doc_21717_chunk_0000",
+      "doc_21717_chunk_0001"
+    ],
+    "answer_start_char": 726,
+    "answer_end_char": 1337,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_21717_chunk_0000",
+        "row_id": 82535,
+        "evidence_text": "SSL (Secure Sockets Layer) and TLS (Transport Layer Security) are transport layer protocols. Ciphers implement security by providing the encryption mechanism. \n\nTLS is the new protocol. SSL protocol got up to version 3.0. In effect, TLS 1.0 is SSL 3.1. Currently, TLS versions include TLS 1.1 and 1.2. Each new version adds new features and modifies internal details. \n\n"
+      },
+      {
+        "chunk_id": "doc_21717_chunk_0001",
+        "row_id": 82536,
+        "evidence_text": ". In effect, TLS 1.0 is SSL 3.1. Currently, TLS versions include TLS 1.1 and 1.2. Each new version adds new features and modifies internal details. \n\nWhether the RRT agent supports TLS1.1/1.2 depends on whether the underlying JRE supports TLS 1.1/1.2. The JRE that supports the RRT agent and the JRE that supports RPT workbench must both support the same version of TLS and the same ciphers."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q039",
+    "question": "How to remove the default -Xcompressedrefs from my WebSphere Application Server\n\nMy understanding is that for performance reasons, the WebSphere Application server on 64bit JVMs is, by default, using compressed references (-Xcompressedrefs). Due to native OutOfMemory error, I would like to remove that default, so there is no such limitation imposed on my native memory size.",
+    "answer": "To avoid this problem, the generic JVM argument [http://www-01.ibm.com/support/docview.wss?uid=swg21417365] -Xgc:preferredHeapBase=<address> [http://publib.boulder.ibm.com/infocenter/javasdk/v6r0/topic/com.ibm.java.doc.diagnostics.60/diag/understanding/mm_compressed_references.html] can be used to ensure the Java heap is allocated above the 4GB address space. This will leave more room for the Class Pointer and Monitor/Lock memory.",
+    "document_id": "doc_18833",
+    "filename": "swg21660890.txt",
+    "chunk_ids": [
+      "doc_18833_chunk_0003",
+      "doc_18833_chunk_0004"
+    ],
+    "answer_start_char": 3928,
+    "answer_end_char": 4362,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_18833_chunk_0003",
+        "row_id": 72192,
+        "evidence_text": "To avoid this problem, the generic JVM argument [http://www-01.ibm.com/support/docview.wss?uid=swg21417365] -Xgc:preferredHeapBase=<address> [http://publib.boulder.ibm.com/infocenter/javasdk/v6r0/topic/com.ibm.java.doc.diagnostics.60/diag/understanding/mm_compressed_references.html] can be used to ensure the Java heap is allocated above the 4GB address space. "
+      },
+      {
+        "chunk_id": "doc_18833_chunk_0004",
+        "row_id": 72193,
+        "evidence_text": "va.doc.diagnostics.60/diag/understanding/mm_compressed_references.html] can be used to ensure the Java heap is allocated above the 4GB address space. This will leave more room for the Class Pointer and Monitor/Lock memory."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q048",
+    "question": "How to change the maximun string length for properties in ACCE\n\n\n\nHI I am trying to change the maximum string length in ACCE like we will do in FEM but in the more Tab I am not seeing the option\n\nPlease guide me",
+    "answer": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save",
+    "document_id": "doc_20778",
+    "filename": "swg21696083.txt",
+    "chunk_ids": [
+      "doc_20778_chunk_0000",
+      "doc_20778_chunk_0001"
+    ],
+    "answer_start_char": 710,
+    "answer_end_char": 1296,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20778_chunk_0000",
+        "row_id": 78888,
+        "evidence_text": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n"
+      },
+      {
+        "chunk_id": "doc_20778_chunk_0001",
+        "row_id": 78889,
+        "evidence_text": "y definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q198",
+    "question": "Help with Security Bulletin: IBM API Connect is affected by Node.js tough-cookie module vulnerability to a denial of service (CVE-2016-1000232)\n\nI need to understand details regarding Security Bulletin: IBM API Connect is affected by Node.js tough-cookie module vulnerability to a denial of service (CVE-2016-1000232). Where can I find this information?",
+    "answer": "CVEID:CVE-2016-1000232 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000232]\nDESCRIPTION:Node.js tough-cookie module is vulnerable to a denial of service, caused by a regular expression error. By using a sufficiently large HTTP request Cookie header, a remote attacker could exploit this vulnerability to cause the application to consume an overly large amount of CPU resources.\nCVSS Base Score: 5.3\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/119038 [https://exchange.xforce.ibmcloud.com/vulnerabilities/119038]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L)\n\nAFFECTED PRODUCTS AND VERSIONS\n \n\nAffected API Connect Affected Versions IBM API Connect 5.0.6.0-5.0.6.5 IBM API Connect 5.0.7.0-5.0.7.2 IBM API Connect 5.0.8.0",
+    "document_id": "doc_25942",
+    "filename": "swg22013088.txt",
+    "chunk_ids": [
+      "doc_25942_chunk_0000",
+      "doc_25942_chunk_0001"
+    ],
+    "answer_start_char": 570,
+    "answer_end_char": 1406,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_25942_chunk_0000",
+        "row_id": 97502,
+        "evidence_text": "CVEID:CVE-2016-1000232 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-1000232]\nDESCRIPTION:Node.js tough-cookie module is vulnerable to a denial of service, caused by a regular expression error. By using a sufficiently large HTTP request Cookie header, a remote attacker could exploit this vulnerability to cause the application to consume an overly large amount of CPU resources.\nCVSS Base Score: 5.3\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/119038 [https://exchange.xforce.ibmcloud.com/vulnerabilities/119038]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L)\n\n"
+      },
+      {
+        "chunk_id": "doc_25942_chunk_0001",
+        "row_id": 97503,
+        "evidence_text": "ud.com/vulnerabilities/119038]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:L)\n\nAFFECTED PRODUCTS AND VERSIONS\n \n\nAffected API Connect Affected Versions IBM API Connect 5.0.6.0-5.0.6.5 IBM API Connect 5.0.7.0-5.0.7.2 IBM API Connect 5.0.8.0"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q027",
+    "question": "How to create batches for bulk upload\n\n\n\nI am new in datacap 9.0 .I just started developing with datacap studio and currently I have learned  to recognize, capture and export the data into filenet.\n\nNow I want to Create batches of image or pdf files so that I can process images and pdf .\n\n \n\nAs per requirement client is sharing document at one shared location.I need to pickup all the documnets from shared location. For creating batches which tool I should use? how it works?\n\n \n\nCan anyone help how I proceed with this.\n\n \n\nRegards,\n\nChhaya Sahu",
+    "answer": "Set skipsamebatch for VScan tasks  1. Run Rulerunner Manager. \n 2. On the Rulerunner tab, stop the service. \n 3. On the Rulerunner Login tab, click Connect. \n 4. On the Workflow tab, expand the hierarchy on the right and highlight VScan. \n 5. In the Settings section in the lower right, set skipsamebatch to 1. \n 6. Highlight the line labeled <dbs> above VScan in the thread hierarchy. \n 7. Set skipsamebatch to 1 there also. \n 8. Click Save, then go back to the Rulerunner tab and start the service.",
+    "document_id": "doc_17321",
+    "filename": "swg21618564.txt",
+    "chunk_ids": [
+      "doc_17321_chunk_0000",
+      "doc_17321_chunk_0001"
+    ],
+    "answer_start_char": 806,
+    "answer_end_char": 1306,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17321_chunk_0000",
+        "row_id": 67359,
+        "evidence_text": "Set skipsamebatch for VScan tasks  1. Run Rulerunner Manager. \n 2. On the Rulerunner tab, stop the service. \n 3. On the Rulerunner Login tab, click Connect. \n 4. On the Workflow tab, expand the hierarchy on the right and highlight VScan. \n 5. In the Settings section in the lower right, set skipsamebatch to 1. \n 6. Highlight the line labeled <dbs> above VScan in the thread hierarchy. \n 7. Set skipsamebatch to 1 there also. \n"
+      },
+      {
+        "chunk_id": "doc_17321_chunk_0001",
+        "row_id": 67360,
+        "evidence_text": "er right, set skipsamebatch to 1. \n 6. Highlight the line labeled <dbs> above VScan in the thread hierarchy. \n 7. Set skipsamebatch to 1 there also. \n 8. Click Save, then go back to the Rulerunner tab and start the service."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q321",
+    "question": "Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect API Connect\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect API Connect (CVE-2017-10115, CVE-2017-10116). Where can I find this information?",
+    "answer": "CVEID: CVE-2017-10115 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10115]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit JCE component could allow an unauthenticated attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 7.5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/128876 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128876] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N) \n\nCVEID: CVE-2017-10116 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10116]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit Security component could allow an unauthenticated attacker to take control of the system.\nCVSS Base Score: 8.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/128877 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128877] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H)",
+    "document_id": "doc_25503",
+    "filename": "swg22008382.txt",
+    "chunk_ids": [
+      "doc_25503_chunk_0000",
+      "doc_25503_chunk_0001"
+    ],
+    "answer_start_char": 345,
+    "answer_end_char": 1559,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_25503_chunk_0000",
+        "row_id": 95827,
+        "evidence_text": "CVEID: CVE-2017-10115 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10115]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit JCE component could allow an unauthenticated attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 7.5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/128876 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128876] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N) \n\n"
+      },
+      {
+        "chunk_id": "doc_25503_chunk_0001",
+        "row_id": 95828,
+        "evidence_text": ".com/vulnerabilities/128876] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N) \n\nCVEID: CVE-2017-10116 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10116]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit Security component could allow an unauthenticated attacker to take control of the system.\nCVSS Base Score: 8.3\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/128877 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128877] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:H/PR:N/UI:R/S:C/C:H/I:H/A:H)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q038",
+    "question": "We want to backout the Cognos component of Business Monitor to a previous version. What do we have to take care of?\n\nWe want to backout the Cognos component of Business Monitor to a previous version. What do we have to take care of?",
+    "answer": "Stop the Cognos service and ensure that Cognos Configuration is not running. \n 2. When setting up the configuration of a newly installed Cognos BI environment, it is important to note that if you configure the new installation against the original content store, it is permanently upgraded to the new version and can no longer be used in the original environment. As a result, always create a backup of the content store prior to upgrading.\n    If a roll back to the original version is required, you can simply restore the backup. However, any work done after the content store has been upgraded (reports, models, security, etc...) to the new version will be lost, as all of this information is saved in the content store.\n    If you try to revert back to an earlier environment configured against the upgraded content store, you will get an error similar to the one below:\n    CM-CFG-5027 Unable to upgrade the content store to the to the version N that is compatible with this version of Content Manager. The current version of the content store is M. \n 3. Also, please refer to the notes on the fix pack which would include perquisites on Backup/Restore of content store and also other requirements. \n 4. For versions 8 - 10.2.1: In the <cognos_install>/uninstall/backup directory there will be a list of date stamped folders with the applied fix packs and/or interim fixes. \n    For versions 10.2.1 FP1 and above: This is stored in the <cognos_install>/bkp directory \n 5. Go into the folders and check the cmplst.txt file and check for the correct version to revert to. \n 6. Once the correct version is found, copy the contents of the whole folder and paste it at the <cognos_install> level, which will overwrite the files applied by fix pack or interim fix update. \n 7. Start the Cognos service.",
+    "document_id": "doc_12299",
+    "filename": "swg21341204.txt",
+    "chunk_ids": [
+      "doc_12299_chunk_0001",
+      "doc_12299_chunk_0002"
+    ],
+    "answer_start_char": 1176,
+    "answer_end_char": 2977,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_12299_chunk_0001",
+        "row_id": 51363,
+        "evidence_text": "Stop the Cognos service and ensure that Cognos Configuration is not running. \n 2. When setting up the configuration of a newly installed Cognos BI environment, it is important to note that if you configure the new installation against the original content store, it is permanently upgraded to the new version and can no longer be used in the original environment. As a result, always create a backup of the content store prior to upgrading.\n    If a roll back to the original version is required, you can simply restore the backup. However, any work done after the content store has been upgraded (reports, models, security, etc...) to the new version will be lost, as all of this information is saved in the content store.\n    If you try to revert back to an earlier environment configured against the upgraded content store, you will get an error similar to the one below:\n    CM-CFG-5027 Unable to upgrade the content store to the to the version N that is compatible with this version of Content Manager. The current version of the content store is M. \n"
+      },
+      {
+        "chunk_id": "doc_12299_chunk_0002",
+        "row_id": 51364,
+        "evidence_text": "de the content store to the to the version N that is compatible with this version of Content Manager. The current version of the content store is M. \n 3. Also, please refer to the notes on the fix pack which would include perquisites on Backup/Restore of content store and also other requirements. \n 4. For versions 8 - 10.2.1: In the <cognos_install>/uninstall/backup directory there will be a list of date stamped folders with the applied fix packs and/or interim fixes. \n    For versions 10.2.1 FP1 and above: This is stored in the <cognos_install>/bkp directory \n 5. Go into the folders and check the cmplst.txt file and check for the correct version to revert to. \n 6. Once the correct version is found, copy the contents of the whole folder and paste it at the <cognos_install> level, which will overwrite the files applied by fix pack or interim fix update. \n 7. Start the Cognos service."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q312",
+    "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM Image Construction and Composition Tool (CVE-2015-0410 and CVE-2014-6593).\" Where can I find this information?",
+    "answer": "CVEID: CVE-2015-0410 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0410]\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2014-6593 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6593]\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100153] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)",
+    "document_id": "doc_21888",
+    "filename": "swg21962370.txt",
+    "chunk_ids": [
+      "doc_21888_chunk_0000",
+      "doc_21888_chunk_0001"
+    ],
+    "answer_start_char": 463,
+    "answer_end_char": 1462,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_21888_chunk_0000",
+        "row_id": 83151,
+        "evidence_text": "CVEID: CVE-2015-0410 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0410]\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\n"
+      },
+      {
+        "chunk_id": "doc_21888_chunk_0001",
+        "row_id": 83152,
+        "evidence_text": "ge.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2014-6593 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6593]\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100153] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q525",
+    "question": "Can I change the ITCAM J2EE Agent Monitoring Level via the TEPS in version 7.1.1?\n\n\n\nIn the 7.1 version of the J2EE agent I could use the Agent Configuration to change the Monitoring Level for the agent- https://www.ibm.com/support/knowledgecenter/en/SS3JRN_7.2.0/com.ibm.itcamfapps_ad.doc_72/J2EE_agent_tema_install_guide/step10.html\n\nSo how can I change the Monitoring Level in the 7.1.1 agent?",
+    "answer": "In the older release of the J2EE agent (v6.2 FP6), there was an option to specify the Monitoring Level, Sampling Rate and other parameters (threshold values, time intervals, etc..) during the configuration phase of the agent itself. This is now not possible in the new J2EE agent v7.1.1.0.0 configuration panels as these options are not available anymore. \n\nThe default values for the Monitoring Level and the Sampling Rate are L1 and 2% respectively. If you want to change these default values permanently, then please make these changes.\n\nIn the $ITM_HOME/config (Unix) dir or %ITM_HOME%\\TMAITM6 (Windows), you will find the <hostname>_yj.xml file. Make a copy of this file, then stop the agent and make changes to the parameters (see screenshot below) in the file. Save file, restart the agent. The new values will now be accepted in the agent. If you are deploying a new Weblogic application, stop the agent, modify the <hostname>_yj_<wls_instance>.xml file then restart the agent again.",
+    "document_id": "doc_21102",
+    "filename": "swg21700308.txt",
+    "chunk_ids": [
+      "doc_21102_chunk_0000",
+      "doc_21102_chunk_0001"
+    ],
+    "answer_start_char": 414,
+    "answer_end_char": 1405,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_21102_chunk_0000",
+        "row_id": 80152,
+        "evidence_text": "In the older release of the J2EE agent (v6.2 FP6), there was an option to specify the Monitoring Level, Sampling Rate and other parameters (threshold values, time intervals, etc..) during the configuration phase of the agent itself. This is now not possible in the new J2EE agent v7.1.1.0.0 configuration panels as these options are not available anymore. \n\nThe default values for the Monitoring Level and the Sampling Rate are L1 and 2% respectively. If you want to change these default values permanently, then please make these changes.\n\n"
+      },
+      {
+        "chunk_id": "doc_21102_chunk_0001",
+        "row_id": 80153,
+        "evidence_text": "ring Level and the Sampling Rate are L1 and 2% respectively. If you want to change these default values permanently, then please make these changes.\n\nIn the $ITM_HOME/config (Unix) dir or %ITM_HOME%\\TMAITM6 (Windows), you will find the <hostname>_yj.xml file. Make a copy of this file, then stop the agent and make changes to the parameters (see screenshot below) in the file. Save file, restart the agent. The new values will now be accepted in the agent. If you are deploying a new Weblogic application, stop the agent, modify the <hostname>_yj_<wls_instance>.xml file then restart the agent again."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q009",
+    "question": "Unable to locate the More tab of Document class - Property definition tab - property template configuration to update Is Required setting.\n\nUnable to locate the More tab of Document class - Property definition tab - property template configuration to update Is Required setting. Environment is running on Content Engine 5.2.0.3.",
+    "answer": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save",
+    "document_id": "doc_20778",
+    "filename": "swg21696083.txt",
+    "chunk_ids": [
+      "doc_20778_chunk_0000",
+      "doc_20778_chunk_0001"
+    ],
+    "answer_start_char": 710,
+    "answer_end_char": 1296,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20778_chunk_0000",
+        "row_id": 78888,
+        "evidence_text": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n"
+      },
+      {
+        "chunk_id": "doc_20778_chunk_0001",
+        "row_id": 78889,
+        "evidence_text": "y definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q572",
+    "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect IBM WebSphere MQ (CVE-2016-0475)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect IBM WebSphere MQ (CVE-2016-0475). Where can I find this information?",
+    "answer": "CVEID: CVE-2016-0475 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-0475]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE Java SE Embedded and Jrockit related to the Libraries component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 5.8\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/109946 [https://exchange.xforce.ibmcloud.com/vulnerabilities/109946] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:P/I:P/A:N)",
+    "document_id": "doc_22940",
+    "filename": "swg21976896.txt",
+    "chunk_ids": [
+      "doc_22940_chunk_0001",
+      "doc_22940_chunk_0002"
+    ],
+    "answer_start_char": 1786,
+    "answer_end_char": 2351,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_22940_chunk_0001",
+        "row_id": 86795,
+        "evidence_text": "CVEID: CVE-2016-0475 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-0475]\nDESCRIPTION: An unspecified vulnerability in Oracle Java SE Java SE Embedded and Jrockit related to the Libraries component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 5.8\n"
+      },
+      {
+        "chunk_id": "doc_22940_chunk_0002",
+        "row_id": 86796,
+        "evidence_text": "kit related to the Libraries component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 5.8\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/109946 [https://exchange.xforce.ibmcloud.com/vulnerabilities/109946] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:N/C:P/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q595",
+    "question": "How can I configure a DataPower MQ client to use mutual authentication with SSL?\n\nI am looking to setup a DataPower MQ Client to use SSL in mutual authentication mode with a Remote WebSphere MQ Manager.",
+    "answer": "The following three steps are necessary to make sure that the SSL configurations for the Remote MQ Server is correctly working. Refer to IBM WebSphere MQ product manuals to configure MQ environment to work in SSL mutual authentication mode.\n\n\n 1. Configure WebSphere MQ Queue Manager (Remote MQ Server) to use SSL authentication (SSLCAUTH as \"required\") using URL: http://publib.boulder.ibm.com/infocenter/wmqv7/v7r0/topic/com.ibm.mq.explorer.doc/e_ssl.htm [http://publib.boulder.ibm.com/infocenter/wmqv7/v7r0/topic/com.ibm.mq.explorer.doc/e_ssl.htm]. \n 2. Configure WebSphere MQ Client to use SSL authentication. \n 3. Verify that WebSphere MQ Client can PUT/GET message(s) using application programs such as amqsputc and amqsgetc with MQ Queue Manager in SSL mutual authentication mode.",
+    "document_id": "doc_11433",
+    "filename": "swg21260155.txt",
+    "chunk_ids": [
+      "doc_11433_chunk_0001",
+      "doc_11433_chunk_0002"
+    ],
+    "answer_start_char": 1640,
+    "answer_end_char": 2427,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_11433_chunk_0001",
+        "row_id": 48071,
+        "evidence_text": "The following three steps are necessary to make sure that the SSL configurations for the Remote MQ Server is correctly working. Refer to IBM WebSphere MQ product manuals to configure MQ environment to work in SSL mutual authentication mode.\n\n\n"
+      },
+      {
+        "chunk_id": "doc_11433_chunk_0002",
+        "row_id": 48072,
+        "evidence_text": "te MQ Server is correctly working. Refer to IBM WebSphere MQ product manuals to configure MQ environment to work in SSL mutual authentication mode.\n\n\n 1. Configure WebSphere MQ Queue Manager (Remote MQ Server) to use SSL authentication (SSLCAUTH as \"required\") using URL: http://publib.boulder.ibm.com/infocenter/wmqv7/v7r0/topic/com.ibm.mq.explorer.doc/e_ssl.htm [http://publib.boulder.ibm.com/infocenter/wmqv7/v7r0/topic/com.ibm.mq.explorer.doc/e_ssl.htm]. \n 2. Configure WebSphere MQ Client to use SSL authentication. \n 3. Verify that WebSphere MQ Client can PUT/GET message(s) using application programs such as amqsputc and amqsgetc with MQ Queue Manager in SSL mutual authentication mode."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q206",
+    "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java SDK affect IBM OS Images for Red Hat Linux Systems and AIX (CVE-2015-0410 and CVE-2014-6593)\" Where can I find this information?",
+    "answer": "CVEID: CVE-2015-0410 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0410]\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2014-6593 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6593]\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100153] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)",
+    "document_id": "doc_21902",
+    "filename": "swg21962588.txt",
+    "chunk_ids": [
+      "doc_21902_chunk_0000",
+      "doc_21902_chunk_0001"
+    ],
+    "answer_start_char": 471,
+    "answer_end_char": 1470,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_21902_chunk_0000",
+        "row_id": 83198,
+        "evidence_text": "CVEID: CVE-2015-0410 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0410]\nDESCRIPTION: An unspecified vulnerability related to the Security component could allow a remote attacker to cause a denial of service.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100151 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\n"
+      },
+      {
+        "chunk_id": "doc_21902_chunk_0001",
+        "row_id": 83199,
+        "evidence_text": "ge.xforce.ibmcloud.com/vulnerabilities/100151] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2014-6593 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-6593]\nDESCRIPTION: An unspecified vulnerability related to the JSSE component has partial confidentiality impact, partial integrity impact, and no availability impact.\nCVSS Base Score: 4\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/100153 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100153] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:H/Au:N/C:P/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q492",
+    "question": "Help with Security Bulletin: Malformed client flows abend MQTT channel (CVE-2015-4943, CVE-2015-4941, CVE-2015-4942)\n\nI need to understand details regarding Security Bulletin: Malformed client flows abend MQTT channel (CVE-2015-4943, CVE-2015-4941, CVE-2015-4942). Where can I find this information?",
+    "answer": "CVEID: CVE-2015-4943 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4943]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service using a sequence of connect and disconnects which will have to be restarted.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104516 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104516] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)\nCVEID: CVE-2015-4941 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4941]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104514 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104514] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2015-4942 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4942]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service using a sequence of connect and disconnects which will have to be restarted.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104515 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104515] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)",
+    "document_id": "doc_22505",
+    "filename": "swg21972012.txt",
+    "chunk_ids": [
+      "doc_22505_chunk_0000",
+      "doc_22505_chunk_0001"
+    ],
+    "answer_start_char": 333,
+    "answer_end_char": 1852,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_22505_chunk_0000",
+        "row_id": 85291,
+        "evidence_text": "CVEID: CVE-2015-4943 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4943]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service using a sequence of connect and disconnects which will have to be restarted.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104516 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104516] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)\nCVEID: CVE-2015-4941 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4941]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\n"
+      },
+      {
+        "chunk_id": "doc_22505_chunk_0001",
+        "row_id": 85292,
+        "evidence_text": ": IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104514 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104514] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P) \n\nCVEID: CVE-2015-4942 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4942]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service using a sequence of connect and disconnects which will have to be restarted.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104515 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104515] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q209",
+    "question": "How to change the maximum string length for properties in FileNet Administration Console for Content Engine (ACCE)\n\nI am trying to change the maximum string length in ACCE like we do in FileNet Enterprise Manager, but in the more Tab, I am not seeing the option. In this case, how can I change it?",
+    "answer": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save",
+    "document_id": "doc_20778",
+    "filename": "swg21696083.txt",
+    "chunk_ids": [
+      "doc_20778_chunk_0000",
+      "doc_20778_chunk_0001"
+    ],
+    "answer_start_char": 710,
+    "answer_end_char": 1296,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20778_chunk_0000",
+        "row_id": 78888,
+        "evidence_text": "Follow the below steps to update the property definition properties on ACCE: \n\n\n\n\n 1. Launch ACCE \n 2. Expand the object stores folder and click the object store to open the Object store tab \n 3. Expand the Data Design folder and Classes folder. Click the document class to open Document Class tab \n 4. From Properties tab, open Property Definitions drop down and select the property definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n"
+      },
+      {
+        "chunk_id": "doc_20778_chunk_0001",
+        "row_id": 78889,
+        "evidence_text": "y definition you want to modify \n 5. ACCE will open that property definition in a new Properties tab \n 6. Modify the property definition as required \n 7. Go back to the Class Definition tab and click Save"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q365",
+    "question": "Help with Security Bulletin: Multiple vulnerabilities in Node.js affect IBM API Connect (CVE-2017-1000381, CVE-2017-11499)\n\nI need to understand details regarding Security Bulletin: Multiple vulnerabilities in Node.js affect IBM API Connect (CVE-2017-1000381, CVE-2017-11499). Where can I find this information?",
+    "answer": "CVEID:CVE-2017-1000381 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000381]\nDESCRIPTION:c-ares could allow a remote attacker to obtain sensitive information, caused by an out-of-bounds read in the ares_parse_naptr_reply() function when parsing NAPTR responses. By sending specially crafted DNS response packet, an attacker could exploit this vulnerability to read memory outside of the given input buffer and cause a denial of service.\nCVSS Base Score: 6.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128625 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128625]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L)\n\nCVEID:CVE-2017-11499 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-11499]\nDESCRIPTION:Node.js is vulnerable to a denial of service, caused by a flaw related to constant HashTable seeds. A remote attacker could exploit this vulnerability to flood the hash and cause a denial of service.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/129465 [https://exchange.xforce.ibmcloud.com/vulnerabilities/129465]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H)",
+    "document_id": "doc_25654",
+    "filename": "swg22009964.txt",
+    "chunk_ids": [
+      "doc_25654_chunk_0000",
+      "doc_25654_chunk_0001"
+    ],
+    "answer_start_char": 330,
+    "answer_end_char": 1644,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_25654_chunk_0000",
+        "row_id": 96413,
+        "evidence_text": "CVEID:CVE-2017-1000381 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-1000381]\nDESCRIPTION:c-ares could allow a remote attacker to obtain sensitive information, caused by an out-of-bounds read in the ares_parse_naptr_reply() function when parsing NAPTR responses. By sending specially crafted DNS response packet, an attacker could exploit this vulnerability to read memory outside of the given input buffer and cause a denial of service.\nCVSS Base Score: 6.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128625 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128625]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L)\n\n"
+      },
+      {
+        "chunk_id": "doc_25654_chunk_0001",
+        "row_id": 96414,
+        "evidence_text": "ud.com/vulnerabilities/128625]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:L)\n\nCVEID:CVE-2017-11499 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-11499]\nDESCRIPTION:Node.js is vulnerable to a denial of service, caused by a flaw related to constant HashTable seeds. A remote attacker could exploit this vulnerability to flood the hash and cause a denial of service.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/129465 [https://exchange.xforce.ibmcloud.com/vulnerabilities/129465]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q393",
+    "question": "How do I change the default 'fit content by' behaviour of Daeja viewer in IBM Content Navigator, to fit content by height or width?\n\nHow do I change the default 'fit content by' behaviour of Daeja viewer in IBM Content Navigator, to fit content by height or width?",
+    "answer": "In Content Navigator v2.0.2 \n\nIn the ..navigator.war/applets/filenetViewer_properties.jsp file, set the value of the parameter 'scale' as follows \n\nTo fit content by width, specify - scale: \"ftow\",\nTo fit content by height, specify - scale: \"ftoh\",\n\nHere's another way to modify the behaviour: \n\n * make the same changes above to the filenetViewer_properties.jsp under ECMClient\\configure\\explodedformat\\navigator\\applets folder. \n * Rebuild and redeploy the ear file. \n * Restart the application server\n\n\nSave the changes and they should get picked up when the viewer is re-launched.  \n\nIn Content Navigator v2.0.3 \n\nThe same parameter-value pair mentioned above can be added in the Additional Settings section of the Daeja ViewONE panel, of the admin desktop. Add the parameter-value pair to the Additional Settings section of \n\n * the Professional tab for modifying the behaviour of the Daeja Professional viewer \n * the Virtual tab for modifying the behaviour of the Daeja Virtual viewer.\n\n\nClick New in the Additional Settings section to add the parameter-value pair. Save the changes and they should get picked up when the viewer is re-launched.",
+    "document_id": "doc_19523",
+    "filename": "swg21674924.txt",
+    "chunk_ids": [
+      "doc_19523_chunk_0000",
+      "doc_19523_chunk_0001"
+    ],
+    "answer_start_char": 423,
+    "answer_end_char": 1574,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_19523_chunk_0000",
+        "row_id": 74541,
+        "evidence_text": "In Content Navigator v2.0.2 \n\nIn the ..navigator.war/applets/filenetViewer_properties.jsp file, set the value of the parameter 'scale' as follows \n\nTo fit content by width, specify - scale: \"ftow\",\nTo fit content by height, specify - scale: \"ftoh\",\n\nHere's another way to modify the behaviour: \n\n * make the same changes above to the filenetViewer_properties.jsp under ECMClient\\configure\\explodedformat\\navigator\\applets folder. \n * Rebuild and redeploy the ear file. \n * Restart the application server\n\n\nSave the changes and they should get picked up when the viewer is re-launched.  \n\nIn Content Navigator v2.0.3 \n\n"
+      },
+      {
+        "chunk_id": "doc_19523_chunk_0001",
+        "row_id": 74542,
+        "evidence_text": " \n * Restart the application server\n\n\nSave the changes and they should get picked up when the viewer is re-launched.  \n\nIn Content Navigator v2.0.3 \n\nThe same parameter-value pair mentioned above can be added in the Additional Settings section of the Daeja ViewONE panel, of the admin desktop. Add the parameter-value pair to the Additional Settings section of \n\n * the Professional tab for modifying the behaviour of the Daeja Professional viewer \n * the Virtual tab for modifying the behaviour of the Daeja Virtual viewer.\n\n\nClick New in the Additional Settings section to add the parameter-value pair. Save the changes and they should get picked up when the viewer is re-launched."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q007",
+    "question": "Why do I get an exception when calling MQ after migrating my BPM environment (2035 MQRC_NOT_AUTHORIZED) ?\n\n\n\nWe migrated our BPM environment from V8.0 to 8.5.7. When we attempt to call the MQ service we are getting the following exception:\n\n     [10/16/17 13:50:05:273 AST] 0000026d SystemOut     O\n     com.ibm.msg.client.jms.DetailedJMSSecurityException: JMSWMQ2013: The\n     security authentication was not valid that was supplied for QueueManager\n     'QM1' with connection mode 'Client' and host name 'MQ1(1414)'.\n     Please check if the supplied username and password are correct on the\n     QueueManager to which you are connecting.\n     ...\n     Caused by: com.ibm.mq.MQException: JMSCMQ0001: WebSphere MQ call failed\n     with compcode '2' ('MQCC_FAILED') reason '2035' ('MQRC_NOT_AUTHORIZED').\n      at\n     com.ibm.msg.client.wmq.common.internal.Reason.createException(Reason.jav\n     a:204)\n      ... 162 more\n\nThe same MQ service is working fine in the old BPM environment. User name and password configured for the queue is correct. However, when we check the MQ logs, we observing the username is not used, instead the sys admin user seems to be used.",
+    "answer": "Default component-managed authentication alias for outbound connections \n\nFor cases where it is impractical to change the application to use container-managed security, or to change it to supply a username and password directly on the createConnection call, it is possible to supply a default. \n\nThis default is called the \"component-managed authentication alias\" and cannot be configured via the administrative console (since WebSphere Application Server Version 7.0 when it was removed from the panels MQ connection factories). The below scripting samples show how to configure it using wsadmin: \n\n * JACL:\n   wsadmin>set cell [ $AdminConfig getid \"/Cell:mycell\" ]\n   \n   mycell(cells/mycell|cell.xml#Cell_1)\n   \n   wsadmin>$AdminTask listWMQConnectionFactories $cell\n   \n   MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)\n   \n   wsadmin>$AdminTask modifyWMQConnectionFactory MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104) { -componentAuthAlias myalias }\n   \n   MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104) \n * Jython:\n   wsadmin>cell = AdminConfig.getid(\"/Cell:mycell\")\n   \n   wsadmin>AdminTask.listWMQConnectionFactories(cell)\n   \n   'MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)'\n   \n   wsadmin>AdminTask.modifyWMQConnectionFactory('MyCF(cells/mycell|resos urces.xml#MQConnectionFactory_1247500675104)', \"-componentAuthAlias myalias\")\n   \n   'MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)'",
+    "document_id": "doc_17912",
+    "filename": "swg21636093.txt",
+    "chunk_ids": [
+      "doc_17912_chunk_0008",
+      "doc_17912_chunk_0009"
+    ],
+    "answer_start_char": 8018,
+    "answer_end_char": 9516,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17912_chunk_0008",
+        "row_id": 69235,
+        "evidence_text": "Default component-managed authentication alias for outbound connections \n\nFor cases where it is impractical to change the application to use container-managed security, or to change it to supply a username and password directly on the createConnection call, it is possible to supply a default. \n\nThis default is called the \"component-managed authentication alias\" and cannot be configured via the administrative console (since WebSphere Application Server Version 7.0 when it was removed from the panels MQ connection factories). The below scripting samples show how to configure it using wsadmin: \n\n"
+      },
+      {
+        "chunk_id": "doc_17912_chunk_0009",
+        "row_id": 69236,
+        "evidence_text": "erver Version 7.0 when it was removed from the panels MQ connection factories). The below scripting samples show how to configure it using wsadmin: \n\n * JACL:\n   wsadmin>set cell [ $AdminConfig getid \"/Cell:mycell\" ]\n   \n   mycell(cells/mycell|cell.xml#Cell_1)\n   \n   wsadmin>$AdminTask listWMQConnectionFactories $cell\n   \n   MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)\n   \n   wsadmin>$AdminTask modifyWMQConnectionFactory MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104) { -componentAuthAlias myalias }\n   \n   MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104) \n * Jython:\n   wsadmin>cell = AdminConfig.getid(\"/Cell:mycell\")\n   \n   wsadmin>AdminTask.listWMQConnectionFactories(cell)\n   \n   'MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)'\n   \n   wsadmin>AdminTask.modifyWMQConnectionFactory('MyCF(cells/mycell|resos urces.xml#MQConnectionFactory_1247500675104)', \"-componentAuthAlias myalias\")\n   \n   'MyCF(cells/mycell|resources.xml#MQConnectionFactory_1247500675104)'"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q533",
+    "question": "Help with Security Bulletin: Malformed client flows abend MQTT channel (CVE-2015-4941)\n\nHelp with Security Bulletin: Malformed client flows abend MQTT channel (CVE-2015-4941)",
+    "answer": "CVEID: CVE-2015-4941 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4941]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104514 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104514] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)",
+    "document_id": "doc_22505",
+    "filename": "swg21972012.txt",
+    "chunk_ids": [
+      "doc_22505_chunk_0000",
+      "doc_22505_chunk_0001"
+    ],
+    "answer_start_char": 846,
+    "answer_end_char": 1337,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_22505_chunk_0000",
+        "row_id": 85291,
+        "evidence_text": "CVEID: CVE-2015-4941 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-4941]\nDESCRIPTION: IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\n"
+      },
+      {
+        "chunk_id": "doc_22505_chunk_0001",
+        "row_id": 85292,
+        "evidence_text": ": IBM WebSphere MQ could allow a remote attacker to crash the MQXR service due to incorrect handling of abbreviated TLS handshake.\nCVSS Base Score: 5\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/104514 [https://exchange.xforce.ibmcloud.com/vulnerabilities/104514] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:L/Au:N/C:N/I:N/A:P)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q151",
+    "question": "Does IBM DataPower Gateway Appliance support the HTTP CONNECT method?\n\nDoes IBM DataPower Gateway Appliance support the HTTP CONNECT method for non-SSL proxy requests?",
+    "answer": "Non-SSL Proxy requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\nb) a Multi-Protocol Gateway when configuring an HTTP Proxy Policy in the User Agent",
+    "document_id": "doc_17091",
+    "filename": "swg21612222.txt",
+    "chunk_ids": [
+      "doc_17091_chunk_0000",
+      "doc_17091_chunk_0001"
+    ],
+    "answer_start_char": 1023,
+    "answer_end_char": 1269,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17091_chunk_0000",
+        "row_id": 66590,
+        "evidence_text": "Non-SSL Proxy requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\n"
+      },
+      {
+        "chunk_id": "doc_17091_chunk_0001",
+        "row_id": 66591,
+        "evidence_text": " requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\nb) a Multi-Protocol Gateway when configuring an HTTP Proxy Policy in the User Agent"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q452",
+    "question": "Cannot start the IBM Content Collector Configuration Store Service\n\nHow to resolve when the IBM Content Collector Configuration Store Service cannot be started?",
+    "answer": "Shutdown the IBM Content Collector Configuration Store Service if it is running. \n 2. Make a backup copy of all files under the following directory:\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\n    \n    C:\\ProgramData may be hidden by default. Show hidden folders by changing the configuration in Folder and Search options > View tab > Hidden files and folders > Show hidden files, folders, and drives. \n 3. Free up disk space on the drive \n 4. Delete the following files:\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\logs\\*\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\solmsg.out\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\solerror.out\n    \n    Important: \n    Delete only the files under C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\logs\\. \n    Do not delete the folder itself.\n    \n 5. If restoring the configuration store to a previously backed up copy is required, run afuConfigStoreTool -backup to restore the backup copy. See production documentation for more information on running this tool. Otherwise, proceed to the next step. \n 6. Restart IBM Content Collector services.",
+    "document_id": "doc_19820",
+    "filename": "swg21680391.txt",
+    "chunk_ids": [
+      "doc_19820_chunk_0000",
+      "doc_19820_chunk_0001"
+    ],
+    "answer_start_char": 447,
+    "answer_end_char": 1597,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_19820_chunk_0000",
+        "row_id": 75483,
+        "evidence_text": "Shutdown the IBM Content Collector Configuration Store Service if it is running. \n 2. Make a backup copy of all files under the following directory:\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\n    \n    C:\\ProgramData may be hidden by default. Show hidden folders by changing the configuration in Folder and Search options > View tab > Hidden files and folders > Show hidden files, folders, and drives. \n 3. Free up disk space on the drive \n 4. Delete the following files:\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\logs\\*\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\solmsg.out\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\solerror.out\n    \n    Important: \n"
+      },
+      {
+        "chunk_id": "doc_19820_chunk_0001",
+        "row_id": 75484,
+        "evidence_text": "mData\\IBM\\ContentCollector\\ConfigurationStore\\solmsg.out\n    C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\solerror.out\n    \n    Important: \n    Delete only the files under C:\\ProgramData\\IBM\\ContentCollector\\ConfigurationStore\\logs\\. \n    Do not delete the folder itself.\n    \n 5. If restoring the configuration store to a previously backed up copy is required, run afuConfigStoreTool -backup to restore the backup copy. See production documentation for more information on running this tool. Otherwise, proceed to the next step. \n 6. Restart IBM Content Collector services."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q269",
+    "question": "Controlling stop and starting of Rulerunner Service\n\n\n\nHi\n\nDatacap version 9.0.1\n\n Is there a way of issuing a controlled shutdown request so the thread has time to finish processing whichever tasks it is executing so that no batches are aborted due to the communication link error?",
+    "answer": "If there is a need to change this behavior due to situations where a large number of batches might legitimately abort, the threshold can be increased or the feature can be turned off through the following registry keys.\n\n\nx86 (32-bit) OS: \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Datacap\\Rulerunner\\Misc (REG_DWORD) Restart\nIndividual processors [default: 1] \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Datacap\\Rulerunner\\Misc (REG_DWORD) Restart\nprocessor Attempts [default: 3] \n\n \n\nx64 (64-bit) OS: \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Wow6432Node\\Datacap\\Rulerunner\\Misc\n(REG_DWORD) Restart Individual processors [default: 1) \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Wow6432Node\\Datacap\\Rulerunner\\Misc\n(REG_DWORD) Restart processor Attempts [default: 3] \n\n \n\n * Restart Individual processors - 1 is on, 0 is off. \n * Restart processor Attempts - Number of times Rulerunner will move to the next batch without shutting down the threads after a series of batches abort.",
+    "document_id": "doc_22001",
+    "filename": "swg21964407.txt",
+    "chunk_ids": [
+      "doc_22001_chunk_0000",
+      "doc_22001_chunk_0001"
+    ],
+    "answer_start_char": 959,
+    "answer_end_char": 1887,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_22001_chunk_0000",
+        "row_id": 83535,
+        "evidence_text": "If there is a need to change this behavior due to situations where a large number of batches might legitimately abort, the threshold can be increased or the feature can be turned off through the following registry keys.\n\n\nx86 (32-bit) OS: \n\n"
+      },
+      {
+        "chunk_id": "doc_22001_chunk_0001",
+        "row_id": 83536,
+        "evidence_text": "s might legitimately abort, the threshold can be increased or the feature can be turned off through the following registry keys.\n\n\nx86 (32-bit) OS: \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Datacap\\Rulerunner\\Misc (REG_DWORD) Restart\nIndividual processors [default: 1] \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Datacap\\Rulerunner\\Misc (REG_DWORD) Restart\nprocessor Attempts [default: 3] \n\n \n\nx64 (64-bit) OS: \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Wow6432Node\\Datacap\\Rulerunner\\Misc\n(REG_DWORD) Restart Individual processors [default: 1) \n\nHKEY_LOCAL_MACHINE\\SOFTWARE\\Wow6432Node\\Datacap\\Rulerunner\\Misc\n(REG_DWORD) Restart processor Attempts [default: 3] \n\n \n\n * Restart Individual processors - 1 is on, 0 is off. \n * Restart processor Attempts - Number of times Rulerunner will move to the next batch without shutting down the threads after a series of batches abort."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q059",
+    "question": "Uninstalling I5 OS agent failed\n\n\n\nI need to uninstall the I5OS agent before reinstalling a newer release of the same.\n\nCommand: DLTLICPGM LICPGM(5724C04)\n\nis anyway failing and I don't know how to proceed further. \n\nCan you please let me know the manual steps to uninstall the i5OS agent correctly ?",
+    "answer": "To delete the ITM i5/OS agent do the following :- \n\nFirst try DLTLICPGM 5724C04 for the Tivoli agent. If that does not work then do \nthe following i5/OS commands : \n\nDLTLIB QAUTOMON \nDLTLIB QAUTOTMP \nDLTUSRPRF QAUTOMON and choose to remove all objects owned by this user.\n\nstart qsh \ndelete /QIBM/USERDATA/IBM/ITM and all sub directories in it. \ndelete /QIBM/PRODDATA/IBM/ITM and all sub directories in it. \n\nRetry the RSTLICPGM commands specified in the user guide.",
+    "document_id": "doc_12559",
+    "filename": "swg21377984.txt",
+    "chunk_ids": [
+      "doc_12559_chunk_0000",
+      "doc_12559_chunk_0001"
+    ],
+    "answer_start_char": 830,
+    "answer_end_char": 1296,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_12559_chunk_0000",
+        "row_id": 52221,
+        "evidence_text": "To delete the ITM i5/OS agent do the following :- \n\nFirst try DLTLICPGM 5724C04 for the Tivoli agent. If that does not work then do \nthe following i5/OS commands : \n\nDLTLIB QAUTOMON \nDLTLIB QAUTOTMP \nDLTUSRPRF QAUTOMON and choose to remove all objects owned by this user.\n\nstart qsh \ndelete /QIBM/USERDATA/IBM/ITM and all sub directories in it. \ndelete /QIBM/PRODDATA/IBM/ITM and all sub directories in it. \n\n"
+      },
+      {
+        "chunk_id": "doc_12559_chunk_0001",
+        "row_id": 52222,
+        "evidence_text": "y this user.\n\nstart qsh \ndelete /QIBM/USERDATA/IBM/ITM and all sub directories in it. \ndelete /QIBM/PRODDATA/IBM/ITM and all sub directories in it. \n\nRetry the RSTLICPGM commands specified in the user guide."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q038",
+    "question": "ODM 8.7 TeamServer users active authoring rules and they get kicked out - transaction timeout or session timeout?\n\nSome of my users are being kicked out of TeamServer while actively authoring rules. What value would be controlling this behavior? Session timeout is at it's default 30 minutes. Does transaction timeout come in to play here or is there a different setting that might be causing this. Thanks.",
+    "answer": "If you perform time consuming operations in large repositories, you can increase the timeout value in the web.xml file of the RTS/DC EAR file (jrules-teamserver-<appserver>.ear\\teamserver.war\\WEB-INF) by changing the value of the property ilog.rules.teamserver.transaction.timeout.\n\nYou will find the property in the file web.xml defined as below:\n...\n<context-param>\n<description>Modify the timeout value that is associated with transactions (in seconds)</description>\n<param-name>ilog.rules.teamserver.transaction.timeout</param-name>\n<param-value>600</param-value>\n</context-param>",
+    "document_id": "doc_14016",
+    "filename": "swg21451229.txt",
+    "chunk_ids": [
+      "doc_14016_chunk_0001",
+      "doc_14016_chunk_0002"
+    ],
+    "answer_start_char": 1937,
+    "answer_end_char": 2523,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_14016_chunk_0001",
+        "row_id": 57196,
+        "evidence_text": "If you perform time consuming operations in large repositories, you can increase the timeout value in the web.xml file of the RTS/DC EAR file (jrules-teamserver-<appserver>.ear\\teamserver.war\\WEB-INF) by changing the value of the property ilog.rules.teamserver.transaction.timeout. \n\n\n"
+      },
+      {
+        "chunk_id": "doc_14016_chunk_0002",
+        "row_id": 57197,
+        "evidence_text": "R file (jrules-teamserver-<appserver>.ear\\teamserver.war\\WEB-INF) by changing the value of the property ilog.rules.teamserver.transaction.timeout. \n\n\nYou will find the property in the file web.xml defined as below:\n...\n<context-param>\n<description>Modify the timeout value that is associated with transactions (in seconds)</description>\n<param-name>ilog.rules.teamserver.transaction.timeout</param-name>\n<param-value>600</param-value>\n</context-param>"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q190",
+    "question": "Does anyone know how to disable HTTPS to HTTP redirection for BPC Explorer?\n\n\n\nIt appears that by default, BPC comes configured with https instead of http.\n\nIs there a way to configure BPC to use http instead or are there steps for configuring BPC to use http? Need to avoid accessing BPC explorer via https.",
+    "answer": "1. Download the unsecureExplorer.ant script file, which is attached near the bottom of this page.\n    \n    \n 2. If you previously switched Business Process Choreographer Explorer to use HTTP, but are performing this task again because you are installing an interim fix, fix pack, or refresh pack that updated Business Process Choreographer Explorer has reverted it back to the default HTTPS protocol, you must first delete the old (invalid) backup EAR file before running the script.\n    \n     * On Linux, UNIX-based and z/OS platforms, delete the install_root/ProcessChoreographer/internal/bpcexplorer_secure_backup.ear file. \n     * On Microsoft Windows platforms, delete the\n       install_root\\ProcessChoreographer\\internal\\bpcexplorer_secure_backup.ear file.\n       \n       \n    \n    \n 3. Run the script to patch the bpcexplorer.ear file. In a network deployment environment, you must run the script on the deployment manager.  * On Linux, UNIX-based and z/OS platforms, enter the following command:\n       install_root/ws_ant.sh -f unsecureExplorer.ant \n     * On Windows platforms, enter the following command:\n       install_root\\ws_ant.bat -f unsecureExplorer.ant\n       Note: A backup copy of the original EAR file is created named bpcexplorer_secure_backup.ear.\n       \n       \n    \n    \n 4. Deploy the patched bpcexplorer.ear file by updating the profile. For more information about updating profiles for an interim fix, see one of the following documents:  * For version 8.0.1.x: Profile update instructions for IBM Business Process Manager (BPM) interim fixes [http://www.ibm.com/support/docview.wss?uid=swg21608414]. \n     * For version 8.5 and later: Profile update instructions for IBM Business Process Manager (BPM) interim fixes [http://www.ibm.com/support/docview.wss?uid=swg21637449].",
+    "document_id": "doc_26790",
+    "filename": "swg24034421.txt",
+    "chunk_ids": [
+      "doc_26790_chunk_0001",
+      "doc_26790_chunk_0002"
+    ],
+    "answer_start_char": 1043,
+    "answer_end_char": 2848,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_26790_chunk_0001",
+        "row_id": 101540,
+        "evidence_text": "1. Download the unsecureExplorer.ant script file, which is attached near the bottom of this page.\n    \n    \n 2. If you previously switched Business Process Choreographer Explorer to use HTTP, but are performing this task again because you are installing an interim fix, fix pack, or refresh pack that updated Business Process Choreographer Explorer has reverted it back to the default HTTPS protocol, you must first delete the old (invalid) backup EAR file before running the script.\n    \n     * On Linux, UNIX-based and z/OS platforms, delete the install_root/ProcessChoreographer/internal/bpcexplorer_secure_backup.ear file. \n     * On Microsoft Windows platforms, delete the\n       install_root\\ProcessChoreographer\\internal\\bpcexplorer_secure_backup.ear file.\n       \n       \n    \n    \n 3. Run the script to patch the bpcexplorer.ear file. In a network deployment environment, you must run the script on the deployment manager.  * On Linux, UNIX-based and z/OS platforms, enter the following command:\n       install_root/ws_ant.sh -f unsecureExplorer.ant \n"
+      },
+      {
+        "chunk_id": "doc_26790_chunk_0002",
+        "row_id": 101541,
+        "evidence_text": "e deployment manager.  * On Linux, UNIX-based and z/OS platforms, enter the following command:\n       install_root/ws_ant.sh -f unsecureExplorer.ant \n     * On Windows platforms, enter the following command:\n       install_root\\ws_ant.bat -f unsecureExplorer.ant\n       Note: A backup copy of the original EAR file is created named bpcexplorer_secure_backup.ear.\n       \n       \n    \n    \n 4. Deploy the patched bpcexplorer.ear file by updating the profile. For more information about updating profiles for an interim fix, see one of the following documents:  * For version 8.0.1.x: Profile update instructions for IBM Business Process Manager (BPM) interim fixes [http://www.ibm.com/support/docview.wss?uid=swg21608414]. \n     * For version 8.5 and later: Profile update instructions for IBM Business Process Manager (BPM) interim fixes [http://www.ibm.com/support/docview.wss?uid=swg21637449]."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q457",
+    "question": "What is the correct number of datasource connections for Portal?\n\nWhat is the best way to figure out how to configure the maximum number of datasource connections for my Portal server? What factors are involved that I need watch out for?",
+    "answer": "When tuning WebSphere Portal at version 6.0 and beyond, one of the concerns that arises is how should one tune the maximum number of Portal datasources. Portal can and does make heavy internal use of datasources, so miscalculating this (maximum) value can have a significant impact on system behavior. Out of the box, the default maximum setting is 50. This may or may not be sufficient for any given system. \n\nEach Portal request may make any number of database (DB) requests ranging for none to several.. Further, customized portlets and PPR (Parallel Portlet Rendering) may cause several concurrent DB requests. By default, the maximum number of WebContainer threads is also set to 50. Therefore the ratio between the maximum number of Portal datasource connections to the maximum number of Portal WebContainer threads is 1:1. Support has found that this ratio is often too low for the best performance. In the past, there have been recommendations of this ratio as high as of 2:1 or even 2.5:1. \n\nHowever, these values caused concern in large deployments where the TOTAL number of maximum datasource connections might start to place a strain on backend resources. Recent analysis suggests that these ratio values may be safely reduced to 1.25: 1 for all Portal datasource, with the exception of the jcrDB when WCM is used extensively. In this case, we recommend a ratio of 1.5:1",
+    "document_id": "doc_15312",
+    "filename": "swg21509634.txt",
+    "chunk_ids": [
+      "doc_15312_chunk_0000",
+      "doc_15312_chunk_0001"
+    ],
+    "answer_start_char": 281,
+    "answer_end_char": 1663,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_15312_chunk_0000",
+        "row_id": 61157,
+        "evidence_text": "When tuning WebSphere Portal at version 6.0 and beyond, one of the concerns that arises is how should one tune the maximum number of Portal datasources. Portal can and does make heavy internal use of datasources, so miscalculating this (maximum) value can have a significant impact on system behavior. Out of the box, the default maximum setting is 50. This may or may not be sufficient for any given system. \n\nEach Portal request may make any number of database (DB) requests ranging for none to several.. Further, customized portlets and PPR (Parallel Portlet Rendering) may cause several concurrent DB requests. By default, the maximum number of WebContainer threads is also set to 50. Therefore the ratio between the maximum number of Portal datasource connections to the maximum number of Portal WebContainer threads is 1:1. Support has found that this ratio is often too low for the best performance. "
+      },
+      {
+        "chunk_id": "doc_15312_chunk_0001",
+        "row_id": 61158,
+        "evidence_text": "connections to the maximum number of Portal WebContainer threads is 1:1. Support has found that this ratio is often too low for the best performance. In the past, there have been recommendations of this ratio as high as of 2:1 or even 2.5:1. \n\nHowever, these values caused concern in large deployments where the TOTAL number of maximum datasource connections might start to place a strain on backend resources. Recent analysis suggests that these ratio values may be safely reduced to 1.25: 1 for all Portal datasource, with the exception of the jcrDB when WCM is used extensively. In this case, we recommend a ratio of 1.5:1"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q519",
+    "question": "Help with Security Bulletin: Cross-site scripting vulnerabilities in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) error handling (CVE-2015-0193)\n\nI need to understand details regarding Security Bulletin: Cross-site scripting vulnerabilities in IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) error handling (CVE-2015-0193). Where can I find this information?",
+    "answer": "CVEID:CVE-2015-0193 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0193]\nDESCRIPTION:IBM Business Proccess Manager is vulnerable to cross-site scripting, caused by improper neutralization of user-supplied input in some error situations. A remote attacker could exploit this vulnerability using a specially-crafted URL to execute script in a victim's Web browser within the security context of the hosting Web site, once the URL is clicked. An attacker could use this vulnerability to steal the victim's cookie-based authentication credentials.\nCVSS Base Score: 3.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/101009 [https://exchange.xforce.ibmcloud.com/vulnerabilities/101009]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:S/C:N/I:P/A:N)",
+    "document_id": "doc_20929",
+    "filename": "swg21697944.txt",
+    "chunk_ids": [
+      "doc_20929_chunk_0000",
+      "doc_20929_chunk_0001"
+    ],
+    "answer_start_char": 708,
+    "answer_end_char": 1527,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20929_chunk_0000",
+        "row_id": 79439,
+        "evidence_text": "CVEID:CVE-2015-0193 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0193]\nDESCRIPTION:IBM Business Proccess Manager is vulnerable to cross-site scripting, caused by improper neutralization of user-supplied input in some error situations. A remote attacker could exploit this vulnerability using a specially-crafted URL to execute script in a victim's Web browser within the security context of the hosting Web site, once the URL is clicked. "
+      },
+      {
+        "chunk_id": "doc_20929_chunk_0001",
+        "row_id": 79440,
+        "evidence_text": "ing a specially-crafted URL to execute script in a victim's Web browser within the security context of the hosting Web site, once the URL is clicked. An attacker could use this vulnerability to steal the victim's cookie-based authentication credentials.\nCVSS Base Score: 3.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/101009 [https://exchange.xforce.ibmcloud.com/vulnerabilities/101009]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:S/C:N/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q349",
+    "question": "Help with Security Bulletin: Persistent cross-site scripting vulnerability in Process Admin Console affecting IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) CVE-2015-0156\n\nI need to understand details regarding Security Bulletin: Persistent cross-site scripting vulnerability in Process Admin Console affecting IBM Business Process Manager (BPM) and WebSphere Lombardi Edition (WLE) CVE-2015-0156). Where can I find this information?",
+    "answer": "CVEID:CVE-2015-0156 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0156]\n\nDESCRIPTION:IBM Business Process Manager is vulnerable to stored cross-site scripting, caused by improper validation of user-supplied input. A remote attacker could exploit this vulnerability using a specially-crafted URL to execute script in a victim's Web browser within the security context of the hosting Web site, once the URL is clicked. An attacker could use this vulnerability to steal the victim's cookie-based authentication credentials.\nCVSS Base Score: 3.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/100792 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100792]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:S/C:N/I:P/A:N)",
+    "document_id": "doc_20862",
+    "filename": "swg21697120.txt",
+    "chunk_ids": [
+      "doc_20862_chunk_0000",
+      "doc_20862_chunk_0001"
+    ],
+    "answer_start_char": 709,
+    "answer_end_char": 1506,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20862_chunk_0000",
+        "row_id": 79199,
+        "evidence_text": "CVEID:CVE-2015-0156 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2015-0156]\n\nDESCRIPTION:IBM Business Process Manager is vulnerable to stored cross-site scripting, caused by improper validation of user-supplied input. A remote attacker could exploit this vulnerability using a specially-crafted URL to execute script in a victim's Web browser within the security context of the hosting Web site, once the URL is clicked. An attacker could use this vulnerability to steal the victim's cookie-based authentication credentials.\n"
+      },
+      {
+        "chunk_id": "doc_20862_chunk_0001",
+        "row_id": 79200,
+        "evidence_text": "he hosting Web site, once the URL is clicked. An attacker could use this vulnerability to steal the victim's cookie-based authentication credentials.\nCVSS Base Score: 3.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/100792 [https://exchange.xforce.ibmcloud.com/vulnerabilities/100792]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:N/AC:M/Au:S/C:N/I:P/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q089",
+    "question": "Security Bulletin: Vulnerability identified in OpenSSL shipped with IBM API Connect (CVE-2016-8610)\n\nI need to understand details regarding Security Bulletin: Vulnerability identified in OpenSSL shipped with IBM API Connect (CVE-2016-8610). Where can I find this information?",
+    "answer": "VULNERABILITY DETAILS\nCVEID:CVE-2016-8610 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-8610]\nDESCRIPTION:SSL/TLS protocol is vulnerable to a denial of service, caused by an error when processing ALERT packets during a SSL handshake. By sending specially-crafted packets, a remote attacker could exploit this vulnerability to cause the application to stop responding.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/118296 [https://exchange.xforce.ibmcloud.com/vulnerabilities/118296]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) \n\nAFFECTED PRODUCTS AND VERSIONS\nIBM API Connect V5.0.0.0 - V5.0.6.1\n\nREMEDIATION/FIXES\n \n\nProduct VRMF APAR Remediation/First Fix IBM API Connect 5.0.0.0 - 5.0.6.1 LI79599 Apply IBM API Connect V5.0.6.2 or later [https://www.ibm.com/support/fixcentral/swg/quickorder?parent=ibm~WebSphere&product=ibm/WebSphere/IBM+API+Connect&release=5.0.6.2&platform=All&function=all] \nWORKAROUNDS AND MITIGATIONS\nNone",
+    "document_id": "doc_24929",
+    "filename": "swg22002063.txt",
+    "chunk_ids": [
+      "doc_24929_chunk_0000",
+      "doc_24929_chunk_0001"
+    ],
+    "answer_start_char": 274,
+    "answer_end_char": 1340,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_24929_chunk_0000",
+        "row_id": 93526,
+        "evidence_text": "VULNERABILITY DETAILS\nCVEID:CVE-2016-8610 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-8610]\nDESCRIPTION:SSL/TLS protocol is vulnerable to a denial of service, caused by an error when processing ALERT packets during a SSL handshake. By sending specially-crafted packets, a remote attacker could exploit this vulnerability to cause the application to stop responding.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/118296 [https://exchange.xforce.ibmcloud.com/vulnerabilities/118296]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) \n\nAFFECTED PRODUCTS AND VERSIONS\nIBM API Connect V5.0.0.0 - V5.0.6.1\n\nREMEDIATION/FIXES\n \n\n"
+      },
+      {
+        "chunk_id": "doc_24929_chunk_0001",
+        "row_id": 93527,
+        "evidence_text": "VSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H) \n\nAFFECTED PRODUCTS AND VERSIONS\nIBM API Connect V5.0.0.0 - V5.0.6.1\n\nREMEDIATION/FIXES\n \n\nProduct VRMF APAR Remediation/First Fix IBM API Connect 5.0.0.0 - 5.0.6.1 LI79599 Apply IBM API Connect V5.0.6.2 or later [https://www.ibm.com/support/fixcentral/swg/quickorder?parent=ibm~WebSphere&product=ibm/WebSphere/IBM+API+Connect&release=5.0.6.2&platform=All&function=all] \nWORKAROUNDS AND MITIGATIONS\nNone"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q254",
+    "question": "Why is my delete virtual portal timing out after 120 seconds?\n\nWhen deleting a virtual portal via the Portal Admin User Interface (UI), it fails to complete. Examination of the SystemOut.log shows the following message:\n\nWTRN0006W: Transaction 0000014BB8A229770000000161570720292692D3DEAA2109E6D66CBE4D063A1626DCF4E80000014BB8A229770000000161570720292692D3DEAA2109E6D66CBE4D063A1626DCF4E800000001 has timed out after 120 seconds.\n\n00000006 TimeoutManage I WTRN0124I: When the timeout occurred the thread with which the transaction is, or was most recently, associated was Thread[WebContainer : 2,5,main]. The stack trace of this thread when the timeout occurred was: java.net.SocketInputStream.socketRead0(Native Method) java.net.SocketInputStream.read(SocketInputStream.java:140)\n....",
+    "answer": "1. Increase the total transaction lifetime timeout and maximum transaction timeout values (for example, to 600 seconds or greater) using the instructions in the Related information section below. \n\n2. If the problem persists after addressing the change in suggestion #1 and the error in SystemOut.log shows that the timeout still occurs after 120 seconds (as opposed to the increased value that you just set), then update to Cumulative Fix (CF) 9 or later to get the fix for APAR PI04872 and then add (or update if already exists) the following custom property to the WCM_WCMConfigService Resource Environment Provider: \n\nName: wcm.transaction.timeout \n\nValue: 600 (for example)",
+    "document_id": "doc_17042",
+    "filename": "swg21611073.txt",
+    "chunk_ids": [
+      "doc_17042_chunk_0004",
+      "doc_17042_chunk_0005"
+    ],
+    "answer_start_char": 5175,
+    "answer_end_char": 5853,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17042_chunk_0004",
+        "row_id": 66417,
+        "evidence_text": "1. Increase the total transaction lifetime timeout and maximum transaction timeout values (for example, to 600 seconds or greater) using the instructions in the Related information section below. \n\n"
+      },
+      {
+        "chunk_id": "doc_17042_chunk_0005",
+        "row_id": 66418,
+        "evidence_text": "ut and maximum transaction timeout values (for example, to 600 seconds or greater) using the instructions in the Related information section below. \n\n2. If the problem persists after addressing the change in suggestion #1 and the error in SystemOut.log shows that the timeout still occurs after 120 seconds (as opposed to the increased value that you just set), then update to Cumulative Fix (CF) 9 or later to get the fix for APAR PI04872 and then add (or update if already exists) the following custom property to the WCM_WCMConfigService Resource Environment Provider: \n\nName: wcm.transaction.timeout \n\nValue: 600 (for example)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q016",
+    "question": "How to configure DC to look on a different App server for the SSP?\n\n\n\nI have a single Application server with the RES console installed, and then a separate application server with the XU, the ssp ear, etc. on that one. Each app server is configured separately with respective ports. for example, mgmt server (with the RES console only) has port 8000, and the runtime server (with all of the runtime components) has port 9000.\n\nThe problem I am running into is the following:\n\nWhen I am trying to run a DVS test suite from Decision Center against RES, (my server endpoint in Decision Center is configured as http://hostname:port/res)\n\nI am getting a \"the host and port are responsive but the \"/testing/sspService\" cannot be found. This is expected if it is looking on the same server as the RES console since the application (ssp) is not deployed there.\n\nHowever, I cannot seem to configure the RES console to not assume that the ssp is running on the same port.",
+    "answer": "First remember to pack all your XOMs (eXecutable Object Model) into the ssp.war following the documentation [http://publib.boulder.ibm.com/infocenter/brjrules/v7r1/topic/com.ibm.websphere.ilog.jrules.doc/Content/Business_Rules/Documentation/_pubskel/JRules/ps_JRules_Global720.html]. \n\nThen make sure the SSP (ssp.war) is deployed on each server along with a XU connection factory and the appropriate datasource definition. \n\n \n\nThen create your own SSP resolver, add it to the teamserver.war and set the teamserver.defaultSSPResolver.class property to this class following this specification [http://publib.boulder.ibm.com/infocenter/brjrules/v7r1/index.jsp?topic=/com.ibm.websphere.ilog.jrules.doc/html/api/html/ilog/rules/teamserver/model/testing/IlrSSPResolver.html]. \n\n \n\nBy implementing your own method IlrSSPResolver.getSSPURL(String serverName,URL url), you will be able to point to something else than the default provider. \n\nThe default provider uses the url of the Rule Execution Server passed in parameter and replaces the application name with testing. \n\nA simple implementation can use the server name to return a specific server URL.",
+    "document_id": "doc_15047",
+    "filename": "swg21502095.txt",
+    "chunk_ids": [
+      "doc_15047_chunk_0000",
+      "doc_15047_chunk_0001"
+    ],
+    "answer_start_char": 511,
+    "answer_end_char": 1659,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_15047_chunk_0000",
+        "row_id": 60309,
+        "evidence_text": "First remember to pack all your XOMs (eXecutable Object Model) into the ssp.war following the documentation [http://publib.boulder.ibm.com/infocenter/brjrules/v7r1/topic/com.ibm.websphere.ilog.jrules.doc/Content/Business_Rules/Documentation/_pubskel/JRules/ps_JRules_Global720.html]. \n\nThen make sure the SSP (ssp.war) is deployed on each server along with a XU connection factory and the appropriate datasource definition. \n\n \n\n"
+      },
+      {
+        "chunk_id": "doc_15047_chunk_0001",
+        "row_id": 60310,
+        "evidence_text": "ml]. \n\nThen make sure the SSP (ssp.war) is deployed on each server along with a XU connection factory and the appropriate datasource definition. \n\n \n\nThen create your own SSP resolver, add it to the teamserver.war and set the teamserver.defaultSSPResolver.class property to this class following this specification [http://publib.boulder.ibm.com/infocenter/brjrules/v7r1/index.jsp?topic=/com.ibm.websphere.ilog.jrules.doc/html/api/html/ilog/rules/teamserver/model/testing/IlrSSPResolver.html]. \n\n \n\nBy implementing your own method IlrSSPResolver.getSSPURL(String serverName,URL url), you will be able to point to something else than the default provider. \n\nThe default provider uses the url of the Rule Execution Server passed in parameter and replaces the application name with testing. \n\nA simple implementation can use the server name to return a specific server URL."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q112",
+    "question": "WAS 8.5.x - Writing a JMS message to a remote queue takes a long time. How to write the message faster?\n\n\n\nWe are writing a jms message from a websphere cell (cellA) to a queue hosted by another websphere cell (cellB). Sometimes we noticed that writing a message is very slow. Usually when a local queue will be used the time to write this messages is about 8 ms, but if the queue is located on a other cell is took significant longer (about 3000ms+ ).\n\nOur findings: After enabling following trace \"=info: com.ibm.ws.sib.trm.=finest\" the problem is related to:\n- com.ibm.ws.cluster.selection.NoAvailableTargetExceptionImpl\n- WaitForWLMDat 3 (com.ibm.ws.sib.trm.wlm.client.WaitForWLMData) [:] Sleeping for 2999 ms \"\n\nBecause of the sleep time the writing to the queue is slowed down. How to prevent the sleeping time of 3 seconds, when writing a message to a remote queue?",
+    "answer": "If your environment is heavily loaded, the HA manager might not be able to locate the running messaging engine within three seconds. In this case, check if there are any hung threads in the SystemOut.log, and resolve them if possible. Next, consider increasing the value of sib.trm.linger from three to give the HA manager more time to locate a messaging engine.\n\nTune the sib.trm.linger property value in the sib.properties file to set the messaging engine lookup delay so that the Work Load Manager (WLM) waits for a longer period of time before returning an error. Please refer to information below on how to set this property in the sib.properties. \n\n1)<WAS_HOME>/properties : The properties declared under this location would be applicable to all the profiles in that installation.\n\n2)<PROFILE_ROOT>/properties : The properties declared here are applicable for all the servers on this profile\n\nIf a property is defined at both <PROFILE_ROOT>/properties and <WAS_HOME>/properties, then the property defined at <PROFILE_ROOT>/properties would take precedence.\n\nAfter resetting the property you must restart the server.",
+    "document_id": "doc_17554",
+    "filename": "swg21624731.txt",
+    "chunk_ids": [
+      "doc_17554_chunk_0003",
+      "doc_17554_chunk_0004"
+    ],
+    "answer_start_char": 3354,
+    "answer_end_char": 4475,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17554_chunk_0003",
+        "row_id": 68068,
+        "evidence_text": "If your environment is heavily loaded, the HA manager might not be able to locate the running messaging engine within three seconds. In this case, check if there are any hung threads in the SystemOut.log, and resolve them if possible. Next, consider increasing the value of sib.trm.linger from three to give the HA manager more time to locate a messaging engine.\n\nTune the sib.trm.linger property value in the sib.properties file to set the messaging engine lookup delay so that the Work Load Manager (WLM) waits for a longer period of time before returning an error. Please refer to information below on how to set this property in the sib.properties. \n\n1)<WAS_HOME>/properties : The properties declared under this location would be applicable to all the profiles in that installation.\n\n"
+      },
+      {
+        "chunk_id": "doc_17554_chunk_0004",
+        "row_id": 68069,
+        "evidence_text": "ib.properties. \n\n1)<WAS_HOME>/properties : The properties declared under this location would be applicable to all the profiles in that installation.\n\n2)<PROFILE_ROOT>/properties : The properties declared here are applicable for all the servers on this profile\n\nIf a property is defined at both <PROFILE_ROOT>/properties and <WAS_HOME>/properties, then the property defined at <PROFILE_ROOT>/properties would take precedence.\n\nAfter resetting the property you must restart the server."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q569",
+    "question": "Authorization failed.: The Authorization Code entered is not for this product/version.\n\nIf you have multiple Authorization Codes, please check you have entered the correct one.",
+    "answer": "Please check that your authorization code matches the version and software product you are trying to license. The product and version of the authorization code must match that of the installed product. For assistance with your authorization codes, please visit the Predictive Analytics Community Get Help page https://developer.ibm.com/predictiveanalytics/get-help/ [https://developer.ibm.com/predictiveanalytics/get-help/], for direct links to the License Key Center and information about your Support options.",
+    "document_id": "doc_14766",
+    "filename": "swg21486143.txt",
+    "chunk_ids": [
+      "doc_14766_chunk_0000",
+      "doc_14766_chunk_0001"
+    ],
+    "answer_start_char": 826,
+    "answer_end_char": 1337,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_14766_chunk_0000",
+        "row_id": 59451,
+        "evidence_text": "Please check that your authorization code matches the version and software product you are trying to license. The product and version of the authorization code must match that of the installed product. "
+      },
+      {
+        "chunk_id": "doc_14766_chunk_0001",
+        "row_id": 59452,
+        "evidence_text": "e version and software product you are trying to license. The product and version of the authorization code must match that of the installed product. For assistance with your authorization codes, please visit the Predictive Analytics Community Get Help page https://developer.ibm.com/predictiveanalytics/get-help/ [https://developer.ibm.com/predictiveanalytics/get-help/], for direct links to the License Key Center and information about your Support options."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q578",
+    "question": "Does IBM DataPower Gateway Appliance support the HTTP CONNECT method?\n\nDoes IBM DataPower Gateway Appliance support the HTTP CONNECT method?",
+    "answer": "Non-SSL Proxy requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\nb) a Multi-Protocol Gateway when configuring an HTTP Proxy Policy in the User Agent\n\nSSL Proxy requests will work using the CONNECT method for SSL Tunneling when using a Multi-Protocol Gateway when configuring in a User Agent's HTTP Proxy Policy.\n\nThe XML Firewall service is not designed to use the CONNECT method for SSL Tunneling.",
+    "document_id": "doc_17091",
+    "filename": "swg21612222.txt",
+    "chunk_ids": [
+      "doc_17091_chunk_0000",
+      "doc_17091_chunk_0001"
+    ],
+    "answer_start_char": 1023,
+    "answer_end_char": 1519,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_17091_chunk_0000",
+        "row_id": 66590,
+        "evidence_text": "Non-SSL Proxy requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\n"
+      },
+      {
+        "chunk_id": "doc_17091_chunk_0001",
+        "row_id": 66591,
+        "evidence_text": " requests will work using either:\n\na) an XML Firewall when configuring in the HTTP Options tab, where the user can configure the Proxy Host and Port\n\nb) a Multi-Protocol Gateway when configuring an HTTP Proxy Policy in the User Agent\n\nSSL Proxy requests will work using the CONNECT method for SSL Tunneling when using a Multi-Protocol Gateway when configuring in a User Agent's HTTP Proxy Policy.\n\nThe XML Firewall service is not designed to use the CONNECT method for SSL Tunneling."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q182",
+    "question": "Help with Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect IIB and WMB\n\n\n\nI need to understand details regarding \"Security Bulletin: Multiple vulnerabilities in IBM Java Runtime affect IBM Integration Bus and WebSphere Message Broker\" This is related to\nCVE-2017-10115\nCVE-2017-10116\nCVE-2017-10109\nCVE-2017-10108\n\nWhere can I find this information?",
+    "answer": "CVEID:CVE-2017-10115 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10115]\nDESCRIPTION:An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit JCE component could allow an unauthenticated attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128876 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128876]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N)",
+    "document_id": "doc_25672",
+    "filename": "swg22010090.txt",
+    "chunk_ids": [
+      "doc_25672_chunk_0000",
+      "doc_25672_chunk_0001"
+    ],
+    "answer_start_char": 871,
+    "answer_end_char": 1507,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_25672_chunk_0000",
+        "row_id": 96480,
+        "evidence_text": "CVEID:CVE-2017-10115 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2017-10115]\nDESCRIPTION:An unspecified vulnerability in Oracle Java SE related to the Java SE, Java SE Embedded, JRockit JCE component could allow an unauthenticated attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 7.5\n"
+      },
+      {
+        "chunk_id": "doc_25672_chunk_0001",
+        "row_id": 96481,
+        "evidence_text": "nauthenticated attacker to obtain sensitive information resulting in a high confidentiality impact using unknown attack vectors.\nCVSS Base Score: 7.5\nCVSS Temporal Score: Seehttps://exchange.xforce.ibmcloud.com/vulnerabilities/128876 [https://exchange.xforce.ibmcloud.com/vulnerabilities/128876]for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q518",
+    "question": "Help with Security Bulletin: IBM WebSphere MQ is affected by a vulnerability in GSKit (CVE-2014-0076)\n\nI need to understand details regarding Security Bulletin: IBM WebSphere MQ is affected by a vulnerability in GSKit (CVE-2014-0076). Where can I find this information?",
+    "answer": "CVE-ID: CVE-2014-0076 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0076]\nDESCRIPTION: An attacker running a program on the same machine as where the victim is running a program could use CPU timing information to discover key information about certain kinds of binary type Elliptic Curves used in Digital signatures during signing operations. Although GSKit only generates Prime type Elliptic Curves, externally generated keys may be imported in GSKit.\nFrom WebSphere MQ version 7.1, GSKit version 8.0 is integrated with WebSphere MQ. For WebSphere MQ 7.0.1, GSKit version 7 or version 8 was installed separately.\n\nCVSS Base Score: 2.1\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/91990 [https://exchange.xforce.ibmcloud.com/vulnerabilities/91990]\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:L/AC:L/Au:N/C:P/I:N/A:N)",
+    "document_id": "doc_20306",
+    "filename": "swg21688949.txt",
+    "chunk_ids": [
+      "doc_20306_chunk_0000",
+      "doc_20306_chunk_0001"
+    ],
+    "answer_start_char": 387,
+    "answer_end_char": 1257,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_20306_chunk_0000",
+        "row_id": 77142,
+        "evidence_text": "CVE-ID: CVE-2014-0076 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2014-0076]\nDESCRIPTION: An attacker running a program on the same machine as where the victim is running a program could use CPU timing information to discover key information about certain kinds of binary type Elliptic Curves used in Digital signatures during signing operations. Although GSKit only generates Prime type Elliptic Curves, externally generated keys may be imported in GSKit.\nFrom WebSphere MQ version 7.1, GSKit version 8.0 is integrated with WebSphere MQ. For WebSphere MQ 7.0.1, GSKit version 7 or version 8 was installed separately.\n\n"
+      },
+      {
+        "chunk_id": "doc_20306_chunk_0001",
+        "row_id": 77143,
+        "evidence_text": "re MQ version 7.1, GSKit version 8.0 is integrated with WebSphere MQ. For WebSphere MQ 7.0.1, GSKit version 7 or version 8 was installed separately.\n\nCVSS Base Score: 2.1\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/91990 [https://exchange.xforce.ibmcloud.com/vulnerabilities/91990]\nCVSS Environmental Score*: Undefined\nCVSS Vector: (AV:L/AC:L/Au:N/C:P/I:N/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "TRAIN_Q585",
+    "question": "Minimum Size of QR Code for Datacap to identify correctly\n\nWhat is the recommended minimum size of the barcode for the Datacap to identify it properly.",
+    "answer": "To optimize barcode recognition: \n\n * The width of the thinnest bar (called the X-dimension) must be at least one pixel, and two pixels are recommended for best results. At 200 DPI this means each bar must be at least .01 inch. Generally this translates to about 4 to 5 characters per inch. \n * The X-dimension or width of the narrowest black bar and white space between bars must be at least 20 mils (1/50 inch, 1/2 mm). When scanned perfectly at 200 DPI this would result in 4 pixels, and at 300 DPI 6 pixels. \n * For Code 39 symbols: a 20 mil X-dimension results in a density of approximately 3.6 characters per inch. Optimally the height should be at least 1/4 inch or 15% of the width, whichever is greater, though this is not an absolute requirement. The minimum quiet zone (white space before and after the bar code) specified by the standard is 1/5 inch.",
+    "document_id": "doc_14993",
+    "filename": "swg21500300.txt",
+    "chunk_ids": [
+      "doc_14993_chunk_0000",
+      "doc_14993_chunk_0001"
+    ],
+    "answer_start_char": 619,
+    "answer_end_char": 1481,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_14993_chunk_0000",
+        "row_id": 60110,
+        "evidence_text": "To optimize barcode recognition: \n\n * The width of the thinnest bar (called the X-dimension) must be at least one pixel, and two pixels are recommended for best results. At 200 DPI this means each bar must be at least .01 inch. Generally this translates to about 4 to 5 characters per inch. \n * The X-dimension or width of the narrowest black bar and white space between bars must be at least 20 mils (1/50 inch, 1/2 mm). When scanned perfectly at 200 DPI this would result in 4 pixels, and at 300 DPI 6 pixels. \n"
+      },
+      {
+        "chunk_id": "doc_14993_chunk_0001",
+        "row_id": 60111,
+        "evidence_text": "between bars must be at least 20 mils (1/50 inch, 1/2 mm). When scanned perfectly at 200 DPI this would result in 4 pixels, and at 300 DPI 6 pixels. \n * For Code 39 symbols: a 20 mil X-dimension results in a density of approximately 3.6 characters per inch. Optimally the height should be at least 1/4 inch or 15% of the width, whichever is greater, though this is not an absolute requirement. The minimum quiet zone (white space before and after the bar code) specified by the standard is 1/5 inch."
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  },
+  {
+    "query_id": "DEV_Q235",
+    "question": "Security Bulletin: A vulnerability in IBM Java Runtime affects IBM WebSphere MQ (CVE-2016-3485)\n\nI need to understand details regarding Security Bulletin: A vulnerability in IBM Java Runtime affects IBM WebSphere MQ (CVE-2016-3485). Where can I find this information?",
+    "answer": "CVEID: CVE-2016-3485 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-3485]\nDESCRIPTION: An unspecified vulnerability related to the Networking component has no confidentiality impact, low integrity impact, and no availability impact.\nCVSS Base Score: 2.9\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/115273 [https://exchange.xforce.ibmcloud.com/vulnerabilities/115273] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N)",
+    "document_id": "doc_24892",
+    "filename": "swg22001630.txt",
+    "chunk_ids": [
+      "doc_24892_chunk_0000",
+      "doc_24892_chunk_0001"
+    ],
+    "answer_start_char": 745,
+    "answer_end_char": 1273,
+    "evidence_chunks": [
+      {
+        "chunk_id": "doc_24892_chunk_0000",
+        "row_id": 93357,
+        "evidence_text": "CVEID: CVE-2016-3485 [http://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2016-3485]\nDESCRIPTION: An unspecified vulnerability related to the Networking component has no confidentiality impact, low integrity impact, and no availability impact.\nCVSS Base Score: 2.9\nCVSS Temporal Score: See https://exchange.xforce.ibmcloud.com/vulnerabilities/115273 [https://exchange.xforce.ibmcloud.com/vulnerabilities/115273] for the current score\nCVSS Environmental Score*: Undefined\n"
+      },
+      {
+        "chunk_id": "doc_24892_chunk_0001",
+        "row_id": 93358,
+        "evidence_text": "d.com/vulnerabilities/115273 [https://exchange.xforce.ibmcloud.com/vulnerabilities/115273] for the current score\nCVSS Environmental Score*: Undefined\nCVSS Vector: (CVSS:3.0/AV:L/AC:H/PR:N/UI:N/S:U/C:N/I:L/A:N)"
+      }
+    ],
+    "match_type": "normalized_exact_multi_chunk"
+  }
+]
